@@ -1,11 +1,11 @@
 # Bias Nasdaq: NETRAL
-_Diperbarui 2026-11-30T08:45:23+07:00 · sesi Senin 30 Nov (pra-buka)_
+_Diperbarui 2026-11-30T08:46:23+07:00 · sesi Senin 30 Nov (pra-buka)_
 
-Peluang indeks naik **50%**, turun **50%** (skor −1,1 dari ±10, keyakinan 61%, 53% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **52%**, turun **48%** (skor −0,6 dari ±10, keyakinan 60%, 53% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
-- **Futures Nasdaq-100** (+1,70): +0,85% dari penutupan sebelumnya (26.992,75). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
-- **Berita berbobot** (−1,50): Skor rata-rata −1,20 dari 25 kejadian bernilai; 34% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Futures Nasdaq-100** (+1,58): +0,79% dari penutupan sebelumnya (26.977,50). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Berita berbobot** (−1,51): Skor rata-rata −1,21 dari 27 kejadian bernilai; 32% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
 - **Semikonduktor (SOX)** (+1,00): +4,69% dari penutupan sebelumnya (9.186,71). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
 - **Yield obligasi 10 tahun** (−1,00): 4,936% (+8,8 bp dari sesi sebelumnya). Yield naik atau berada di level tinggi, sehingga nilai kini laba teknologi tertekan.
 - **Minyak Brent** (+0,38): $90,81 (−4,85% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
@@ -13,34 +13,34 @@ Peluang indeks naik **50%**, turun **50%** (skor −1,1 dari ±10, keyakinan 61%
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −1,20 dari 25 kejadian bernilai; 34% bobot bullish | −1,00 | 30% | −1,50 |
-| Futures Nasdaq-100 | +0,85% dari penutupan sebelumnya (26.992,75) | +1,70 | 20% | +1,70 |
-| Futures S&P 500 | +0,52% dari penutupan sebelumnya (7.346,50) | +1,30 | 5% | +0,33 |
+| Berita berbobot | skor rata-rata −1,21 dari 27 kejadian bernilai; 32% bobot bullish | −1,01 | 30% | −1,51 |
+| Futures Nasdaq-100 | +0,79% dari penutupan sebelumnya (26.977,50) | +1,58 | 20% | +1,58 |
+| Futures S&P 500 | +0,50% dari penutupan sebelumnya (7.344,50) | +1,25 | 5% | +0,31 |
 | Semikonduktor (SOX) | +4,69% dari penutupan sebelumnya (9.186,71) | +2,00 | 10% | +1,00 |
 | Yield obligasi 10 tahun | 4,936% (+8,8 bp dari sesi sebelumnya) | −2,00 | 10% | −1,00 |
 | VIX (volatilitas) | 23,81 (−11,2% dari sesi sebelumnya); VXN (Nasdaq-100) 33,34 | −0,70 | 10% | −0,35 |
 | Minyak Brent | $90,81 (−4,85% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
-| Indeks dolar | +0,18% dari penutupan sebelumnya (104,19) | +0,45 | 5% | +0,11 |
+| Indeks dolar | +0,17% dari penutupan sebelumnya (104,19) | +0,42 | 5% | +0,11 |
 | Tren Nasdaq 5 sesi | +1,05% dalam 5 sesi; 13,0% di bawah puncak 52 minggu | +0,20 | 5% | +0,05 |
 
 ## Level hari ini
 Pivot 23.990; resistensi 24.289 / 24.448; support 23.830 / 23.531.
-Perkiraan pembukaan dari futures: 24.335 (+0,85%).
+Perkiraan pembukaan dari futures: 24.320 (+0,79%).
 Rentang wajar 1σ (VXN): 23.623 sampai 24.636.
 
 ## Berita paling berdampak
 - **−1,7** U.S. Export Controls Create a $70 Billion Opening for Nvidia’s Chinese Competitors (24/7 Wall St.). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,7** The "Dollar Funding Squeeze" Lurking Behind Nvidia's Stock Plunge — The Truth Behind the Anomaly of Even Gold Being Sold (BigGo Finance). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,6** U.S. chip curbs could widen China AI model gap through 2027 (Traders Union). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
+- **−1,2** AI Stocks Just Suffered a Brutal Sell-Off. These 4 ETFs Could Be Big Winners by 2030. (The Globe and Mail). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
+- **−1,1** Morningstar: Expanded US Export Controls Weaken Memory Fundamentals, but DRAM Will Hold Up Through Next Year (BigGo Finance). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−0,9** 3 Stocks Tied To Export Controls As Chip Rules Raise Compliance Demand (Yahoo Finance). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−0,8** 3 Taiwan Chip Stocks Retail Investors Are Watching After Tariff Driven Trade Shifts (Yahoo Finance). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **+0,8** Asian Stocks Set to Gain With AI Rebound in Focus: Markets Wrap (Bloomberg.com). Pemulihan harga menandakan pembeli masuk. Rebound setelah aksi jual besar sering tidak berlanjut tanpa katalis baru.
 - **−0,8** 'Big concern': How the Iran war and Strait of Hormuz closure could drive up prices for helium, fertilizer and other goods (ABC News - Breaking News, Latest News and Videos). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
 - **−0,7** China Emerges as the Main Target of New US Tariff Plans (kalkine.com). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−0,7** Fed Rate Hike Odds at 95% as Bitcoin Price Nears $58,560 (KuCoin). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
-- **−0,7** Notes from Central Taiwan: US tariff uncertainty could push Taiwanese firms to diversify production (Taipei Times). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
-- **−0,7** GOP, Trump on course to clash over chip export controls (The Hill). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
-- **−0,6** Switch 2 Is Cheapest at $449: Console Tariff Prices (shattered.io). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
+- **−0,7** China escapes global bond rout, but for the wrong reasons (Awani International). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
 
 ## Kalender risiko
 - 2026-12-04: Laporan tenaga kerja (nonfarm payrolls) (tinggi)
