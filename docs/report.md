@@ -1,26 +1,26 @@
 # Bias Nasdaq: NETRAL
-_Diperbarui 2026-11-30T12:49:37+07:00 · sesi Senin 30 Nov (pra-buka)_
+_Diperbarui 2026-11-30T12:50:37+07:00 · sesi Senin 30 Nov (pra-buka)_
 
 Peluang indeks naik **51%**, turun **49%** (skor −0,8 dari ±10, keyakinan 61%, 53% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
-- **Futures Nasdaq-100** (+2,00): +1,14% dari penutupan sebelumnya (27.071,25). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Futures Nasdaq-100** (+2,00): +1,14% dari penutupan sebelumnya (27.069,25). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
 - **Berita berbobot** (−1,29): Skor rata-rata −1,04 dari 32 kejadian bernilai; 36% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
 - **Semikonduktor (SOX)** (+1,00): +4,69% dari penutupan sebelumnya (9.186,71). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
 - **Yield obligasi 10 tahun** (−1,00): 4,936% (+8,8 bp dari sesi sebelumnya). Yield naik atau berada di level tinggi, sehingga nilai kini laba teknologi tertekan.
-- **Futures S&P 500** (+0,47): +0,75% dari penutupan sebelumnya (7.363,25). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
+- **Futures S&P 500** (+0,46): +0,74% dari penutupan sebelumnya (7.362,00). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −1,04 dari 32 kejadian bernilai; 36% bobot bullish | −0,86 | 30% | −1,29 |
-| Futures Nasdaq-100 | +1,14% dari penutupan sebelumnya (27.071,25) | +2,00 | 20% | +2,00 |
-| Futures S&P 500 | +0,75% dari penutupan sebelumnya (7.363,25) | +1,88 | 5% | +0,47 |
+| Futures Nasdaq-100 | +1,14% dari penutupan sebelumnya (27.069,25) | +2,00 | 20% | +2,00 |
+| Futures S&P 500 | +0,74% dari penutupan sebelumnya (7.362,00) | +1,85 | 5% | +0,46 |
 | Semikonduktor (SOX) | +4,69% dari penutupan sebelumnya (9.186,71) | +2,00 | 10% | +1,00 |
 | Yield obligasi 10 tahun | 4,936% (+8,8 bp dari sesi sebelumnya) | −2,00 | 10% | −1,00 |
 | VIX (volatilitas) | 23,81 (−11,2% dari sesi sebelumnya); VXN (Nasdaq-100) 33,34 | −0,70 | 10% | −0,35 |
 | Minyak Brent | $91,86 (−3,75% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
-| Indeks dolar | +0,12% dari penutupan sebelumnya (104,14) | +0,30 | 5% | +0,07 |
+| Indeks dolar | +0,13% dari penutupan sebelumnya (104,14) | +0,33 | 5% | +0,08 |
 | Tren Nasdaq 5 sesi | +1,05% dalam 5 sesi; 13,0% di bawah puncak 52 minggu | +0,20 | 5% | +0,05 |
 
 ## Level hari ini
@@ -30,7 +30,7 @@ Rentang wajar 1σ (VXN): 23.623 sampai 24.636.
 
 ## Berita paling berdampak
 - **−1,9** Warsh puts an AI stock slump on the Fed’s what-if list (Digg). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
-- **−1,7** Asian stocks caught between U.S. export controls and China localisation (Yahoo Finance). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
+- **−1,6** Asian stocks caught between U.S. export controls and China localisation (Yahoo Finance). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,5** Export Curbs, Slower AI Spending Weigh on Memory Chips, Says Morningstar Analyst (조선일보). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,3** U.S. Export Controls Create a $70 Billion Opening for Nvidia’s Chinese Competitors (24/7 Wall St.). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,2** The "Dollar Funding Squeeze" Lurking Behind Nvidia's Stock Plunge — The Truth Behind the Anomaly of Even Gold Being Sold (BigGo Finance). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
