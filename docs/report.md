@@ -1,26 +1,28 @@
 # Bias Nasdaq: NETRAL
-_Diperbarui 2026-12-01T02:50:09+07:00 · sesi Senin 30 Nov (berjalan)_
+_Diperbarui 2026-12-01T02:51:09+07:00 · sesi Senin 30 Nov (berjalan)_
 
-Peluang indeks naik **50%**, turun **50%** (skor −1,0 dari ±10, keyakinan 58%, 44% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **50%**, turun **50%** (skor −1,1 dari ±10, keyakinan 53%, 44% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+
+**Catatan:** Volatilitas tinggi membuat arah lebih mudah berbalik
 
 ## Alasan utama
-- **Futures Nasdaq-100** (+2,00): +1,37% dari penutupan sebelumnya (27.131,25). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
-- **Berita berbobot** (−1,97): Skor rata-rata −1,57 dari 39 kejadian bernilai; 22% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Semikonduktor (SOX)** (+1,00): +3,22% dari penutupan sebelumnya (9.482,20). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
-- **Futures S&P 500** (+0,44): +0,70% dari penutupan sebelumnya (7.359,50). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
-- **Minyak Brent** (+0,38): $87,97 (−7,83% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
+- **Futures Nasdaq-100** (+2,00): +1,37% dari penutupan sebelumnya (27.133,00). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Berita berbobot** (−1,72): Skor rata-rata −1,38 dari 39 kejadian bernilai; 27% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Semikonduktor (SOX)** (+1,00): +3,24% dari penutupan sebelumnya (9.484,58). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
+- **VIX (volatilitas)** (−0,60): 22,02 (−7,5% dari sesi sebelumnya); VXN (Nasdaq-100) 33,34. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
+- **Futures S&P 500** (+0,44): +0,70% dari penutupan sebelumnya (7.359,75). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −1,57 dari 39 kejadian bernilai; 22% bobot bullish | −1,31 | 30% | −1,97 |
-| Futures Nasdaq-100 | +1,37% dari penutupan sebelumnya (27.131,25) | +2,00 | 20% | +2,00 |
-| Futures S&P 500 | +0,70% dari penutupan sebelumnya (7.359,50) | +1,75 | 5% | +0,44 |
-| Semikonduktor (SOX) | +3,22% dari penutupan sebelumnya (9.482,20) | +2,00 | 10% | +1,00 |
-| Yield obligasi 10 tahun | 4,936% (0,0 bp dari sesi sebelumnya) | 0,00 | 10% | 0,00 |
-| VIX (volatilitas) | 21,98 (−7,7% dari sesi sebelumnya); VXN (Nasdaq-100) 33,34 | −0,50 | 10% | −0,25 |
-| Minyak Brent | $87,97 (−7,83% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
-| Indeks dolar | +0,37% dari penutupan sebelumnya (104,39) | +0,92 | 5% | +0,23 |
+| Berita berbobot | skor rata-rata −1,38 dari 39 kejadian bernilai; 27% bobot bullish | −1,15 | 30% | −1,72 |
+| Futures Nasdaq-100 | +1,37% dari penutupan sebelumnya (27.133,00) | +2,00 | 20% | +2,00 |
+| Futures S&P 500 | +0,70% dari penutupan sebelumnya (7.359,75) | +1,75 | 5% | +0,44 |
+| Semikonduktor (SOX) | +3,24% dari penutupan sebelumnya (9.484,58) | +2,00 | 10% | +1,00 |
+| Yield obligasi 10 tahun | 4,934% (−0,2 bp dari sesi sebelumnya) | +0,05 | 10% | +0,03 |
+| VIX (volatilitas) | 22,02 (−7,5% dari sesi sebelumnya); VXN (Nasdaq-100) 33,34 | −1,20 | 10% | −0,60 |
+| Minyak Brent | $87,99 (−7,81% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
+| Indeks dolar | +0,38% dari penutupan sebelumnya (104,41) | +0,95 | 5% | +0,24 |
 | Tren Nasdaq 5 sesi | +7,99% dalam 5 sesi; 11,9% di bawah puncak 52 minggu | +1,00 | 5% | +0,25 |
 
 ## Level hari ini
@@ -37,10 +39,10 @@ Rentang wajar 1σ (VXN): 23.623 sampai 24.636.
 - **−1,7** Timing of Trump’s Tariffs Tests Fed, Congress on Inflation Tolerance (Bloomberg). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,7** Caught Between Tariffs and Energy Costs, Richard Koo Says Fed Rate Hikes Can Only Be "Slower and Longer" (BigGo Finance). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−1,6** Nvidia touts new export control as Huang readies for US Congress hearings (Al Jazeera). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
-- **−1,4** Nvidia expands export controls on AI chips — CNBC (UA.NEWS). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,4** David McNamara: Warsh's Fed, rate hikes, and AI market turbulence (Irish Examiner). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
-- **−1,3** Euro languishes near yearly lows amid hawkish Fed bets, Lagarde in focus (FXStreet). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
+- **−1,3** Euro languishes near yearly lows amid hawkish Fed bets, Lagarde in focus | FXStreet (شبكة تواصل الإخبارية). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−1,2** US Dollar Firmed Against The Canadian Dollar As Yields Rose (Finimize). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
+- **−1,1** Unum Group Q3FY26 Results: Net loss $419.7M, guidance cut on disability claims (scanx.trade). Panduan lemah memotong estimasi laba ke depan. Mega-cap berbobot besar di indeks, jadi satu saham yang jatuh dalam bisa menyeret Nasdaq dan sentimen sektornya.
 
 ## Kalender risiko
 - 2026-12-04: Laporan tenaga kerja (nonfarm payrolls) (tinggi)
