@@ -1,21 +1,21 @@
 # Bias Nasdaq: NETRAL
-_Diperbarui 2026-12-01T04:43:47+07:00 · sesi Selasa 1 Des (pra-buka)_
+_Diperbarui 2026-12-01T04:44:47+07:00 · sesi Selasa 1 Des (pra-buka)_
 
-Peluang indeks naik **50%**, turun **50%** (skor −0,9 dari ±10, keyakinan 55%, 40% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **50%**, turun **50%** (skor −1,0 dari ±10, keyakinan 56%, 40% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
-- **Futures Nasdaq-100** (+2,00): +1,14% dari penutupan sebelumnya (27.070,75). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
-- **Berita berbobot** (−1,56): Skor rata-rata −1,24 dari 34 kejadian bernilai; 30% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Futures Nasdaq-100** (+2,00): +1,14% dari penutupan sebelumnya (27.069,25). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Berita berbobot** (−1,50): Skor rata-rata −1,20 dari 34 kejadian bernilai; 33% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
 - **Semikonduktor (SOX)** (+1,00): +2,74% dari penutupan sebelumnya (9.438,71). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
-- **Futures S&P 500** (+0,39): +0,63% dari penutupan sebelumnya (7.354,00). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
+- **Futures S&P 500** (+0,39): +0,62% dari penutupan sebelumnya (7.353,75). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
 - **Minyak Brent** (+0,38): $88,20 (−7,59% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −1,24 dari 34 kejadian bernilai; 30% bobot bullish | −1,04 | 30% | −1,56 |
-| Futures Nasdaq-100 | +1,14% dari penutupan sebelumnya (27.070,75) | +2,00 | 20% | +2,00 |
-| Futures S&P 500 | +0,63% dari penutupan sebelumnya (7.354,00) | +1,57 | 5% | +0,39 |
+| Berita berbobot | skor rata-rata −1,20 dari 34 kejadian bernilai; 33% bobot bullish | −1,00 | 30% | −1,50 |
+| Futures Nasdaq-100 | +1,14% dari penutupan sebelumnya (27.069,25) | +2,00 | 20% | +2,00 |
+| Futures S&P 500 | +0,62% dari penutupan sebelumnya (7.353,75) | +1,55 | 5% | +0,39 |
 | Semikonduktor (SOX) | +2,74% dari penutupan sebelumnya (9.438,71) | +2,00 | 10% | +1,00 |
 | Yield obligasi 10 tahun | 4,923% (−1,3 bp dari sesi sebelumnya) | +0,33 | 10% | +0,17 |
 | VIX (volatilitas) | 21,96 (−7,8% dari sesi sebelumnya); VXN (Nasdaq-100) 33,34 | −0,50 | 10% | −0,25 |
@@ -38,7 +38,7 @@ Rentang wajar 1σ (VXN): 23.965 sampai 24.993.
 - **−1,5** Timing of Trump’s Tariffs Tests Fed, Congress on Inflation Tolerance (Bloomberg.com). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,4** Nvidia touts new export control as Huang readies for US Congress hearings (Al Jazeera). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,2** David McNamara: Warsh's Fed, rate hikes, and AI market turbulence (Irish Examiner). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
-- **−1,1** Euro languishes near yearly lows amid hawkish Fed bets, Lagarde in focus | FXStreet (شبكة تواصل الإخبارية). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
+- **−1,1** Euro languishes near yearly lows amid hawkish Fed bets, Lagarde in focus (FXStreet). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−1,1** BIS Issues New Export Controls Targeting Remote Access To Advanced U.S. AI Technology (Legal 500). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,0** US Dollar Firmed Against The Canadian Dollar As Yields Rose (Finimize). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
 
