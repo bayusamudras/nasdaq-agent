@@ -1,41 +1,41 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-02T02:48:46+07:00 · sesi Selasa 1 Des (berjalan)_
+_Diperbarui 2026-12-02T02:49:46+07:00 · sesi Selasa 1 Des (berjalan)_
 
-Peluang indeks naik **41%**, turun **59%** (skor −3,3 dari ±10, keyakinan 63%, 44% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **42%**, turun **58%** (skor −3,1 dari ±10, keyakinan 63%, 44% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
-- **Futures Nasdaq-100** (+2,00): +1,63% dari penutupan sebelumnya (27.541,75). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
-- **Berita berbobot** (−1,62): Skor rata-rata −1,29 dari 38 kejadian bernilai; 25% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Semikonduktor (SOX)** (+1,00): +5,14% dari penutupan sebelumnya (9.923,42). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
+- **Futures Nasdaq-100** (+2,00): +1,65% dari penutupan sebelumnya (27.549,00). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Berita berbobot** (−1,40): Skor rata-rata −1,12 dari 37 kejadian bernilai; 29% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Semikonduktor (SOX)** (+1,00): +5,11% dari penutupan sebelumnya (9.920,80). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
 - **Yield obligasi 10 tahun** (−1,00): 5,050% (+12,7 bp dari sesi sebelumnya). Yield naik atau berada di level tinggi, sehingga nilai kini laba teknologi tertekan.
-- **Futures S&P 500** (+0,50): +0,87% dari penutupan sebelumnya (7.414,75). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
+- **Futures S&P 500** (+0,50): +0,88% dari penutupan sebelumnya (7.415,75). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −1,29 dari 38 kejadian bernilai; 25% bobot bullish | −1,08 | 30% | −1,62 |
-| Futures Nasdaq-100 | +1,63% dari penutupan sebelumnya (27.541,75) | +2,00 | 20% | +2,00 |
-| Futures S&P 500 | +0,87% dari penutupan sebelumnya (7.414,75) | +2,00 | 5% | +0,50 |
-| Semikonduktor (SOX) | +5,14% dari penutupan sebelumnya (9.923,42) | +2,00 | 10% | +1,00 |
+| Berita berbobot | skor rata-rata −1,12 dari 37 kejadian bernilai; 29% bobot bullish | −0,93 | 30% | −1,40 |
+| Futures Nasdaq-100 | +1,65% dari penutupan sebelumnya (27.549,00) | +2,00 | 20% | +2,00 |
+| Futures S&P 500 | +0,88% dari penutupan sebelumnya (7.415,75) | +2,00 | 5% | +0,50 |
+| Semikonduktor (SOX) | +5,11% dari penutupan sebelumnya (9.920,80) | +2,00 | 10% | +1,00 |
 | Yield obligasi 10 tahun | 5,050% (+12,7 bp dari sesi sebelumnya) | −2,00 | 10% | −1,00 |
-| VIX (volatilitas) | 19,40 (−11,7% dari sesi sebelumnya); VXN (Nasdaq-100) 33,34 | 0,00 | 10% | 0,00 |
+| VIX (volatilitas) | 19,41 (−11,6% dari sesi sebelumnya); VXN (Nasdaq-100) 33,34 | 0,00 | 10% | 0,00 |
 | Minyak Brent | $91,94 (−3,89% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
 | Indeks dolar | +0,32% dari penutupan sebelumnya (104,72) | +0,80 | 5% | +0,20 |
-| Tren Nasdaq 5 sesi | +2,94% dalam 5 sesi; 10,6% di bawah puncak 52 minggu | +1,00 | 5% | +0,25 |
+| Tren Nasdaq 5 sesi | +2,97% dalam 5 sesi; 10,5% di bawah puncak 52 minggu | +1,00 | 5% | +0,25 |
 
 ## Level hari ini
 Pivot 24.430; resistensi 24.622 / 24.766; support 24.287 / 24.095.
-Perkiraan pembukaan dari futures: 24.878 (+1,63%).
+Perkiraan pembukaan dari futures: 24.883 (+1,65%).
 Rentang wajar 1σ (VXN): 23.965 sampai 24.993.
 
 ## Berita paling berdampak
 - **−5,4** US 10-Year Yield Tops 5% as Wagers on Fed Rate Hikes Mount (Bloomberg). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
+- **−2,3** Fed Could Be Making Big Mistake with Another Rate Hike, Apollo’s Chief Economist Says (Yahoo Finance). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−1,9** Apollo's Torsten Slok Warns Fed Against 2011-Style Rate Hike Before Decision - News and Statistics (IndexBox). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−1,7** U.S. 10-year yield flirts with 5% as hawkish Fed, data deluge weigh on Treasuries (Investing.com). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−1,7** Mortgage rates edge lower ahead of expected Fed rate hike (HousingWire). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−1,6** Jensen Huang Testifies Before U.S. Congress Over AI Chip Export Controls to China: 5 outlets compared (NewsCord). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,5** 3 Nasdaq Stocks That Performed Exceptionally Well During the Last Market Crash (Yahoo Finance). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
-- **−1,3** What a wobbling stock market means for Fed rate hikes (Axios). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−1,2** U.S. Treasury Yields Rise on Wall Street Optimism; Eurozone Yields Shake off Lower Inflation Data (WSJ). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
 - **−1,2** US 10-Year Yield Rises Past 5% as Risk Assets Recover, Oil Gains (Yahoo Finance). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
 - **−1,2** Gold price buckles as 10-year Treasury yields top 5%, NFP looms (FXStreet). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
