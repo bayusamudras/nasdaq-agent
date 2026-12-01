@@ -1,5 +1,5 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-01T09:12:30+07:00 · sesi Selasa 1 Des (pra-buka)_
+_Diperbarui 2026-12-01T09:13:30+07:00 · sesi Selasa 1 Des (pra-buka)_
 
 Peluang indeks naik **42%**, turun **58%** (skor −3,0 dari ±10, keyakinan 66%, 53% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
@@ -12,8 +12,8 @@ Peluang indeks naik **42%**, turun **58%** (skor −3,0 dari ±10, keyakinan 66%
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −0,84 dari 36 kejadian bernilai; 38% bobot bullish | −0,70 | 30% | −1,05 |
-| Futures Nasdaq-100 | +0,09% dari penutupan sebelumnya (27.124,00) | +0,18 | 20% | +0,18 |
-| Futures S&P 500 | +0,19% dari penutupan sebelumnya (7.364,75) | +0,47 | 5% | +0,12 |
+| Futures Nasdaq-100 | +0,09% dari penutupan sebelumnya (27.125,00) | +0,18 | 20% | +0,18 |
+| Futures S&P 500 | +0,20% dari penutupan sebelumnya (7.365,75) | +0,50 | 5% | +0,12 |
 | Semikonduktor (SOX) | +2,74% dari penutupan sebelumnya (9.438,71) | +2,00 | 10% | +1,00 |
 | Yield obligasi 10 tahun | 4,923% (−1,3 bp dari sesi sebelumnya) | +0,33 | 10% | +0,17 |
 | VIX (volatilitas) | 21,96 (−7,8% dari sesi sebelumnya); VXN (Nasdaq-100) 33,34 | −0,50 | 10% | −0,25 |
@@ -27,7 +27,7 @@ Perkiraan pembukaan dari futures: 24.501 (+0,09%).
 Rentang wajar 1σ (VXN): 23.965 sampai 24.993.
 
 ## Berita paling berdampak
-- **−2,0** Nvidia Enhances National Security, Export Control Compliance (2) (Bloomberg Law News). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
+- **−1,9** Nvidia Enhances National Security, Export Control Compliance (2) (Bloomberg Law News). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,7** Bond traders are betting on more Fed rate hikes beyond December (MarketWatch). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−1,5** Wells Fargo’s $510 Target Says Palo Alto Networks’ Selloff Went Too Far (Yahoo Finance). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,5** Fed Rate Hike Expected December 9 As Inflation Stays High (Yahoo Finance Singapore). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
