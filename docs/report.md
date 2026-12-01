@@ -1,31 +1,31 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-01T23:00:58+07:00 · sesi Selasa 1 Des (berjalan)_
+_Diperbarui 2026-12-01T23:01:58+07:00 · sesi Selasa 1 Des (berjalan)_
 
-Peluang indeks naik **42%**, turun **58%** (skor −3,0 dari ±10, keyakinan 63%, 44% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **43%**, turun **57%** (skor −2,7 dari ±10, keyakinan 62%, 44% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
-- **Futures Nasdaq-100** (+2,00): +1,02% dari penutupan sebelumnya (27.375,75). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
-- **Berita berbobot** (−1,77): Skor rata-rata −1,42 dari 42 kejadian bernilai; 24% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Semikonduktor (SOX)** (+1,00): +3,21% dari penutupan sebelumnya (9.741,56). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
+- **Futures Nasdaq-100** (+2,00): +1,04% dari penutupan sebelumnya (27.383,25). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Berita berbobot** (−1,45): Skor rata-rata −1,16 dari 41 kejadian bernilai; 30% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Semikonduktor (SOX)** (+1,00): +3,21% dari penutupan sebelumnya (9.741,78). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
 - **Yield obligasi 10 tahun** (−1,00): 5,042% (+11,9 bp dari sesi sebelumnya). Yield naik atau berada di level tinggi, sehingga nilai kini laba teknologi tertekan.
-- **Futures S&P 500** (+0,44): +0,70% dari penutupan sebelumnya (7.402,50). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
+- **Futures S&P 500** (+0,44): +0,71% dari penutupan sebelumnya (7.403,00). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −1,42 dari 42 kejadian bernilai; 24% bobot bullish | −1,18 | 30% | −1,77 |
-| Futures Nasdaq-100 | +1,02% dari penutupan sebelumnya (27.375,75) | +2,00 | 20% | +2,00 |
-| Futures S&P 500 | +0,70% dari penutupan sebelumnya (7.402,50) | +1,75 | 5% | +0,44 |
-| Semikonduktor (SOX) | +3,21% dari penutupan sebelumnya (9.741,56) | +2,00 | 10% | +1,00 |
+| Berita berbobot | skor rata-rata −1,16 dari 41 kejadian bernilai; 30% bobot bullish | −0,97 | 30% | −1,45 |
+| Futures Nasdaq-100 | +1,04% dari penutupan sebelumnya (27.383,25) | +2,00 | 20% | +2,00 |
+| Futures S&P 500 | +0,71% dari penutupan sebelumnya (7.403,00) | +1,77 | 5% | +0,44 |
+| Semikonduktor (SOX) | +3,21% dari penutupan sebelumnya (9.741,78) | +2,00 | 10% | +1,00 |
 | Yield obligasi 10 tahun | 5,042% (+11,9 bp dari sesi sebelumnya) | −2,00 | 10% | −1,00 |
-| VIX (volatilitas) | 19,76 (−10,0% dari sesi sebelumnya); VXN (Nasdaq-100) 33,34 | 0,00 | 10% | 0,00 |
-| Minyak Brent | $91,86 (−3,97% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
-| Indeks dolar | +0,12% dari penutupan sebelumnya (104,52) | +0,30 | 5% | +0,07 |
-| Tren Nasdaq 5 sesi | +2,66% dalam 5 sesi; 10,8% di bawah puncak 52 minggu | +1,00 | 5% | +0,25 |
+| VIX (volatilitas) | 19,74 (−10,1% dari sesi sebelumnya); VXN (Nasdaq-100) 33,34 | 0,00 | 10% | 0,00 |
+| Minyak Brent | $91,89 (−3,94% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
+| Indeks dolar | +0,11% dari penutupan sebelumnya (104,51) | +0,27 | 5% | +0,07 |
+| Tren Nasdaq 5 sesi | +2,63% dalam 5 sesi; 10,8% di bawah puncak 52 minggu | +1,00 | 5% | +0,25 |
 
 ## Level hari ini
 Pivot 24.430; resistensi 24.622 / 24.766; support 24.287 / 24.095.
-Perkiraan pembukaan dari futures: 24.729 (+1,02%).
+Perkiraan pembukaan dari futures: 24.734 (+1,04%).
 Rentang wajar 1σ (VXN): 23.965 sampai 24.993.
 
 ## Berita paling berdampak
@@ -37,10 +37,10 @@ Rentang wajar 1σ (VXN): 23.965 sampai 24.993.
 - **−1,5** Taiwan Semiconductor's Selloff Looks Familiar. Here's What Happened Last Time We Said Buy the Fear. (24/7 Wall St.). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,4** Amazon Takes Bronze in 2027 'Magnificent Seven' Ranking as AWS Surge Offsets $220 Billion Cash Burn (BigGo Finance). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
 - **−1,3** Oil Prices Climb as Iran Intensifies Attacks on Tankers (Crude Oil Prices Today | OilPrice.com). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
-- **−1,3** Tech Stocks Extend Recovery as Nvidia Gains and Oil Tops 92 Dollars (Peradaban.id). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
 - **−1,3** Why Is Oil Up Today? WTI Crude Jumps 4.9% to $86.47 as Iran Attacks on Hormuz Tankers Intensify (Around Prague). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
+- **+1,1** How Strong Earnings Guidance At Analog Devices Has Changed Its Investment Story (Simply Wall St). Laba dan panduan di atas perkiraan menaikkan estimasi laba dan sering memicu pembelian institusi. Dampak ke indeks besar bila emitennya mega-cap.
 - **−1,1** Review 2026: Kevin Warsh's first months at the Fed and the return of rate hikes (Invezz). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
-- **−1,0** U.S. 10-Year Treasury Yield Hits 5% -- WSJ (Moomoo). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
+- **−1,1** Malaysia seeks US list of Nvidia chip importers to enforce export restrictions (The Malaysian Reserve). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 
 ## Kalender risiko
 - 2026-12-04: Laporan tenaga kerja (nonfarm payrolls) (tinggi)
