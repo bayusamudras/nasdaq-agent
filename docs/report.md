@@ -1,10 +1,10 @@
 # Bias Nasdaq: NETRAL
-_Diperbarui 2026-12-01T07:44:02+07:00 · sesi Selasa 1 Des (pra-buka)_
+_Diperbarui 2026-12-01T07:45:01+07:00 · sesi Selasa 1 Des (pra-buka)_
 
-Peluang indeks naik **52%**, turun **48%** (skor −0,6 dari ±10, keyakinan 54%, 40% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **52%**, turun **48%** (skor −0,5 dari ±10, keyakinan 54%, 40% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
-- **Futures Nasdaq-100** (+2,00): +1,31% dari penutupan sebelumnya (27.115,75). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Futures Nasdaq-100** (+2,00): +1,32% dari penutupan sebelumnya (27.117,00). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
 - **Berita berbobot** (−1,05): Skor rata-rata −0,84 dari 34 kejadian bernilai; 40% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
 - **Semikonduktor (SOX)** (+1,00): +2,74% dari penutupan sebelumnya (9.438,71). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
 - **Futures S&P 500** (+0,50): +0,80% dari penutupan sebelumnya (7.366,75). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
@@ -14,7 +14,7 @@ Peluang indeks naik **52%**, turun **48%** (skor −0,6 dari ±10, keyakinan 54%
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −0,84 dari 34 kejadian bernilai; 40% bobot bullish | −0,70 | 30% | −1,05 |
-| Futures Nasdaq-100 | +1,31% dari penutupan sebelumnya (27.115,75) | +2,00 | 20% | +2,00 |
+| Futures Nasdaq-100 | +1,32% dari penutupan sebelumnya (27.117,00) | +2,00 | 20% | +2,00 |
 | Futures S&P 500 | +0,80% dari penutupan sebelumnya (7.366,75) | +2,00 | 5% | +0,50 |
 | Semikonduktor (SOX) | +2,74% dari penutupan sebelumnya (9.438,71) | +2,00 | 10% | +1,00 |
 | Yield obligasi 10 tahun | 4,923% (−1,3 bp dari sesi sebelumnya) | +0,33 | 10% | +0,17 |
@@ -25,7 +25,7 @@ Peluang indeks naik **52%**, turun **48%** (skor −0,6 dari ±10, keyakinan 54%
 
 ## Level hari ini
 Pivot 24.430; resistensi 24.622 / 24.766; support 24.287 / 24.095.
-Perkiraan pembukaan dari futures: 24.800 (+1,31%).
+Perkiraan pembukaan dari futures: 24.802 (+1,32%).
 Rentang wajar 1σ (VXN): 23.965 sampai 24.993.
 
 ## Berita paling berdampak
@@ -39,8 +39,8 @@ Rentang wajar 1σ (VXN): 23.965 sampai 24.993.
 - **−1,4** Is AI Capex A Bubble? Follow The Money (NASDAQ:SOXX) (Seeking Alpha). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
 - **+1,2** ESCO Technologies (ESE) Raises Guidance Despite Uneven Orders and Defense Stock Weakness (Yahoo Finance). Laba dan panduan di atas perkiraan menaikkan estimasi laba dan sering memicu pembelian institusi. Dampak ke indeks besar bila emitennya mega-cap.
 - **−1,2** Timing of Trump’s Tariffs Tests Fed, Congress on Inflation Tolerance (Bloomberg.com). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
-- **−1,2** Caught Between Tariffs and Energy Costs, Richard Koo Says Fed Rate Hikes Can Only Be "Slower and Longer" (BigGo Finance). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−1,2** Tariff-ied! – USTR Proposes Wide‑Ranging Section 301 Manufacturing Overcapacity Tariffs (The National Law Review). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
+- **−1,1** US destroys Iranian sea drone as Strait of Hormuz tensions escalate (Beinsure). Eskalasi militer mendorong harga minyak dan memicu lari ke aset aman, sehingga saham bervaluasi tinggi tertekan.
 
 ## Kalender risiko
 - 2026-12-04: Laporan tenaga kerja (nonfarm payrolls) (tinggi)
