@@ -1,11 +1,11 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-01T10:27:59+07:00 · sesi Selasa 1 Des (pra-buka)_
+_Diperbarui 2026-12-01T10:28:59+07:00 · sesi Selasa 1 Des (pra-buka)_
 
 Peluang indeks naik **45%**, turun **55%** (skor −2,2 dari ±10, keyakinan 59%, 42% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
 - **Berita berbobot** (−1,20): Skor rata-rata −0,96 dari 39 kejadian bernilai; 34% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Futures Nasdaq-100** (+1,10): +0,55% dari penutupan sebelumnya (27.249,00). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Futures Nasdaq-100** (+1,10): +0,55% dari penutupan sebelumnya (27.250,75). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
 - **Semikonduktor (SOX)** (+1,00): +2,74% dari penutupan sebelumnya (9.438,71). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
 - **Minyak Brent** (+0,38): $88,65 (−7,33% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
 
@@ -13,8 +13,8 @@ Peluang indeks naik **45%**, turun **55%** (skor −2,2 dari ±10, keyakinan 59%
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −0,96 dari 39 kejadian bernilai; 34% bobot bullish | −0,80 | 30% | −1,20 |
-| Futures Nasdaq-100 | +0,55% dari penutupan sebelumnya (27.249,00) | +1,10 | 20% | +1,10 |
-| Futures S&P 500 | +0,33% dari penutupan sebelumnya (7.375,50) | +0,82 | 5% | +0,20 |
+| Futures Nasdaq-100 | +0,55% dari penutupan sebelumnya (27.250,75) | +1,10 | 20% | +1,10 |
+| Futures S&P 500 | +0,34% dari penutupan sebelumnya (7.375,75) | +0,85 | 5% | +0,21 |
 | Semikonduktor (SOX) | +2,74% dari penutupan sebelumnya (9.438,71) | +2,00 | 10% | +1,00 |
 | Yield obligasi 10 tahun | 4,923% (−1,3 bp dari sesi sebelumnya) | +0,33 | 10% | +0,17 |
 | VIX (volatilitas) | 21,96 (−7,8% dari sesi sebelumnya); VXN (Nasdaq-100) 33,34 | −0,50 | 10% | −0,25 |
