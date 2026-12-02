@@ -1,27 +1,27 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-03T04:26:04+07:00 · sesi Kamis 3 Des (pra-buka)_
+_Diperbarui 2026-12-03T04:27:03+07:00 · sesi Kamis 3 Des (pra-buka)_
 
-Peluang indeks naik **46%**, turun **54%** (skor −2,0 dari ±10, keyakinan 78%, 84% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **46%**, turun **54%** (skor −2,0 dari ±10, keyakinan 78%, 85% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 **Catatan:** Bias bearish kuat, tetapi struktur harga NQ berbalik: Harga tertahan di bullish FVG 27,299–27,336. Skor dipangkas dari -5.0 menjadi -2.0.; Asset manager menambah net long dua minggu berturut-turut: uang besar sedang akumulasi.
 
 ## Alasan utama
-- **Berita berbobot** (−1,77): Skor rata-rata −1,42 dari 28 kejadian bernilai; 23% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Futures Nasdaq-100** (−1,34): −0,67% dari penutupan sebelumnya (27.379,50). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
+- **Berita berbobot** (−1,68): Skor rata-rata −1,34 dari 30 kejadian bernilai; 25% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Futures Nasdaq-100** (−1,34): −0,67% dari penutupan sebelumnya (27.378,50). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
 - **Semikonduktor (SOX)** (−1,00): −2,59% dari penutupan sebelumnya (9.626,80). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
 - **Yield obligasi 10 tahun** (−0,53): 5,076% (+2,2 bp dari sesi sebelumnya). Yield naik atau berada di level tinggi, sehingga nilai kini laba teknologi tertekan.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −1,42 dari 28 kejadian bernilai; 23% bobot bullish | −1,18 | 30% | −1,77 |
-| Futures Nasdaq-100 | −0,67% dari penutupan sebelumnya (27.379,50) | −1,34 | 20% | −1,34 |
-| Futures S&P 500 | −0,08% dari penutupan sebelumnya (7.409,00) | −0,20 | 5% | −0,05 |
+| Berita berbobot | skor rata-rata −1,34 dari 30 kejadian bernilai; 25% bobot bullish | −1,12 | 30% | −1,68 |
+| Futures Nasdaq-100 | −0,67% dari penutupan sebelumnya (27.378,50) | −1,34 | 20% | −1,34 |
+| Futures S&P 500 | −0,10% dari penutupan sebelumnya (7.407,75) | −0,25 | 5% | −0,06 |
 | Semikonduktor (SOX) | −2,59% dari penutupan sebelumnya (9.626,80) | −2,00 | 10% | −1,00 |
 | Yield obligasi 10 tahun | 5,076% (+2,2 bp dari sesi sebelumnya) | −1,05 | 10% | −0,53 |
-| VIX (volatilitas) | 18,36 (−4,7% dari sesi sebelumnya); VXN (Nasdaq-100) 27,26 | −0,50 | 10% | −0,25 |
-| Minyak Brent | $92,91 (−1,98% dari sesi sebelumnya) | +0,99 | 5% | +0,25 |
-| Indeks dolar | +0,13% dari penutupan sebelumnya (104,85) | +0,33 | 5% | +0,08 |
+| VIX (volatilitas) | 18,37 (−4,6% dari sesi sebelumnya); VXN (Nasdaq-100) 27,26 | −0,50 | 10% | −0,25 |
+| Minyak Brent | $92,87 (−2,03% dari sesi sebelumnya) | +1,01 | 5% | +0,25 |
+| Indeks dolar | +0,12% dari penutupan sebelumnya (104,85) | +0,30 | 5% | +0,07 |
 | Tren Nasdaq 5 sesi | +4,03% dalam 5 sesi; 10,9% di bawah puncak 52 minggu | +1,00 | 5% | +0,25 |
 
 ## Level hari ini
@@ -41,7 +41,7 @@ Rentang wajar 1σ (VXN): 24.265 sampai 25.113.
 - **−1,0** MYR/USD: Malaysian Ringgit Drops to One-Year Low on Chip Curbs, Outflows (Bloomberg.com). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−0,9** Why Macy's Stock Crashed Today (Nasdaq). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **+0,8** Credo Technology Posts Beat-And-Raise Report, But Stock Drops (Investor's Business Daily). Laba dan panduan di atas perkiraan menaikkan estimasi laba dan sering memicu pembelian institusi. Dampak ke indeks besar bila emitennya mega-cap.
-- **−0,8** Oil is still flowing from the Mideast. But the situation is fragile and vulnerable to escalation (AP News). Eskalasi militer mendorong harga minyak dan memicu lari ke aset aman, sehingga saham bervaluasi tinggi tertekan.
+- **−0,8** US publishes proposed tariff text in Section 301 probe targeting China’s manufacturing overcapacity (Business Upturn). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 
 ## Kalender risiko
 - 2026-12-04: Laporan tenaga kerja (nonfarm payrolls) (tinggi)
