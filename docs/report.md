@@ -1,47 +1,47 @@
 # Bias Nasdaq: BEARISH
-_Diperbarui 2026-12-02T21:33:03+07:00 · sesi Rabu 2 Des (berjalan)_
+_Diperbarui 2026-12-02T21:34:03+07:00 · sesi Rabu 2 Des (berjalan)_
 
 Peluang indeks naik **34%**, turun **66%** (skor −5,0 dari ±10, keyakinan 80%, 89% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 **Catatan:** Asset manager menambah net long dua minggu berturut-turut: uang besar sedang akumulasi.
 
 ## Alasan utama
-- **Berita berbobot** (−1,27): Skor rata-rata −1,02 dari 32 kejadian bernilai; 33% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Futures Nasdaq-100** (−1,00): −0,50% dari penutupan sebelumnya (27.424,25). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
-- **Semikonduktor (SOX)** (−0,86): −1,72% dari penutupan sebelumnya (9.713,60). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
-- **Yield obligasi 10 tahun** (−0,47): 5,072% (+1,8 bp dari sesi sebelumnya). Yield naik atau berada di level tinggi, sehingga nilai kini laba teknologi tertekan.
+- **Berita berbobot** (−1,14): Skor rata-rata −0,92 dari 30 kejadian bernilai; 36% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Futures Nasdaq-100** (−1,12): −0,56% dari penutupan sebelumnya (27.409,50). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
+- **Semikonduktor (SOX)** (−0,82): −1,64% dari penutupan sebelumnya (9.720,89). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
+- **Yield obligasi 10 tahun** (−0,53): 5,076% (+2,2 bp dari sesi sebelumnya). Yield naik atau berada di level tinggi, sehingga nilai kini laba teknologi tertekan.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −1,02 dari 32 kejadian bernilai; 33% bobot bullish | −0,85 | 30% | −1,27 |
-| Futures Nasdaq-100 | −0,50% dari penutupan sebelumnya (27.424,25) | −1,00 | 20% | −1,00 |
-| Futures S&P 500 | +0,01% dari penutupan sebelumnya (7.416,25) | +0,02 | 5% | +0,01 |
-| Semikonduktor (SOX) | −1,72% dari penutupan sebelumnya (9.713,60) | −1,72 | 10% | −0,86 |
-| Yield obligasi 10 tahun | 5,072% (+1,8 bp dari sesi sebelumnya) | −0,95 | 10% | −0,47 |
-| VIX (volatilitas) | 19,36 (+0,5% dari sesi sebelumnya); VXN (Nasdaq-100) 27,26 | −0,50 | 10% | −0,25 |
-| Minyak Brent | $93,13 (−1,75% dari sesi sebelumnya) | +0,88 | 5% | +0,22 |
+| Berita berbobot | skor rata-rata −0,92 dari 30 kejadian bernilai; 36% bobot bullish | −0,76 | 30% | −1,14 |
+| Futures Nasdaq-100 | −0,56% dari penutupan sebelumnya (27.409,50) | −1,12 | 20% | −1,12 |
+| Futures S&P 500 | −0,01% dari penutupan sebelumnya (7.414,75) | −0,02 | 5% | −0,01 |
+| Semikonduktor (SOX) | −1,64% dari penutupan sebelumnya (9.720,89) | −1,64 | 10% | −0,82 |
+| Yield obligasi 10 tahun | 5,076% (+2,2 bp dari sesi sebelumnya) | −1,05 | 10% | −0,53 |
+| VIX (volatilitas) | 19,38 (+0,6% dari sesi sebelumnya); VXN (Nasdaq-100) 27,26 | −0,50 | 10% | −0,25 |
+| Minyak Brent | $93,09 (−1,79% dari sesi sebelumnya) | +0,90 | 5% | +0,22 |
 | Indeks dolar | +0,06% dari penutupan sebelumnya (104,78) | +0,15 | 5% | +0,04 |
-| Tren Nasdaq 5 sesi | +4,08% dalam 5 sesi; 10,9% di bawah puncak 52 minggu | +1,00 | 5% | +0,25 |
+| Tren Nasdaq 5 sesi | +3,97% dalam 5 sesi; 11,0% di bawah puncak 52 minggu | +1,00 | 5% | +0,25 |
 
 ## Level hari ini
 Pivot 24.711; resistensi 24.931 / 25.062; support 24.580 / 24.361.
-Perkiraan pembukaan dari futures: 24.676 (−0,50%).
+Perkiraan pembukaan dari futures: 24.661 (−0,56%).
 Rentang wajar 1σ (VXN): 24.374 sampai 25.226.
 
 ## Berita paling berdampak
 - **−3,8** Treasury, Eurozone Bond Yields Rise on Equity Gains, Interest-Rate Hike Prospects (WSJ). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−1,7** US 10-Year Yield Tops 5% as Wagers on Fed Rate Hikes Mount (Bloomberg.com). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
-- **−1,7** MYR/USD: Malaysian Ringgit Drops to One-Year Low on Chip Curbs, Outflows (Bloomberg.com). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,5** Oil is still flowing from the Mideast. But the situation is fragile and vulnerable to escalation (AP News). Eskalasi militer mendorong harga minyak dan memicu lari ke aset aman, sehingga saham bervaluasi tinggi tertekan.
+- **−1,5** MYR/USD: Malaysian Ringgit Drops to One-Year Low on Chip Curbs, Outflows (Bloomberg.com). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,4** Oil prices rise as Hormuz attacks threaten supply (grafa.com). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
 - **−1,2** US publishes proposed tariff text in Section 301 probe targeting China’s manufacturing overcapacity (Business Upturn). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,2** AI debt selloff exposes growing divide in financing its growth (Reuters). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,2** Bitcoin News | Bitcoin Stuck Near $60,000 as 10-Year Treasury Yield Climbs Back Above 5% (Binance). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
-- **−1,1** Ringgit Falls to One-Year Low as US Chip Curbs, Tariff Threat Weigh on Malaysia (BigGo Finance). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
-- **−1,1** EUR/USD forecast: Pair turns oversold ahead of US NFP as bond yields climb (Invezz). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
+- **−1,0** EUR/USD forecast: Pair turns oversold ahead of US NFP as bond yields climb (Invezz). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
 - **−0,9** Chad Bown: The Trade War Won't End When Trump Leaves Office｜International｜2026-12-02｜web only (天下雜誌). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−0,7** Oil Prices Climb as Iran Intensifies Threats to Gulf Oil Exports (Crude Oil Prices Today | OilPrice.com). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
+- **+0,7** Okta, Inc. Q3 FY2027 Earnings: Revenue Hits $834 Million, Beats Estimates (InternetNews). Laba dan panduan di atas perkiraan menaikkan estimasi laba dan sering memicu pembelian institusi. Dampak ke indeks besar bila emitennya mega-cap.
 
 ## Kalender risiko
 - 2026-12-04: Laporan tenaga kerja (nonfarm payrolls) (tinggi)
