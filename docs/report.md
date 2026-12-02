@@ -1,21 +1,21 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-02T08:04:40+07:00 · sesi Rabu 2 Des (pra-buka)_
+_Diperbarui 2026-12-02T08:05:41+07:00 · sesi Rabu 2 Des (pra-buka)_
 
-Peluang indeks naik **43%**, turun **57%** (skor −2,8 dari ±10, keyakinan 62%, 44% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **42%**, turun **58%** (skor −3,1 dari ±10, keyakinan 64%, 47% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
-- **Futures Nasdaq-100** (+2,00): +1,61% dari penutupan sebelumnya (27.537,50). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
-- **Berita berbobot** (−1,11): Skor rata-rata −0,89 dari 49 kejadian bernilai; 36% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Futures Nasdaq-100** (+2,00): +1,60% dari penutupan sebelumnya (27.533,75). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
 - **Semikonduktor (SOX)** (+1,00): +4,71% dari penutupan sebelumnya (9.883,19). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
 - **Yield obligasi 10 tahun** (−1,00): 5,054% (+13,1 bp dari sesi sebelumnya). Yield naik atau berada di level tinggi, sehingga nilai kini laba teknologi tertekan.
-- **Futures S&P 500** (+0,50): +0,85% dari penutupan sebelumnya (7.413,50). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
+- **Berita berbobot** (−0,96): Skor rata-rata −0,77 dari 45 kejadian bernilai; 38% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Minyak Brent** (+0,38): $91,86 (−3,97% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −0,89 dari 49 kejadian bernilai; 36% bobot bullish | −0,74 | 30% | −1,11 |
-| Futures Nasdaq-100 | +1,61% dari penutupan sebelumnya (27.537,50) | +2,00 | 20% | +2,00 |
-| Futures S&P 500 | +0,85% dari penutupan sebelumnya (7.413,50) | +2,00 | 5% | +0,50 |
+| Berita berbobot | skor rata-rata −0,77 dari 45 kejadian bernilai; 38% bobot bullish | −0,64 | 30% | −0,96 |
+| Futures Nasdaq-100 | +1,60% dari penutupan sebelumnya (27.533,75) | +2,00 | 20% | +2,00 |
+| Futures S&P 500 | −0,03% dari penutupan sebelumnya (7.413,25) | −0,07 | 5% | −0,02 |
 | Semikonduktor (SOX) | +4,71% dari penutupan sebelumnya (9.883,19) | +2,00 | 10% | +1,00 |
 | Yield obligasi 10 tahun | 5,054% (+13,1 bp dari sesi sebelumnya) | −2,00 | 10% | −1,00 |
 | VIX (volatilitas) | 19,26 (−12,3% dari sesi sebelumnya); VXN (Nasdaq-100) 33,34 | 0,00 | 10% | 0,00 |
@@ -25,19 +25,19 @@ Peluang indeks naik **43%**, turun **57%** (skor −2,8 dari ±10, keyakinan 62%
 
 ## Level hari ini
 Pivot 24.711; resistensi 24.931 / 25.062; support 24.580 / 24.361.
-Perkiraan pembukaan dari futures: 25.199 (+1,61%).
+Perkiraan pembukaan dari futures: 25.197 (+1,60%).
 Rentang wajar 1σ (VXN): 24.279 sampai 25.321.
 
 ## Berita paling berdampak
 - **−4,4** US 10-Year Yield Tops 5% as Wagers on Fed Rate Hikes Mount (Bloomberg.com). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
-- **−1,9** Oil Prices Rise Nearly 5%: Iran Resumes Attacks on Ships in the Strait of Hormuz (Oninvest). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
-- **−1,8** Bernstein Names Its Top Chip Stocks After 37% Semiconductor Sell-Off (Yahoo Finance). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
+- **−2,6** Watch Cato's Huddleston Calls for Targeted AI Chip Export Controls (Bloomberg.com). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **+1,6** Okta Boosts Outlook as Clients Beef Up Cover Against AI Threats (Bloomberg.com). Laba dan panduan di atas perkiraan menaikkan estimasi laba dan sering memicu pembelian institusi. Dampak ke indeks besar bila emitennya mega-cap.
-- **−1,6** How Nvidia lobbied to change export controls on AI chips (PolitiFact). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
+- **−1,5** Noon Business Lunch 12/1/26: Meeting scheduling, Fed policy outlook, interest rate hike impact (WGN Radio 720). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−1,5** Controls In The Cloud: BIS Extends Export Controls On Advanced Chips (Legal 500). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,4** U.S. Treasury Yields Rise on Wall Street Optimism; Eurozone Yields Shake off Lower Inflation Data (WSJ). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
 - **−1,3** Semiconductor Crash: 3 AI Chip Stocks I'd Buy Instead of Nvidia (The Motley Fool). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,3** Apollo's Torsten Slok Warns Fed Against 2011-Style Rate Hike Before Decision - News and Statistics (IndexBox). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
+- **−1,2** Japan’s 10-Year Yield Climbed As The Yen Slipped Again (Finimize). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
 - **−1,2** Treasury 10-Year Yield Spikes to 5.06% after Labor Market Data: Job Openings Jump, Layoffs & Discharges Plunge (Wolf Street). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
 - **−1,1** Oil Prices Surge 5% After Tankers Hit Mines in Strait of Hormuz; Brent Settles at $94.79 (BigGo Finance). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
 - **+1,1** US Futures Rally as Nvidia’s Surge Ripples Across the AI Complex (Bloomberg.com). Pemulihan harga menandakan pembeli masuk. Rebound setelah aksi jual besar sering tidak berlanjut tanpa katalis baru.
