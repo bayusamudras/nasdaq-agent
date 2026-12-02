@@ -1,10 +1,10 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-02T09:02:00+07:00 · sesi Rabu 2 Des (pra-buka)_
+_Diperbarui 2026-12-02T09:03:01+07:00 · sesi Rabu 2 Des (pra-buka)_
 
 Peluang indeks naik **42%**, turun **58%** (skor −3,1 dari ±10, keyakinan 65%, 50% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
-- **Futures Nasdaq-100** (+2,00): +1,42% dari penutupan sebelumnya (27.484,50). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Futures Nasdaq-100** (+2,00): +1,42% dari penutupan sebelumnya (27.485,25). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
 - **Semikonduktor (SOX)** (+1,00): +4,71% dari penutupan sebelumnya (9.883,19). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
 - **Yield obligasi 10 tahun** (−1,00): 5,054% (+13,1 bp dari sesi sebelumnya). Yield naik atau berada di level tinggi, sehingga nilai kini laba teknologi tertekan.
 - **Berita berbobot** (−0,93): Skor rata-rata −0,74 dari 43 kejadian bernilai; 40% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
@@ -14,13 +14,13 @@ Peluang indeks naik **42%**, turun **58%** (skor −3,1 dari ±10, keyakinan 65%
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −0,74 dari 43 kejadian bernilai; 40% bobot bullish | −0,62 | 30% | −0,93 |
-| Futures Nasdaq-100 | +1,42% dari penutupan sebelumnya (27.484,50) | +2,00 | 20% | +2,00 |
+| Futures Nasdaq-100 | +1,42% dari penutupan sebelumnya (27.485,25) | +2,00 | 20% | +2,00 |
 | Futures S&P 500 | −0,11% dari penutupan sebelumnya (7.407,25) | −0,27 | 5% | −0,07 |
 | Semikonduktor (SOX) | +4,71% dari penutupan sebelumnya (9.883,19) | +2,00 | 10% | +1,00 |
 | Yield obligasi 10 tahun | 5,054% (+13,1 bp dari sesi sebelumnya) | −2,00 | 10% | −1,00 |
 | VIX (volatilitas) | 19,26 (−12,3% dari sesi sebelumnya); VXN (Nasdaq-100) 33,34 | 0,00 | 10% | 0,00 |
 | Minyak Brent | $92,26 (−3,55% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
-| Indeks dolar | +0,36% dari penutupan sebelumnya (104,77) | +0,90 | 5% | +0,22 |
+| Indeks dolar | +0,37% dari penutupan sebelumnya (104,78) | +0,92 | 5% | +0,23 |
 | Tren Nasdaq 5 sesi | +2,95% dalam 5 sesi; 10,5% di bawah puncak 52 minggu | +1,00 | 5% | +0,25 |
 
 ## Level hari ini
