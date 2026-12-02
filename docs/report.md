@@ -1,5 +1,5 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-03T00:05:10+07:00 · sesi Rabu 2 Des (berjalan)_
+_Diperbarui 2026-12-03T00:06:10+07:00 · sesi Rabu 2 Des (berjalan)_
 
 Peluang indeks naik **46%**, turun **54%** (skor −2,0 dari ±10, keyakinan 78%, 84% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
@@ -7,27 +7,27 @@ Peluang indeks naik **46%**, turun **54%** (skor −2,0 dari ±10, keyakinan 78%
 
 ## Alasan utama
 - **Berita berbobot** (−1,51): Skor rata-rata −1,21 dari 33 kejadian bernilai; 30% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Futures Nasdaq-100** (−1,06): −0,53% dari penutupan sebelumnya (27.416,50). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
-- **Semikonduktor (SOX)** (−1,00): −2,52% dari penutupan sebelumnya (9.633,72). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
+- **Futures Nasdaq-100** (−1,16): −0,58% dari penutupan sebelumnya (27.403,50). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
+- **Semikonduktor (SOX)** (−1,00): −2,32% dari penutupan sebelumnya (9.654,33). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
 - **Yield obligasi 10 tahun** (−0,47): 5,072% (+1,8 bp dari sesi sebelumnya). Yield naik atau berada di level tinggi, sehingga nilai kini laba teknologi tertekan.
-- **Minyak Brent** (+0,30): $92,48 (−2,44% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
+- **Minyak Brent** (+0,30): $92,50 (−2,42% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −1,21 dari 33 kejadian bernilai; 30% bobot bullish | −1,01 | 30% | −1,51 |
-| Futures Nasdaq-100 | −0,53% dari penutupan sebelumnya (27.416,50) | −1,06 | 20% | −1,06 |
-| Futures S&P 500 | +0,03% dari penutupan sebelumnya (7.417,75) | +0,07 | 5% | +0,02 |
-| Semikonduktor (SOX) | −2,52% dari penutupan sebelumnya (9.633,72) | −2,00 | 10% | −1,00 |
+| Futures Nasdaq-100 | −0,58% dari penutupan sebelumnya (27.403,50) | −1,16 | 20% | −1,16 |
+| Futures S&P 500 | 0,00% dari penutupan sebelumnya (7.415,25) | 0,00 | 5% | 0,00 |
+| Semikonduktor (SOX) | −2,32% dari penutupan sebelumnya (9.654,33) | −2,00 | 10% | −1,00 |
 | Yield obligasi 10 tahun | 5,072% (+1,8 bp dari sesi sebelumnya) | −0,95 | 10% | −0,47 |
-| VIX (volatilitas) | 18,77 (−2,5% dari sesi sebelumnya); VXN (Nasdaq-100) 27,26 | −0,50 | 10% | −0,25 |
-| Minyak Brent | $92,48 (−2,44% dari sesi sebelumnya) | +1,22 | 5% | +0,30 |
-| Indeks dolar | +0,15% dari penutupan sebelumnya (104,87) | +0,37 | 5% | +0,09 |
-| Tren Nasdaq 5 sesi | +3,82% dalam 5 sesi; 11,1% di bawah puncak 52 minggu | +1,00 | 5% | +0,25 |
+| VIX (volatilitas) | 18,71 (−2,9% dari sesi sebelumnya); VXN (Nasdaq-100) 27,26 | −0,50 | 10% | −0,25 |
+| Minyak Brent | $92,50 (−2,42% dari sesi sebelumnya) | +1,21 | 5% | +0,30 |
+| Indeks dolar | +0,17% dari penutupan sebelumnya (104,90) | +0,42 | 5% | +0,11 |
+| Tren Nasdaq 5 sesi | +3,90% dalam 5 sesi; 11,1% di bawah puncak 52 minggu | +1,00 | 5% | +0,25 |
 
 ## Level hari ini
 Pivot 24.711; resistensi 24.931 / 25.062; support 24.580 / 24.361.
-Perkiraan pembukaan dari futures: 24.669 (−0,53%).
+Perkiraan pembukaan dari futures: 24.656 (−0,58%).
 Rentang wajar 1σ (VXN): 24.374 sampai 25.226.
 
 ## Berita paling berdampak
@@ -39,7 +39,7 @@ Rentang wajar 1σ (VXN): 24.374 sampai 25.226.
 - **−1,4** Bitcoin Pressured As Treasury Yields Rise Above 5% (Yahoo Finance). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
 - **−1,4** MYR/USD: Malaysian Ringgit Drops to One-Year Low on Chip Curbs, Outflows (Bloomberg.com). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **+1,1** Credo Technology Posts Beat-And-Raise Report, But Stock Drops (Investor's Business Daily). Laba dan panduan di atas perkiraan menaikkan estimasi laba dan sering memicu pembelian institusi. Dampak ke indeks besar bila emitennya mega-cap.
-- **−1,1** US publishes proposed tariff text in Section 301 probe targeting China’s manufacturing overcapacity (Business Upturn). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
+- **−1,0** US publishes proposed tariff text in Section 301 probe targeting China’s manufacturing overcapacity (Business Upturn). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,0** Oil is still flowing from the Mideast. But the situation is fragile and vulnerable to escalation (AP News). Eskalasi militer mendorong harga minyak dan memicu lari ke aset aman, sehingga saham bervaluasi tinggi tertekan.
 - **−1,0** Bitcoin News | Bitcoin Stuck Near $60,000 as 10-Year Treasury Yield Climbs Back Above 5% (Binance). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
 - **−1,0** Ringgit Falls to One-Year Low as US Chip Curbs, Tariff Threat Weigh on Malaysia (BigGo Finance). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
