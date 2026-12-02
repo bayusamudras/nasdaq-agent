@@ -1,5 +1,5 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-03T04:46:14+07:00 · sesi Kamis 3 Des (pra-buka)_
+_Diperbarui 2026-12-03T04:47:14+07:00 · sesi Kamis 3 Des (pra-buka)_
 
 Peluang indeks naik **46%**, turun **54%** (skor −2,0 dari ±10, keyakinan 78%, 84% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
@@ -7,7 +7,7 @@ Peluang indeks naik **46%**, turun **54%** (skor −2,0 dari ±10, keyakinan 78%
 
 ## Alasan utama
 - **Berita berbobot** (−2,04): Skor rata-rata −1,63 dari 31 kejadian bernilai; 18% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Futures Nasdaq-100** (−1,36): −0,68% dari penutupan sebelumnya (27.376,25). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
+- **Futures Nasdaq-100** (−1,34): −0,67% dari penutupan sebelumnya (27.378,50). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
 - **Semikonduktor (SOX)** (−1,00): −2,59% dari penutupan sebelumnya (9.626,80). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
 - **Yield obligasi 10 tahun** (−0,53): 5,076% (+2,2 bp dari sesi sebelumnya). Yield naik atau berada di level tinggi, sehingga nilai kini laba teknologi tertekan.
 
@@ -15,18 +15,18 @@ Peluang indeks naik **46%**, turun **54%** (skor −2,0 dari ±10, keyakinan 78%
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −1,63 dari 31 kejadian bernilai; 18% bobot bullish | −1,36 | 30% | −2,04 |
-| Futures Nasdaq-100 | −0,68% dari penutupan sebelumnya (27.376,25) | −1,36 | 20% | −1,36 |
+| Futures Nasdaq-100 | −0,67% dari penutupan sebelumnya (27.378,50) | −1,34 | 20% | −1,34 |
 | Futures S&P 500 | −0,09% dari penutupan sebelumnya (7.408,25) | −0,22 | 5% | −0,06 |
 | Semikonduktor (SOX) | −2,59% dari penutupan sebelumnya (9.626,80) | −2,00 | 10% | −1,00 |
 | Yield obligasi 10 tahun | 5,076% (+2,2 bp dari sesi sebelumnya) | −1,05 | 10% | −0,53 |
 | VIX (volatilitas) | 18,38 (−4,6% dari sesi sebelumnya); VXN (Nasdaq-100) 27,26 | −0,50 | 10% | −0,25 |
 | Minyak Brent | $93,00 (−1,89% dari sesi sebelumnya) | +0,94 | 5% | +0,23 |
-| Indeks dolar | +0,12% dari penutupan sebelumnya (104,84) | +0,30 | 5% | +0,07 |
+| Indeks dolar | +0,12% dari penutupan sebelumnya (104,85) | +0,30 | 5% | +0,07 |
 | Tren Nasdaq 5 sesi | +4,03% dalam 5 sesi; 10,9% di bawah puncak 52 minggu | +1,00 | 5% | +0,25 |
 
 ## Level hari ini
 Pivot 24.674; resistensi 24.797 / 24.905; support 24.566 / 24.443.
-Perkiraan pembukaan dari futures: 24.521 (−0,68%).
+Perkiraan pembukaan dari futures: 24.524 (−0,67%).
 Rentang wajar 1σ (VXN): 24.265 sampai 25.113.
 
 ## Berita paling berdampak
@@ -37,7 +37,7 @@ Rentang wajar 1σ (VXN): 24.265 sampai 25.113.
 - **−1,3** US export control system didn’t do its job with Nvidia AI chips (Asia Times). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,3** Snowflake Posts Earnings Miss While Guidance Tops Views (Investor's Business Daily). Panduan lemah memotong estimasi laba ke depan. Mega-cap berbobot besar di indeks, jadi satu saham yang jatuh dalam bisa menyeret Nasdaq dan sentimen sektornya.
 - **+1,3** Salesforce Earnings Beat. Guidance Light Amid Worries Over Organic Growth. (Investor's Business Daily). Laba dan panduan di atas perkiraan menaikkan estimasi laba dan sering memicu pembelian institusi. Dampak ke indeks besar bila emitennya mega-cap.
-- **−1,3** Jensen Huang Congressional Testimony Fallout Spreads: Nvidia Plunges 4%, Dragging Down Philadelphia Semiconductor Index as Taiwan Index Futures Night Session Defends 41K (BigGo Finance). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
+- **−1,2** Jensen Huang Congressional Testimony Fallout Spreads: Nvidia Plunges 4%, Dragging Down Philadelphia Semiconductor Index as Taiwan Index Futures Night Session Defends 41K (BigGo Finance). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,2** Nasdaq falls as Nvidia leads AI stock selloff ahead of Fed's rate decision (TradingView). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,2** Dudley urges Fed to consider rate hike to curb overheating economy (Crypto Briefing). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−1,1** AI debt selloff hits data center bonds hardest (New Orleans CityBusiness). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
