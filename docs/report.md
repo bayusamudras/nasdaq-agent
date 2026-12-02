@@ -1,5 +1,5 @@
 # Bias Nasdaq: BEARISH
-_Diperbarui 2026-12-02T21:10:51+07:00 · sesi Rabu 2 Des (pra-buka)_
+_Diperbarui 2026-12-02T21:11:52+07:00 · sesi Rabu 2 Des (pra-buka)_
 
 Peluang indeks naik **34%**, turun **66%** (skor −5,0 dari ±10, keyakinan 79%, 70% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
@@ -8,25 +8,25 @@ Peluang indeks naik **34%**, turun **66%** (skor −5,0 dari ±10, keyakinan 79%
 ## Alasan utama
 - **Berita berbobot** (−1,31): Skor rata-rata −1,04 dari 30 kejadian bernilai; 32% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
 - **Semikonduktor (SOX)** (+1,00): +4,71% dari penutupan sebelumnya (9.883,19). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
-- **Futures Nasdaq-100** (−0,52): −0,26% dari penutupan sebelumnya (27.492,50). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
+- **Futures Nasdaq-100** (−0,56): −0,28% dari penutupan sebelumnya (27.485,00). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
 - **Yield obligasi 10 tahun** (−0,47): 5,072% (+1,8 bp dari sesi sebelumnya). Yield naik atau berada di level tinggi, sehingga nilai kini laba teknologi tertekan.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −1,04 dari 30 kejadian bernilai; 32% bobot bullish | −0,87 | 30% | −1,31 |
-| Futures Nasdaq-100 | −0,26% dari penutupan sebelumnya (27.492,50) | −0,52 | 20% | −0,52 |
-| Futures S&P 500 | +0,25% dari penutupan sebelumnya (7.433,75) | +0,62 | 5% | +0,15 |
+| Futures Nasdaq-100 | −0,28% dari penutupan sebelumnya (27.485,00) | −0,56 | 20% | −0,56 |
+| Futures S&P 500 | +0,23% dari penutupan sebelumnya (7.432,50) | +0,57 | 5% | +0,14 |
 | Semikonduktor (SOX) | +4,71% dari penutupan sebelumnya (9.883,19) | +2,00 | 10% | +1,00 |
 | Yield obligasi 10 tahun | 5,072% (+1,8 bp dari sesi sebelumnya) | −0,95 | 10% | −0,47 |
-| VIX (volatilitas) | 19,08 (−0,9% dari sesi sebelumnya); VXN (Nasdaq-100) 27,26 | −0,50 | 10% | −0,25 |
-| Minyak Brent | $92,62 (−2,29% dari sesi sebelumnya) | +1,15 | 5% | +0,29 |
+| VIX (volatilitas) | 19,07 (−1,0% dari sesi sebelumnya); VXN (Nasdaq-100) 27,26 | −0,50 | 10% | −0,25 |
+| Minyak Brent | $92,59 (−2,32% dari sesi sebelumnya) | +1,16 | 5% | +0,29 |
 | Indeks dolar | +0,13% dari penutupan sebelumnya (104,86) | +0,33 | 5% | +0,08 |
 | Tren Nasdaq 5 sesi | +2,95% dalam 5 sesi; 10,5% di bawah puncak 52 minggu | +1,00 | 5% | +0,25 |
 
 ## Level hari ini
 Pivot 24.711; resistensi 24.931 / 25.062; support 24.580 / 24.361.
-Perkiraan pembukaan dari futures: 24.736 (−0,26%).
+Perkiraan pembukaan dari futures: 24.731 (−0,28%).
 Rentang wajar 1σ (VXN): 24.374 sampai 25.226.
 
 ## Berita paling berdampak
@@ -41,7 +41,7 @@ Rentang wajar 1σ (VXN): 24.374 sampai 25.226.
 - **−0,9** Chad Bown: The Trade War Won't End When Trump Leaves Office｜International｜2026-12-02｜web only (天下雜誌). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−0,8** Analysis-AI debt selloff exposes growing divide in financing its growth (WKZO). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−0,8** Oil Prices Climb as Iran Intensifies Threats to Gulf Oil Exports (Crude Oil Prices Today | OilPrice.com). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
-- **+0,8** Okta, Inc. Q3 FY2027 Earnings: Revenue Hits $834 Million, Beats Estimates (InternetNews). Laba dan panduan di atas perkiraan menaikkan estimasi laba dan sering memicu pembelian institusi. Dampak ke indeks besar bila emitennya mega-cap.
+- **+0,7** Okta, Inc. Q3 FY2027 Earnings: Revenue Hits $834 Million, Beats Estimates (InternetNews). Laba dan panduan di atas perkiraan menaikkan estimasi laba dan sering memicu pembelian institusi. Dampak ke indeks besar bila emitennya mega-cap.
 
 ## Kalender risiko
 - 2026-12-04: Laporan tenaga kerja (nonfarm payrolls) (tinggi)
