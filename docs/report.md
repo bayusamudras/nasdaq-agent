@@ -1,5 +1,5 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-03T03:05:31+07:00 · sesi Rabu 2 Des (berjalan)_
+_Diperbarui 2026-12-03T03:06:31+07:00 · sesi Rabu 2 Des (berjalan)_
 
 Peluang indeks naik **46%**, turun **54%** (skor −2,0 dari ±10, keyakinan 76%, 80% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
@@ -7,26 +7,26 @@ Peluang indeks naik **46%**, turun **54%** (skor −2,0 dari ±10, keyakinan 76%
 
 ## Alasan utama
 - **Berita berbobot** (−1,35): Skor rata-rata −1,08 dari 28 kejadian bernilai; 31% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Semikonduktor (SOX)** (−0,70): −1,41% dari penutupan sebelumnya (9.743,95). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
+- **Semikonduktor (SOX)** (−0,71): −1,43% dari penutupan sebelumnya (9.741,84). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
 - **Yield obligasi 10 tahun** (−0,53): 5,076% (+2,2 bp dari sesi sebelumnya). Yield naik atau berada di level tinggi, sehingga nilai kini laba teknologi tertekan.
-- **Futures Nasdaq-100** (−0,40): −0,20% dari penutupan sebelumnya (27.509,25). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
+- **Futures Nasdaq-100** (−0,36): −0,18% dari penutupan sebelumnya (27.515,00). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −1,08 dari 28 kejadian bernilai; 31% bobot bullish | −0,90 | 30% | −1,35 |
-| Futures Nasdaq-100 | −0,20% dari penutupan sebelumnya (27.509,25) | −0,40 | 20% | −0,40 |
-| Futures S&P 500 | +0,16% dari penutupan sebelumnya (7.427,25) | +0,40 | 5% | +0,10 |
-| Semikonduktor (SOX) | −1,41% dari penutupan sebelumnya (9.743,95) | −1,41 | 10% | −0,70 |
+| Futures Nasdaq-100 | −0,18% dari penutupan sebelumnya (27.515,00) | −0,36 | 20% | −0,36 |
+| Futures S&P 500 | +0,18% dari penutupan sebelumnya (7.428,25) | +0,45 | 5% | +0,11 |
+| Semikonduktor (SOX) | −1,43% dari penutupan sebelumnya (9.741,84) | −1,43 | 10% | −0,71 |
 | Yield obligasi 10 tahun | 5,076% (+2,2 bp dari sesi sebelumnya) | −1,05 | 10% | −0,53 |
-| VIX (volatilitas) | 18,49 (−4,0% dari sesi sebelumnya); VXN (Nasdaq-100) 27,26 | −0,50 | 10% | −0,25 |
+| VIX (volatilitas) | 18,51 (−3,9% dari sesi sebelumnya); VXN (Nasdaq-100) 27,26 | −0,50 | 10% | −0,25 |
 | Minyak Brent | $92,66 (−2,25% dari sesi sebelumnya) | +1,12 | 5% | +0,28 |
-| Indeks dolar | +0,11% dari penutupan sebelumnya (104,84) | +0,27 | 5% | +0,07 |
-| Tren Nasdaq 5 sesi | +4,39% dalam 5 sesi; 10,6% di bawah puncak 52 minggu | +1,00 | 5% | +0,25 |
+| Indeks dolar | +0,11% dari penutupan sebelumnya (104,83) | +0,27 | 5% | +0,07 |
+| Tren Nasdaq 5 sesi | +4,38% dalam 5 sesi; 10,6% di bawah puncak 52 minggu | +1,00 | 5% | +0,25 |
 
 ## Level hari ini
 Pivot 24.711; resistensi 24.931 / 25.062; support 24.580 / 24.361.
-Perkiraan pembukaan dari futures: 24.750 (−0,20%).
+Perkiraan pembukaan dari futures: 24.755 (−0,18%).
 Rentang wajar 1σ (VXN): 24.374 sampai 25.226.
 
 ## Berita paling berdampak
@@ -35,12 +35,12 @@ Rentang wajar 1σ (VXN): 24.374 sampai 25.226.
 - **−1,3** Nasdaq falls as Nvidia leads AI stock selloff ahead of Fed's rate decision (TradingView). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,3** Dudley urges Fed to consider rate hike to curb overheating economy (Crypto Briefing). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−1,3** AI debt selloff hits data center bonds hardest (New Orleans CityBusiness). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
-- **−1,2** US 10-Year Yield Tops 5% as Wagers on Fed Rate Hikes Mount (Bloomberg.com). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−1,2** Bitcoin Pressured As Treasury Yields Rise Above 5% (Yahoo Finance). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
 - **−1,1** MYR/USD: Malaysian Ringgit Drops to One-Year Low on Chip Curbs, Outflows (Bloomberg.com). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **+1,0** Nvidia Slides 3% on Subpoenas, Health Care Rallies: Stock Market Today (Benzinga). Pemulihan harga menandakan pembeli masuk. Rebound setelah aksi jual besar sering tidak berlanjut tanpa katalis baru.
 - **+0,9** Credo Technology Posts Beat-And-Raise Report, But Stock Drops (Investor's Business Daily). Laba dan panduan di atas perkiraan menaikkan estimasi laba dan sering memicu pembelian institusi. Dampak ke indeks besar bila emitennya mega-cap.
 - **−0,8** Oil is still flowing from the Mideast. But the situation is fragile and vulnerable to escalation (AP News). Eskalasi militer mendorong harga minyak dan memicu lari ke aset aman, sehingga saham bervaluasi tinggi tertekan.
+- **−0,8** Bitcoin News | Bitcoin Stuck Near $60,000 as 10-Year Treasury Yield Climbs Back Above 5% (Binance). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
 - **−0,8** Ringgit Falls to One-Year Low as US Chip Curbs, Tariff Threat Weigh on Malaysia (BigGo Finance). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 
 ## Kalender risiko
