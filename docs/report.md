@@ -1,5 +1,5 @@
 # Bias Nasdaq: NETRAL
-_Diperbarui 2026-12-04T05:27:18+07:00 · sesi Jumat 4 Des (pra-buka)_
+_Diperbarui 2026-12-04T05:28:30+07:00 · sesi Jumat 4 Des (pra-buka)_
 
 Peluang indeks naik **52%**, turun **48%** (skor −0,5 dari ±10, keyakinan 52%, 53% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
@@ -7,14 +7,14 @@ Peluang indeks naik **52%**, turun **48%** (skor −0,5 dari ±10, keyakinan 52%
 
 ## Alasan utama
 - **Futures Nasdaq-100** (+1,76): +0,88% dari penutupan sebelumnya (27.655,75). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
-- **Berita berbobot** (−1,38): Skor rata-rata −1,11 dari 38 kejadian bernilai; 27% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Berita berbobot** (−1,37): Skor rata-rata −1,10 dari 38 kejadian bernilai; 26% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
 - **Semikonduktor (SOX)** (+1,00): +3,90% dari penutupan sebelumnya (10.002,29). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
 - **Minyak Brent** (+0,38): $90,15 (−5,43% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −1,11 dari 38 kejadian bernilai; 27% bobot bullish | −0,92 | 30% | −1,38 |
+| Berita berbobot | skor rata-rata −1,10 dari 38 kejadian bernilai; 26% bobot bullish | −0,91 | 30% | −1,37 |
 | Futures Nasdaq-100 | +0,88% dari penutupan sebelumnya (27.655,75) | +1,76 | 20% | +1,76 |
 | Futures S&P 500 | −0,05% dari penutupan sebelumnya (7.411,00) | −0,12 | 5% | −0,03 |
 | Semikonduktor (SOX) | +3,90% dari penutupan sebelumnya (10.002,29) | +2,00 | 10% | +1,00 |
@@ -40,8 +40,8 @@ Rentang wajar 1σ (VXN): 24.360 sampai 25.186.
 - **−0,9** Why Blue Bird Corporation Stock Crashed Today (Nasdaq). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−0,9** AI Bond Spreads Widen as Hyperscalers Keep Borrowing (Wisevoter). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
 - **+0,9** 5 High-Yield Dividend Stocks Built to Beat the 10-Year Treasury (Yahoo Finance). Laba dan panduan di atas perkiraan menaikkan estimasi laba dan sering memicu pembelian institusi. Dampak ke indeks besar bila emitennya mega-cap.
-- **+0,9** How Investors May Respond To Viper Energy Stock Earnings Beat (Simply Wall St). Laba dan panduan di atas perkiraan menaikkan estimasi laba dan sering memicu pembelian institusi. Dampak ke indeks besar bila emitennya mega-cap.
 - **+0,9** New York Stocks Whipsawed by Quantum Security Alert, Nvidia Hearing; Nasdaq Rebounds 0.34% (bloomingbit). Pemulihan harga menandakan pembeli masuk. Rebound setelah aksi jual besar sering tidak berlanjut tanpa katalis baru.
+- **−0,9** Market Minute: A Fed rate hike for the holidays (The Real Economy Blog). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 
 ## Kalender risiko
 - 2026-12-04: Laporan tenaga kerja (nonfarm payrolls) (tinggi)
