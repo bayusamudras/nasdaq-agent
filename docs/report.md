@@ -1,5 +1,5 @@
 # Bias Nasdaq: BEARISH
-_Diperbarui 2026-12-03T13:53:25+07:00 · sesi Kamis 3 Des (pra-buka)_
+_Diperbarui 2026-12-03T13:54:25+07:00 · sesi Kamis 3 Des (pra-buka)_
 
 Peluang indeks naik **34%**, turun **66%** (skor −5,0 dari ±10, keyakinan 76%, 63% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
@@ -8,7 +8,7 @@ Peluang indeks naik **34%**, turun **66%** (skor −5,0 dari ±10, keyakinan 76%
 ## Alasan utama
 - **Berita berbobot** (−1,84): Skor rata-rata −1,48 dari 35 kejadian bernilai; 25% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
 - **Semikonduktor (SOX)** (−1,00): −2,59% dari penutupan sebelumnya (9.626,80). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
-- **Futures Nasdaq-100** (+0,96): +0,48% dari penutupan sebelumnya (27.546,25). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Futures Nasdaq-100** (+0,92): +0,46% dari penutupan sebelumnya (27.542,00). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
 - **Yield obligasi 10 tahun** (−0,53): 5,076% (+2,2 bp dari sesi sebelumnya). Yield naik atau berada di level tinggi, sehingga nilai kini laba teknologi tertekan.
 - **Minyak Brent** (+0,38): $92,26 (−3,22% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
 
@@ -16,8 +16,8 @@ Peluang indeks naik **34%**, turun **66%** (skor −5,0 dari ±10, keyakinan 76%
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −1,48 dari 35 kejadian bernilai; 25% bobot bullish | −1,23 | 30% | −1,84 |
-| Futures Nasdaq-100 | +0,48% dari penutupan sebelumnya (27.546,25) | +0,96 | 20% | +0,96 |
-| Futures S&P 500 | −0,05% dari penutupan sebelumnya (7.411,00) | −0,12 | 5% | −0,03 |
+| Futures Nasdaq-100 | +0,46% dari penutupan sebelumnya (27.542,00) | +0,92 | 20% | +0,92 |
+| Futures S&P 500 | −0,06% dari penutupan sebelumnya (7.410,50) | −0,15 | 5% | −0,04 |
 | Semikonduktor (SOX) | −2,59% dari penutupan sebelumnya (9.626,80) | −2,00 | 10% | −1,00 |
 | Yield obligasi 10 tahun | 5,076% (+2,2 bp dari sesi sebelumnya) | −1,05 | 10% | −0,53 |
 | VIX (volatilitas) | 18,38 (−4,6% dari sesi sebelumnya); VXN (Nasdaq-100) 26,46 | −0,50 | 10% | −0,25 |
@@ -27,7 +27,7 @@ Peluang indeks naik **34%**, turun **66%** (skor −5,0 dari ±10, keyakinan 76%
 
 ## Level hari ini
 Pivot 24.674; resistensi 24.797 / 24.905; support 24.566 / 24.443.
-Perkiraan pembukaan dari futures: 24.808 (+0,48%).
+Perkiraan pembukaan dari futures: 24.803 (+0,46%).
 Rentang wajar 1σ (VXN): 24.277 sampai 25.101.
 
 ## Berita paling berdampak
@@ -39,7 +39,7 @@ Rentang wajar 1σ (VXN): 24.277 sampai 25.101.
 - **−1,1** Nvidia Named in Export Probe, Dragging Down AI Stocks; Dow Extends Winning Streak to 7, Philadelphia Semiconductor Index Plunges 2.59% (BigGo Finance). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,0** Donald Trump's New Proposed Tariffs Could Make Kevin Warsh's Job Harder. Here's What That Could Mean for the S&P 500. (The Globe and Mail). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,0** Nvidia Falls 3% as Congressional Scrutiny Over China Diversion and Subpoena Reports Spur Semiconductor Selloff; Dow Rises for Seventh Straight Session (BigGo Finance). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
-- **−1,0** New York Stocks Close Mixed: Dow Up 0.63% as Semiconductor Selloff Weighs on Nasdaq (BigGo Finance). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
+- **−0,9** New York Stocks Close Mixed: Dow Up 0.63% as Semiconductor Selloff Weighs on Nasdaq (BigGo Finance). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−0,9** Hot Topics in International Trade - December 2026 - Counting Your Chips – Export Controls on Semiconductor Chips and Related Devices (JD Supra). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−0,9** Pictet sees 10-year Treasury yield hitting 5.5% next year (Crypto Briefing). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
 - **−0,9** 10-year Treasury yield jumps back above 5% as job openings hit two-year high (Startup Fortune). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
