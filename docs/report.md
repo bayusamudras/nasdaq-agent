@@ -1,32 +1,31 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-03T22:19:13+07:00 · sesi Kamis 3 Des (berjalan)_
+_Diperbarui 2026-12-03T22:20:13+07:00 · sesi Kamis 3 Des (berjalan)_
 
-Peluang indeks naik **37%**, turun **63%** (skor −4,3 dari ±10, keyakinan 60%, 50% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **36%**, turun **64%** (skor −4,5 dari ±10, keyakinan 61%, 50% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 **Catatan:** Ada rilis berdampak tinggi dalam 24 jam: Laporan tenaga kerja (nonfarm payrolls)
 
 ## Alasan utama
-- **Semikonduktor (SOX)** (+1,00): +2,67% dari penutupan sebelumnya (9.883,41). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
-- **Berita berbobot** (−0,85): Skor rata-rata −0,69 dari 37 kejadian bernilai; 37% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Minyak Brent** (+0,38): $90,26 (−5,32% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
-- **Futures Nasdaq-100** (+0,34): +0,17% dari penutupan sebelumnya (27.462,00). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Semikonduktor (SOX)** (+1,00): +2,49% dari penutupan sebelumnya (9.866,89). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
+- **Berita berbobot** (−0,90): Skor rata-rata −0,72 dari 37 kejadian bernilai; 36% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Minyak Brent** (+0,38): $90,18 (−5,40% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −0,69 dari 37 kejadian bernilai; 37% bobot bullish | −0,57 | 30% | −0,85 |
-| Futures Nasdaq-100 | +0,17% dari penutupan sebelumnya (27.462,00) | +0,34 | 20% | +0,34 |
-| Futures S&P 500 | −0,45% dari penutupan sebelumnya (7.381,25) | −1,12 | 5% | −0,28 |
-| Semikonduktor (SOX) | +2,67% dari penutupan sebelumnya (9.883,41) | +2,00 | 10% | +1,00 |
-| Yield obligasi 10 tahun | 5,056% (−2,0 bp dari sesi sebelumnya) | 0,00 | 10% | 0,00 |
-| VIX (volatilitas) | 19,64 (+6,9% dari sesi sebelumnya); VXN (Nasdaq-100) 26,46 | −0,50 | 10% | −0,25 |
-| Minyak Brent | $90,26 (−5,32% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
+| Berita berbobot | skor rata-rata −0,72 dari 37 kejadian bernilai; 36% bobot bullish | −0,60 | 30% | −0,90 |
+| Futures Nasdaq-100 | +0,14% dari penutupan sebelumnya (27.453,75) | +0,28 | 20% | +0,28 |
+| Futures S&P 500 | −0,46% dari penutupan sebelumnya (7.380,50) | −1,15 | 5% | −0,29 |
+| Semikonduktor (SOX) | +2,49% dari penutupan sebelumnya (9.866,89) | +2,00 | 10% | +1,00 |
+| Yield obligasi 10 tahun | 5,060% (−1,6 bp dari sesi sebelumnya) | −0,10 | 10% | −0,05 |
+| VIX (volatilitas) | 19,46 (+5,9% dari sesi sebelumnya); VXN (Nasdaq-100) 26,46 | −0,50 | 10% | −0,25 |
+| Minyak Brent | $90,18 (−5,40% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
 | Indeks dolar | +0,16% dari penutupan sebelumnya (105,01) | +0,40 | 5% | +0,10 |
-| Tren Nasdaq 5 sesi | +4,67% dalam 5 sesi; 10,9% di bawah puncak 52 minggu | +1,00 | 5% | +0,25 |
+| Tren Nasdaq 5 sesi | +4,58% dalam 5 sesi; 11,0% di bawah puncak 52 minggu | +1,00 | 5% | +0,25 |
 
 ## Level hari ini
 Pivot 24.674; resistensi 24.797 / 24.905; support 24.566 / 24.443.
-Perkiraan pembukaan dari futures: 24.731 (+0,17%).
+Perkiraan pembukaan dari futures: 24.724 (+0,14%).
 Rentang wajar 1σ (VXN): 24.277 sampai 25.101.
 
 ## Berita paling berdampak
@@ -36,12 +35,12 @@ Rentang wajar 1σ (VXN): 24.277 sampai 25.101.
 - **−1,5** AI Bond Spreads Widen as Hyperscalers Keep Borrowing (Wisevoter). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
 - **−1,5** C3.ai Stock Plunges After Pulling Guidance—and That’s Not the Only Red Flag in Its Earnings Report (Barron's). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,4** Market Minute: A Fed rate hike for the holidays (The Real Economy Blog). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
+- **−1,4** Singapore dollar breaks 3.22 against ringgit, hitting one-year high amid US tariffs and chip curbs (联合早报). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,3** China reiterates opposition to U.S. chip export restrictions (巴士的報). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,3** CoreWeave's $39B CapEx Ambitions: Can AI Demand Justify the Spend? (TradingView). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
 - **+1,1** 5 High-Yield Dividend Stocks Built to Beat the 10-Year Treasury (24/7 Wall St.). Laba dan panduan di atas perkiraan menaikkan estimasi laba dan sering memicu pembelian institusi. Dampak ke indeks besar bila emitennya mega-cap.
 - **+1,1** Does Earnings Beat Change The Bull Case For Neurocrine Biosciences Stock? (Simply Wall St). Laba dan panduan di atas perkiraan menaikkan estimasi laba dan sering memicu pembelian institusi. Dampak ke indeks besar bila emitennya mega-cap.
 - **−1,0** Federal Reserve rate hikes could set up a 2027 Bitcoin crash (Crypto Briefing). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
-- **−1,0** CRWV Stock Crashes 42% in 3 Months: Should You Bet, Hold or Fold? (TradingView). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 
 ## Kalender risiko
 - 2026-12-04: Laporan tenaga kerja (nonfarm payrolls) (tinggi)
