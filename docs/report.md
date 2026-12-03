@@ -1,33 +1,33 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-04T00:56:30+07:00 · sesi Kamis 3 Des (berjalan)_
+_Diperbarui 2026-12-04T00:57:31+07:00 · sesi Kamis 3 Des (berjalan)_
 
-Peluang indeks naik **43%**, turun **57%** (skor −2,7 dari ±10, keyakinan 56%, 50% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **43%**, turun **57%** (skor −2,6 dari ±10, keyakinan 56%, 50% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 **Catatan:** Ada rilis berdampak tinggi dalam 24 jam: Laporan tenaga kerja (nonfarm payrolls)
 
 ## Alasan utama
-- **Futures Nasdaq-100** (+2,00): +1,20% dari penutupan sebelumnya (27.743,25). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
-- **Semikonduktor (SOX)** (+1,00): +4,29% dari penutupan sebelumnya (10.040,08). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
-- **Berita berbobot** (−0,83): Skor rata-rata −0,66 dari 37 kejadian bernilai; 37% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Yield obligasi 10 tahun** (−0,44): 5,091% (+1,5 bp dari sesi sebelumnya). Yield naik atau berada di level tinggi, sehingga nilai kini laba teknologi tertekan.
-- **Minyak Brent** (+0,38): $90,99 (−4,55% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
+- **Futures Nasdaq-100** (+2,00): +1,19% dari penutupan sebelumnya (27.741,75). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Semikonduktor (SOX)** (+1,00): +4,13% dari penutupan sebelumnya (10.024,50). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
+- **Berita berbobot** (−0,77): Skor rata-rata −0,61 dari 36 kejadian bernilai; 38% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Yield obligasi 10 tahun** (−0,47): 5,093% (+1,7 bp dari sesi sebelumnya). Yield naik atau berada di level tinggi, sehingga nilai kini laba teknologi tertekan.
+- **Minyak Brent** (+0,38): $91,02 (−4,52% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −0,66 dari 37 kejadian bernilai; 37% bobot bullish | −0,55 | 30% | −0,83 |
-| Futures Nasdaq-100 | +1,20% dari penutupan sebelumnya (27.743,25) | +2,00 | 20% | +2,00 |
-| Futures S&P 500 | +0,11% dari penutupan sebelumnya (7.423,25) | +0,27 | 5% | +0,07 |
-| Semikonduktor (SOX) | +4,29% dari penutupan sebelumnya (10.040,08) | +2,00 | 10% | +1,00 |
-| Yield obligasi 10 tahun | 5,091% (+1,5 bp dari sesi sebelumnya) | −0,88 | 10% | −0,44 |
-| VIX (volatilitas) | 18,30 (−0,4% dari sesi sebelumnya); VXN (Nasdaq-100) 26,46 | −0,50 | 10% | −0,25 |
-| Minyak Brent | $90,99 (−4,55% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
+| Berita berbobot | skor rata-rata −0,61 dari 36 kejadian bernilai; 38% bobot bullish | −0,51 | 30% | −0,77 |
+| Futures Nasdaq-100 | +1,19% dari penutupan sebelumnya (27.741,75) | +2,00 | 20% | +2,00 |
+| Futures S&P 500 | +0,11% dari penutupan sebelumnya (7.422,75) | +0,27 | 5% | +0,07 |
+| Semikonduktor (SOX) | +4,13% dari penutupan sebelumnya (10.024,50) | +2,00 | 10% | +1,00 |
+| Yield obligasi 10 tahun | 5,093% (+1,7 bp dari sesi sebelumnya) | −0,93 | 10% | −0,47 |
+| VIX (volatilitas) | 18,25 (−0,7% dari sesi sebelumnya); VXN (Nasdaq-100) 26,46 | −0,50 | 10% | −0,25 |
+| Minyak Brent | $91,02 (−4,52% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
 | Indeks dolar | +0,23% dari penutupan sebelumnya (105,08) | +0,57 | 5% | +0,14 |
-| Tren Nasdaq 5 sesi | +5,33% dalam 5 sesi; 10,4% di bawah puncak 52 minggu | +1,00 | 5% | +0,25 |
+| Tren Nasdaq 5 sesi | +5,26% dalam 5 sesi; 10,4% di bawah puncak 52 minggu | +1,00 | 5% | +0,25 |
 
 ## Level hari ini
 Pivot 24.674; resistensi 24.797 / 24.905; support 24.566 / 24.443.
-Perkiraan pembukaan dari futures: 24.985 (+1,20%).
+Perkiraan pembukaan dari futures: 24.983 (+1,19%).
 Rentang wajar 1σ (VXN): 24.277 sampai 25.101.
 
 ## Berita paling berdampak
