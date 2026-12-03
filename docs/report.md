@@ -1,12 +1,12 @@
 # Bias Nasdaq: BEARISH
-_Diperbarui 2026-12-03T12:12:44+07:00 · sesi Kamis 3 Des (pra-buka)_
+_Diperbarui 2026-12-03T12:13:44+07:00 · sesi Kamis 3 Des (pra-buka)_
 
 Peluang indeks naik **34%**, turun **66%** (skor −5,0 dari ±10, keyakinan 80%, 75% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 **Catatan:** Asset manager menambah net long dua minggu berturut-turut: uang besar sedang akumulasi.
 
 ## Alasan utama
-- **Berita berbobot** (−2,01): Skor rata-rata −1,61 dari 32 kejadian bernilai; 20% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Berita berbobot** (−2,01): Skor rata-rata −1,61 dari 31 kejadian bernilai; 21% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
 - **Semikonduktor (SOX)** (−1,00): −2,59% dari penutupan sebelumnya (9.626,80). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
 - **Yield obligasi 10 tahun** (−0,53): 5,076% (+2,2 bp dari sesi sebelumnya). Yield naik atau berada di level tinggi, sehingga nilai kini laba teknologi tertekan.
 - **Minyak Brent** (+0,38): $92,36 (−3,12% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
@@ -14,7 +14,7 @@ Peluang indeks naik **34%**, turun **66%** (skor −5,0 dari ±10, keyakinan 80%
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −1,61 dari 32 kejadian bernilai; 20% bobot bullish | −1,34 | 30% | −2,01 |
+| Berita berbobot | skor rata-rata −1,61 dari 31 kejadian bernilai; 21% bobot bullish | −1,34 | 30% | −2,01 |
 | Futures Nasdaq-100 | +0,09% dari penutupan sebelumnya (27.587,75) | +0,18 | 20% | +0,18 |
 | Futures S&P 500 | +0,11% dari penutupan sebelumnya (7.423,25) | +0,27 | 5% | +0,07 |
 | Semikonduktor (SOX) | −2,59% dari penutupan sebelumnya (9.626,80) | −2,00 | 10% | −1,00 |
@@ -40,8 +40,8 @@ Rentang wajar 1σ (VXN): 24.277 sampai 25.101.
 - **−1,1** Hot Topics in International Trade - December 2026 - Counting Your Chips – Export Controls on Semiconductor Chips and Related Devices (JD Supra). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,1** Pictet sees 10-year Treasury yield hitting 5.5% next year (Crypto Briefing). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
 - **−1,0** 10-year Treasury yield jumps back above 5% as job openings hit two-year high (Startup Fortune). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
-- **−1,0** Snowflake’s stock surges as strong revenue growth and guidance outweigh earnings miss (SiliconANGLE). Panduan lemah memotong estimasi laba ke depan. Mega-cap berbobot besar di indeks, jadi satu saham yang jatuh dalam bisa menyeret Nasdaq dan sentimen sektornya.
 - **−1,0** Why Credo Technology Group Stock Tumbled Today (Nasdaq). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
+- **−0,9** 2-Year Treasury Yield Hits 4.84%, Signaling Markets Have Dropped Rate-Cut Bets (24/7 Wall St.). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
 
 ## Kalender risiko
 - 2026-12-04: Laporan tenaga kerja (nonfarm payrolls) (tinggi)
