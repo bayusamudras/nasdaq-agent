@@ -1,20 +1,20 @@
 # Bias Nasdaq: NETRAL
-_Diperbarui 2026-12-04T06:00:40+07:00 · sesi Jumat 4 Des (pra-buka)_
+_Diperbarui 2026-12-04T06:01:40+07:00 · sesi Jumat 4 Des (pra-buka)_
 
-Peluang indeks naik **51%**, turun **49%** (skor −0,7 dari ±10, keyakinan 52%, 53% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **52%**, turun **48%** (skor −0,5 dari ±10, keyakinan 52%, 53% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 **Catatan:** Ada rilis berdampak tinggi dalam 24 jam: Laporan tenaga kerja (nonfarm payrolls)
 
 ## Alasan utama
 - **Futures Nasdaq-100** (+1,76): +0,88% dari penutupan sebelumnya (27.655,75). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
-- **Berita berbobot** (−1,60): Skor rata-rata −1,28 dari 43 kejadian bernilai; 26% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Berita berbobot** (−1,38): Skor rata-rata −1,10 dari 38 kejadian bernilai; 30% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
 - **Semikonduktor (SOX)** (+1,00): +3,90% dari penutupan sebelumnya (10.002,29). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
 - **Minyak Brent** (+0,38): $90,15 (−5,43% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −1,28 dari 43 kejadian bernilai; 26% bobot bullish | −1,07 | 30% | −1,60 |
+| Berita berbobot | skor rata-rata −1,10 dari 38 kejadian bernilai; 30% bobot bullish | −0,92 | 30% | −1,38 |
 | Futures Nasdaq-100 | +0,88% dari penutupan sebelumnya (27.655,75) | +1,76 | 20% | +1,76 |
 | Futures S&P 500 | −0,05% dari penutupan sebelumnya (7.411,00) | −0,12 | 5% | −0,03 |
 | Semikonduktor (SOX) | +3,90% dari penutupan sebelumnya (10.002,29) | +2,00 | 10% | +1,00 |
@@ -32,7 +32,6 @@ Rentang wajar 1σ (VXN): 24.360 sampai 25.186.
 ## Berita paling berdampak
 - **−1,8** Counting Your Chips – Export Controls On Semiconductor Chips And Related Devices (Legal 500). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,7** Commentary: Forget tariffs. New US chip rules are the bigger concern for US-Singapore ties (CNA). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
-- **−1,6** Martin Chorzempa on what's next for US chip export controls (Peterson Institute for International Economics). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,2** Tariffs, tariffs and more tariffs: will air trade lanes be redirected again? (Air Cargo Week). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,1** Trump calls out Fed's ‘inflation yips,’ says strong economy demands lower rates (Fox Business). Data ekonomi kuat berarti ekonomi sehat tetapi mengurangi alasan Fed melonggarkan suku bunga. Arah dampaknya bergantung rezim pasar: saat pasar takut suku bunga, kabar kuat justru menekan saham. Penyesuaian rezim: rezim sensitif suku bunga, sehingga bobot dan arahnya disesuaikan.
 - **−1,1** Stocks Pressured as Bitcoin Rout Spurs Risk-Off in Asset Markets (Nasdaq). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
@@ -42,6 +41,7 @@ Rentang wajar 1σ (VXN): 24.360 sampai 25.186.
 - **−0,9** Why Blue Bird Corporation Stock Crashed Today (Nasdaq). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−0,9** AI Bond Spreads Widen as Hyperscalers Keep Borrowing (Wisevoter). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
 - **+0,9** Semiconductor Stocks Rebound Despite Jensen Huang Hearing Woes; Philadelphia Semiconductor Index Jumps 3.9% (BigGo Finance). Pemulihan harga menandakan pembeli masuk. Rebound setelah aksi jual besar sering tidak berlanjut tanpa katalis baru.
+- **+0,9** 5 High-Yield Dividend Stocks Built to Beat the 10-Year Treasury (Yahoo Finance). Laba dan panduan di atas perkiraan menaikkan estimasi laba dan sering memicu pembelian institusi. Dampak ke indeks besar bila emitennya mega-cap.
 
 ## Kalender risiko
 - 2026-12-04: Laporan tenaga kerja (nonfarm payrolls) (tinggi)
