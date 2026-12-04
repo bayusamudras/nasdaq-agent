@@ -1,5 +1,5 @@
 # Bias Nasdaq: NETRAL
-_Diperbarui 2026-12-04T08:06:26+07:00 · sesi Jumat 4 Des (pra-buka)_
+_Diperbarui 2026-12-04T08:07:25+07:00 · sesi Jumat 4 Des (pra-buka)_
 
 Peluang indeks naik **58%**, turun **42%** (skor +1,1 dari ±10, keyakinan 50%, 45% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
@@ -7,7 +7,7 @@ Peluang indeks naik **58%**, turun **42%** (skor +1,1 dari ±10, keyakinan 50%, 
 
 ## Alasan utama
 - **Berita berbobot** (−1,86): Skor rata-rata −1,49 dari 41 kejadian bernilai; 19% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Futures Nasdaq-100** (+1,70): +0,85% dari penutupan sebelumnya (27.647,75). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Futures Nasdaq-100** (+1,70): +0,85% dari penutupan sebelumnya (27.647,00). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
 - **Semikonduktor (SOX)** (+1,00): +3,90% dari penutupan sebelumnya (10.002,29). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
 - **Minyak Brent** (+0,38): $90,18 (−5,40% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
 
@@ -15,8 +15,8 @@ Peluang indeks naik **58%**, turun **42%** (skor +1,1 dari ±10, keyakinan 50%, 
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −1,49 dari 41 kejadian bernilai; 19% bobot bullish | −1,24 | 30% | −1,86 |
-| Futures Nasdaq-100 | +0,85% dari penutupan sebelumnya (27.647,75) | +1,70 | 20% | +1,70 |
-| Futures S&P 500 | −0,14% dari penutupan sebelumnya (7.404,25) | −0,35 | 5% | −0,09 |
+| Futures Nasdaq-100 | +0,85% dari penutupan sebelumnya (27.647,00) | +1,70 | 20% | +1,70 |
+| Futures S&P 500 | −0,14% dari penutupan sebelumnya (7.404,50) | −0,35 | 5% | −0,09 |
 | Semikonduktor (SOX) | +3,90% dari penutupan sebelumnya (10.002,29) | +2,00 | 10% | +1,00 |
 | Yield obligasi 10 tahun | 5,076% (0,0 bp dari sesi sebelumnya) | −0,50 | 10% | −0,25 |
 | VIX (volatilitas) | 18,46 (+0,4% dari sesi sebelumnya); VXN (Nasdaq-100) 26,46 | −0,50 | 10% | −0,25 |
