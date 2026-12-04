@@ -1,33 +1,33 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-04T21:49:52+07:00 · sesi Jumat 4 Des (berjalan)_
+_Diperbarui 2026-12-04T21:50:52+07:00 · sesi Jumat 4 Des (berjalan)_
 
 Peluang indeks naik **46%**, turun **54%** (skor −2,0 dari ±10, keyakinan 74%, 94% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 **Catatan:** Ada rilis berdampak tinggi dalam 24 jam: Laporan tenaga kerja (nonfarm payrolls); Bias bearish kuat, tetapi struktur harga NQ berbalik: Harga tertahan di bullish FVG 27,095–27,096. Skor dipangkas dari -5.0 menjadi -2.0.; Asset manager menambah net long dua minggu berturut-turut: uang besar sedang akumulasi.
 
 ## Alasan utama
-- **Futures Nasdaq-100** (−2,00): −1,71% dari penutupan sebelumnya (27.182,50). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
-- **Berita berbobot** (−1,29): Skor rata-rata −1,03 dari 40 kejadian bernilai; 26% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Semikonduktor (SOX)** (−1,00): −6,29% dari penutupan sebelumnya (9.373,47). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
-- **Futures S&P 500** (−0,44): −0,71% dari penutupan sebelumnya (7.362,50). S&P 500 ikut melemah, jadi tekanan meluas melampaui teknologi.
-- **Minyak Brent** (+0,38): $87,98 (−5,34% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
+- **Futures Nasdaq-100** (−2,00): −1,74% dari penutupan sebelumnya (27.176,25). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
+- **Berita berbobot** (−1,12): Skor rata-rata −0,90 dari 40 kejadian bernilai; 28% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Semikonduktor (SOX)** (−1,00): −6,19% dari penutupan sebelumnya (9.383,47). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
+- **Futures S&P 500** (−0,44): −0,71% dari penutupan sebelumnya (7.362,75). S&P 500 ikut melemah, jadi tekanan meluas melampaui teknologi.
+- **Minyak Brent** (+0,38): $88,10 (−5,21% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −1,03 dari 40 kejadian bernilai; 26% bobot bullish | −0,86 | 30% | −1,29 |
-| Futures Nasdaq-100 | −1,71% dari penutupan sebelumnya (27.182,50) | −2,00 | 20% | −2,00 |
-| Futures S&P 500 | −0,71% dari penutupan sebelumnya (7.362,50) | −1,77 | 5% | −0,44 |
-| Semikonduktor (SOX) | −6,29% dari penutupan sebelumnya (9.373,47) | −2,00 | 10% | −1,00 |
-| Yield obligasi 10 tahun | 5,044% (−3,2 bp dari sesi sebelumnya) | +0,12 | 10% | +0,06 |
-| VIX (volatilitas) | 19,30 (+4,5% dari sesi sebelumnya); VXN (Nasdaq-100) 26,46 | −0,50 | 10% | −0,25 |
-| Minyak Brent | $87,98 (−5,34% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
-| Indeks dolar | −0,14% dari penutupan sebelumnya (104,89) | −0,35 | 5% | −0,09 |
-| Tren Nasdaq 5 sesi | +0,48% dalam 5 sesi; 12,5% di bawah puncak 52 minggu | −0,18 | 5% | −0,04 |
+| Berita berbobot | skor rata-rata −0,90 dari 40 kejadian bernilai; 28% bobot bullish | −0,75 | 30% | −1,12 |
+| Futures Nasdaq-100 | −1,74% dari penutupan sebelumnya (27.176,25) | −2,00 | 20% | −2,00 |
+| Futures S&P 500 | −0,71% dari penutupan sebelumnya (7.362,75) | −1,77 | 5% | −0,44 |
+| Semikonduktor (SOX) | −6,19% dari penutupan sebelumnya (9.383,47) | −2,00 | 10% | −1,00 |
+| Yield obligasi 10 tahun | 5,034% (−4,2 bp dari sesi sebelumnya) | +0,22 | 10% | +0,11 |
+| VIX (volatilitas) | 19,53 (+5,8% dari sesi sebelumnya); VXN (Nasdaq-100) 26,46 | −0,50 | 10% | −0,25 |
+| Minyak Brent | $88,10 (−5,21% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
+| Indeks dolar | −0,13% dari penutupan sebelumnya (104,91) | −0,33 | 5% | −0,08 |
+| Tren Nasdaq 5 sesi | +0,47% dalam 5 sesi; 12,6% di bawah puncak 52 minggu | −0,19 | 5% | −0,05 |
 
 ## Level hari ini
 Pivot 24.715; resistensi 24.923 / 25.074; support 24.565 / 24.356.
-Perkiraan pembukaan dari futures: 24.349 (−1,71%).
+Perkiraan pembukaan dari futures: 24.342 (−1,74%).
 Rentang wajar 1σ (VXN): 24.360 sampai 25.186.
 
 ## Berita paling berdampak
@@ -37,12 +37,12 @@ Rentang wajar 1σ (VXN): 24.360 sampai 25.186.
 - **−1,6** Tesla-SpaceX Merger by Year-End? Gary Black Predicts $500 a Share Deal, But Warns SPCX Stock Could Plunge 20% (Benzinga). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,6** AI Capex to Top $1 Trillion in 2027, Moody's Says, With Cerebras and CoreWeave in Focus (BigGo Finance). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
 - **−1,6** Nasdaq Composite Today: Tech Wobbles After OpenAI Swings and Misses on Revenue (Yahoo Finance). Panduan lemah memotong estimasi laba ke depan. Mega-cap berbobot besar di indeks, jadi satu saham yang jatuh dalam bisa menyeret Nasdaq dan sentimen sektornya.
-- **−1,6** Dow Jones Futures Rise But Techs Tumble As OpenAI News Hit Anthropic, Nvidia, Other AI Stocks (Investor's Business Daily). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **+1,6** US Non-Farm Payrolls Fall by 6,000, Dollar and Treasury Yields Retreat (FXEmpire). Yield turun mengurangi tekanan diskonto pada saham growth. Jika turunnya karena lari ke aset aman saat saham jatuh, efek positifnya hanya sebagian.
-- **−1,5** Nvidia CEO Jensen Huang told the Senate Banking Committee Thursday that he believes the company's chips are being smuggled to China through a "complicated" supply chain, despite export restrictions. Full details in the comments. (Facebook). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,2** Learn Why The Bull Case For FIS Could Change Following 2026 Earnings Guidance Cut (Simply Wall St). Panduan lemah memotong estimasi laba ke depan. Mega-cap berbobot besar di indeks, jadi satu saham yang jatuh dalam bisa menyeret Nasdaq dan sentimen sektornya.
 - **+1,2** US Treasury yields decline after nonfarm payrolls report (Breakingthenews.net). Yield turun mengurangi tekanan diskonto pada saham growth. Jika turunnya karena lari ke aset aman saat saham jatuh, efek positifnya hanya sebagian.
 - **−1,1** 2% weekly sell-off: Swiss Franc has been crushed by monetary policy divergence (FXStreet). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
+- **−1,1** Tighter US Chip Export Controls and Midterm Election Outcomes Introduce Uncertainties in Data Center Construction, Weighing on AI Supply Chain Growth, Says TrendForce (TrendForce). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
+- **+1,0** Did Earnings Beat Just Shift Palantir Stock Investment Narrative? (Simply Wall St). Laba dan panduan di atas perkiraan menaikkan estimasi laba dan sering memicu pembelian institusi. Dampak ke indeks besar bila emitennya mega-cap.
 
 ## Kalender risiko
 - 2026-12-04: Laporan tenaga kerja (nonfarm payrolls) (tinggi)
