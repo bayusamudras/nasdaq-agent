@@ -1,33 +1,33 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-05T00:49:59+07:00 · sesi Jumat 4 Des (berjalan)_
+_Diperbarui 2026-12-05T00:50:59+07:00 · sesi Jumat 4 Des (berjalan)_
 
-Peluang indeks naik **46%**, turun **54%** (skor −2,0 dari ±10, keyakinan 78%, 85% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **46%**, turun **54%** (skor −2,0 dari ±10, keyakinan 78%, 84% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 **Catatan:** Bias bearish kuat, tetapi struktur harga NQ berbalik: Liquidity sweep di bawah 26,931 lalu ditolak (3 jam lalu). Skor dipangkas dari -5.0 menjadi -2.0.; Asset manager menambah net long dua minggu berturut-turut: uang besar sedang akumulasi.
 
 ## Alasan utama
-- **Futures Nasdaq-100** (−2,00): −2,55% dari penutupan sebelumnya (26.952,50). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
+- **Futures Nasdaq-100** (−2,00): −2,50% dari penutupan sebelumnya (26.965,25). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
 - **Berita berbobot** (−1,51): Skor rata-rata −1,21 dari 43 kejadian bernilai; 24% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Semikonduktor (SOX)** (−1,00): −5,77% dari penutupan sebelumnya (9.424,99). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
-- **Futures S&P 500** (−0,50): −1,41% dari penutupan sebelumnya (7.311,00). S&P 500 ikut melemah, jadi tekanan meluas melampaui teknologi.
-- **VIX (volatilitas)** (−0,50): 20,32 (+10,1% dari sesi sebelumnya); VXN (Nasdaq-100) 26,46. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
+- **Semikonduktor (SOX)** (−1,00): −5,68% dari penutupan sebelumnya (9.434,60). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
+- **Futures S&P 500** (−0,50): −1,37% dari penutupan sebelumnya (7.314,00). S&P 500 ikut melemah, jadi tekanan meluas melampaui teknologi.
+- **VIX (volatilitas)** (−0,50): 20,55 (+11,3% dari sesi sebelumnya); VXN (Nasdaq-100) 26,46. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −1,21 dari 43 kejadian bernilai; 24% bobot bullish | −1,01 | 30% | −1,51 |
-| Futures Nasdaq-100 | −2,55% dari penutupan sebelumnya (26.952,50) | −2,00 | 20% | −2,00 |
-| Futures S&P 500 | −1,41% dari penutupan sebelumnya (7.311,00) | −2,00 | 5% | −0,50 |
-| Semikonduktor (SOX) | −5,77% dari penutupan sebelumnya (9.424,99) | −2,00 | 10% | −1,00 |
-| Yield obligasi 10 tahun | 5,008% (−6,8 bp dari sesi sebelumnya) | +0,48 | 10% | +0,24 |
-| VIX (volatilitas) | 20,32 (+10,1% dari sesi sebelumnya); VXN (Nasdaq-100) 26,46 | −1,00 | 10% | −0,50 |
-| Minyak Brent | $91,37 (−1,69% dari sesi sebelumnya) | +0,84 | 5% | +0,21 |
-| Indeks dolar | −0,16% dari penutupan sebelumnya (104,87) | −0,40 | 5% | −0,10 |
-| Tren Nasdaq 5 sesi | +0,37% dalam 5 sesi; 12,6% di bawah puncak 52 minggu | −0,25 | 5% | −0,06 |
+| Futures Nasdaq-100 | −2,50% dari penutupan sebelumnya (26.965,25) | −2,00 | 20% | −2,00 |
+| Futures S&P 500 | −1,37% dari penutupan sebelumnya (7.314,00) | −2,00 | 5% | −0,50 |
+| Semikonduktor (SOX) | −5,68% dari penutupan sebelumnya (9.434,60) | −2,00 | 10% | −1,00 |
+| Yield obligasi 10 tahun | 5,010% (−6,6 bp dari sesi sebelumnya) | +0,46 | 10% | +0,23 |
+| VIX (volatilitas) | 20,55 (+11,3% dari sesi sebelumnya); VXN (Nasdaq-100) 26,46 | −1,00 | 10% | −0,50 |
+| Minyak Brent | $91,40 (−1,66% dari sesi sebelumnya) | +0,83 | 5% | +0,21 |
+| Indeks dolar | −0,16% dari penutupan sebelumnya (104,88) | −0,40 | 5% | −0,10 |
+| Tren Nasdaq 5 sesi | +0,42% dalam 5 sesi; 12,6% di bawah puncak 52 minggu | −0,22 | 5% | −0,06 |
 
 ## Level hari ini
 Pivot 24.715; resistensi 24.923 / 25.074; support 24.565 / 24.356.
-Perkiraan pembukaan dari futures: 24.141 (−2,55%).
+Perkiraan pembukaan dari futures: 24.154 (−2,50%).
 Rentang wajar 1σ (VXN): 24.360 sampai 25.186.
 
 ## Berita paling berdampak
