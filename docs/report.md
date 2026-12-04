@@ -1,33 +1,33 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-05T01:17:10+07:00 · sesi Jumat 4 Des (berjalan)_
+_Diperbarui 2026-12-05T01:18:10+07:00 · sesi Jumat 4 Des (berjalan)_
 
 Peluang indeks naik **46%**, turun **54%** (skor −2,0 dari ±10, keyakinan 78%, 85% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 **Catatan:** Bias bearish kuat, tetapi struktur harga NQ berbalik: Liquidity sweep di bawah 26,883 lalu ditolak (1 jam lalu). Skor dipangkas dari -5.0 menjadi -2.0.; Asset manager menambah net long dua minggu berturut-turut: uang besar sedang akumulasi.
 
 ## Alasan utama
-- **Futures Nasdaq-100** (−2,00): −2,76% dari penutupan sebelumnya (26.892,25). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
-- **Berita berbobot** (−1,64): Skor rata-rata −1,31 dari 41 kejadian bernilai; 23% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Semikonduktor (SOX)** (−1,00): −5,58% dari penutupan sebelumnya (9.444,52). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
-- **Futures S&P 500** (−0,50): −1,59% dari penutupan sebelumnya (7.297,75). S&P 500 ikut melemah, jadi tekanan meluas melampaui teknologi.
-- **VIX (volatilitas)** (−0,50): 21,12 (+14,4% dari sesi sebelumnya); VXN (Nasdaq-100) 26,46. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
+- **Futures Nasdaq-100** (−2,00): −2,65% dari penutupan sebelumnya (26.922,25). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
+- **Berita berbobot** (−1,64): Skor rata-rata −1,30 dari 40 kejadian bernilai; 23% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Semikonduktor (SOX)** (−1,00): −5,62% dari penutupan sebelumnya (9.440,09). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
+- **Futures S&P 500** (−0,50): −1,50% dari penutupan sebelumnya (7.304,50). S&P 500 ikut melemah, jadi tekanan meluas melampaui teknologi.
+- **VIX (volatilitas)** (−0,50): 21,18 (+14,7% dari sesi sebelumnya); VXN (Nasdaq-100) 26,46. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −1,31 dari 41 kejadian bernilai; 23% bobot bullish | −1,09 | 30% | −1,64 |
-| Futures Nasdaq-100 | −2,76% dari penutupan sebelumnya (26.892,25) | −2,00 | 20% | −2,00 |
-| Futures S&P 500 | −1,59% dari penutupan sebelumnya (7.297,75) | −2,00 | 5% | −0,50 |
-| Semikonduktor (SOX) | −5,58% dari penutupan sebelumnya (9.444,52) | −2,00 | 10% | −1,00 |
+| Berita berbobot | skor rata-rata −1,30 dari 40 kejadian bernilai; 23% bobot bullish | −1,09 | 30% | −1,64 |
+| Futures Nasdaq-100 | −2,65% dari penutupan sebelumnya (26.922,25) | −2,00 | 20% | −2,00 |
+| Futures S&P 500 | −1,50% dari penutupan sebelumnya (7.304,50) | −2,00 | 5% | −0,50 |
+| Semikonduktor (SOX) | −5,62% dari penutupan sebelumnya (9.440,09) | −2,00 | 10% | −1,00 |
 | Yield obligasi 10 tahun | 5,008% (−6,8 bp dari sesi sebelumnya) | +0,48 | 10% | +0,24 |
-| VIX (volatilitas) | 21,12 (+14,4% dari sesi sebelumnya); VXN (Nasdaq-100) 26,46 | −1,00 | 10% | −0,50 |
-| Minyak Brent | $91,37 (−1,69% dari sesi sebelumnya) | +0,84 | 5% | +0,21 |
-| Indeks dolar | −0,11% dari penutupan sebelumnya (104,92) | −0,27 | 5% | −0,07 |
-| Tren Nasdaq 5 sesi | +0,16% dalam 5 sesi; 12,8% di bawah puncak 52 minggu | −0,39 | 5% | −0,10 |
+| VIX (volatilitas) | 21,18 (+14,7% dari sesi sebelumnya); VXN (Nasdaq-100) 26,46 | −1,00 | 10% | −0,50 |
+| Minyak Brent | $91,38 (−1,68% dari sesi sebelumnya) | +0,84 | 5% | +0,21 |
+| Indeks dolar | −0,10% dari penutupan sebelumnya (104,93) | −0,25 | 5% | −0,06 |
+| Tren Nasdaq 5 sesi | +0,14% dalam 5 sesi; 12,8% di bawah puncak 52 minggu | −0,41 | 5% | −0,10 |
 
 ## Level hari ini
 Pivot 24.715; resistensi 24.923 / 25.074; support 24.565 / 24.356.
-Perkiraan pembukaan dari futures: 24.089 (−2,76%).
+Perkiraan pembukaan dari futures: 24.117 (−2,65%).
 Rentang wajar 1σ (VXN): 24.360 sampai 25.186.
 
 ## Berita paling berdampak
