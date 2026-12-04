@@ -1,33 +1,33 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-04T22:27:13+07:00 · sesi Jumat 4 Des (berjalan)_
+_Diperbarui 2026-12-04T22:28:13+07:00 · sesi Jumat 4 Des (berjalan)_
 
 Peluang indeks naik **46%**, turun **54%** (skor −2,0 dari ±10, keyakinan 70%, 85% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 **Catatan:** Ada rilis berdampak tinggi dalam 24 jam: Laporan tenaga kerja (nonfarm payrolls); Bias bearish kuat, tetapi struktur harga NQ berbalik: Harga tertolak di bearish FVG 27,091–27,106. Liquidity sweep di bawah 26,931 lalu ditolak (1 jam lalu). Skor dipangkas dari -5.0 menjadi -2.0.; Asset manager menambah net long dua minggu berturut-turut: uang besar sedang akumulasi.
 
 ## Alasan utama
-- **Futures Nasdaq-100** (−2,00): −2,31% dari penutupan sebelumnya (27.018,50). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
+- **Futures Nasdaq-100** (−2,00): −2,33% dari penutupan sebelumnya (27.013,25). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
 - **Berita berbobot** (−1,01): Skor rata-rata −0,80 dari 39 kejadian bernilai; 32% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Semikonduktor (SOX)** (−1,00): −7,01% dari penutupan sebelumnya (9.300,66). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
-- **Futures S&P 500** (−0,50): −1,03% dari penutupan sebelumnya (7.338,75). S&P 500 ikut melemah, jadi tekanan meluas melampaui teknologi.
-- **VIX (volatilitas)** (−0,50): 21,04 (+14,0% dari sesi sebelumnya); VXN (Nasdaq-100) 26,46. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
+- **Semikonduktor (SOX)** (−1,00): −7,05% dari penutupan sebelumnya (9.297,08). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
+- **Futures S&P 500** (−0,50): −1,03% dari penutupan sebelumnya (7.339,00). S&P 500 ikut melemah, jadi tekanan meluas melampaui teknologi.
+- **VIX (volatilitas)** (−0,50): 20,81 (+12,7% dari sesi sebelumnya); VXN (Nasdaq-100) 26,46. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −0,80 dari 39 kejadian bernilai; 32% bobot bullish | −0,67 | 30% | −1,01 |
-| Futures Nasdaq-100 | −2,31% dari penutupan sebelumnya (27.018,50) | −2,00 | 20% | −2,00 |
-| Futures S&P 500 | −1,03% dari penutupan sebelumnya (7.338,75) | −2,00 | 5% | −0,50 |
-| Semikonduktor (SOX) | −7,01% dari penutupan sebelumnya (9.300,66) | −2,00 | 10% | −1,00 |
-| Yield obligasi 10 tahun | 5,002% (−7,4 bp dari sesi sebelumnya) | +0,54 | 10% | +0,27 |
-| VIX (volatilitas) | 21,04 (+14,0% dari sesi sebelumnya); VXN (Nasdaq-100) 26,46 | −1,00 | 10% | −0,50 |
-| Minyak Brent | $87,80 (−5,53% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
-| Indeks dolar | −0,15% dari penutupan sebelumnya (104,88) | −0,37 | 5% | −0,09 |
-| Tren Nasdaq 5 sesi | +0,13% dalam 5 sesi; 12,8% di bawah puncak 52 minggu | −0,41 | 5% | −0,10 |
+| Futures Nasdaq-100 | −2,33% dari penutupan sebelumnya (27.013,25) | −2,00 | 20% | −2,00 |
+| Futures S&P 500 | −1,03% dari penutupan sebelumnya (7.339,00) | −2,00 | 5% | −0,50 |
+| Semikonduktor (SOX) | −7,05% dari penutupan sebelumnya (9.297,08) | −2,00 | 10% | −1,00 |
+| Yield obligasi 10 tahun | 5,004% (−7,2 bp dari sesi sebelumnya) | +0,52 | 10% | +0,26 |
+| VIX (volatilitas) | 20,81 (+12,7% dari sesi sebelumnya); VXN (Nasdaq-100) 26,46 | −1,00 | 10% | −0,50 |
+| Minyak Brent | $87,72 (−5,62% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
+| Indeks dolar | −0,16% dari penutupan sebelumnya (104,87) | −0,40 | 5% | −0,10 |
+| Tren Nasdaq 5 sesi | +0,08% dalam 5 sesi; 12,9% di bawah puncak 52 minggu | −0,45 | 5% | −0,11 |
 
 ## Level hari ini
 Pivot 24.715; resistensi 24.923 / 25.074; support 24.565 / 24.356.
-Perkiraan pembukaan dari futures: 24.201 (−2,31%).
+Perkiraan pembukaan dari futures: 24.196 (−2,33%).
 Rentang wajar 1σ (VXN): 24.360 sampai 25.186.
 
 ## Berita paling berdampak
