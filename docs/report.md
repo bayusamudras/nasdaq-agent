@@ -1,47 +1,47 @@
 # Bias Nasdaq: BULLISH TIPIS
-_Diperbarui 2026-12-04T08:25:51+07:00 · sesi Jumat 4 Des (pra-buka)_
+_Diperbarui 2026-12-04T08:26:51+07:00 · sesi Jumat 4 Des (pra-buka)_
 
 Peluang indeks naik **60%**, turun **40%** (skor +1,6 dari ±10, keyakinan 52%, 47% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 **Catatan:** Ada rilis berdampak tinggi dalam 24 jam: Laporan tenaga kerja (nonfarm payrolls)
 
 ## Alasan utama
-- **Futures Nasdaq-100** (+2,00): +1,10% dari penutupan sebelumnya (27.715,75). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
-- **Berita berbobot** (−1,67): Skor rata-rata −1,34 dari 41 kejadian bernilai; 23% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Futures Nasdaq-100** (+2,00): +1,04% dari penutupan sebelumnya (27.700,00). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Berita berbobot** (−1,69): Skor rata-rata −1,35 dari 43 kejadian bernilai; 23% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
 - **Semikonduktor (SOX)** (+1,00): +3,90% dari penutupan sebelumnya (10.002,29). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
-- **Minyak Brent** (+0,38): $90,32 (−5,26% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
+- **Minyak Brent** (+0,38): $90,30 (−5,28% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −1,34 dari 41 kejadian bernilai; 23% bobot bullish | −1,11 | 30% | −1,67 |
-| Futures Nasdaq-100 | +1,10% dari penutupan sebelumnya (27.715,75) | +2,00 | 20% | +2,00 |
-| Futures S&P 500 | −0,03% dari penutupan sebelumnya (7.412,75) | −0,07 | 5% | −0,02 |
+| Berita berbobot | skor rata-rata −1,35 dari 43 kejadian bernilai; 23% bobot bullish | −1,13 | 30% | −1,69 |
+| Futures Nasdaq-100 | +1,04% dari penutupan sebelumnya (27.700,00) | +2,00 | 20% | +2,00 |
+| Futures S&P 500 | −0,05% dari penutupan sebelumnya (7.411,25) | −0,12 | 5% | −0,03 |
 | Semikonduktor (SOX) | +3,90% dari penutupan sebelumnya (10.002,29) | +2,00 | 10% | +1,00 |
 | Yield obligasi 10 tahun | 5,076% (0,0 bp dari sesi sebelumnya) | −0,50 | 10% | −0,25 |
 | VIX (volatilitas) | 18,46 (+0,4% dari sesi sebelumnya); VXN (Nasdaq-100) 26,46 | −0,50 | 10% | −0,25 |
-| Minyak Brent | $90,32 (−5,26% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
+| Minyak Brent | $90,30 (−5,28% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
 | Indeks dolar | +0,29% dari penutupan sebelumnya (105,15) | +0,72 | 5% | +0,18 |
 | Tren Nasdaq 5 sesi | +5,03% dalam 5 sesi; 10,6% di bawah puncak 52 minggu | +1,00 | 5% | +0,25 |
 
 ## Level hari ini
 Pivot 24.715; resistensi 24.923 / 25.074; support 24.565 / 24.356.
-Perkiraan pembukaan dari futures: 25.046 (+1,10%).
+Perkiraan pembukaan dari futures: 25.031 (+1,04%).
 Rentang wajar 1σ (VXN): 24.360 sampai 25.186.
 
 ## Berita paling berdampak
 - **−1,5** China vows to engage both US parties in Congress as chip curbs loom (South China Morning Post). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,5** Counting Your Chips – Export Controls On Semiconductor Chips And Related Devices (Legal 500). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,4** Commentary: Forget tariffs. New US chip rules are the bigger concern for US-Singapore ties (CNA). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
+- **−1,3** Martin Chorzempa on what's next for US chip export controls (Peterson Institute for International Economics). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,2** Why Hormel Stock Tanked by Almost 12% Today (Nasdaq). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,1** JPMorgan 2027 Outlook: AI Capex to Hit $1.7 Trillion, Monetary Tightening Tops Risk List (BigGo Finance). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
 - **−1,1** Oil Prices Rise Again After Tanker Mine Strikes Near Strait of Hormuz (Around Prague). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
 - **−1,0** BTIG sees limited upside for stocks as yields climb (SP500:) (Seeking Alpha). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
 - **−1,0** Tariffs, tariffs and more tariffs: will air trade lanes be redirected again? (Air Cargo Week). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
+- **−1,0** AI Chip Export Controls Become a Major Test of US China Technology Relations (kalkine.ca). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−0,9** Trump calls out Fed's ‘inflation yips,’ says strong economy demands lower rates (Fox Business). Data ekonomi kuat berarti ekonomi sehat tetapi mengurangi alasan Fed melonggarkan suku bunga. Arah dampaknya bergantung rezim pasar: saat pasar takut suku bunga, kabar kuat justru menekan saham. Penyesuaian rezim: rezim sensitif suku bunga, sehingga bobot dan arahnya disesuaikan.
 - **−0,9** Stocks Pressured as Bitcoin Rout Spurs Risk-Off in Asset Markets (Nasdaq). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
-- **−0,9** Stock Market Today: S&P 500 Falls as Nasdaq Weathers Nvidia Selloff (Coinpaper). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
-- **−0,8** CoreWeave's $39B CapEx Ambitions: Can AI Demand Justify the Spend? (Yahoo Finance). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
 
 ## Kalender risiko
 - 2026-12-04: Laporan tenaga kerja (nonfarm payrolls) (tinggi)
