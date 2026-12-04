@@ -1,33 +1,33 @@
 # Bias Nasdaq: BEARISH
-_Diperbarui 2026-12-04T22:42:13+07:00 · sesi Jumat 4 Des (berjalan)_
+_Diperbarui 2026-12-04T22:43:13+07:00 · sesi Jumat 4 Des (berjalan)_
 
-Peluang indeks naik **34%**, turun **66%** (skor −5,0 dari ±10, keyakinan 80%, 85% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **34%**, turun **66%** (skor −5,0 dari ±10, keyakinan 80%, 84% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 **Catatan:** Asset manager menambah net long dua minggu berturut-turut: uang besar sedang akumulasi.
 
 ## Alasan utama
-- **Futures Nasdaq-100** (−2,00): −2,53% dari penutupan sebelumnya (26.955,75). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
-- **Semikonduktor (SOX)** (−1,00): −6,38% dari penutupan sebelumnya (9.364,36). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
+- **Futures Nasdaq-100** (−2,00): −2,62% dari penutupan sebelumnya (26.933,00). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
+- **Semikonduktor (SOX)** (−1,00): −6,30% dari penutupan sebelumnya (9.372,17). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
 - **Berita berbobot** (−0,70): Skor rata-rata −0,57 dari 38 kejadian bernilai; 38% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Futures S&P 500** (−0,50): −1,22% dari penutupan sebelumnya (7.325,25). S&P 500 ikut melemah, jadi tekanan meluas melampaui teknologi.
-- **VIX (volatilitas)** (−0,50): 21,23 (+15,0% dari sesi sebelumnya); VXN (Nasdaq-100) 26,46. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
+- **Futures S&P 500** (−0,50): −1,28% dari penutupan sebelumnya (7.320,25). S&P 500 ikut melemah, jadi tekanan meluas melampaui teknologi.
+- **VIX (volatilitas)** (−0,50): 21,20 (+14,8% dari sesi sebelumnya); VXN (Nasdaq-100) 26,46. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −0,57 dari 38 kejadian bernilai; 38% bobot bullish | −0,47 | 30% | −0,70 |
-| Futures Nasdaq-100 | −2,53% dari penutupan sebelumnya (26.955,75) | −2,00 | 20% | −2,00 |
-| Futures S&P 500 | −1,22% dari penutupan sebelumnya (7.325,25) | −2,00 | 5% | −0,50 |
-| Semikonduktor (SOX) | −6,38% dari penutupan sebelumnya (9.364,36) | −2,00 | 10% | −1,00 |
-| Yield obligasi 10 tahun | 5,002% (−7,4 bp dari sesi sebelumnya) | +0,54 | 10% | +0,27 |
-| VIX (volatilitas) | 21,23 (+15,0% dari sesi sebelumnya); VXN (Nasdaq-100) 26,46 | −1,00 | 10% | −0,50 |
-| Minyak Brent | $87,71 (−5,63% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
-| Indeks dolar | −0,14% dari penutupan sebelumnya (104,89) | −0,35 | 5% | −0,09 |
-| Tren Nasdaq 5 sesi | +0,37% dalam 5 sesi; 12,6% di bawah puncak 52 minggu | −0,25 | 5% | −0,06 |
+| Futures Nasdaq-100 | −2,62% dari penutupan sebelumnya (26.933,00) | −2,00 | 20% | −2,00 |
+| Futures S&P 500 | −1,28% dari penutupan sebelumnya (7.320,25) | −2,00 | 5% | −0,50 |
+| Semikonduktor (SOX) | −6,30% dari penutupan sebelumnya (9.372,17) | −2,00 | 10% | −1,00 |
+| Yield obligasi 10 tahun | 5,000% (−7,6 bp dari sesi sebelumnya) | +0,56 | 10% | +0,28 |
+| VIX (volatilitas) | 21,20 (+14,8% dari sesi sebelumnya); VXN (Nasdaq-100) 26,46 | −1,00 | 10% | −0,50 |
+| Minyak Brent | $87,70 (−5,64% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
+| Indeks dolar | −0,16% dari penutupan sebelumnya (104,87) | −0,40 | 5% | −0,10 |
+| Tren Nasdaq 5 sesi | +0,45% dalam 5 sesi; 12,6% di bawah puncak 52 minggu | −0,20 | 5% | −0,05 |
 
 ## Level hari ini
 Pivot 24.715; resistensi 24.923 / 25.074; support 24.565 / 24.356.
-Perkiraan pembukaan dari futures: 24.146 (−2,53%).
+Perkiraan pembukaan dari futures: 24.124 (−2,62%).
 Rentang wajar 1σ (VXN): 24.360 sampai 25.186.
 
 ## Berita paling berdampak
@@ -36,7 +36,7 @@ Rentang wajar 1σ (VXN): 24.360 sampai 25.186.
 - **−1,8** Trump Says Fed Chair Kevin Warsh Called Him Days Before an Expected Rate Hike (24/7 Wall St.). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−1,8** Stock Market Today: S&P 500, Nasdaq Fall as Nvidia, AMD & Oracle Lead AI Selloff (Coinpaper). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,8** OpenAI’s Revenue Warning Hits CoreWeave, Oracle, and Dell Stocks. Here’s Why (TipRanks). Panduan lemah memotong estimasi laba ke depan. Mega-cap berbobot besar di indeks, jadi satu saham yang jatuh dalam bisa menyeret Nasdaq dan sentimen sektornya.
-- **−1,6** AI Capex to Top $1 Trillion in 2027, Moody's Says, With Cerebras and CoreWeave in Focus (BigGo Finance). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
+- **−1,5** AI Capex to Top $1 Trillion in 2027, Moody's Says, With Cerebras and CoreWeave in Focus (BigGo Finance). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
 - **−1,5** Nasdaq Composite Today: Tech Wobbles After OpenAI Swings and Misses on Revenue (Yahoo Finance). Panduan lemah memotong estimasi laba ke depan. Mega-cap berbobot besar di indeks, jadi satu saham yang jatuh dalam bisa menyeret Nasdaq dan sentimen sektornya.
 - **−1,5** Dow Jones Futures Rise But Techs Tumble As OpenAI News Hit Anthropic, Nvidia, Other AI Stocks (Investor's Business Daily). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **+1,5** U.S. Treasury yields fall after shock payrolls contraction (Investing.com). Yield turun mengurangi tekanan diskonto pada saham growth. Jika turunnya karena lari ke aset aman saat saham jatuh, efek positifnya hanya sebagian.
