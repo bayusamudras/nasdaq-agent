@@ -1,35 +1,37 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-05T00:49:00+07:00 · sesi Jumat 4 Des (berjalan)_
+_Diperbarui 2026-12-05T00:49:59+07:00 · sesi Jumat 4 Des (berjalan)_
 
 Peluang indeks naik **46%**, turun **54%** (skor −2,0 dari ±10, keyakinan 78%, 85% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 **Catatan:** Bias bearish kuat, tetapi struktur harga NQ berbalik: Liquidity sweep di bawah 26,931 lalu ditolak (3 jam lalu). Skor dipangkas dari -5.0 menjadi -2.0.; Asset manager menambah net long dua minggu berturut-turut: uang besar sedang akumulasi.
 
 ## Alasan utama
-- **Futures Nasdaq-100** (−2,00): −2,44% dari penutupan sebelumnya (26.981,50). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
-- **Berita berbobot** (−1,42): Skor rata-rata −1,14 dari 41 kejadian bernilai; 24% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Semikonduktor (SOX)** (−1,00): −5,81% dari penutupan sebelumnya (9.421,58). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
-- **Futures S&P 500** (−0,50): −1,34% dari penutupan sebelumnya (7.316,25). S&P 500 ikut melemah, jadi tekanan meluas melampaui teknologi.
+- **Futures Nasdaq-100** (−2,00): −2,55% dari penutupan sebelumnya (26.952,50). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
+- **Berita berbobot** (−1,51): Skor rata-rata −1,21 dari 43 kejadian bernilai; 24% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Semikonduktor (SOX)** (−1,00): −5,77% dari penutupan sebelumnya (9.424,99). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
+- **Futures S&P 500** (−0,50): −1,41% dari penutupan sebelumnya (7.311,00). S&P 500 ikut melemah, jadi tekanan meluas melampaui teknologi.
+- **VIX (volatilitas)** (−0,50): 20,32 (+10,1% dari sesi sebelumnya); VXN (Nasdaq-100) 26,46. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −1,14 dari 41 kejadian bernilai; 24% bobot bullish | −0,95 | 30% | −1,42 |
-| Futures Nasdaq-100 | −2,44% dari penutupan sebelumnya (26.981,50) | −2,00 | 20% | −2,00 |
-| Futures S&P 500 | −1,34% dari penutupan sebelumnya (7.316,25) | −2,00 | 5% | −0,50 |
-| Semikonduktor (SOX) | −5,81% dari penutupan sebelumnya (9.421,58) | −2,00 | 10% | −1,00 |
+| Berita berbobot | skor rata-rata −1,21 dari 43 kejadian bernilai; 24% bobot bullish | −1,01 | 30% | −1,51 |
+| Futures Nasdaq-100 | −2,55% dari penutupan sebelumnya (26.952,50) | −2,00 | 20% | −2,00 |
+| Futures S&P 500 | −1,41% dari penutupan sebelumnya (7.311,00) | −2,00 | 5% | −0,50 |
+| Semikonduktor (SOX) | −5,77% dari penutupan sebelumnya (9.424,99) | −2,00 | 10% | −1,00 |
 | Yield obligasi 10 tahun | 5,008% (−6,8 bp dari sesi sebelumnya) | +0,48 | 10% | +0,24 |
-| VIX (volatilitas) | 20,24 (+9,6% dari sesi sebelumnya); VXN (Nasdaq-100) 26,46 | −0,50 | 10% | −0,25 |
-| Minyak Brent | $91,36 (−1,70% dari sesi sebelumnya) | +0,85 | 5% | +0,21 |
-| Indeks dolar | −0,17% dari penutupan sebelumnya (104,86) | −0,42 | 5% | −0,11 |
-| Tren Nasdaq 5 sesi | +0,36% dalam 5 sesi; 12,6% di bawah puncak 52 minggu | −0,26 | 5% | −0,07 |
+| VIX (volatilitas) | 20,32 (+10,1% dari sesi sebelumnya); VXN (Nasdaq-100) 26,46 | −1,00 | 10% | −0,50 |
+| Minyak Brent | $91,37 (−1,69% dari sesi sebelumnya) | +0,84 | 5% | +0,21 |
+| Indeks dolar | −0,16% dari penutupan sebelumnya (104,87) | −0,40 | 5% | −0,10 |
+| Tren Nasdaq 5 sesi | +0,37% dalam 5 sesi; 12,6% di bawah puncak 52 minggu | −0,25 | 5% | −0,06 |
 
 ## Level hari ini
 Pivot 24.715; resistensi 24.923 / 25.074; support 24.565 / 24.356.
-Perkiraan pembukaan dari futures: 24.169 (−2,44%).
+Perkiraan pembukaan dari futures: 24.141 (−2,55%).
 Rentang wajar 1σ (VXN): 24.360 sampai 25.186.
 
 ## Berita paling berdampak
+- **−2,3** Oracle's five-year CDS widens to new peak, bond yield hits record high (AOL.com). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
 - **+1,8** U.S. Treasury, European Bond Yields Extend Falls After Payrolls Miss (WSJ). Data kerja yang lebih lemah mengurangi peluang kenaikan suku bunga sehingga baik bagi valuasi. Efeknya terbatas jika terlalu lemah dan memicu kekhawatiran resesi. Penyesuaian rezim: rezim sensitif suku bunga, sehingga bobot dan arahnya disesuaikan.
 - **−1,7** AI Chip Selloff Continues: Nvidia, Arm, AMD & Broadcom Slide on Nasdaq (Coinpaper). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,7** U.S. Treasury Yields Rise on Wall Street Optimism; Eurozone Yields Shake off Lower Inflation Data (WSJ). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
@@ -41,7 +43,6 @@ Rentang wajar 1σ (VXN): 24.360 sampai 25.186.
 - **−1,6** Stock Market Today: S&P 500, Nasdaq Fall as Nvidia, AMD & Oracle Lead AI Selloff (Coinpaper). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,5** Fed Prepares to Resume Rate Hikes Despite November Job Losses (Realtor.com). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−1,4** Oil Rises Despite Growing Supply Buffer Against Middle East Disruptions (WSJ). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
-- **−1,3** AI Capex to Top $1 Trillion in 2027, Moody's Says, With Cerebras and CoreWeave in Focus (BigGo Finance). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
 
 ## Kalender risiko
 - 2026-12-04: Laporan tenaga kerja (nonfarm payrolls) (tinggi)
