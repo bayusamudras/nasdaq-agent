@@ -1,33 +1,33 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-05T04:26:17+07:00 · sesi Senin 7 Des (pra-buka)_
+_Diperbarui 2026-12-05T04:27:16+07:00 · sesi Senin 7 Des (pra-buka)_
 
 Peluang indeks naik **46%**, turun **54%** (skor −2,0 dari ±10, keyakinan 78%, 85% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 **Catatan:** Bias bearish kuat, tetapi struktur harga NQ berbalik: Liquidity sweep di bawah 26,880 lalu ditolak (2 jam lalu). Skor dipangkas dari -5.0 menjadi -2.0.; Asset manager menambah net long dua minggu berturut-turut: uang besar sedang akumulasi.
 
 ## Alasan utama
-- **Futures Nasdaq-100** (−2,00): −2,73% dari penutupan sebelumnya (26.901,50). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
-- **Berita berbobot** (−1,12): Skor rata-rata −0,91 dari 41 kejadian bernilai; 29% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Futures Nasdaq-100** (−2,00): −2,72% dari penutupan sebelumnya (26.904,00). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
 - **Semikonduktor (SOX)** (−1,00): −6,40% dari penutupan sebelumnya (9.362,48). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
-- **Futures S&P 500** (−0,50): −1,59% dari penutupan sebelumnya (7.297,25). S&P 500 ikut melemah, jadi tekanan meluas melampaui teknologi.
-- **VIX (volatilitas)** (−0,50): 21,83 (+18,3% dari sesi sebelumnya); VXN (Nasdaq-100) 26,46. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
+- **Berita berbobot** (−0,93): Skor rata-rata −0,75 dari 39 kejadian bernilai; 32% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Futures S&P 500** (−0,50): −1,58% dari penutupan sebelumnya (7.298,25). S&P 500 ikut melemah, jadi tekanan meluas melampaui teknologi.
+- **VIX (volatilitas)** (−0,50): 21,78 (+18,0% dari sesi sebelumnya); VXN (Nasdaq-100) 26,46. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −0,91 dari 41 kejadian bernilai; 29% bobot bullish | −0,75 | 30% | −1,12 |
-| Futures Nasdaq-100 | −2,73% dari penutupan sebelumnya (26.901,50) | −2,00 | 20% | −2,00 |
-| Futures S&P 500 | −1,59% dari penutupan sebelumnya (7.297,25) | −2,00 | 5% | −0,50 |
+| Berita berbobot | skor rata-rata −0,75 dari 39 kejadian bernilai; 32% bobot bullish | −0,62 | 30% | −0,93 |
+| Futures Nasdaq-100 | −2,72% dari penutupan sebelumnya (26.904,00) | −2,00 | 20% | −2,00 |
+| Futures S&P 500 | −1,58% dari penutupan sebelumnya (7.298,25) | −2,00 | 5% | −0,50 |
 | Semikonduktor (SOX) | −6,40% dari penutupan sebelumnya (9.362,48) | −2,00 | 10% | −1,00 |
 | Yield obligasi 10 tahun | 5,022% (−5,4 bp dari sesi sebelumnya) | +0,34 | 10% | +0,17 |
-| VIX (volatilitas) | 21,83 (+18,3% dari sesi sebelumnya); VXN (Nasdaq-100) 26,46 | −1,00 | 10% | −0,50 |
-| Minyak Brent | $91,50 (−1,55% dari sesi sebelumnya) | +0,78 | 5% | +0,20 |
+| VIX (volatilitas) | 21,78 (+18,0% dari sesi sebelumnya); VXN (Nasdaq-100) 26,46 | −1,00 | 10% | −0,50 |
+| Minyak Brent | $91,48 (−1,57% dari sesi sebelumnya) | +0,79 | 5% | +0,20 |
 | Indeks dolar | −0,11% dari penutupan sebelumnya (104,92) | −0,27 | 5% | −0,07 |
 | Tren Nasdaq 5 sesi | +0,24% dalam 5 sesi; 12,8% di bawah puncak 52 minggu | −0,34 | 5% | −0,09 |
 
 ## Level hari ini
 Pivot 24.260; resistensi 24.458 / 24.728; support 23.990 / 23.792.
-Perkiraan pembukaan dari futures: 23.526 (−2,73%).
+Perkiraan pembukaan dari futures: 23.529 (−2,72%).
 Rentang wajar 1σ (VXN): 23.784 sampai 24.590.
 
 ## Berita paling berdampak
@@ -37,12 +37,12 @@ Rentang wajar 1σ (VXN): 23.784 sampai 24.590.
 - **−1,7** Nasdaq Drops 586 Points as OpenAI Sinks Tech Stocks: Stock Market Today (Kiplinger). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **+1,6** Gold Rebounds Past $3,700 as Weak Jobs Data Pulls Treasury Yields Lower (BigGo Finance). Data kerja yang lebih lemah mengurangi peluang kenaikan suku bunga sehingga baik bagi valuasi. Efeknya terbatas jika terlalu lemah dan memicu kekhawatiran resesi. Penyesuaian rezim: rezim sensitif suku bunga, sehingga bobot dan arahnya disesuaikan.
 - **−1,6** Fed rate hike all but certain, but Warsh's tone is the wild card (Mortgage Professional America). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
-- **−1,4** Stock Market Midday, Dec. 4: Nasdaq Plunges Nearly 2% as Nvidia and AMD Lead AI Sell-Off (Nasdaq). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,3** AI Chip Selloff Continues: Nvidia, Arm, AMD & Broadcom Slide on Nasdaq (Coinpaper). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,3** Why Is Toronto Dominion Bank (TSX:TD) Raising Guidance After An Earnings Miss? (Yahoo Finance). Panduan lemah memotong estimasi laba ke depan. Mega-cap berbobot besar di indeks, jadi satu saham yang jatuh dalam bisa menyeret Nasdaq dan sentimen sektornya.
 - **−1,2** China Business Warning, Lawmakers Push Chip Controls, and USTR Charts Tariff Course (The US-China Business Council). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,2** Trump Says Fed Chair Kevin Warsh Called Him Days Before an Expected Rate Hike (24/7 Wall St.). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−1,2** Oracle Credit Costs Hit Record as OpenAI Revenue Shortfall Rattles Bond Investors (BigGo Finance). Panduan lemah memotong estimasi laba ke depan. Mega-cap berbobot besar di indeks, jadi satu saham yang jatuh dalam bisa menyeret Nasdaq dan sentimen sektornya.
+- **−1,2** CoreWeave Plunges 11% as OpenAI's Revenue Report Hits AI Cloud Stocks. Here's What It Means for a 65-Year-Old With $100,000 in CoreWeave (24/7 Wall St.). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 
 ## Kalender risiko
 - 2026-12-04: Laporan tenaga kerja (nonfarm payrolls) (tinggi)
