@@ -1,33 +1,32 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-05T00:02:41+07:00 · sesi Jumat 4 Des (berjalan)_
+_Diperbarui 2026-12-05T00:03:41+07:00 · sesi Jumat 4 Des (berjalan)_
 
 Peluang indeks naik **46%**, turun **54%** (skor −2,0 dari ±10, keyakinan 78%, 84% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 **Catatan:** Bias bearish kuat, tetapi struktur harga NQ berbalik: Harga tertolak di bearish FVG 27,091–27,106. Liquidity sweep di bawah 26,931 lalu ditolak (2 jam lalu). Skor dipangkas dari -5.0 menjadi -2.0.; Asset manager menambah net long dua minggu berturut-turut: uang besar sedang akumulasi.
 
 ## Alasan utama
-- **Futures Nasdaq-100** (−2,00): −2,05% dari penutupan sebelumnya (27.090,00). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
-- **Berita berbobot** (−1,50): Skor rata-rata −1,20 dari 44 kejadian bernilai; 26% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Semikonduktor (SOX)** (−1,00): −4,95% dari penutupan sebelumnya (9.507,47). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
-- **Futures S&P 500** (−0,50): −1,08% dari penutupan sebelumnya (7.335,25). S&P 500 ikut melemah, jadi tekanan meluas melampaui teknologi.
-- **VIX (volatilitas)** (−0,50): 20,35 (+10,2% dari sesi sebelumnya); VXN (Nasdaq-100) 26,46. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
+- **Futures Nasdaq-100** (−2,00): −2,02% dari penutupan sebelumnya (27.097,00). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
+- **Berita berbobot** (−1,37): Skor rata-rata −1,09 dari 45 kejadian bernilai; 29% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Semikonduktor (SOX)** (−1,00): −4,97% dari penutupan sebelumnya (9.505,15). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
+- **Futures S&P 500** (−0,50): −1,07% dari penutupan sebelumnya (7.336,50). S&P 500 ikut melemah, jadi tekanan meluas melampaui teknologi.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −1,20 dari 44 kejadian bernilai; 26% bobot bullish | −1,00 | 30% | −1,50 |
-| Futures Nasdaq-100 | −2,05% dari penutupan sebelumnya (27.090,00) | −2,00 | 20% | −2,00 |
-| Futures S&P 500 | −1,08% dari penutupan sebelumnya (7.335,25) | −2,00 | 5% | −0,50 |
-| Semikonduktor (SOX) | −4,95% dari penutupan sebelumnya (9.507,47) | −2,00 | 10% | −1,00 |
-| Yield obligasi 10 tahun | 5,004% (−7,2 bp dari sesi sebelumnya) | +0,52 | 10% | +0,26 |
-| VIX (volatilitas) | 20,35 (+10,2% dari sesi sebelumnya); VXN (Nasdaq-100) 26,46 | −1,00 | 10% | −0,50 |
-| Minyak Brent | $91,65 (−1,39% dari sesi sebelumnya) | +0,69 | 5% | +0,17 |
-| Indeks dolar | −0,21% dari penutupan sebelumnya (104,82) | −0,52 | 5% | −0,13 |
-| Tren Nasdaq 5 sesi | +0,80% dalam 5 sesi; 12,3% di bawah puncak 52 minggu | +0,03 | 5% | +0,01 |
+| Berita berbobot | skor rata-rata −1,09 dari 45 kejadian bernilai; 29% bobot bullish | −0,91 | 30% | −1,37 |
+| Futures Nasdaq-100 | −2,02% dari penutupan sebelumnya (27.097,00) | −2,00 | 20% | −2,00 |
+| Futures S&P 500 | −1,07% dari penutupan sebelumnya (7.336,50) | −2,00 | 5% | −0,50 |
+| Semikonduktor (SOX) | −4,97% dari penutupan sebelumnya (9.505,15) | −2,00 | 10% | −1,00 |
+| Yield obligasi 10 tahun | 5,008% (−6,8 bp dari sesi sebelumnya) | +0,48 | 10% | +0,24 |
+| VIX (volatilitas) | 20,23 (+9,6% dari sesi sebelumnya); VXN (Nasdaq-100) 26,46 | −0,50 | 10% | −0,25 |
+| Minyak Brent | $91,55 (−1,50% dari sesi sebelumnya) | +0,75 | 5% | +0,19 |
+| Indeks dolar | −0,22% dari penutupan sebelumnya (104,81) | −0,55 | 5% | −0,14 |
+| Tren Nasdaq 5 sesi | +0,78% dalam 5 sesi; 12,3% di bawah puncak 52 minggu | +0,02 | 5% | +0,01 |
 
 ## Level hari ini
 Pivot 24.715; resistensi 24.923 / 25.074; support 24.565 / 24.356.
-Perkiraan pembukaan dari futures: 24.265 (−2,05%).
+Perkiraan pembukaan dari futures: 24.273 (−2,02%).
 Rentang wajar 1σ (VXN): 24.360 sampai 25.186.
 
 ## Berita paling berdampak
