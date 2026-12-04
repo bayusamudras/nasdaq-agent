@@ -1,38 +1,39 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-04T17:40:10+07:00 · sesi Jumat 4 Des (pra-buka)_
+_Diperbarui 2026-12-04T17:41:10+07:00 · sesi Jumat 4 Des (pra-buka)_
 
-Peluang indeks naik **39%**, turun **61%** (skor −3,7 dari ±10, keyakinan 70%, 75% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **39%**, turun **61%** (skor −3,8 dari ±10, keyakinan 70%, 75% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 **Catatan:** Ada rilis berdampak tinggi dalam 24 jam: Laporan tenaga kerja (nonfarm payrolls)
 
 ## Alasan utama
-- **Futures Nasdaq-100** (−2,00): −1,81% dari penutupan sebelumnya (27.155,50). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
+- **Futures Nasdaq-100** (−2,00): −1,78% dari penutupan sebelumnya (27.163,75). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
+- **Berita berbobot** (−1,06): Skor rata-rata −0,85 dari 38 kejadian bernilai; 30% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
 - **Semikonduktor (SOX)** (+1,00): +3,90% dari penutupan sebelumnya (10.002,29). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
-- **Berita berbobot** (−0,92): Skor rata-rata −0,74 dari 37 kejadian bernilai; 32% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **VIX (volatilitas)** (−0,50): 20,60 (+11,6% dari sesi sebelumnya); VXN (Nasdaq-100) 26,46. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
-- **Futures S&P 500** (−0,47): −0,75% dari penutupan sebelumnya (7.360,25). S&P 500 ikut melemah, jadi tekanan meluas melampaui teknologi.
+- **VIX (volatilitas)** (−0,50): 20,61 (+11,7% dari sesi sebelumnya); VXN (Nasdaq-100) 26,46. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
+- **Futures S&P 500** (−0,45): −0,73% dari penutupan sebelumnya (7.361,50). S&P 500 ikut melemah, jadi tekanan meluas melampaui teknologi.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −0,74 dari 37 kejadian bernilai; 32% bobot bullish | −0,61 | 30% | −0,92 |
-| Futures Nasdaq-100 | −1,81% dari penutupan sebelumnya (27.155,50) | −2,00 | 20% | −2,00 |
-| Futures S&P 500 | −0,75% dari penutupan sebelumnya (7.360,25) | −1,88 | 5% | −0,47 |
+| Berita berbobot | skor rata-rata −0,85 dari 38 kejadian bernilai; 30% bobot bullish | −0,71 | 30% | −1,06 |
+| Futures Nasdaq-100 | −1,78% dari penutupan sebelumnya (27.163,75) | −2,00 | 20% | −2,00 |
+| Futures S&P 500 | −0,73% dari penutupan sebelumnya (7.361,50) | −1,82 | 5% | −0,45 |
 | Semikonduktor (SOX) | +3,90% dari penutupan sebelumnya (10.002,29) | +2,00 | 10% | +1,00 |
 | Yield obligasi 10 tahun | 5,076% (0,0 bp dari sesi sebelumnya) | −0,50 | 10% | −0,25 |
-| VIX (volatilitas) | 20,60 (+11,6% dari sesi sebelumnya); VXN (Nasdaq-100) 26,46 | −1,00 | 10% | −0,50 |
-| Minyak Brent | $90,82 (−2,28% dari sesi sebelumnya) | +1,14 | 5% | +0,28 |
-| Indeks dolar | +0,17% dari penutupan sebelumnya (105,21) | +0,42 | 5% | +0,11 |
+| VIX (volatilitas) | 20,61 (+11,7% dari sesi sebelumnya); VXN (Nasdaq-100) 26,46 | −1,00 | 10% | −0,50 |
+| Minyak Brent | $90,78 (−2,32% dari sesi sebelumnya) | +1,16 | 5% | +0,29 |
+| Indeks dolar | +0,19% dari penutupan sebelumnya (105,23) | +0,47 | 5% | +0,12 |
 | Tren Nasdaq 5 sesi | +5,03% dalam 5 sesi; 10,6% di bawah puncak 52 minggu | +1,00 | 5% | +0,25 |
 
 ## Level hari ini
 Pivot 24.715; resistensi 24.923 / 25.074; support 24.565 / 24.356.
-Perkiraan pembukaan dari futures: 24.325 (−1,81%).
+Perkiraan pembukaan dari futures: 24.332 (−1,78%).
 Rentang wajar 1σ (VXN): 24.360 sampai 25.186.
 
 ## Berita paling berdampak
 - **+2,5** Global Bond Yields Fall on Crypto Concerns Ahead of U.S. Jobs Report (WSJ). Yield turun mengurangi tekanan diskonto pada saham growth. Jika turunnya karena lari ke aset aman saat saham jatuh, efek positifnya hanya sebagian.
 - **−2,4** Stocks Slump on AI Revenue Concerns, Bonds Rise: Markets Wrap (Bloomberg.com). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
+- **−2,2** Tesla-SpaceX Merger by Year-End? Gary Black Predicts $500 a Share Deal, But Warns SPCX Stock Could Plunge 20% (Benzinga). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,3** Tech Futures Tumble On OpenAI Report (Investor's Business Daily). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,2** US Treasury Yields Rise on Stronger Economic Data (اسلام تايمز). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
 - **−1,1** OpenAI CFO Dismisses Concerns Post Anthropic IPO, Backs Investors Amid $45 Billion Cash Burn (Benzinga). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
@@ -42,7 +43,6 @@ Rentang wajar 1σ (VXN): 24.360 sampai 25.186.
 - **+0,8** Wall Street Banks Bullish on 2027 U.S. Treasuries; Goldman Sachs Sees 10-Year Yield Falling to 4.6% (BigGo Finance). Yield turun mengurangi tekanan diskonto pada saham growth. Jika turunnya karena lari ke aset aman saat saham jatuh, efek positifnya hanya sebagian.
 - **−0,8** China vows to engage both US parties in Congress as chip curbs loom (South China Morning Post). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−0,8** Counting Your Chips – Export Controls On Semiconductor Chips And Related Devices (Legal 500). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
-- **−0,8** German bunds rally toward 3rd weekly gain on AI selloff, payrolls caution (Yahoo Finance). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 
 ## Kalender risiko
 - 2026-12-04: Laporan tenaga kerja (nonfarm payrolls) (tinggi)
