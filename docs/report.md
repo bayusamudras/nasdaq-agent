@@ -1,5 +1,5 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-05T05:32:32+07:00 · sesi Senin 7 Des (pra-buka)_
+_Diperbarui 2026-12-05T05:33:41+07:00 · sesi Senin 7 Des (pra-buka)_
 
 Peluang indeks naik **46%**, turun **54%** (skor −2,0 dari ±10, keyakinan 78%, 84% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
@@ -7,7 +7,7 @@ Peluang indeks naik **46%**, turun **54%** (skor −2,0 dari ±10, keyakinan 78%
 
 ## Alasan utama
 - **Futures Nasdaq-100** (−2,00): −2,64% dari penutupan sebelumnya (26.925,00). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
-- **Berita berbobot** (−1,06): Skor rata-rata −0,86 dari 42 kejadian bernilai; 31% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Berita berbobot** (−1,32): Skor rata-rata −1,06 dari 44 kejadian bernilai; 27% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
 - **Semikonduktor (SOX)** (−1,00): −6,40% dari penutupan sebelumnya (9.362,48). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
 - **Futures S&P 500** (−0,50): −1,55% dari penutupan sebelumnya (7.300,25). S&P 500 ikut melemah, jadi tekanan meluas melampaui teknologi.
 - **VIX (volatilitas)** (−0,50): 21,67 (+17,4% dari sesi sebelumnya); VXN (Nasdaq-100) 26,46. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
@@ -15,7 +15,7 @@ Peluang indeks naik **46%**, turun **54%** (skor −2,0 dari ±10, keyakinan 78%
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −0,86 dari 42 kejadian bernilai; 31% bobot bullish | −0,71 | 30% | −1,06 |
+| Berita berbobot | skor rata-rata −1,06 dari 44 kejadian bernilai; 27% bobot bullish | −0,88 | 30% | −1,32 |
 | Futures Nasdaq-100 | −2,64% dari penutupan sebelumnya (26.925,00) | −2,00 | 20% | −2,00 |
 | Futures S&P 500 | −1,55% dari penutupan sebelumnya (7.300,25) | −2,00 | 5% | −0,50 |
 | Semikonduktor (SOX) | −6,40% dari penutupan sebelumnya (9.362,48) | −2,00 | 10% | −1,00 |
@@ -35,14 +35,14 @@ Rentang wajar 1σ (VXN): 23.784 sampai 24.590.
 - **+1,9** U.S. Treasury, European Bond Yields Extend Falls After Payrolls Miss (WSJ). Data kerja yang lebih lemah mengurangi peluang kenaikan suku bunga sehingga baik bagi valuasi. Efeknya terbatas jika terlalu lemah dan memicu kekhawatiran resesi. Penyesuaian rezim: rezim sensitif suku bunga, sehingga bobot dan arahnya disesuaikan.
 - **+1,8** Stocks Slide on Tech Worries, Weak Payrolls Data: Markets Wrap (Bloomberg.com). Data kerja yang lebih lemah mengurangi peluang kenaikan suku bunga sehingga baik bagi valuasi. Efeknya terbatas jika terlalu lemah dan memicu kekhawatiran resesi. Penyesuaian rezim: rezim sensitif suku bunga, sehingga bobot dan arahnya disesuaikan.
 - **−1,7** Stock Market Today, Dec. 4: Nvidia Stock Sinks 8% as SEC Filing Fears Spark a Semiconductor Sell-Off (The Motley Fool). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
+- **−1,7** The Nasdaq 100 had its worst day in two weeks. Nvidia led the sell-off in U.S. stocks (Oninvest). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **+1,7** Oil falls after US employment declines, crude inventories build (Reuters). Minyak lebih murah dan risiko Timur Tengah yang mereda meredakan inflasi, membuka ruang bagi Fed, dan menaikkan selera risiko.
 - **−1,6** Oracle's five-year CDS widens to new peak, bond yield hits record high (AOL.com). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
 - **−1,6** Nvidia Stock Crashes 8% as Company Reportedly Delays SEC Filing (CryptoRank). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
-- **−1,6** SpaceX shares sink below IPO price as Tesla chair says no merger deal struck with Musk's rocket company (CEO Economy). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,5** Nasdaq Drops 586 Points as OpenAI Sinks Tech Stocks: Stock Market Today (Kiplinger). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **+1,5** Gold Rebounds Past $3,700 as Weak Jobs Data Pulls Treasury Yields Lower (BigGo Finance). Data kerja yang lebih lemah mengurangi peluang kenaikan suku bunga sehingga baik bagi valuasi. Efeknya terbatas jika terlalu lemah dan memicu kekhawatiran resesi. Penyesuaian rezim: rezim sensitif suku bunga, sehingga bobot dan arahnya disesuaikan.
 - **−1,4** Fed rate hike all but certain, but Warsh's tone is the wild card (Mortgage Professional America). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
-- **+1,2** Strong Demand Keeps Hyperscalers in Buildout Mode (Morningstar). Laba dan panduan di atas perkiraan menaikkan estimasi laba dan sering memicu pembelian institusi. Dampak ke indeks besar bila emitennya mega-cap.
+- **−1,2** AI Chip Selloff Continues: Nvidia, Arm, AMD & Broadcom Slide on Nasdaq (Coinpaper). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 
 ## Kalender risiko
 - 2026-12-04: Laporan tenaga kerja (nonfarm payrolls) (tinggi)
