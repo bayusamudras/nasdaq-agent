@@ -1,7 +1,7 @@
-# Bias Nasdaq: NETRAL
-_Diperbarui 2026-12-04T09:08:04+07:00 · sesi Jumat 4 Des (pra-buka)_
+# Bias Nasdaq: BEARISH TIPIS
+_Diperbarui 2026-12-04T09:09:04+07:00 · sesi Jumat 4 Des (pra-buka)_
 
-Peluang indeks naik **52%**, turun **48%** (skor −0,4 dari ±10, keyakinan 58%, 67% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **43%**, turun **57%** (skor −2,8 dari ±10, keyakinan 65%, 69% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 **Catatan:** Ada rilis berdampak tinggi dalam 24 jam: Laporan tenaga kerja (nonfarm payrolls)
 
@@ -14,18 +14,18 @@ Peluang indeks naik **52%**, turun **48%** (skor −0,4 dari ±10, keyakinan 58%
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −1,42 dari 42 kejadian bernilai; 22% bobot bullish | −1,19 | 30% | −1,78 |
-| Futures Nasdaq-100 | +0,07% dari penutupan sebelumnya (27.675,75) | +0,14 | 20% | +0,14 |
-| Futures S&P 500 | −0,05% dari penutupan sebelumnya (7.412,00) | −0,12 | 5% | −0,03 |
+| Futures Nasdaq-100 | −0,04% dari penutupan sebelumnya (27.646,00) | −0,08 | 20% | −0,08 |
+| Futures S&P 500 | −0,11% dari penutupan sebelumnya (7.407,50) | −0,27 | 5% | −0,07 |
 | Semikonduktor (SOX) | +3,90% dari penutupan sebelumnya (10.002,29) | +2,00 | 10% | +1,00 |
 | Yield obligasi 10 tahun | 5,076% (0,0 bp dari sesi sebelumnya) | −0,50 | 10% | −0,25 |
 | VIX (volatilitas) | 18,46 (+0,4% dari sesi sebelumnya); VXN (Nasdaq-100) 26,46 | −0,50 | 10% | −0,25 |
 | Minyak Brent | $90,24 (−2,91% dari sesi sebelumnya) | +1,46 | 5% | +0,36 |
-| Indeks dolar | +0,27% dari penutupan sebelumnya (105,13) | +0,68 | 5% | +0,17 |
+| Indeks dolar | +0,27% dari penutupan sebelumnya (105,12) | +0,68 | 5% | +0,17 |
 | Tren Nasdaq 5 sesi | +5,03% dalam 5 sesi; 10,6% di bawah puncak 52 minggu | +1,00 | 5% | +0,25 |
 
 ## Level hari ini
 Pivot 24.715; resistensi 24.923 / 25.074; support 24.565 / 24.356.
-Perkiraan pembukaan dari futures: 24.790 (+0,07%).
+Perkiraan pembukaan dari futures: 24.763 (−0,04%).
 Rentang wajar 1σ (VXN): 24.360 sampai 25.186.
 
 ## Berita paling berdampak
@@ -33,6 +33,7 @@ Rentang wajar 1σ (VXN): 24.360 sampai 25.186.
 - **−1,4** Counting Your Chips – Export Controls On Semiconductor Chips And Related Devices (Legal 500). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,4** Commentary: Forget tariffs. New US chip rules are the bigger concern for US-Singapore ties (CNA). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,3** Martin Chorzempa on what's next for US chip export controls (Peterson Institute for International Economics). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
+- **−1,3** Bank of America bets on three straight Fed rate hikes, but Charlotte analyst sees a likelier stall (The Business Journals). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−1,2** Why Hormel Stock Tanked by Almost 12% Today (Nasdaq). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,1** JPMorgan 2027 Outlook: AI Capex to Hit $1.7 Trillion, Monetary Tightening Tops Risk List (BigGo Finance). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
 - **−1,1** Oil Prices Rise Again After Tanker Mine Strikes Near Strait of Hormuz (Around Prague). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
@@ -40,7 +41,6 @@ Rentang wajar 1σ (VXN): 24.360 sampai 25.186.
 - **−0,9** Tariffs, tariffs and more tariffs: will air trade lanes be redirected again? (Air Cargo Week). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−0,9** AI Chip Export Controls Become a Major Test of US China Technology Relations (kalkine.ca). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−0,9** Trump calls out Fed's ‘inflation yips,’ says strong economy demands lower rates (Fox Business). Data ekonomi kuat berarti ekonomi sehat tetapi mengurangi alasan Fed melonggarkan suku bunga. Arah dampaknya bergantung rezim pasar: saat pasar takut suku bunga, kabar kuat justru menekan saham. Penyesuaian rezim: rezim sensitif suku bunga, sehingga bobot dan arahnya disesuaikan.
-- **−0,9** Stocks Pressured as Bitcoin Rout Spurs Risk-Off in Asset Markets (Nasdaq). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 
 ## Kalender risiko
 - 2026-12-04: Laporan tenaga kerja (nonfarm payrolls) (tinggi)
