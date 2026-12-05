@@ -353,8 +353,10 @@ tr.hl td { background: var(--card-2); }
   <div class="tabbody">
 <div class="tabpane" id="tab-akun" data-pane="akun"><section class="card" id="fnlimit">
         <h3>Batas akun FundedNext</h3>
-        <p class="note">Isi angka dari dashboard FundedNext Anda. Data hanya disimpan di browser ini, tidak masuk repo publik. Persentase di bawah hanya contoh; samakan dengan aturan akun Anda.</p>
+        <p class="note">Isi angka dari dashboard FundedNext Anda. Data hanya disimpan di browser ini, tidak masuk repo publik. Pilih paket untuk mengisi aturan dari pusat bantuan FundedNext, lalu cek lagi dengan aturan di akun Anda. Batas harian FundedNext reset tengah malam waktu server (GMT+3 saat musim panas, GMT+2 di luar itu), yaitu sekitar 04:00 atau 05:00 WIB.</p>
         <div class="fgrid3">
+          <label>Paket aturan<select id="fnPlan"><option value="">isi manual</option><option value="s2">Stellar 2-Step</option><option value="s1">Stellar 1-Step</option><option value="lite">Stellar Lite</option><option value="inst">Stellar Instant</option></select></label>
+          <label>Saldo tertinggi ($, khusus Instant)<input id="fnPeak" type="number" min="0" step="any" inputmode="decimal"></label>
           <label>Ukuran akun ($)<input id="fnSize" type="number" min="0" step="any" placeholder="mis. 50000" inputmode="decimal"></label>
           <label>Ekuitas sekarang ($)<input id="fnEq" type="number" min="0" step="any" inputmode="decimal"></label>
           <label>Saldo awal hari ini ($)<input id="fnDay" type="number" min="0" step="any" inputmode="decimal"></label>
@@ -1239,19 +1241,20 @@ rekapRender();
 
 
 /* ===== Akun FundedNext: batas loss + riwayat (disimpan lokal) ===== */
-var FNK = "nq_fn_v1", FNH = "nq_fn_hist_v1", FNI = ["fnSize", "fnEq", "fnDay", "fnDL", "fnML", "fnPT", "fnMD", "fnDays"];
+var FNK = "nq_fn_v1", FNH = "nq_fn_hist_v1", FNI = ["fnPlan", "fnPeak", "fnSize", "fnEq", "fnDay", "fnDL", "fnML", "fnPT", "fnMD", "fnDays"];
 function fnLoad() { try { return JSON.parse(localStorage.getItem(FNK) || "{}") || {}; } catch (e) { return {}; } }
-(function () { var o = fnLoad(); FNI.forEach(function (k) { if (o[k] != null && o[k] !== "") $(k).value = o[k]; $(k).addEventListener("input", function () { var d = {}; FNI.forEach(function (j) { d[j] = $(j).value; }); try { localStorage.setItem(FNK, JSON.stringify(d)); } catch (e) {} fnRender(); }); }); })();
+var FNP = { s2: { fnDL: 5, fnML: 10, fnMD: 5 }, s1: { fnDL: 3, fnML: 6, fnMD: "" }, lite: { fnDL: 4, fnML: 8, fnPT: 8, fnMD: 2 }, inst: { fnDL: "", fnML: 6, fnMD: "" } };
+(function () { var o = fnLoad(); FNI.forEach(function (k) { if (o[k] != null && o[k] !== "") $(k).value = o[k]; $(k).addEventListener("input", function () { if (k === "fnPlan" && FNP[$(k).value]) { var pr = FNP[$(k).value]; ["fnDL", "fnML", "fnPT", "fnMD"].forEach(function (j) { $(j).value = pr[j] == null ? "" : pr[j]; }); } var d = {}; FNI.forEach(function (j) { d[j] = $(j).value; }); try { localStorage.setItem(FNK, JSON.stringify(d)); } catch (e) {} fnRender(); }); }); })();
 function usd(n) { return (n < 0 ? "−$" : "$") + Math.abs(n).toLocaleString("id-ID", { maximumFractionDigits: 0 }); }
 function fnRender() {
   var v = function (k) { var x = parseFloat($(k).value); return isNaN(x) ? null : x; };
-  var size = v("fnSize"), eq = v("fnEq"), day = v("fnDay"), dl = v("fnDL"), ml = v("fnML"), pt = v("fnPT"), md = v("fnMD"), dd = v("fnDays");
+  var inst = $("fnPlan").value === "inst", peak = v("fnPeak"), size = v("fnSize"), eq = v("fnEq"), day = v("fnDay"), dl = v("fnDL"), ml = v("fnML"), pt = v("fnPT"), md = v("fnMD"), dd = v("fnDays");
   var box = $("fnBox"); if (!size || eq == null) { box.innerHTML = '<p class="empty">Isi ukuran akun dan ekuitas untuk melihat sisa batas.</p>'; return; }
   var rows = [], tone = "aman";
   var row = function (st, name, main, sub) { rows.push('<div class="mr"><span class="st ' + st + '">' + (st === "bahaya" ? "dekat" : st === "hati" ? "hati" : "aman") + "</span><div><b>" + name + "</b> " + main + (sub ? '<div class="cap" style="margin:4px 0 0">' + sub + "</div>" : "") + "</div></div>"); if (!/^(Loss|Rencana)/.test(name)) return; if (st === "bahaya") tone = "bahaya"; else if (st === "hati" && tone !== "bahaya") tone = "hati"; };
   var remD = null, remM = null;
   if (dl != null && day != null) { var lim = size * dl / 100, floor = day - lim; remD = eq - floor; var used = lim ? Math.max(0, (day - eq) / lim) : 0; row(remD <= 0 ? "bahaya" : used > .6 ? "bahaya" : used > .3 ? "hati" : "aman", "Loss harian", "sisa " + usd(remD) + " dari batas " + usd(lim), "Lantai ekuitas hari ini " + usd(floor) + ". Terpakai " + Math.round(Math.min(used, 9.99) * 100) + "%."); }
-  if (ml != null) { var floorM = size * (1 - ml / 100); remM = eq - floorM; var usedM = size * ml / 100 ? Math.max(0, (size - eq) / (size * ml / 100)) : 0; row(remM <= 0 ? "bahaya" : usedM > .6 ? "bahaya" : usedM > .3 ? "hati" : "aman", "Loss total", "sisa " + usd(remM) + " dari batas " + usd(size * ml / 100), "Lantai ekuitas " + usd(floorM) + ". Terpakai " + Math.round(Math.min(usedM, 9.99) * 100) + "%."); }
+  if (ml != null) { var floorM = inst ? Math.min(size, Math.max(peak || size, size) - size * ml / 100) : size * (1 - ml / 100); remM = eq - floorM; var usedM = size * ml / 100 ? Math.max(0, 1 - remM / (size * ml / 100)) : 0; row(remM <= 0 ? "bahaya" : usedM > .6 ? "bahaya" : usedM > .3 ? "hati" : "aman", "Loss total", "sisa " + usd(remM) + " dari batas " + usd(size * ml / 100), "Lantai ekuitas " + usd(floorM) + (inst ? " (trailing, naik mengikuti saldo tertinggi, maksimal setinggi saldo awal)" : "") + ". Terpakai " + Math.round(Math.min(usedM, 9.99) * 100) + "%."); }
   if (pt != null) { var tgt = size * pt / 100, prof = eq - size, pr = tgt ? prof / tgt : 0; row(pr >= 1 ? "aman" : "hati", "Target profit", usd(prof) + " dari " + usd(tgt), "Progres " + Math.round(Math.max(0, pr) * 100) + "%. Sisa " + usd(Math.max(0, tgt - prof)) + "."); }
   if (md != null && dd != null) row(dd >= md ? "aman" : "hati", "Hari trading", dd + " dari " + md + " hari minimum");
   var rem = [remD, remM].filter(function (x) { return x != null; }); var tight = rem.length ? Math.min.apply(null, rem) : null;
