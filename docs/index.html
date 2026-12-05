@@ -293,7 +293,7 @@ tr.hl td { background: var(--card-2); }
 <aside class="side">
   <div class="brand"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg><span>Nasdaq Desk</span></div>
   <div class="navlbl">Bagian</div>
-  <nav class="tabbar" id="tabbar" aria-label="Bagian dashboard"><button type="button" data-tab="berita"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h12v14H4zM16 9h4v10h-4M8 9h4M8 13h4"/></svg>Faktor &amp; berita</button><button type="button" data-tab="pasar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>Pasar &amp; level</button><button type="button" data-tab="eksekusi"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M12 9v4M12 16h.01"/></svg>Eksekusi &amp; risiko</button><button type="button" data-tab="kinerja"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17l5-5 4 4 8-9"/><path d="M15 7h5v5"/></svg>Kinerja &amp; status</button><button type="button" data-tab="api"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3v5M15 3v5M6 8h12v4a6 6 0 0 1-12 0zM12 18v3"/></svg>API &amp; integrasi</button></nav>
+  <nav class="tabbar" id="tabbar" aria-label="Bagian dashboard"><button type="button" data-tab="berita"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h12v14H4zM16 9h4v10h-4M8 9h4M8 13h4"/></svg>Faktor &amp; berita</button><button type="button" data-tab="pasar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>Pasar &amp; level</button><button type="button" data-tab="eksekusi"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M12 9v4M12 16h.01"/></svg>Eksekusi &amp; risiko</button><button type="button" data-tab="kinerja"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17l5-5 4 4 8-9"/><path d="M15 7h5v5"/></svg>Kinerja &amp; status</button><button type="button" data-tab="akun"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h16a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2zM3 7l12-3v3M16 14h2"/></svg>Akun FundedNext</button><button type="button" data-tab="api"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3v5M15 3v5M6 8h12v4a6 6 0 0 1-12 0zM12 18v3"/></svg>API &amp; integrasi</button></nav>
   <a class="ext" href="news.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg>Berita terbaru</a>
   <div class="sidefoot">Analisis berita dan data pasar publik, bukan nasihat investasi.</div>
 </aside>
@@ -351,6 +351,29 @@ tr.hl td { background: var(--card-2); }
     </div>
   </section>
   <div class="tabbody">
+<div class="tabpane" id="tab-akun" data-pane="akun"><section class="card" id="fnlimit">
+        <h3>Batas akun FundedNext</h3>
+        <p class="note">Isi angka dari dashboard FundedNext Anda. Data hanya disimpan di browser ini, tidak masuk repo publik. Persentase di bawah hanya contoh; samakan dengan aturan akun Anda.</p>
+        <div class="fgrid3">
+          <label>Ukuran akun ($)<input id="fnSize" type="number" min="0" step="any" placeholder="mis. 50000" inputmode="decimal"></label>
+          <label>Ekuitas sekarang ($)<input id="fnEq" type="number" min="0" step="any" inputmode="decimal"></label>
+          <label>Saldo awal hari ini ($)<input id="fnDay" type="number" min="0" step="any" inputmode="decimal"></label>
+          <label>Batas loss harian (%)<input id="fnDL" type="number" min="0" step="0.1" placeholder="mis. 5" inputmode="decimal"></label>
+          <label>Batas loss total (%)<input id="fnML" type="number" min="0" step="0.1" placeholder="mis. 10" inputmode="decimal"></label>
+          <label>Target profit (%)<input id="fnPT" type="number" min="0" step="0.1" placeholder="mis. 8" inputmode="decimal"></label>
+          <label>Hari trading minimum<input id="fnMD" type="number" min="0" step="1" inputmode="numeric"></label>
+          <label>Hari trading sejauh ini<input id="fnDays" type="number" min="0" step="1" inputmode="numeric"></label>
+        </div>
+        <div id="fnBox"><p class="empty">Isi ukuran akun dan ekuitas untuk melihat sisa batas.</p></div>
+      </section>
+<section class="card" id="fnhist">
+        <h3>Riwayat trade</h3>
+        <div id="fnHist"><p class="empty">Belum ada riwayat. Impor di bawah.</p></div>
+        <details><summary class="cap" style="cursor:pointer">Impor riwayat (JSON atau CSV)</summary>
+        <p class="cap">CSV: tanggal,simbol,arah,lot,profit per baris (mis. 2026-12-03,MNQ,sell,2,-60). JSON: {"trades":[{"date":"","symbol":"","dir":"","lots":0,"profit":0}]}</p>
+        <textarea id="fnIn" rows="5" style="width:100%;margin-top:8px;font-size:12px" placeholder="2026-12-03,MNQ,sell,2,-60"></textarea>
+        <button type="button" id="fnSave" class="logbtn">Simpan riwayat</button> <button type="button" id="fnDel" class="logbtn" style="background:var(--card-2);color:var(--ink);border:1px solid var(--line-2)">Hapus</button></details>
+      </section></div>
 <div class="tabpane" id="tab-api" data-pane="api"><section class="card" id="apimenu">
         <h3>API dan integrasi</h3>
         <p class="note">Kunci API <b>tidak bisa diketik di halaman ini</b>: halaman ini publik, sehingga kunci yang dimasukkan di sini akan terlihat orang lain. Kunci disimpan sebagai <b>GitHub Secrets</b>, lalu agen membacanya sendiri. Tombol "Isi di GitHub" membuka formulir secret yang namanya sudah terisi; Anda hanya menempel nilainya. Status di bawah diperbarui otomatis oleh agen tiap menit.</p>
@@ -1086,7 +1109,7 @@ function exportNews() {
 }
 var CMDS = [
   ["Ke: Bias hari ini", "#bias"], ["Ke: Peringatan sebelum entry", "#entry"], ["Ke: Sesi & waktu eksekusi", "#sesi"], ["Ke: Faktor", "#faktor"], ["Ke: Berita", "#berita"],
-  ["Ke: Korelasi intermarket", "#inter"], ["Ke: Proyeksi harga", "#proyeksi"], ["Ke: Level (FVG, PoC)", "#level"], ["Ke: Rekam jejak & kalibrasi", "#track"], ["Ke: Jurnal eksekusi", "#jurnal"], ["Ke: Kalender rilis", "#kalender"]
+  ["Ke: Korelasi intermarket", "#inter"], ["Ke: Proyeksi harga", "#proyeksi"], ["Ke: Level (FVG, PoC)", "#level"], ["Ke: Rekam jejak & kalibrasi", "#track"], ["Ke: Jurnal eksekusi", "#jurnal"], ["Ke: Kalender rilis", "#kalender"], ["Ke: Batas akun FundedNext", "#fnlimit"], ["Ke: Riwayat trade", "#fnhist"]
 ].map(function (c) { return { t: c[0], k: "navigasi", f: function () { var e = document.querySelector(c[1]); if (e) e.scrollIntoView({ behavior: "smooth", block: "start" }); } }; }).concat([
   { t: "Buka halaman berita terbaru", k: "halaman", f: function () { location.href = "news.html"; } },
   { t: "Log This Setup", k: "jurnal", f: openLog },
@@ -1213,6 +1236,55 @@ function rekapRender() {
 $("rekapSave").addEventListener("click", function () { try { var o = JSON.parse($("rekapIn").value); if (!o.trades) throw 0; localStorage.setItem("nq_recap_v1", JSON.stringify(o)); $("rekapIn").value = ""; rekapRender(); } catch (e) { alert("JSON tidak valid. Pastikan ada kunci \"trades\"."); } });
 $("rekapDel").addEventListener("click", function () { try { localStorage.removeItem("nq_recap_v1"); } catch (e) {} rekapRender(); });
 rekapRender();
+
+
+/* ===== Akun FundedNext: batas loss + riwayat (disimpan lokal) ===== */
+var FNK = "nq_fn_v1", FNH = "nq_fn_hist_v1", FNI = ["fnSize", "fnEq", "fnDay", "fnDL", "fnML", "fnPT", "fnMD", "fnDays"];
+function fnLoad() { try { return JSON.parse(localStorage.getItem(FNK) || "{}") || {}; } catch (e) { return {}; } }
+(function () { var o = fnLoad(); FNI.forEach(function (k) { if (o[k] != null && o[k] !== "") $(k).value = o[k]; $(k).addEventListener("input", function () { var d = {}; FNI.forEach(function (j) { d[j] = $(j).value; }); try { localStorage.setItem(FNK, JSON.stringify(d)); } catch (e) {} fnRender(); }); }); })();
+function usd(n) { return (n < 0 ? "−$" : "$") + Math.abs(n).toLocaleString("id-ID", { maximumFractionDigits: 0 }); }
+function fnRender() {
+  var v = function (k) { var x = parseFloat($(k).value); return isNaN(x) ? null : x; };
+  var size = v("fnSize"), eq = v("fnEq"), day = v("fnDay"), dl = v("fnDL"), ml = v("fnML"), pt = v("fnPT"), md = v("fnMD"), dd = v("fnDays");
+  var box = $("fnBox"); if (!size || eq == null) { box.innerHTML = '<p class="empty">Isi ukuran akun dan ekuitas untuk melihat sisa batas.</p>'; return; }
+  var rows = [], tone = "aman";
+  var row = function (st, name, main, sub) { rows.push('<div class="mr"><span class="st ' + st + '">' + (st === "bahaya" ? "dekat" : st === "hati" ? "hati" : "aman") + "</span><div><b>" + name + "</b> " + main + (sub ? '<div class="cap" style="margin:4px 0 0">' + sub + "</div>" : "") + "</div></div>"); if (!/^(Loss|Rencana)/.test(name)) return; if (st === "bahaya") tone = "bahaya"; else if (st === "hati" && tone !== "bahaya") tone = "hati"; };
+  var remD = null, remM = null;
+  if (dl != null && day != null) { var lim = size * dl / 100, floor = day - lim; remD = eq - floor; var used = lim ? Math.max(0, (day - eq) / lim) : 0; row(remD <= 0 ? "bahaya" : used > .6 ? "bahaya" : used > .3 ? "hati" : "aman", "Loss harian", "sisa " + usd(remD) + " dari batas " + usd(lim), "Lantai ekuitas hari ini " + usd(floor) + ". Terpakai " + Math.round(Math.min(used, 9.99) * 100) + "%."); }
+  if (ml != null) { var floorM = size * (1 - ml / 100); remM = eq - floorM; var usedM = size * ml / 100 ? Math.max(0, (size - eq) / (size * ml / 100)) : 0; row(remM <= 0 ? "bahaya" : usedM > .6 ? "bahaya" : usedM > .3 ? "hati" : "aman", "Loss total", "sisa " + usd(remM) + " dari batas " + usd(size * ml / 100), "Lantai ekuitas " + usd(floorM) + ". Terpakai " + Math.round(Math.min(usedM, 9.99) * 100) + "%."); }
+  if (pt != null) { var tgt = size * pt / 100, prof = eq - size, pr = tgt ? prof / tgt : 0; row(pr >= 1 ? "aman" : "hati", "Target profit", usd(prof) + " dari " + usd(tgt), "Progres " + Math.round(Math.max(0, pr) * 100) + "%. Sisa " + usd(Math.max(0, tgt - prof)) + "."); }
+  if (md != null && dd != null) row(dd >= md ? "aman" : "hati", "Hari trading", dd + " dari " + md + " hari minimum");
+  var rem = [remD, remM].filter(function (x) { return x != null; }); var tight = rem.length ? Math.min.apply(null, rem) : null;
+  var stop = +$("mrStop").value, qty = +$("mrQty").value || 1, html = "";
+  if (tight != null && stop > 0) { var cost = stop * 2 * qty, share = tight > 0 ? cost / tight : 9; row(tight <= 0 ? "bahaya" : share > .5 ? "bahaya" : share > .25 ? "hati" : "aman", "Rencana stop di tab Eksekusi", "stop " + stop + " poin x " + qty + " kontrak = " + usd(-cost), "Memakai " + Math.round(Math.min(share, 9.99) * 100) + "% dari sisa batas terdekat. Asumsi " + "$2 per poin per kontrak (MNQ); sesuaikan bila memakai NQ."); }
+  html = '<div class="mrv ' + tone + '">' + (tone === "bahaya" ? "Ruang loss tipis, kurangi ukuran atau berhenti" : tone === "hati" ? "Ruang loss mulai menyempit" : "Ruang loss masih longgar") + "</div>" + rows.join("");
+  box.innerHTML = html;
+}
+function fnParse(t) {
+  t = String(t || "").trim(); if (!t) return null;
+  if (t[0] === "{" || t[0] === "[") { var o = JSON.parse(t); var a = Array.isArray(o) ? o : o.trades; if (!a) throw 0; return a; }
+  return t.split(/\r?\n/).map(function (l) { var c = l.split(/[,;\t]/).map(function (x) { return x.trim(); }); if (c.length < 5 || isNaN(parseFloat(c[4]))) return null; return { date: c[0], symbol: c[1], dir: c[2], lots: parseFloat(c[3]), profit: parseFloat(c[4]) }; }).filter(Boolean);
+}
+function fnHistRender() {
+  var T = []; try { T = JSON.parse(localStorage.getItem(FNH) || "[]") || []; } catch (e) {}
+  var box = $("fnHist"); if (!T.length) { box.innerHTML = '<p class="empty">Belum ada riwayat. Impor di bawah.</p>'; return; }
+  var days = {}, tot = 0, win = 0, gp = 0, gl = 0;
+  T.forEach(function (t) { var p = +t.profit || 0, d = String(t.date || "").slice(0, 10) || "?"; (days[d] = days[d] || { n: 0, p: 0 }); days[d].n++; days[d].p += p; tot += p; if (p > 0) { win++; gp += p; } else gl += -p; });
+  var keys = Object.keys(days).sort(), cum = 0, pts = [], mx = 0, mn = 0;
+  keys.forEach(function (k) { cum += days[k].p; pts.push(cum); mx = Math.max(mx, cum); mn = Math.min(mn, cum); });
+  var best = Math.max.apply(null, keys.map(function (k) { return days[k].p; }));
+  var W = 600, H = 120, rg = (mx - mn) || 1, line = pts.map(function (y, i) { return (pts.length > 1 ? i / (pts.length - 1) * (W - 8) + 4 : W / 2) + "," + (H - 8 - (y - mn) / rg * (H - 16)); }).join(" ");
+  var zero = H - 8 - (0 - mn) / rg * (H - 16);
+  var h = '<div class="mini"><div><div class="k">Total P&amp;L</div><div class="v ' + (tot >= 0 ? "up" : "down") + '">' + usd(tot) + '</div></div><div><div class="k">Trade</div><div class="v">' + T.length + '</div><div class="d">menang ' + Math.round(win / T.length * 100) + "%</div></div><div><div class=\"k\">Profit factor</div><div class=\"v\">" + (gl ? (gp / gl).toFixed(2).replace(".", ",") : "–") + '</div></div><div><div class="k">Hari terbaik</div><div class="v">' + usd(best) + '</div><div class="d">' + (tot > 0 ? Math.round(best / tot * 100) + "% dari total profit" : "") + "</div></div></div>";
+  h += '<svg viewBox="0 0 ' + W + " " + H + '" role="img" aria-label="P&amp;L kumulatif" style="height:120px"><line x1="0" x2="' + W + '" y1="' + zero + '" y2="' + zero + '" stroke="var(--line-2)"/><polyline points="' + line + '" fill="none" stroke="var(--blue)" stroke-width="1.5"/></svg><p class="cap">P&amp;L kumulatif per hari</p>';
+  h += '<div class="scroll"><table><thead><tr><th>Tanggal</th><th>Trade</th><th>P&amp;L</th></tr></thead><tbody>' + keys.slice().reverse().slice(0, 30).map(function (k) { return "<tr><td>" + esc(k) + "</td><td>" + days[k].n + '</td><td class="' + (days[k].p >= 0 ? "up" : "down") + '">' + usd(days[k].p) + "</td></tr>"; }).join("") + "</tbody></table></div>";
+  h += '<div class="scroll"><table><thead><tr><th>Tgl</th><th>Simbol</th><th>Arah</th><th>Lot</th><th>Profit</th></tr></thead><tbody>' + T.slice(-15).reverse().map(function (t) { return "<tr><td>" + esc(String(t.date || "").slice(0, 10)) + "</td><td>" + esc(t.symbol || "") + "</td><td>" + esc(t.dir || "") + "</td><td>" + esc(t.lots == null ? "" : t.lots) + '</td><td class="' + ((+t.profit || 0) >= 0 ? "up" : "down") + '">' + usd(+t.profit || 0) + "</td></tr>"; }).join("") + "</tbody></table></div>";
+  box.innerHTML = h;
+}
+$("fnSave").addEventListener("click", function () { try { var a = fnParse($("fnIn").value); if (!a || !a.length) throw 0; var old = []; try { old = JSON.parse(localStorage.getItem(FNH) || "[]") || []; } catch (e) {} localStorage.setItem(FNH, JSON.stringify(old.concat(a))); $("fnIn").value = ""; } catch (e) { alert("Format tidak dikenali."); } fnHistRender(); });
+$("fnDel").addEventListener("click", function () { try { localStorage.removeItem(FNH); } catch (e) {} fnHistRender(); });
+["mrStop", "mrQty"].forEach(function (k) { $(k).addEventListener("input", fnRender); });
+fnRender(); fnHistRender();
 
 async function tick() {
   var r = await load();
