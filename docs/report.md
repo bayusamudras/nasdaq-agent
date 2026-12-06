@@ -1,5 +1,5 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-06T10:23:49+07:00 · sesi Senin 7 Des (pra-buka)_
+_Diperbarui 2026-12-06T10:28:49+07:00 · sesi Senin 7 Des (pra-buka)_
 
 Peluang indeks naik **46%**, turun **54%** (skor −2,0 dari ±10, keyakinan 78%, 84% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
@@ -40,7 +40,7 @@ Rentang wajar 1σ (VXN): 23.725 sampai 24.649.
 - **+0,9** Fed Rate Decision, CPI and Ethereum Upgrades Shape Next Week (www.tokenpost.com). Kenaikan peringkat menarik arus dana institusi ke saham itu. Dampak ke indeks kecil kecuali emitennya mega-cap.
 - **−0,9** Fed December Preview: Warsh-Led FOMC Weighs Rate Hike After Soft Jobs Data (kalkine.com). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−0,8** CNA938 Rewind - One year on, how has Trump’s Liberation Day tariffs reshaped trade? (CNA). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
-- **−0,8** The Boxes: What Jensen Huang Told the Senate About AI Chip Export Controls, and What It Leaves Unopened (Kancelaria Prawna Skarbiec). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
+- **−0,7** The Boxes: What Jensen Huang Told the Senate About AI Chip Export Controls, and What It Leaves Unopened (Kancelaria Prawna Skarbiec). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **+0,7** Treasury Yields Fall After November Jobs Decline (Oz Arab Media). Yield turun mengurangi tekanan diskonto pada saham growth. Jika turunnya karena lari ke aset aman saat saham jatuh, efek positifnya hanya sebagian.
 - **+0,7** AI Rally Faces Test Ahead of Fed's Final Rate Decision as Broadcom Earnings, CPI Loom as Make-or-Break Moments (BigGo Finance). Pemulihan harga menandakan pembeli masuk. Rebound setelah aksi jual besar sering tidak berlanjut tanpa katalis baru.
 
