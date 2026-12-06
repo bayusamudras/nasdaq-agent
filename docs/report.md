@@ -1,5 +1,5 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-07T01:43:47+07:00 · sesi Senin 7 Des (pra-buka)_
+_Diperbarui 2026-12-07T01:48:46+07:00 · sesi Senin 7 Des (pra-buka)_
 
 Peluang indeks naik **46%**, turun **54%** (skor −2,0 dari ±10, keyakinan 78%, 84% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
@@ -38,7 +38,7 @@ Rentang wajar 1σ (VXN): 23.725 sampai 24.649.
 - **−1,4** Tech sector extends losses in November as chip stocks tumble (TradingView). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,0** Tech Sell-Off: The 1 "Magnificent Seven" Stock Most Likely to Double by 2030 (Nasdaq). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,0** Nvidia Shares Plunge as SEC Filing Reveals Material Weaknesses in Financial Controls (Share Talk). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
-- **−1,0** CITIC Securities: Rate Hikes Imminent—How Will U.S. Treasury Yields Evolve by 2027? (Moomoo). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
+- **−0,9** CITIC Securities: Rate Hikes Imminent—How Will U.S. Treasury Yields Evolve by 2027? (Moomoo). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **+0,9** Did Earnings Beat Just Shift Veeva Systems Stock Investment Narrative? (Simply Wall St). Laba dan panduan di atas perkiraan menaikkan estimasi laba dan sering memicu pembelian institusi. Dampak ke indeks besar bila emitennya mega-cap.
 - **−0,9** SK Hynix scraps $45 bn US NAND plant plan amid Washington’s export curbs: Reuters (KED Global). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−0,9** Oil Prices Extend Gains on Escalating Middle East Hostilities (EnergyNow.com). Eskalasi militer mendorong harga minyak dan memicu lari ke aset aman, sehingga saham bervaluasi tinggi tertekan.
