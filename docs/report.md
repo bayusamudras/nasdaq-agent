@@ -1,5 +1,5 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-07T02:28:54+07:00 · sesi Senin 7 Des (pra-buka)_
+_Diperbarui 2026-12-07T02:33:54+07:00 · sesi Senin 7 Des (pra-buka)_
 
 Peluang indeks naik **46%**, turun **54%** (skor −2,0 dari ±10, keyakinan 78%, 84% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
@@ -32,7 +32,7 @@ Rentang wajar 1σ (VXN): 23.725 sampai 24.649.
 
 ## Berita paling berdampak
 - **−3,6** Blitz: November Jobs Slump Is Noise, Allows Warsh to Stay on Gradual Rate Hike Path (Kathleen Hays Presents: Central Bank Central). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
-- **−3,1** Treasury, Eurozone Bond Yields Rise on Equity Gains, Interest-Rate Hike Prospects (WSJ). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
+- **−3,0** Treasury, Eurozone Bond Yields Rise on Equity Gains, Interest-Rate Hike Prospects (WSJ). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−2,9** Three Major Risks Loom Over Taiwan Stock Market Ahead of Monday Open: Bitcoin Plunge, Nvidia 10-Q Delay, and Imminent Fed Rate Hike (BigGo Finance). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−1,9** Macquarie Stock And Other Lenders Backing AI Data Centers As Chip Curbs Bite (Yahoo! Finance Canada). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,8** Investors expect the Fed to pencil in about 2 hikes for 2027 — more would be ‘a hawkish signal,’ a top economist says (MoneyWise.com). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
