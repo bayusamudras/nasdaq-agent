@@ -1,7 +1,7 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-07T07:48:25+07:00 · sesi Senin 7 Des (pra-buka)_
+_Diperbarui 2026-12-07T07:49:25+07:00 · sesi Senin 7 Des (pra-buka)_
 
-Peluang indeks naik **38%**, turun **62%** (skor −4,0 dari ±10, keyakinan 80%, 85% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **38%**, turun **62%** (skor −4,1 dari ±10, keyakinan 80%, 85% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
 - **Berita berbobot** (−1,65): Skor rata-rata −1,31 dari 26 kejadian bernilai; 23% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
@@ -13,8 +13,8 @@ Peluang indeks naik **38%**, turun **62%** (skor −4,0 dari ±10, keyakinan 80%
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −1,31 dari 26 kejadian bernilai; 23% bobot bullish | −1,10 | 30% | −1,65 |
-| Futures Nasdaq-100 | 0,00% dari penutupan sebelumnya (26.936,75) | 0,00 | 20% | 0,00 |
-| Futures S&P 500 | +0,02% dari penutupan sebelumnya (7.306,50) | +0,05 | 5% | +0,01 |
+| Futures Nasdaq-100 | −0,07% dari penutupan sebelumnya (26.919,75) | −0,14 | 20% | −0,14 |
+| Futures S&P 500 | −0,01% dari penutupan sebelumnya (7.304,50) | −0,02 | 5% | −0,01 |
 | Semikonduktor (SOX) | −6,40% dari penutupan sebelumnya (9.362,48) | −2,00 | 10% | −1,00 |
 | Yield obligasi 10 tahun | 5,022% (−5,4 bp dari sesi sebelumnya) | +0,85 | 10% | +0,43 |
 | VIX (volatilitas) | 21,67 (+17,4% dari sesi sebelumnya); VXN (Nasdaq-100) 30,33 | −1,00 | 10% | −0,50 |
@@ -24,7 +24,7 @@ Peluang indeks naik **38%**, turun **62%** (skor −4,0 dari ±10, keyakinan 80%
 
 ## Level hari ini
 Pivot 24.260; resistensi 24.458 / 24.728; support 23.990 / 23.792.
-Perkiraan pembukaan dari futures: 24.187 (0,00%).
+Perkiraan pembukaan dari futures: 24.170 (−0,07%).
 Rentang wajar 1σ (VXN): 23.725 sampai 24.649.
 
 ## Berita paling berdampak
@@ -35,7 +35,7 @@ Rentang wajar 1σ (VXN): 23.725 sampai 24.649.
 - **−2,1** New US chip curbs prompt tighter bank scrutiny of Asia AI data centre financing By Reuters (Investing.com). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,3** Macquarie Stock And Other Lenders Backing AI Data Centers As Chip Curbs Bite (Yahoo! Finance Canada). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **+1,3** Gold Price Outlook: GLD Inflows Rise Ahead of CPI as Trump Urges Rate Cuts (Benzinga). Peluang pelonggaran menurunkan biaya modal dan menopang valuasi saham growth.
-- **−1,3** Investors expect the Fed to pencil in about 2 hikes for 2027 — more would be ‘a hawkish signal,’ a top economist says (MoneyWise.com). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
+- **−1,2** Investors expect the Fed to pencil in about 2 hikes for 2027 — more would be ‘a hawkish signal,’ a top economist says (MoneyWise.com). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−1,2** Kennedy threatens to strip Lutnick of export controls over China chip scrutiny (Washington Examiner). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,2** First light news: Central bank week – Fed hike looms as Bitcoin sinks below US$50K (FXStreet). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **+1,2** Trump demands ‘giant’ Fed rate cut, days before an expected hike (NBC News). Peluang pelonggaran menurunkan biaya modal dan menopang valuasi saham growth.
