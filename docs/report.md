@@ -1,39 +1,39 @@
 # Bias Nasdaq: BEARISH
-_Diperbarui 2026-12-07T20:27:11+07:00 · sesi Senin 7 Des (pra-buka)_
+_Diperbarui 2026-12-07T20:28:10+07:00 · sesi Senin 7 Des (pra-buka)_
 
-Peluang indeks naik **30%**, turun **70%** (skor −6,3 dari ±10, keyakinan 80%, 90% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **30%**, turun **70%** (skor −6,3 dari ±10, keyakinan 80%, 89% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 **Catatan:** Volatilitas tinggi membuat arah lebih mudah berbalik
 
 ## Alasan utama
-- **Berita berbobot** (−2,39): Skor rata-rata −1,91 dari 30 kejadian bernilai; 7% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Futures Nasdaq-100** (−2,00): −1,07% dari penutupan sebelumnya (26.648,50). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
+- **Berita berbobot** (−2,42): Skor rata-rata −1,93 dari 31 kejadian bernilai; 7% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Futures Nasdaq-100** (−2,00): −1,01% dari penutupan sebelumnya (26.664,50). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
 - **Semikonduktor (SOX)** (−1,00): −6,40% dari penutupan sebelumnya (9.362,48). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
-- **VIX (volatilitas)** (−0,60): 22,73 (+4,9% dari sesi sebelumnya); VXN (Nasdaq-100) 30,33. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
+- **VIX (volatilitas)** (−0,60): 22,63 (+4,4% dari sesi sebelumnya); VXN (Nasdaq-100) 30,33. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −1,91 dari 30 kejadian bernilai; 7% bobot bullish | −1,59 | 30% | −2,39 |
-| Futures Nasdaq-100 | −1,07% dari penutupan sebelumnya (26.648,50) | −2,00 | 20% | −2,00 |
-| Futures S&P 500 | −0,40% dari penutupan sebelumnya (7.276,00) | −1,00 | 5% | −0,25 |
+| Berita berbobot | skor rata-rata −1,93 dari 31 kejadian bernilai; 7% bobot bullish | −1,61 | 30% | −2,42 |
+| Futures Nasdaq-100 | −1,01% dari penutupan sebelumnya (26.664,50) | −2,00 | 20% | −2,00 |
+| Futures S&P 500 | −0,38% dari penutupan sebelumnya (7.277,50) | −0,95 | 5% | −0,24 |
 | Semikonduktor (SOX) | −6,40% dari penutupan sebelumnya (9.362,48) | −2,00 | 10% | −1,00 |
 | Yield obligasi 10 tahun | 5,022% (−5,4 bp dari sesi sebelumnya) | +0,34 | 10% | +0,17 |
-| VIX (volatilitas) | 22,73 (+4,9% dari sesi sebelumnya); VXN (Nasdaq-100) 30,33 | −1,20 | 10% | −0,60 |
-| Minyak Brent | $92,12 (+0,53% dari sesi sebelumnya) | −0,27 | 5% | −0,07 |
+| VIX (volatilitas) | 22,63 (+4,4% dari sesi sebelumnya); VXN (Nasdaq-100) 30,33 | −1,20 | 10% | −0,60 |
+| Minyak Brent | $92,05 (+0,46% dari sesi sebelumnya) | −0,23 | 5% | −0,06 |
 | Indeks dolar | −0,24% dari penutupan sebelumnya (104,65) | −0,60 | 5% | −0,15 |
 | Tren Nasdaq 5 sesi | +0,24% dalam 5 sesi; 12,8% di bawah puncak 52 minggu | −0,34 | 5% | −0,09 |
 
 ## Level hari ini
 Pivot 24.260; resistensi 24.458 / 24.728; support 23.990 / 23.792.
-Perkiraan pembukaan dari futures: 23.928 (−1,07%).
+Perkiraan pembukaan dari futures: 23.942 (−1,01%).
 Rentang wajar 1σ (VXN): 23.725 sampai 24.649.
 
 ## Berita paling berdampak
 - **−2,1** Tesla Stock Plunges 11% As Elon Musk's SpaceX Merger Dream Falls Apart (Benzinga). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **+1,9** Trump Blames the Fed for a "Dead" Housing Market and Wants a "Giant" Rate Cut (24/7 Wall St.). Peluang pelonggaran menurunkan biaya modal dan menopang valuasi saham growth.
 - **−1,6** Why Tighter Chip Export Controls Put Taiwan In A Tough Spot (ИФЗ РАН). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
-- **+1,6** Stock Market Today: Dow, S&P 500 Futures Mixed After Trump Calls for a 'Giant' Fed Rate Cut — MOD, RGTI, TOL in Focus (TradingView). Peluang pelonggaran menurunkan biaya modal dan menopang valuasi saham growth.
+- **+1,5** Stock Market Today: Dow, S&P 500 Futures Mixed After Trump Calls for a 'Giant' Fed Rate Cut — MOD, RGTI, TOL in Focus (TradingView). Peluang pelonggaran menurunkan biaya modal dan menopang valuasi saham growth.
 - **−1,5** Tesla Ends SpaceX Merger Talks Over Valuation, Shares Plunge (Electric Vehicles). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,4** EU to Launch Tariff, Export Curb Plan to Break China Dependence (Bloomberg). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,4** Taiwan mulls tighter chip export controls amid U.S. efforts to curb shipments to China (The Hindu). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
