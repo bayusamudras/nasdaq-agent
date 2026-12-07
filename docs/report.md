@@ -1,37 +1,37 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-07T18:18:16+07:00 · sesi Senin 7 Des (pra-buka)_
+_Diperbarui 2026-12-07T18:19:16+07:00 · sesi Senin 7 Des (pra-buka)_
 
-Peluang indeks naik **38%**, turun **62%** (skor −3,9 dari ±10, keyakinan 80%, 89% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **38%**, turun **62%** (skor −4,0 dari ±10, keyakinan 80%, 90% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 **Catatan:** Volatilitas tinggi membuat arah lebih mudah berbalik
 
 ## Alasan utama
 - **Berita berbobot** (−1,56): Skor rata-rata −1,25 dari 33 kejadian bernilai; 24% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Futures Nasdaq-100** (−1,04): −0,52% dari penutupan sebelumnya (26.796,50). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
+- **Futures Nasdaq-100** (−1,14): −0,57% dari penutupan sebelumnya (26.783,25). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
 - **Semikonduktor (SOX)** (−1,00): −6,40% dari penutupan sebelumnya (9.362,48). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
-- **VIX (volatilitas)** (−0,60): 22,08 (+1,9% dari sesi sebelumnya); VXN (Nasdaq-100) 30,33. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
+- **VIX (volatilitas)** (−0,60): 22,05 (+1,8% dari sesi sebelumnya); VXN (Nasdaq-100) 30,33. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
 - **Yield obligasi 10 tahun** (+0,43): 5,022% (−5,4 bp dari sesi sebelumnya). Yield turun, sehingga tekanan diskonto pada saham growth berkurang.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −1,25 dari 33 kejadian bernilai; 24% bobot bullish | −1,04 | 30% | −1,56 |
-| Futures Nasdaq-100 | −0,52% dari penutupan sebelumnya (26.796,50) | −1,04 | 20% | −1,04 |
-| Futures S&P 500 | −0,09% dari penutupan sebelumnya (7.298,25) | −0,22 | 5% | −0,06 |
+| Futures Nasdaq-100 | −0,57% dari penutupan sebelumnya (26.783,25) | −1,14 | 20% | −1,14 |
+| Futures S&P 500 | −0,12% dari penutupan sebelumnya (7.296,00) | −0,30 | 5% | −0,07 |
 | Semikonduktor (SOX) | −6,40% dari penutupan sebelumnya (9.362,48) | −2,00 | 10% | −1,00 |
 | Yield obligasi 10 tahun | 5,022% (−5,4 bp dari sesi sebelumnya) | +0,85 | 10% | +0,43 |
-| VIX (volatilitas) | 22,08 (+1,9% dari sesi sebelumnya); VXN (Nasdaq-100) 30,33 | −1,20 | 10% | −0,60 |
-| Minyak Brent | $92,32 (+0,75% dari sesi sebelumnya) | −0,38 | 5% | −0,10 |
+| VIX (volatilitas) | 22,05 (+1,8% dari sesi sebelumnya); VXN (Nasdaq-100) 30,33 | −1,20 | 10% | −0,60 |
+| Minyak Brent | $92,31 (+0,74% dari sesi sebelumnya) | −0,37 | 5% | −0,09 |
 | Indeks dolar | −0,26% dari penutupan sebelumnya (104,63) | −0,65 | 5% | −0,16 |
 | Tren Nasdaq 5 sesi | +0,24% dalam 5 sesi; 12,8% di bawah puncak 52 minggu | −0,34 | 5% | −0,09 |
 
 ## Level hari ini
 Pivot 24.260; resistensi 24.458 / 24.728; support 23.990 / 23.792.
-Perkiraan pembukaan dari futures: 24.061 (−0,52%).
+Perkiraan pembukaan dari futures: 24.049 (−0,57%).
 Rentang wajar 1σ (VXN): 23.725 sampai 24.649.
 
 ## Berita paling berdampak
-- **+2,4** Stock Market Today: Dow, S&P 500 Futures Mixed After Trump Calls for a 'Giant' Fed Rate Cut — MOD, RGTI (Benzinga). Peluang pelonggaran menurunkan biaya modal dan menopang valuasi saham growth.
+- **+2,3** Stock Market Today: Dow, S&P 500 Futures Mixed After Trump Calls for a 'Giant' Fed Rate Cut — MOD, RGTI (Benzinga). Peluang pelonggaran menurunkan biaya modal dan menopang valuasi saham growth.
 - **+2,1** Eurozone Bond Yields Search for Direction, But French Yields Fall (WSJ). Yield turun mengurangi tekanan diskonto pada saham growth. Jika turunnya karena lari ke aset aman saat saham jatuh, efek positifnya hanya sebagian.
 - **−1,9** Taiwan Index Falls 5% as Nvidia's Chip Shipment Review Adds to US Export Control and AI Valuation Concerns (Kotak Neo). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,7** EU to Launch Tariff, Export Curb Plan to Break China Dependence (Bloomberg). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
