@@ -1,31 +1,31 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-07T11:55:54+07:00 · sesi Senin 7 Des (pra-buka)_
+_Diperbarui 2026-12-07T11:56:55+07:00 · sesi Senin 7 Des (pra-buka)_
 
-Peluang indeks naik **37%**, turun **63%** (skor −4,2 dari ±10, keyakinan 80%, 85% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **38%**, turun **62%** (skor −4,1 dari ±10, keyakinan 80%, 85% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
-- **Futures Nasdaq-100** (−1,32): −0,66% dari penutupan sebelumnya (26.761,00). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
+- **Futures Nasdaq-100** (−1,18): −0,59% dari penutupan sebelumnya (26.780,00). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
 - **Semikonduktor (SOX)** (−1,00): −6,40% dari penutupan sebelumnya (9.362,48). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
-- **Berita berbobot** (−0,92): Skor rata-rata −0,73 dari 24 kejadian bernilai; 37% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Berita berbobot** (−0,92): Skor rata-rata −0,73 dari 25 kejadian bernilai; 37% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
 - **VIX (volatilitas)** (−0,50): 21,67 (+17,4% dari sesi sebelumnya); VXN (Nasdaq-100) 30,33. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
 - **Yield obligasi 10 tahun** (+0,43): 5,022% (−5,4 bp dari sesi sebelumnya). Yield turun, sehingga tekanan diskonto pada saham growth berkurang.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −0,73 dari 24 kejadian bernilai; 37% bobot bullish | −0,61 | 30% | −0,92 |
-| Futures Nasdaq-100 | −0,66% dari penutupan sebelumnya (26.761,00) | −1,32 | 20% | −1,32 |
-| Futures S&P 500 | −0,36% dari penutupan sebelumnya (7.279,00) | −0,90 | 5% | −0,22 |
+| Berita berbobot | skor rata-rata −0,73 dari 25 kejadian bernilai; 37% bobot bullish | −0,61 | 30% | −0,92 |
+| Futures Nasdaq-100 | −0,59% dari penutupan sebelumnya (26.780,00) | −1,18 | 20% | −1,18 |
+| Futures S&P 500 | −0,32% dari penutupan sebelumnya (7.281,75) | −0,80 | 5% | −0,20 |
 | Semikonduktor (SOX) | −6,40% dari penutupan sebelumnya (9.362,48) | −2,00 | 10% | −1,00 |
 | Yield obligasi 10 tahun | 5,022% (−5,4 bp dari sesi sebelumnya) | +0,85 | 10% | +0,43 |
 | VIX (volatilitas) | 21,67 (+17,4% dari sesi sebelumnya); VXN (Nasdaq-100) 30,33 | −1,00 | 10% | −0,50 |
-| Minyak Brent | $92,96 (+1,45% dari sesi sebelumnya) | −0,72 | 5% | −0,18 |
+| Minyak Brent | $93,01 (+1,51% dari sesi sebelumnya) | −0,76 | 5% | −0,19 |
 | Indeks dolar | +0,11% dari penutupan sebelumnya (105,02) | +0,27 | 5% | +0,07 |
 | Tren Nasdaq 5 sesi | +0,24% dalam 5 sesi; 12,8% di bawah puncak 52 minggu | −0,34 | 5% | −0,09 |
 
 ## Level hari ini
 Pivot 24.260; resistensi 24.458 / 24.728; support 23.990 / 23.792.
-Perkiraan pembukaan dari futures: 24.027 (−0,66%).
+Perkiraan pembukaan dari futures: 24.044 (−0,59%).
 Rentang wajar 1σ (VXN): 23.725 sampai 24.649.
 
 ## Berita paling berdampak
@@ -37,10 +37,10 @@ Rentang wajar 1σ (VXN): 23.725 sampai 24.649.
 - **+1,4** Japan bond yields fall as shaky stocks lift haven demand (The Standard (HK)). Yield turun mengurangi tekanan diskonto pada saham growth. Jika turunnya karena lari ke aset aman saat saham jatuh, efek positifnya hanya sebagian.
 - **+1,4** Gold Retreats After Briefly Topping $3,800 as Weak Payrolls Fail to Reverse Fed Hike Expectations (TradingKey). Data kerja yang lebih lemah mengurangi peluang kenaikan suku bunga sehingga baik bagi valuasi. Efeknya terbatas jika terlalu lemah dan memicu kekhawatiran resesi. Penyesuaian rezim: rezim sensitif suku bunga, sehingga bobot dan arahnya disesuaikan.
 - **−1,4** Nvidia Chips Suspected of Flowing to China; U.S. Senator Threatens to Strip Commerce Department of Export Control Authority (BigGo Finance). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
-- **−1,3** Nvidia China Chip Export Controls: Kennedy's Proposal (NeoTeo). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
-- **+1,3** 21% Undervalued? Analog Devices (ADI) As Strong Results And 2027 Outlook Land (Simply Wall St). Laba dan panduan di atas perkiraan menaikkan estimasi laba dan sering memicu pembelian institusi. Dampak ke indeks besar bila emitennya mega-cap.
+- **+1,2** 21% Undervalued? Analog Devices (ADI) As Strong Results And 2027 Outlook Land (Simply Wall St). Laba dan panduan di atas perkiraan menaikkan estimasi laba dan sering memicu pembelian institusi. Dampak ke indeks besar bila emitennya mega-cap.
 - **−1,2** TrendForce Cuts 2027 AI Server Growth Forecast to 30% on Export Controls (EE Times Asia). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,2** US President Trump’s 300% tariff threat piles pressure on Samsung, SK hynix (Asia News Network). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
+- **+1,1** Trump wants a giant Fed rate cut, but markets see 95%-plus odds of a hike this week (investingLive). Peluang pelonggaran menurunkan biaya modal dan menopang valuasi saham growth.
 
 ## Kalender risiko
 - 2026-12-09: Keputusan suku bunga FOMC (tinggi)
