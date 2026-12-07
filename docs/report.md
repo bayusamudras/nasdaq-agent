@@ -1,5 +1,5 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-08T05:10:32+07:00 · sesi Selasa 8 Des (pra-buka)_
+_Diperbarui 2026-12-08T05:11:32+07:00 · sesi Selasa 8 Des (pra-buka)_
 
 Peluang indeks naik **46%**, turun **54%** (skor −2,0 dari ±10, keyakinan 78%, 94% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
@@ -40,7 +40,7 @@ Rentang wajar 1σ (VXN): 23.371 sampai 24.281.
 - **−1,7** Tesla Stock Crashes as SpaceX Merger Talks End—What Happens to Their $1.4 Billion in Bitcoin? (Yahoo Finance). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,7** Alphabet, Apple, and Amazon Stocks Are Beating the Tech Slump (Barron's). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,5** Jobs report may resurface Fed debate over health of US labor market but won't stop rate hike (Reuters). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
-- **+1,5** Trump Says Housing Market Is ‘Dead’ as He Calls for Fed Interest Rate Cuts (Realtor.com). Peluang pelonggaran menurunkan biaya modal dan menopang valuasi saham growth.
+- **+1,4** Trump Says Housing Market Is ‘Dead’ as He Calls for Fed Interest Rate Cuts (Realtor.com). Peluang pelonggaran menurunkan biaya modal dan menopang valuasi saham growth.
 - **−1,4** CoreWeave, Nebius, and Iren stocks sink as analyst cuts neocloud spending forecast (Yahoo Finance). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,3** Why oil prices have plunged 20% while the Strait of Hormuz is still blocked (Business Insider). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 
