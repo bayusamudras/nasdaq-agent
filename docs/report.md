@@ -1,5 +1,5 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-08T05:36:44+07:00 · sesi Selasa 8 Des (pra-buka)_
+_Diperbarui 2026-12-08T05:37:43+07:00 · sesi Selasa 8 Des (pra-buka)_
 
 Peluang indeks naik **46%**, turun **54%** (skor −2,0 dari ±10, keyakinan 78%, 94% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
@@ -22,7 +22,7 @@ Peluang indeks naik **46%**, turun **54%** (skor −2,0 dari ±10, keyakinan 78%
 | Yield obligasi 10 tahun | 5,004% (−1,8 bp dari sesi sebelumnya) | −0,05 | 10% | −0,03 |
 | VIX (volatilitas) | 23,26 (+7,3% dari sesi sebelumnya); VXN (Nasdaq-100) 30,33 | −1,20 | 10% | −0,60 |
 | Minyak Brent | $89,44 (−2,39% dari sesi sebelumnya) | +1,20 | 5% | +0,30 |
-| Indeks dolar | −0,24% dari penutupan sebelumnya (104,64) | −0,60 | 5% | −0,15 |
+| Indeks dolar | −0,25% dari penutupan sebelumnya (104,64) | −0,62 | 5% | −0,15 |
 | Tren Nasdaq 5 sesi | −2,67% dalam 5 sesi; 14,1% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
 
 ## Level hari ini
@@ -32,7 +32,7 @@ Rentang wajar 1σ (VXN): 23.371 sampai 24.281.
 
 ## Berita paling berdampak
 - **−2,3** Bitcoin Drops Over 22% as 10-Year Yields Top 5% and Quantum Fears Trigger Sell-Off Ahead of Fed Decision (Investorideas.com). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
-- **−2,1** Trump Says Warsh Has 'Never Seen an Economy Like This.' So Why Is a Rate Hike Expected? (Yahoo Finance). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
+- **−2,0** Trump Says Warsh Has 'Never Seen an Economy Like This.' So Why Is a Rate Hike Expected? (Yahoo Finance). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−1,8** Why Is the US Stock Market Falling Today? Tesla and Nvidia Lead Tech Sell-Off Ahead of Fed Decision (Stocks Down Under). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,8** Tesla and Nvidia Plunge as U.S. Tech Stocks Wobble (조선일보). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,8** Dow Falls for Third Straight Session, Down 340 Points as Nvidia Plunge Hits AI Trade (BigGo Finance). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
