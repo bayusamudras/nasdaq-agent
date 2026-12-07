@@ -1,27 +1,27 @@
 # Bias Nasdaq: BEARISH
-_Diperbarui 2026-12-07T19:35:49+07:00 · sesi Senin 7 Des (pra-buka)_
+_Diperbarui 2026-12-07T19:36:49+07:00 · sesi Senin 7 Des (pra-buka)_
 
-Peluang indeks naik **32%**, turun **68%** (skor −5,6 dari ±10, keyakinan 80%, 89% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **32%**, turun **68%** (skor −5,7 dari ±10, keyakinan 80%, 89% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 **Catatan:** Volatilitas tinggi membuat arah lebih mudah berbalik
 
 ## Alasan utama
-- **Berita berbobot** (−1,81): Skor rata-rata −1,46 dari 33 kejadian bernilai; 18% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Futures Nasdaq-100** (−1,72): −0,86% dari penutupan sebelumnya (26.706,75). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
+- **Berita berbobot** (−1,92): Skor rata-rata −1,53 dari 35 kejadian bernilai; 17% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Futures Nasdaq-100** (−1,72): −0,86% dari penutupan sebelumnya (26.705,00). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
 - **Semikonduktor (SOX)** (−1,00): −6,40% dari penutupan sebelumnya (9.362,48). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
-- **VIX (volatilitas)** (−0,60): 22,47 (+3,7% dari sesi sebelumnya); VXN (Nasdaq-100) 30,33. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
+- **VIX (volatilitas)** (−0,60): 22,40 (+3,4% dari sesi sebelumnya); VXN (Nasdaq-100) 30,33. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
 - **Yield obligasi 10 tahun** (+0,43): 5,022% (−5,4 bp dari sesi sebelumnya). Yield turun, sehingga tekanan diskonto pada saham growth berkurang.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −1,46 dari 33 kejadian bernilai; 18% bobot bullish | −1,21 | 30% | −1,81 |
-| Futures Nasdaq-100 | −0,86% dari penutupan sebelumnya (26.706,75) | −1,72 | 20% | −1,72 |
-| Futures S&P 500 | −0,32% dari penutupan sebelumnya (7.281,75) | −0,80 | 5% | −0,20 |
+| Berita berbobot | skor rata-rata −1,53 dari 35 kejadian bernilai; 17% bobot bullish | −1,28 | 30% | −1,92 |
+| Futures Nasdaq-100 | −0,86% dari penutupan sebelumnya (26.705,00) | −1,72 | 20% | −1,72 |
+| Futures S&P 500 | −0,30% dari penutupan sebelumnya (7.282,75) | −0,75 | 5% | −0,19 |
 | Semikonduktor (SOX) | −6,40% dari penutupan sebelumnya (9.362,48) | −2,00 | 10% | −1,00 |
 | Yield obligasi 10 tahun | 5,022% (−5,4 bp dari sesi sebelumnya) | +0,85 | 10% | +0,43 |
-| VIX (volatilitas) | 22,47 (+3,7% dari sesi sebelumnya); VXN (Nasdaq-100) 30,33 | −1,20 | 10% | −0,60 |
-| Minyak Brent | $91,95 (+0,35% dari sesi sebelumnya) | −0,17 | 5% | −0,04 |
+| VIX (volatilitas) | 22,40 (+3,4% dari sesi sebelumnya); VXN (Nasdaq-100) 30,33 | −1,20 | 10% | −0,60 |
+| Minyak Brent | $92,00 (+0,40% dari sesi sebelumnya) | −0,20 | 5% | −0,05 |
 | Indeks dolar | −0,26% dari penutupan sebelumnya (104,63) | −0,65 | 5% | −0,16 |
 | Tren Nasdaq 5 sesi | +0,24% dalam 5 sesi; 12,8% di bawah puncak 52 minggu | −0,34 | 5% | −0,09 |
 
@@ -34,6 +34,7 @@ Rentang wajar 1σ (VXN): 23.725 sampai 24.649.
 - **+1,9** Eurozone Bond Yields Search for Direction, But French Yields Fall (WSJ). Yield turun mengurangi tekanan diskonto pada saham growth. Jika turunnya karena lari ke aset aman saat saham jatuh, efek positifnya hanya sebagian.
 - **−1,8** Taiwan Index Falls 5% as Nvidia's Chip Shipment Review Adds to US Export Control and AI Valuation Concerns (Kotak Neo). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **+1,6** Stock Market Today: Dow, S&P 500 Futures Mixed After Trump Calls for a 'Giant' Fed Rate Cut — MOD, RGTI, TOL in Focus (TradingView). Peluang pelonggaran menurunkan biaya modal dan menopang valuasi saham growth.
+- **−1,6** Tesla Ends SpaceX Merger Talks Over Valuation, Shares Plunge (Electric Vehicles). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,5** EU to Launch Tariff, Export Curb Plan to Break China Dependence (Bloomberg). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,5** Taiwan mulls tighter chip export controls amid U.S. efforts to curb shipments to China (The Hindu). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,4** Nvidia Stock Plunge Draws $198.5 Million Bet From South Korean Investors... Jensen Huang Risk Remains (BigGo Finance). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
@@ -42,7 +43,6 @@ Rentang wajar 1σ (VXN): 23.725 sampai 24.649.
 - **−1,2** Brent tops $92 after fresh incidents in the Strait of Hormuz (energynews.pro). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
 - **−1,2** 1 Reliable Growth ETF I'd Own Even if the Market Crashed Tomorrow (The Globe and Mail). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,2** Taiwan Stocks Plunge 5% as Nvidia Reviews Chip Shipments (cwibc.co.id). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
-- **−1,2** Neocloud Capex Cut 40% to $754.8B Through 2030 (shattered.io). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
 
 ## Kalender risiko
 - 2026-12-09: Keputusan suku bunga FOMC (tinggi)
