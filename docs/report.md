@@ -1,30 +1,30 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-07T18:56:40+07:00 · sesi Senin 7 Des (pra-buka)_
+_Diperbarui 2026-12-07T18:57:40+07:00 · sesi Senin 7 Des (pra-buka)_
 
-Peluang indeks naik **37%**, turun **63%** (skor −4,4 dari ±10, keyakinan 80%, 89% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **37%**, turun **63%** (skor −4,3 dari ±10, keyakinan 80%, 89% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
 - **Berita berbobot** (−1,54): Skor rata-rata −1,23 dari 35 kejadian bernilai; 25% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Futures Nasdaq-100** (−1,08): −0,54% dari penutupan sebelumnya (26.791,75). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
 - **Semikonduktor (SOX)** (−1,00): −6,40% dari penutupan sebelumnya (9.362,48). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
+- **Futures Nasdaq-100** (−0,94): −0,47% dari penutupan sebelumnya (26.810,00). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
 - **Yield obligasi 10 tahun** (+0,43): 5,022% (−5,4 bp dari sesi sebelumnya). Yield turun, sehingga tekanan diskonto pada saham growth berkurang.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −1,23 dari 35 kejadian bernilai; 25% bobot bullish | −1,03 | 30% | −1,54 |
-| Futures Nasdaq-100 | −0,54% dari penutupan sebelumnya (26.791,75) | −1,08 | 20% | −1,08 |
-| Futures S&P 500 | −0,05% dari penutupan sebelumnya (7.301,00) | −0,12 | 5% | −0,03 |
+| Futures Nasdaq-100 | −0,47% dari penutupan sebelumnya (26.810,00) | −0,94 | 20% | −0,94 |
+| Futures S&P 500 | −0,01% dari penutupan sebelumnya (7.304,25) | −0,02 | 5% | −0,01 |
 | Semikonduktor (SOX) | −6,40% dari penutupan sebelumnya (9.362,48) | −2,00 | 10% | −1,00 |
 | Yield obligasi 10 tahun | 5,022% (−5,4 bp dari sesi sebelumnya) | +0,85 | 10% | +0,43 |
-| VIX (volatilitas) | 21,62 (−0,2% dari sesi sebelumnya); VXN (Nasdaq-100) 30,33 | −0,50 | 10% | −0,25 |
-| Minyak Brent | $91,74 (+0,12% dari sesi sebelumnya) | −0,06 | 5% | −0,01 |
+| VIX (volatilitas) | 21,63 (−0,2% dari sesi sebelumnya); VXN (Nasdaq-100) 30,33 | −0,50 | 10% | −0,25 |
+| Minyak Brent | $91,79 (+0,17% dari sesi sebelumnya) | −0,09 | 5% | −0,02 |
 | Indeks dolar | −0,31% dari penutupan sebelumnya (104,57) | −0,77 | 5% | −0,19 |
 | Tren Nasdaq 5 sesi | +0,24% dalam 5 sesi; 12,8% di bawah puncak 52 minggu | −0,34 | 5% | −0,09 |
 
 ## Level hari ini
 Pivot 24.260; resistensi 24.458 / 24.728; support 23.990 / 23.792.
-Perkiraan pembukaan dari futures: 24.056 (−0,54%).
+Perkiraan pembukaan dari futures: 24.073 (−0,47%).
 Rentang wajar 1σ (VXN): 23.725 sampai 24.649.
 
 ## Berita paling berdampak
@@ -36,7 +36,7 @@ Rentang wajar 1σ (VXN): 23.725 sampai 24.649.
 - **−1,5** Nvidia Stock Plunge Draws $198.5 Million Bet From South Korean Investors... Jensen Huang Risk Remains (BigGo Finance). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,5** Neocloud AI capex forecast for 2027-2030 slashed 40% to $754.8B amid financing and power bottlenecks, Bloomberg Intelligence finds (MLQ.ai). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
 - **−1,3** Today’s Headlines: Two Killed in Gaza | Oil Prices Climb | Palestinian Prisoner Hospitalized (Palestine Chronicle). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
-- **−1,3** Brent tops $92 after fresh incidents in the Strait of Hormuz (energynews.pro). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
+- **−1,2** Brent tops $92 after fresh incidents in the Strait of Hormuz (energynews.pro). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
 - **−1,2** Taiwan Stocks Plunge 5% as Nvidia Reviews Chip Shipments (cwibc.co.id). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,2** Neocloud Capex Cut 40% to $754.8B Through 2030 (shattered.io). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
 - **−1,2** 1 Reliable Growth ETF I'd Own Even if the Market Crashed Tomorrow (The Motley Fool). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
