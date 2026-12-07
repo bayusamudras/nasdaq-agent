@@ -1,7 +1,7 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-07T09:28:59+07:00 · sesi Senin 7 Des (pra-buka)_
+_Diperbarui 2026-12-07T09:29:59+07:00 · sesi Senin 7 Des (pra-buka)_
 
-Peluang indeks naik **35%**, turun **65%** (skor −4,8 dari ±10, keyakinan 80%, 80% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **36%**, turun **64%** (skor −4,7 dari ±10, keyakinan 80%, 80% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
 - **Berita berbobot** (−1,84): Skor rata-rata −1,48 dari 22 kejadian bernilai; 19% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
@@ -13,18 +13,18 @@ Peluang indeks naik **35%**, turun **65%** (skor −4,8 dari ±10, keyakinan 80%
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −1,48 dari 22 kejadian bernilai; 19% bobot bullish | −1,23 | 30% | −1,84 |
-| Futures Nasdaq-100 | −0,07% dari penutupan sebelumnya (26.919,50) | −0,14 | 20% | −0,14 |
-| Futures S&P 500 | −0,08% dari penutupan sebelumnya (7.299,00) | −0,20 | 5% | −0,05 |
+| Futures Nasdaq-100 | 0,00% dari penutupan sebelumnya (26.938,00) | 0,00 | 20% | 0,00 |
+| Futures S&P 500 | −0,06% dari penutupan sebelumnya (7.300,75) | −0,15 | 5% | −0,04 |
 | Semikonduktor (SOX) | −6,40% dari penutupan sebelumnya (9.362,48) | −2,00 | 10% | −1,00 |
 | Yield obligasi 10 tahun | 5,022% (−5,4 bp dari sesi sebelumnya) | +0,85 | 10% | +0,43 |
 | VIX (volatilitas) | 21,67 (+17,4% dari sesi sebelumnya); VXN (Nasdaq-100) 30,33 | −1,00 | 10% | −0,50 |
-| Minyak Brent | $92,84 (+1,32% dari sesi sebelumnya) | −0,66 | 5% | −0,17 |
-| Indeks dolar | +0,12% dari penutupan sebelumnya (105,03) | +0,30 | 5% | +0,07 |
+| Minyak Brent | $92,94 (+1,43% dari sesi sebelumnya) | −0,71 | 5% | −0,18 |
+| Indeks dolar | +0,13% dari penutupan sebelumnya (105,04) | +0,33 | 5% | +0,08 |
 | Tren Nasdaq 5 sesi | +0,24% dalam 5 sesi; 12,8% di bawah puncak 52 minggu | −0,34 | 5% | −0,09 |
 
 ## Level hari ini
 Pivot 24.260; resistensi 24.458 / 24.728; support 23.990 / 23.792.
-Perkiraan pembukaan dari futures: 24.170 (−0,07%).
+Perkiraan pembukaan dari futures: 24.187 (0,00%).
 Rentang wajar 1σ (VXN): 23.725 sampai 24.649.
 
 ## Berita paling berdampak
@@ -33,7 +33,7 @@ Rentang wajar 1σ (VXN): 23.725 sampai 24.649.
 - **−2,2** Fed, Bank of Canada to Kick Off Year-End Round of Rate Hikes (Bloomberg). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−1,9** Treasury, Eurozone Bond Yields Rise on Equity Gains, Interest-Rate Hike Prospects (WSJ). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−1,9** New US chip curbs prompt tighter bank scrutiny of Asia AI data centre financing By Reuters (Investing.com). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
-- **−1,7** Nvidia Chips Suspected of Flowing to China; U.S. Senator Threatens to Strip Commerce Department of Export Control Authority (BigGo Finance). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
+- **−1,6** Nvidia Chips Suspected of Flowing to China; U.S. Senator Threatens to Strip Commerce Department of Export Control Authority (BigGo Finance). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **+1,4** Trump Demands Fed Make ‘Giant’ Rate Cut Ahead of Expected Hike (Yahoo Finance). Peluang pelonggaran menurunkan biaya modal dan menopang valuasi saham growth.
 - **−1,2** Macquarie Stock And Other Lenders Backing AI Data Centers As Chip Curbs Bite (Yahoo! Finance Canada). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,1** Investors expect the Fed to pencil in about 2 hikes for 2027 — more would be ‘a hawkish signal,’ a top economist says (MoneyWise.com). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
