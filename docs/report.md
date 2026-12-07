@@ -1,34 +1,34 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-07T17:42:06+07:00 · sesi Senin 7 Des (pra-buka)_
+_Diperbarui 2026-12-07T17:43:06+07:00 · sesi Senin 7 Des (pra-buka)_
 
-Peluang indeks naik **42%**, turun **58%** (skor −3,1 dari ±10, keyakinan 80%, 89% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **41%**, turun **59%** (skor −3,2 dari ±10, keyakinan 80%, 89% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
 - **Berita berbobot** (−1,29): Skor rata-rata −1,04 dari 32 kejadian bernilai; 30% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
 - **Semikonduktor (SOX)** (−1,00): −6,40% dari penutupan sebelumnya (9.362,48). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
-- **Futures Nasdaq-100** (−0,84): −0,42% dari penutupan sebelumnya (26.824,50). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
+- **Futures Nasdaq-100** (−0,92): −0,46% dari penutupan sebelumnya (26.815,00). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
 - **Yield obligasi 10 tahun** (+0,43): 5,022% (−5,4 bp dari sesi sebelumnya). Yield turun, sehingga tekanan diskonto pada saham growth berkurang.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −1,04 dari 32 kejadian bernilai; 30% bobot bullish | −0,86 | 30% | −1,29 |
-| Futures Nasdaq-100 | −0,42% dari penutupan sebelumnya (26.824,50) | −0,84 | 20% | −0,84 |
-| Futures S&P 500 | −0,06% dari penutupan sebelumnya (7.300,75) | −0,15 | 5% | −0,04 |
+| Futures Nasdaq-100 | −0,46% dari penutupan sebelumnya (26.815,00) | −0,92 | 20% | −0,92 |
+| Futures S&P 500 | −0,09% dari penutupan sebelumnya (7.298,75) | −0,22 | 5% | −0,06 |
 | Semikonduktor (SOX) | −6,40% dari penutupan sebelumnya (9.362,48) | −2,00 | 10% | −1,00 |
 | Yield obligasi 10 tahun | 5,022% (−5,4 bp dari sesi sebelumnya) | +0,85 | 10% | +0,43 |
-| VIX (volatilitas) | 21,87 (+0,9% dari sesi sebelumnya); VXN (Nasdaq-100) 30,33 | −0,50 | 10% | −0,25 |
-| Minyak Brent | $92,20 (+0,62% dari sesi sebelumnya) | −0,31 | 5% | −0,08 |
+| VIX (volatilitas) | 21,91 (+1,1% dari sesi sebelumnya); VXN (Nasdaq-100) 30,33 | −0,50 | 10% | −0,25 |
+| Minyak Brent | $92,21 (+0,63% dari sesi sebelumnya) | −0,32 | 5% | −0,08 |
 | Indeks dolar | −0,19% dari penutupan sebelumnya (104,70) | −0,47 | 5% | −0,12 |
 | Tren Nasdaq 5 sesi | +0,24% dalam 5 sesi; 12,8% di bawah puncak 52 minggu | −0,34 | 5% | −0,09 |
 
 ## Level hari ini
 Pivot 24.260; resistensi 24.458 / 24.728; support 23.990 / 23.792.
-Perkiraan pembukaan dari futures: 24.085 (−0,42%).
+Perkiraan pembukaan dari futures: 24.076 (−0,46%).
 Rentang wajar 1σ (VXN): 23.725 sampai 24.649.
 
 ## Berita paling berdampak
-- **+2,5** Stock Market Today: Dow, S&P 500 Futures Mixed After Trump Calls for a 'Giant' Fed Rate Cut — MOD, RGTI (Benzinga). Peluang pelonggaran menurunkan biaya modal dan menopang valuasi saham growth.
+- **+2,4** Stock Market Today: Dow, S&P 500 Futures Mixed After Trump Calls for a 'Giant' Fed Rate Cut — MOD, RGTI (Benzinga). Peluang pelonggaran menurunkan biaya modal dan menopang valuasi saham growth.
 - **+2,2** Eurozone Bond Yields Search for Direction, But French Yields Fall (WSJ). Yield turun mengurangi tekanan diskonto pada saham growth. Jika turunnya karena lari ke aset aman saat saham jatuh, efek positifnya hanya sebagian.
 - **−2,0** Taiwan Index Falls 5% as Nvidia's Chip Shipment Review Adds to US Export Control and AI Valuation Concerns (Kotak Neo). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,6** Neocloud AI capex forecast for 2027-2030 slashed 40% to $754.8B amid financing and power bottlenecks, Bloomberg Intelligence finds (MLQ.ai). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
