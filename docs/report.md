@@ -1,33 +1,33 @@
 # Bias Nasdaq: BEARISH
-_Diperbarui 2026-12-08T00:37:36+07:00 · sesi Senin 7 Des (berjalan)_
+_Diperbarui 2026-12-08T00:38:36+07:00 · sesi Senin 7 Des (berjalan)_
 
-Peluang indeks naik **23%**, turun **77%** (skor −8,4 dari ±10, keyakinan 80%, 95% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **25%**, turun **75%** (skor −7,9 dari ±10, keyakinan 80%, 95% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 **Catatan:** Volatilitas tinggi membuat arah lebih mudah berbalik
 
 ## Alasan utama
-- **Berita berbobot** (−2,67): Skor rata-rata −2,13 dari 39 kejadian bernilai; 4% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Futures Nasdaq-100** (−2,00): −1,81% dari penutupan sebelumnya (26.451,50). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
-- **Semikonduktor (SOX)** (−1,00): −4,52% dari penutupan sebelumnya (8.938,91). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
-- **VIX (volatilitas)** (−0,85): 23,90 (+10,3% dari sesi sebelumnya); VXN (Nasdaq-100) 30,33. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
-- **Futures S&P 500** (−0,50): −1,11% dari penutupan sebelumnya (7.223,75). S&P 500 ikut melemah, jadi tekanan meluas melampaui teknologi.
+- **Berita berbobot** (−2,54): Skor rata-rata −2,03 dari 40 kejadian bernilai; 7% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Futures Nasdaq-100** (−2,00): −1,83% dari penutupan sebelumnya (26.445,50). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
+- **Semikonduktor (SOX)** (−1,00): −4,58% dari penutupan sebelumnya (8.934,03). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
+- **VIX (volatilitas)** (−0,85): 23,84 (+10,0% dari sesi sebelumnya); VXN (Nasdaq-100) 30,33. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
+- **Futures S&P 500** (−0,50): −1,13% dari penutupan sebelumnya (7.222,75). S&P 500 ikut melemah, jadi tekanan meluas melampaui teknologi.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −2,13 dari 39 kejadian bernilai; 4% bobot bullish | −1,78 | 30% | −2,67 |
-| Futures Nasdaq-100 | −1,81% dari penutupan sebelumnya (26.451,50) | −2,00 | 20% | −2,00 |
-| Futures S&P 500 | −1,11% dari penutupan sebelumnya (7.223,75) | −2,00 | 5% | −0,50 |
-| Semikonduktor (SOX) | −4,52% dari penutupan sebelumnya (8.938,91) | −2,00 | 10% | −1,00 |
-| Yield obligasi 10 tahun | 5,014% (−0,8 bp dari sesi sebelumnya) | −0,30 | 10% | −0,15 |
-| VIX (volatilitas) | 23,90 (+10,3% dari sesi sebelumnya); VXN (Nasdaq-100) 30,33 | −1,70 | 10% | −0,85 |
-| Minyak Brent | $90,70 (−1,01% dari sesi sebelumnya) | +0,51 | 5% | +0,13 |
-| Indeks dolar | −0,21% dari penutupan sebelumnya (104,68) | −0,52 | 5% | −0,13 |
+| Berita berbobot | skor rata-rata −2,03 dari 40 kejadian bernilai; 7% bobot bullish | −1,69 | 30% | −2,54 |
+| Futures Nasdaq-100 | −1,83% dari penutupan sebelumnya (26.445,50) | −2,00 | 20% | −2,00 |
+| Futures S&P 500 | −1,13% dari penutupan sebelumnya (7.222,75) | −2,00 | 5% | −0,50 |
+| Semikonduktor (SOX) | −4,58% dari penutupan sebelumnya (8.934,03) | −2,00 | 10% | −1,00 |
+| Yield obligasi 10 tahun | 5,016% (−0,6 bp dari sesi sebelumnya) | −0,35 | 10% | −0,18 |
+| VIX (volatilitas) | 23,84 (+10,0% dari sesi sebelumnya); VXN (Nasdaq-100) 30,33 | −1,70 | 10% | −0,85 |
+| Minyak Brent | $90,60 (−1,12% dari sesi sebelumnya) | +0,56 | 5% | +0,14 |
+| Indeks dolar | −0,20% dari penutupan sebelumnya (104,69) | −0,50 | 5% | −0,12 |
 | Tren Nasdaq 5 sesi | −3,03% dalam 5 sesi; 14,4% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
 
 ## Level hari ini
 Pivot 24.260; resistensi 24.458 / 24.728; support 23.990 / 23.792.
-Perkiraan pembukaan dari futures: 23.749 (−1,81%).
+Perkiraan pembukaan dari futures: 23.744 (−1,83%).
 Rentang wajar 1σ (VXN): 23.725 sampai 24.649.
 
 ## Berita paling berdampak
