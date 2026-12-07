@@ -1,33 +1,33 @@
 # Bias Nasdaq: BEARISH
-_Diperbarui 2026-12-07T23:39:12+07:00 · sesi Senin 7 Des (berjalan)_
+_Diperbarui 2026-12-07T23:40:12+07:00 · sesi Senin 7 Des (berjalan)_
 
-Peluang indeks naik **26%**, turun **74%** (skor −7,4 dari ±10, keyakinan 80%, 95% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **27%**, turun **73%** (skor −7,3 dari ±10, keyakinan 80%, 94% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 **Catatan:** Volatilitas tinggi membuat arah lebih mudah berbalik
 
 ## Alasan utama
-- **Berita berbobot** (−2,44): Skor rata-rata −1,96 dari 37 kejadian bernilai; 8% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Futures Nasdaq-100** (−2,00): −1,86% dari penutupan sebelumnya (26.437,00). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
-- **Semikonduktor (SOX)** (−1,00): −4,51% dari penutupan sebelumnya (8.940,54). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
-- **VIX (volatilitas)** (−0,60): 23,66 (+9,2% dari sesi sebelumnya); VXN (Nasdaq-100) 30,33. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
-- **Futures S&P 500** (−0,50): −1,10% dari penutupan sebelumnya (7.224,50). S&P 500 ikut melemah, jadi tekanan meluas melampaui teknologi.
+- **Berita berbobot** (−2,35): Skor rata-rata −1,89 dari 40 kejadian bernilai; 10% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Futures Nasdaq-100** (−2,00): −1,87% dari penutupan sebelumnya (26.434,00). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
+- **Semikonduktor (SOX)** (−1,00): −4,59% dari penutupan sebelumnya (8.932,64). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
+- **VIX (volatilitas)** (−0,60): 23,73 (+9,5% dari sesi sebelumnya); VXN (Nasdaq-100) 30,33. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
+- **Futures S&P 500** (−0,50): −1,12% dari penutupan sebelumnya (7.223,50). S&P 500 ikut melemah, jadi tekanan meluas melampaui teknologi.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −1,96 dari 37 kejadian bernilai; 8% bobot bullish | −1,63 | 30% | −2,44 |
-| Futures Nasdaq-100 | −1,86% dari penutupan sebelumnya (26.437,00) | −2,00 | 20% | −2,00 |
-| Futures S&P 500 | −1,10% dari penutupan sebelumnya (7.224,50) | −2,00 | 5% | −0,50 |
-| Semikonduktor (SOX) | −4,51% dari penutupan sebelumnya (8.940,54) | −2,00 | 10% | −1,00 |
-| Yield obligasi 10 tahun | 5,012% (−1,0 bp dari sesi sebelumnya) | −0,25 | 10% | −0,12 |
-| VIX (volatilitas) | 23,66 (+9,2% dari sesi sebelumnya); VXN (Nasdaq-100) 30,33 | −1,20 | 10% | −0,60 |
-| Minyak Brent | $91,14 (−0,53% dari sesi sebelumnya) | +0,27 | 5% | +0,07 |
-| Indeks dolar | −0,23% dari penutupan sebelumnya (104,66) | −0,57 | 5% | −0,14 |
-| Tren Nasdaq 5 sesi | −2,87% dalam 5 sesi; 14,2% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
+| Berita berbobot | skor rata-rata −1,89 dari 40 kejadian bernilai; 10% bobot bullish | −1,57 | 30% | −2,35 |
+| Futures Nasdaq-100 | −1,87% dari penutupan sebelumnya (26.434,00) | −2,00 | 20% | −2,00 |
+| Futures S&P 500 | −1,12% dari penutupan sebelumnya (7.223,50) | −2,00 | 5% | −0,50 |
+| Semikonduktor (SOX) | −4,59% dari penutupan sebelumnya (8.932,64) | −2,00 | 10% | −1,00 |
+| Yield obligasi 10 tahun | 5,010% (−1,2 bp dari sesi sebelumnya) | −0,20 | 10% | −0,10 |
+| VIX (volatilitas) | 23,73 (+9,5% dari sesi sebelumnya); VXN (Nasdaq-100) 30,33 | −1,20 | 10% | −0,60 |
+| Minyak Brent | $91,16 (−0,51% dari sesi sebelumnya) | +0,26 | 5% | +0,07 |
+| Indeks dolar | −0,22% dari penutupan sebelumnya (104,67) | −0,55 | 5% | −0,14 |
+| Tren Nasdaq 5 sesi | −2,88% dalam 5 sesi; 14,2% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
 
 ## Level hari ini
 Pivot 24.260; resistensi 24.458 / 24.728; support 23.990 / 23.792.
-Perkiraan pembukaan dari futures: 23.737 (−1,86%).
+Perkiraan pembukaan dari futures: 23.734 (−1,87%).
 Rentang wajar 1σ (VXN): 23.725 sampai 24.649.
 
 ## Berita paling berdampak
@@ -41,8 +41,8 @@ Rentang wajar 1σ (VXN): 23.725 sampai 24.649.
 - **−1,5** To defend Jensen Huang, Nvidia turns to Neal Katyal, the Indian-origin Trump tariff-slayer (India Today). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,4** Techs Tumble: Nvidia Hits AI. Tesla, SpaceX End Merger Talks. (Investor's Business Daily). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,3** Why Tighter Chip Export Controls Put Taiwan In A Tough Spot (ИФЗ РАН). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
+- **−1,3** Republicans Have a Problem: Trump Is Tripling Down on Tariffs and Says They Can Be Leverage in Talks Over Military Conflicts (National Security Journal). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,2** EU to Launch Tariff, Export Curb Plan to Break China Dependence (Bloomberg.com). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
-- **−1,2** Taiwan mulls tighter chip export controls amid U.S. efforts to curb shipments to China (The Hindu). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 
 ## Kalender risiko
 - 2026-12-09: Keputusan suku bunga FOMC (tinggi)
