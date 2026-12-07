@@ -1,7 +1,7 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-07T09:31:59+07:00 · sesi Senin 7 Des (pra-buka)_
+_Diperbarui 2026-12-07T09:32:59+07:00 · sesi Senin 7 Des (pra-buka)_
 
-Peluang indeks naik **36%**, turun **64%** (skor −4,7 dari ±10, keyakinan 80%, 80% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **35%**, turun **65%** (skor −4,8 dari ±10, keyakinan 80%, 80% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
 - **Berita berbobot** (−1,84): Skor rata-rata −1,48 dari 24 kejadian bernilai; 18% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
@@ -13,24 +13,24 @@ Peluang indeks naik **36%**, turun **64%** (skor −4,7 dari ±10, keyakinan 80%
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −1,48 dari 24 kejadian bernilai; 18% bobot bullish | −1,23 | 30% | −1,84 |
-| Futures Nasdaq-100 | −0,02% dari penutupan sebelumnya (26.932,75) | −0,04 | 20% | −0,04 |
-| Futures S&P 500 | −0,08% dari penutupan sebelumnya (7.299,25) | −0,20 | 5% | −0,05 |
+| Futures Nasdaq-100 | −0,06% dari penutupan sebelumnya (26.922,75) | −0,12 | 20% | −0,12 |
+| Futures S&P 500 | −0,09% dari penutupan sebelumnya (7.298,25) | −0,22 | 5% | −0,06 |
 | Semikonduktor (SOX) | −6,40% dari penutupan sebelumnya (9.362,48) | −2,00 | 10% | −1,00 |
 | Yield obligasi 10 tahun | 5,022% (−5,4 bp dari sesi sebelumnya) | +0,85 | 10% | +0,43 |
 | VIX (volatilitas) | 21,67 (+17,4% dari sesi sebelumnya); VXN (Nasdaq-100) 30,33 | −1,00 | 10% | −0,50 |
-| Minyak Brent | $92,86 (+1,34% dari sesi sebelumnya) | −0,67 | 5% | −0,17 |
+| Minyak Brent | $92,85 (+1,33% dari sesi sebelumnya) | −0,67 | 5% | −0,17 |
 | Indeks dolar | +0,12% dari penutupan sebelumnya (105,03) | +0,30 | 5% | +0,07 |
 | Tren Nasdaq 5 sesi | +0,24% dalam 5 sesi; 12,8% di bawah puncak 52 minggu | −0,34 | 5% | −0,09 |
 
 ## Level hari ini
 Pivot 24.260; resistensi 24.458 / 24.728; support 23.990 / 23.792.
-Perkiraan pembukaan dari futures: 24.182 (−0,02%).
+Perkiraan pembukaan dari futures: 24.172 (−0,06%).
 Rentang wajar 1σ (VXN): 23.725 sampai 24.649.
 
 ## Berita paling berdampak
 - **+2,2** Trump calls for 'giant' rate cut ahead of Fed meeting (Yahoo Finance). Peluang pelonggaran menurunkan biaya modal dan menopang valuasi saham growth.
 - **−2,2** Blitz: November Jobs Slump Is Noise, Allows Warsh to Stay on Gradual Rate Hike Path (Kathleen Hays Presents: Central Bank Central). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
-- **−2,2** Fed, Bank of Canada to Kick Off Year-End Round of Rate Hikes (Bloomberg). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
+- **−2,1** Fed, Bank of Canada to Kick Off Year-End Round of Rate Hikes (Bloomberg). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−1,9** Treasury, Eurozone Bond Yields Rise on Equity Gains, Interest-Rate Hike Prospects (WSJ). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−1,9** New US chip curbs prompt tighter bank scrutiny of Asia AI data centre financing By Reuters (Investing.com). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,6** Nvidia Chips Suspected of Flowing to China; U.S. Senator Threatens to Strip Commerce Department of Export Control Authority (BigGo Finance). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
