@@ -1,5 +1,5 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-07T17:29:50+07:00 · sesi Senin 7 Des (pra-buka)_
+_Diperbarui 2026-12-07T17:30:50+07:00 · sesi Senin 7 Des (pra-buka)_
 
 Peluang indeks naik **42%**, turun **58%** (skor −3,1 dari ±10, keyakinan 80%, 89% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
@@ -14,11 +14,11 @@ Peluang indeks naik **42%**, turun **58%** (skor −3,1 dari ±10, keyakinan 80%
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −1,04 dari 32 kejadian bernilai; 30% bobot bullish | −0,86 | 30% | −1,29 |
 | Futures Nasdaq-100 | −0,28% dari penutupan sebelumnya (26.861,25) | −0,56 | 20% | −0,56 |
-| Futures S&P 500 | +0,04% dari penutupan sebelumnya (7.308,00) | +0,10 | 5% | +0,03 |
+| Futures S&P 500 | +0,04% dari penutupan sebelumnya (7.308,25) | +0,10 | 5% | +0,03 |
 | Semikonduktor (SOX) | −6,40% dari penutupan sebelumnya (9.362,48) | −2,00 | 10% | −1,00 |
 | Yield obligasi 10 tahun | 5,022% (−5,4 bp dari sesi sebelumnya) | +0,85 | 10% | +0,43 |
-| VIX (volatilitas) | 21,88 (+1,0% dari sesi sebelumnya); VXN (Nasdaq-100) 30,33 | −0,50 | 10% | −0,25 |
-| Minyak Brent | $92,61 (+1,07% dari sesi sebelumnya) | −0,54 | 5% | −0,14 |
+| VIX (volatilitas) | 21,84 (+0,8% dari sesi sebelumnya); VXN (Nasdaq-100) 30,33 | −0,50 | 10% | −0,25 |
+| Minyak Brent | $92,56 (+1,01% dari sesi sebelumnya) | −0,51 | 5% | −0,13 |
 | Indeks dolar | −0,16% dari penutupan sebelumnya (104,73) | −0,40 | 5% | −0,10 |
 | Tren Nasdaq 5 sesi | +0,24% dalam 5 sesi; 12,8% di bawah puncak 52 minggu | −0,34 | 5% | −0,09 |
 
@@ -32,7 +32,7 @@ Rentang wajar 1σ (VXN): 23.725 sampai 24.649.
 - **+2,2** Eurozone Bond Yields Search for Direction, But French Yields Fall (WSJ). Yield turun mengurangi tekanan diskonto pada saham growth. Jika turunnya karena lari ke aset aman saat saham jatuh, efek positifnya hanya sebagian.
 - **−2,0** Taiwan Index Falls 5% as Nvidia's Chip Shipment Review Adds to US Export Control and AI Valuation Concerns (Kotak Neo). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,6** Neocloud AI capex forecast for 2027-2030 slashed 40% to $754.8B amid financing and power bottlenecks, Bloomberg Intelligence finds (MLQ.ai). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
-- **−1,4** Taiwan Stocks Plunge 5% as Nvidia Reviews Chip Shipments (cwibc.co.id). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
+- **−1,4** Taiwan Stocks Plunge 5% as Nvidia Reviews Chip Shipments (bsinews.id). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,3** Neocloud Capex Cut 40% to $754.8B Through 2030 (shattered.io). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
 - **−1,3** Why Taiwan stocks are crashing 5% as Nvidia’s crisis takes a dangerous turn (TradingView). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **+1,3** Trump calls for 'giant' rate cut ahead of Fed meeting (Yahoo Finance). Peluang pelonggaran menurunkan biaya modal dan menopang valuasi saham growth.
