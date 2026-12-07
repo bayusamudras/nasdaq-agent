@@ -1,39 +1,39 @@
 # Bias Nasdaq: BEARISH
-_Diperbarui 2026-12-07T20:53:22+07:00 · sesi Senin 7 Des (pra-buka)_
+_Diperbarui 2026-12-07T20:54:22+07:00 · sesi Senin 7 Des (pra-buka)_
 
 Peluang indeks naik **31%**, turun **69%** (skor −6,0 dari ±10, keyakinan 80%, 100% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 **Catatan:** Volatilitas tinggi membuat arah lebih mudah berbalik
 
 ## Alasan utama
-- **Berita berbobot** (−2,33): Skor rata-rata −1,86 dari 30 kejadian bernilai; 7% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Futures Nasdaq-100** (−2,00): −1,17% dari penutupan sebelumnya (26.622,25). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
+- **Berita berbobot** (−2,34): Skor rata-rata −1,87 dari 30 kejadian bernilai; 7% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Futures Nasdaq-100** (−2,00): −1,18% dari penutupan sebelumnya (26.619,25). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
 - **Semikonduktor (SOX)** (−1,00): −6,40% dari penutupan sebelumnya (9.362,48). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
-- **VIX (volatilitas)** (−0,60): 22,74 (+4,9% dari sesi sebelumnya); VXN (Nasdaq-100) 30,33. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
+- **VIX (volatilitas)** (−0,60): 22,84 (+5,4% dari sesi sebelumnya); VXN (Nasdaq-100) 30,33. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −1,86 dari 30 kejadian bernilai; 7% bobot bullish | −1,55 | 30% | −2,33 |
-| Futures Nasdaq-100 | −1,17% dari penutupan sebelumnya (26.622,25) | −2,00 | 20% | −2,00 |
-| Futures S&P 500 | −0,46% dari penutupan sebelumnya (7.271,50) | −1,15 | 5% | −0,29 |
+| Berita berbobot | skor rata-rata −1,87 dari 30 kejadian bernilai; 7% bobot bullish | −1,56 | 30% | −2,34 |
+| Futures Nasdaq-100 | −1,18% dari penutupan sebelumnya (26.619,25) | −2,00 | 20% | −2,00 |
+| Futures S&P 500 | −0,47% dari penutupan sebelumnya (7.271,00) | −1,17 | 5% | −0,29 |
 | Semikonduktor (SOX) | −6,40% dari penutupan sebelumnya (9.362,48) | −2,00 | 10% | −1,00 |
 | Yield obligasi 10 tahun | 5,008% (−1,4 bp dari sesi sebelumnya) | −0,15 | 10% | −0,07 |
-| VIX (volatilitas) | 22,74 (+4,9% dari sesi sebelumnya); VXN (Nasdaq-100) 30,33 | −1,20 | 10% | −0,60 |
-| Minyak Brent | $92,35 (+0,79% dari sesi sebelumnya) | −0,40 | 5% | −0,10 |
-| Indeks dolar | −0,27% dari penutupan sebelumnya (104,61) | −0,68 | 5% | −0,17 |
+| VIX (volatilitas) | 22,84 (+5,4% dari sesi sebelumnya); VXN (Nasdaq-100) 30,33 | −1,20 | 10% | −0,60 |
+| Minyak Brent | $92,31 (+0,74% dari sesi sebelumnya) | −0,37 | 5% | −0,09 |
+| Indeks dolar | −0,27% dari penutupan sebelumnya (104,62) | −0,68 | 5% | −0,17 |
 | Tren Nasdaq 5 sesi | +0,24% dalam 5 sesi; 12,8% di bawah puncak 52 minggu | −0,34 | 5% | −0,09 |
 
 ## Level hari ini
 Pivot 24.260; resistensi 24.458 / 24.728; support 23.990 / 23.792.
-Perkiraan pembukaan dari futures: 23.904 (−1,17%).
+Perkiraan pembukaan dari futures: 23.901 (−1,18%).
 Rentang wajar 1σ (VXN): 23.725 sampai 24.649.
 
 ## Berita paling berdampak
 - **+2,5** Stock Market Today: Dow, S&P 500, Nasdaq Futures Mixed After Trump Calls for a ‘Giant’ Fed Rate Cut — MOD (Benzinga). Peluang pelonggaran menurunkan biaya modal dan menopang valuasi saham growth.
 - **+1,8** Trump Blames the Fed for a "Dead" Housing Market and Wants a "Giant" Rate Cut (24/7 Wall St.). Peluang pelonggaran menurunkan biaya modal dan menopang valuasi saham growth.
+- **−1,8** To defend Jensen Huang, Nvidia turns to Neal Katyal, the Indian-origin Trump tariff-slayer (India Today). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,8** Techs Tumble: Nvidia Hits AI. Tesla, SpaceX End Merger Talks. (Investor's Business Daily). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
-- **−1,6** Why Tighter Chip Export Controls Put Taiwan In A Tough Spot (ИФЗ РАН). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,5** Tesla Ends SpaceX Merger Talks Over Valuation, Shares Plunge (Electric Vehicles). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,4** EU to Launch Tariff, Export Curb Plan to Break China Dependence (Bloomberg.com). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,4** Taiwan mulls tighter chip export controls amid U.S. efforts to curb shipments to China (The Hindu). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
