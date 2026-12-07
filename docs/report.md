@@ -1,5 +1,5 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-07T16:45:39+07:00 · sesi Senin 7 Des (pra-buka)_
+_Diperbarui 2026-12-07T16:46:39+07:00 · sesi Senin 7 Des (pra-buka)_
 
 Peluang indeks naik **37%**, turun **63%** (skor −4,3 dari ±10, keyakinan 80%, 81% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
@@ -12,13 +12,13 @@ Peluang indeks naik **37%**, turun **63%** (skor −4,3 dari ±10, keyakinan 80%
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −1,07 dari 28 kejadian bernilai; 35% bobot bullish | −0,89 | 30% | −1,33 |
-| Futures Nasdaq-100 | −0,07% dari penutupan sebelumnya (26.917,75) | −0,14 | 20% | −0,14 |
-| Futures S&P 500 | +0,16% dari penutupan sebelumnya (7.317,00) | +0,40 | 5% | +0,10 |
+| Futures Nasdaq-100 | −0,07% dari penutupan sebelumnya (26.919,00) | −0,14 | 20% | −0,14 |
+| Futures S&P 500 | +0,16% dari penutupan sebelumnya (7.316,50) | +0,40 | 5% | +0,10 |
 | Semikonduktor (SOX) | −6,40% dari penutupan sebelumnya (9.362,48) | −2,00 | 10% | −1,00 |
 | Yield obligasi 10 tahun | 5,022% (−5,4 bp dari sesi sebelumnya) | +0,85 | 10% | +0,43 |
-| VIX (volatilitas) | 21,40 (−1,2% dari sesi sebelumnya); VXN (Nasdaq-100) 30,33 | −0,50 | 10% | −0,25 |
-| Minyak Brent | $92,39 (+0,83% dari sesi sebelumnya) | −0,41 | 5% | −0,10 |
-| Indeks dolar | −0,16% dari penutupan sebelumnya (104,73) | −0,40 | 5% | −0,10 |
+| VIX (volatilitas) | 21,39 (−1,3% dari sesi sebelumnya); VXN (Nasdaq-100) 30,33 | −0,50 | 10% | −0,25 |
+| Minyak Brent | $92,37 (+0,81% dari sesi sebelumnya) | −0,41 | 5% | −0,10 |
+| Indeks dolar | −0,15% dari penutupan sebelumnya (104,74) | −0,37 | 5% | −0,09 |
 | Tren Nasdaq 5 sesi | +0,24% dalam 5 sesi; 12,8% di bawah puncak 52 minggu | −0,34 | 5% | −0,09 |
 
 ## Level hari ini
@@ -36,7 +36,7 @@ Rentang wajar 1σ (VXN): 23.725 sampai 24.649.
 - **+1,2** Earnings Beat Could Change The Case For Semtech Stock (Simply Wall St). Laba dan panduan di atas perkiraan menaikkan estimasi laba dan sering memicu pembelian institusi. Dampak ke indeks besar bila emitennya mega-cap.
 - **−1,2** Buckle Up! Here's How Many Federal Reserve Rate Hikes Are Forecast for 2027. (The Motley Fool). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−1,2** Malaysia faces new U.S. tariffs, but immediate threat to exports seen as limited (Traders Union). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
-- **−1,2** US expands chip export restrictions to Brazil, Indonesia; Taiwan may align (Crypto Briefing). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
+- **−1,1** US expands chip export restrictions to Brazil, Indonesia; Taiwan may align (Crypto Briefing). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,1** The State of the Nation: Fresh round of US tariffs poses limited near-term threat to Malaysia’s exports (The Edge Malaysia). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,1** New US chip curbs prompt tighter bank scrutiny of Asia AI data centre financing By Reuters (Investing.com). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 
