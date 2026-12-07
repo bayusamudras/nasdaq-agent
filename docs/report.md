@@ -1,33 +1,33 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-08T03:54:59+07:00 · sesi Senin 7 Des (berjalan)_
+_Diperbarui 2026-12-08T03:55:59+07:00 · sesi Senin 7 Des (berjalan)_
 
 Peluang indeks naik **46%**, turun **54%** (skor −2,0 dari ±10, keyakinan 78%, 94% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
-**Catatan:** Volatilitas tinggi membuat arah lebih mudah berbalik; Bias bearish kuat, tetapi struktur harga NQ berbalik: Harga tertolak di bearish FVG 26,670–26,757. Liquidity sweep di bawah 26,378 lalu ditolak (3 jam lalu). Skor dipangkas dari -7.3 menjadi -2.0.
+**Catatan:** Volatilitas tinggi membuat arah lebih mudah berbalik; Bias bearish kuat, tetapi struktur harga NQ berbalik: Harga tertolak di bearish FVG 26,670–26,757. Liquidity sweep di bawah 26,378 lalu ditolak (3 jam lalu). Skor dipangkas dari -7.2 menjadi -2.0.
 
 ## Alasan utama
 - **Berita berbobot** (−2,55): Skor rata-rata −2,04 dari 32 kejadian bernilai; 6% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Futures Nasdaq-100** (−2,00): −1,77% dari penutupan sebelumnya (26.461,25). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
-- **Semikonduktor (SOX)** (−1,00): −3,94% dari penutupan sebelumnya (8.994,05). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
-- **VIX (volatilitas)** (−0,60): 23,42 (+8,1% dari sesi sebelumnya); VXN (Nasdaq-100) 30,33. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
-- **Futures S&P 500** (−0,50): −1,11% dari penutupan sebelumnya (7.224,00). S&P 500 ikut melemah, jadi tekanan meluas melampaui teknologi.
+- **Futures Nasdaq-100** (−2,00): −1,74% dari penutupan sebelumnya (26.470,00). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
+- **Semikonduktor (SOX)** (−1,00): −3,98% dari penutupan sebelumnya (8.990,30). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
+- **VIX (volatilitas)** (−0,60): 23,36 (+7,8% dari sesi sebelumnya); VXN (Nasdaq-100) 30,33. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
+- **Futures S&P 500** (−0,50): −1,10% dari penutupan sebelumnya (7.224,50). S&P 500 ikut melemah, jadi tekanan meluas melampaui teknologi.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −2,04 dari 32 kejadian bernilai; 6% bobot bullish | −1,70 | 30% | −2,55 |
-| Futures Nasdaq-100 | −1,77% dari penutupan sebelumnya (26.461,25) | −2,00 | 20% | −2,00 |
-| Futures S&P 500 | −1,11% dari penutupan sebelumnya (7.224,00) | −2,00 | 5% | −0,50 |
-| Semikonduktor (SOX) | −3,94% dari penutupan sebelumnya (8.994,05) | −2,00 | 10% | −1,00 |
+| Futures Nasdaq-100 | −1,74% dari penutupan sebelumnya (26.470,00) | −2,00 | 20% | −2,00 |
+| Futures S&P 500 | −1,10% dari penutupan sebelumnya (7.224,50) | −2,00 | 5% | −0,50 |
+| Semikonduktor (SOX) | −3,98% dari penutupan sebelumnya (8.990,30) | −2,00 | 10% | −1,00 |
 | Yield obligasi 10 tahun | 5,004% (−1,8 bp dari sesi sebelumnya) | −0,05 | 10% | −0,03 |
-| VIX (volatilitas) | 23,42 (+8,1% dari sesi sebelumnya); VXN (Nasdaq-100) 30,33 | −1,20 | 10% | −0,60 |
-| Minyak Brent | $89,64 (−2,17% dari sesi sebelumnya) | +1,08 | 5% | +0,27 |
+| VIX (volatilitas) | 23,36 (+7,8% dari sesi sebelumnya); VXN (Nasdaq-100) 30,33 | −1,20 | 10% | −0,60 |
+| Minyak Brent | $89,63 (−2,18% dari sesi sebelumnya) | +1,09 | 5% | +0,27 |
 | Indeks dolar | −0,25% dari penutupan sebelumnya (104,64) | −0,62 | 5% | −0,15 |
-| Tren Nasdaq 5 sesi | −2,75% dalam 5 sesi; 14,1% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
+| Tren Nasdaq 5 sesi | −2,71% dalam 5 sesi; 14,1% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
 
 ## Level hari ini
 Pivot 24.260; resistensi 24.458 / 24.728; support 23.990 / 23.792.
-Perkiraan pembukaan dari futures: 23.759 (−1,77%).
+Perkiraan pembukaan dari futures: 23.766 (−1,74%).
 Rentang wajar 1σ (VXN): 23.725 sampai 24.649.
 
 ## Berita paling berdampak
@@ -35,7 +35,7 @@ Rentang wajar 1σ (VXN): 23.725 sampai 24.649.
 - **−2,1** Tesla Stock Crashes as SpaceX Merger Talks End—What Happens to Their $1.4 Billion in Bitcoin? (Yahoo Finance). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,9** Tesla stock sinks after SpaceX merger talks end. What investors can expect next (CNBC). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,8** Alphabet, Apple, and Amazon Stocks Are Beating the Tech Slump (Barron's). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
-- **+1,6** Trump Says Housing Market Is ‘Dead’ as He Calls for Fed Interest Rate Cuts (Realtor.com). Peluang pelonggaran menurunkan biaya modal dan menopang valuasi saham growth.
+- **+1,7** Trump demands ‘giant’ Fed rate cut days before expected hike, claiming no inflation and ‘dead’ housing market (Florida’s Voice). Peluang pelonggaran menurunkan biaya modal dan menopang valuasi saham growth.
 - **−1,6** CoreWeave, Nebius, and Iren stocks sink as analyst cuts neocloud spending forecast (Yahoo Finance). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,5** Stock Market Today, Dec. 7: Nasdaq Slides as Nvidia's Troubles Deepen and Tesla Plunges 10% on SpaceX Merger Fallout (Nasdaq). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,4** Why oil prices have plunged 20% while the Strait of Hormuz is still blocked (Business Insider). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
