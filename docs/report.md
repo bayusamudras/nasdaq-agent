@@ -1,7 +1,7 @@
 # Bias Nasdaq: BEARISH
-_Diperbarui 2026-12-08T09:05:58+07:00 · sesi Selasa 8 Des (pra-buka)_
+_Diperbarui 2026-12-08T09:06:58+07:00 · sesi Selasa 8 Des (pra-buka)_
 
-Peluang indeks naik **26%**, turun **74%** (skor −7,5 dari ±10, keyakinan 80%, 100% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **26%**, turun **74%** (skor −7,6 dari ±10, keyakinan 80%, 100% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 **Catatan:** Volatilitas tinggi membuat arah lebih mudah berbalik
 
@@ -15,18 +15,18 @@ Peluang indeks naik **26%**, turun **74%** (skor −7,5 dari ±10, keyakinan 80%
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −2,27 dari 37 kejadian bernilai; 2% bobot bullish | −1,89 | 30% | −2,83 |
-| Futures Nasdaq-100 | +0,05% dari penutupan sebelumnya (26.505,25) | +0,10 | 20% | +0,10 |
-| Futures S&P 500 | −0,07% dari penutupan sebelumnya (7.226,00) | −0,18 | 5% | −0,04 |
+| Futures Nasdaq-100 | +0,04% dari penutupan sebelumnya (26.500,50) | +0,08 | 20% | +0,08 |
+| Futures S&P 500 | −0,08% dari penutupan sebelumnya (7.225,25) | −0,20 | 5% | −0,05 |
 | Semikonduktor (SOX) | −3,96% dari penutupan sebelumnya (8.991,85) | −2,00 | 10% | −1,00 |
 | Yield obligasi 10 tahun | 5,004% (−1,8 bp dari sesi sebelumnya) | −0,05 | 10% | −0,03 |
 | VIX (volatilitas) | 23,26 (+7,3% dari sesi sebelumnya); VXN (Nasdaq-100) 30,33 | −1,20 | 10% | −0,60 |
-| Minyak Brent | $89,59 (−0,33% dari sesi sebelumnya) | +0,17 | 5% | +0,04 |
-| Indeks dolar | −0,23% dari penutupan sebelumnya (104,66) | −0,57 | 5% | −0,14 |
+| Minyak Brent | $89,56 (−0,37% dari sesi sebelumnya) | +0,18 | 5% | +0,04 |
+| Indeks dolar | −0,22% dari penutupan sebelumnya (104,67) | −0,55 | 5% | −0,14 |
 | Tren Nasdaq 5 sesi | −2,67% dalam 5 sesi; 14,1% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
 
 ## Level hari ini
 Pivot 23.839; resistensi 23.958 / 24.091; support 23.707 / 23.588.
-Perkiraan pembukaan dari futures: 23.838 (+0,05%).
+Perkiraan pembukaan dari futures: 23.836 (+0,04%).
 Rentang wajar 1σ (VXN): 23.371 sampai 24.281.
 
 ## Berita paling berdampak
