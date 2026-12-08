@@ -1,5 +1,5 @@
 # Bias Nasdaq: BEARISH
-_Diperbarui 2026-12-08T07:35:29+07:00 · sesi Selasa 8 Des (pra-buka)_
+_Diperbarui 2026-12-08T07:36:29+07:00 · sesi Selasa 8 Des (pra-buka)_
 
 Peluang indeks naik **20%**, turun **80%** (skor −9,5 dari ±10, keyakinan 80%, 94% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
@@ -7,7 +7,7 @@ Peluang indeks naik **20%**, turun **80%** (skor −9,5 dari ±10, keyakinan 80%
 
 ## Alasan utama
 - **Berita berbobot** (−2,31): Skor rata-rata −1,85 dari 38 kejadian bernilai; 8% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Futures Nasdaq-100** (−2,00): −1,75% dari penutupan sebelumnya (26.467,25). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
+- **Futures Nasdaq-100** (−2,00): −1,75% dari penutupan sebelumnya (26.466,25). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
 - **Semikonduktor (SOX)** (−1,00): −3,96% dari penutupan sebelumnya (8.991,85). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
 - **VIX (volatilitas)** (−0,60): 23,26 (+7,3% dari sesi sebelumnya); VXN (Nasdaq-100) 30,33. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
 - **Futures S&P 500** (−0,50): −1,15% dari penutupan sebelumnya (7.221,25). S&P 500 ikut melemah, jadi tekanan meluas melampaui teknologi.
@@ -16,7 +16,7 @@ Peluang indeks naik **20%**, turun **80%** (skor −9,5 dari ±10, keyakinan 80%
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −1,85 dari 38 kejadian bernilai; 8% bobot bullish | −1,54 | 30% | −2,31 |
-| Futures Nasdaq-100 | −1,75% dari penutupan sebelumnya (26.467,25) | −2,00 | 20% | −2,00 |
+| Futures Nasdaq-100 | −1,75% dari penutupan sebelumnya (26.466,25) | −2,00 | 20% | −2,00 |
 | Futures S&P 500 | −1,15% dari penutupan sebelumnya (7.221,25) | −2,00 | 5% | −0,50 |
 | Semikonduktor (SOX) | −3,96% dari penutupan sebelumnya (8.991,85) | −2,00 | 10% | −1,00 |
 | Yield obligasi 10 tahun | 5,004% (−1,8 bp dari sesi sebelumnya) | −0,05 | 10% | −0,03 |
