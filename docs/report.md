@@ -1,27 +1,27 @@
 # Bias Nasdaq: BEARISH
-_Diperbarui 2026-12-08T17:37:34+07:00 · sesi Selasa 8 Des (pra-buka)_
+_Diperbarui 2026-12-08T17:38:34+07:00 · sesi Selasa 8 Des (pra-buka)_
 
-Peluang indeks naik **31%**, turun **69%** (skor −6,1 dari ±10, keyakinan 74%, 65% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **32%**, turun **68%** (skor −5,9 dari ±10, keyakinan 74%, 65% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 **Catatan:** Volatilitas tinggi membuat arah lebih mudah berbalik
 
 ## Alasan utama
-- **Berita berbobot** (−2,25): Skor rata-rata −1,80 dari 28 kejadian bernilai; 10% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Berita berbobot** (−1,97): Skor rata-rata −1,57 dari 28 kejadian bernilai; 16% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
 - **Semikonduktor (SOX)** (−1,00): −3,96% dari penutupan sebelumnya (8.991,85). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
-- **Futures Nasdaq-100** (+0,96): +0,48% dari penutupan sebelumnya (26.617,50). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
-- **VIX (volatilitas)** (−0,60): 22,29 (−4,2% dari sesi sebelumnya); VXN (Nasdaq-100) 32,44. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
+- **Futures Nasdaq-100** (+0,96): +0,48% dari penutupan sebelumnya (26.618,50). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **VIX (volatilitas)** (−0,60): 22,31 (−4,1% dari sesi sebelumnya); VXN (Nasdaq-100) 32,44. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
 - **Tren Nasdaq 5 sesi** (−0,50): −2,67% dalam 5 sesi; 14,1% di bawah puncak 52 minggu. Indeks melemah selama lima sesi terakhir, dan momentum jual cenderung berlanjut.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −1,80 dari 28 kejadian bernilai; 10% bobot bullish | −1,50 | 30% | −2,25 |
-| Futures Nasdaq-100 | +0,48% dari penutupan sebelumnya (26.617,50) | +0,96 | 20% | +0,96 |
-| Futures S&P 500 | +0,30% dari penutupan sebelumnya (7.252,75) | +0,75 | 5% | +0,19 |
+| Berita berbobot | skor rata-rata −1,57 dari 28 kejadian bernilai; 16% bobot bullish | −1,31 | 30% | −1,97 |
+| Futures Nasdaq-100 | +0,48% dari penutupan sebelumnya (26.618,50) | +0,96 | 20% | +0,96 |
+| Futures S&P 500 | +0,28% dari penutupan sebelumnya (7.251,50) | +0,70 | 5% | +0,18 |
 | Semikonduktor (SOX) | −3,96% dari penutupan sebelumnya (8.991,85) | −2,00 | 10% | −1,00 |
 | Yield obligasi 10 tahun | 5,004% (−1,8 bp dari sesi sebelumnya) | −0,05 | 10% | −0,03 |
-| VIX (volatilitas) | 22,29 (−4,2% dari sesi sebelumnya); VXN (Nasdaq-100) 32,44 | −1,20 | 10% | −0,60 |
-| Minyak Brent | $89,99 (+0,11% dari sesi sebelumnya) | −0,06 | 5% | −0,01 |
+| VIX (volatilitas) | 22,31 (−4,1% dari sesi sebelumnya); VXN (Nasdaq-100) 32,44 | −1,20 | 10% | −0,60 |
+| Minyak Brent | $90,09 (+0,22% dari sesi sebelumnya) | −0,11 | 5% | −0,03 |
 | Indeks dolar | +0,11% dari penutupan sebelumnya (104,75) | +0,27 | 5% | +0,07 |
 | Tren Nasdaq 5 sesi | −2,67% dalam 5 sesi; 14,1% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
 
@@ -38,11 +38,11 @@ Rentang wajar 1σ (VXN): 23.339 sampai 24.313.
 - **+1,2** Trump Wants Warsh to Deliver 'Giant' Rate Cut (Correct) (Moomoo). Peluang pelonggaran menurunkan biaya modal dan menopang valuasi saham growth.
 - **−1,2** Trump Threatens Tariffs Up to 300% Targeting South Korea, Samsung and SK Hynix at Risk (WEEX). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,1** AI Investment Frenzy Puts Big Tech Cash Flow on Alert as Capex Overtakes Operating Cash Flow for First Time (BigGo Finance). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
+- **+1,1** Oil prices fall as supply concerns outweigh Hormuz risks (سانا). Minyak lebih murah dan risiko Timur Tengah yang mereda meredakan inflasi, membuka ruang bagi Fed, dan menaikkan selera risiko.
 - **+1,0** Oil Falls For Fourth Session Despite Fresh Strait Of Hormuz Threats (BusinessToday Malaysia). Minyak lebih murah dan risiko Timur Tengah yang mereda meredakan inflasi, membuka ruang bagi Fed, dan menaikkan selera risiko.
 - **−1,0** Here's Why Tesla Stock Crashed Today (Nasdaq). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,0** Tesla Stock Plunged After the SpaceX Merger Talks Ended. History Says What Usually Follows a Drop This Steep. (The Motley Fool). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,0** US Stock Market Trends (December 8): Tesla Plunges 10%, NVIDIA Falls for Fourth Consecutive Session With Cumulative Dro… (深潮TechFlow). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
-- **−0,9** Trump Says Warsh Has 'Never Seen an Economy Like This.' So Why Is a Rate Hike Expected? (Yahoo Finance). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 
 ## Kalender risiko
 - 2026-12-09: Keputusan suku bunga FOMC (tinggi)
