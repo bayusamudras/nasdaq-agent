@@ -1,5 +1,5 @@
 # Bias Nasdaq: BEARISH
-_Diperbarui 2026-12-08T08:12:39+07:00 · sesi Selasa 8 Des (pra-buka)_
+_Diperbarui 2026-12-08T08:13:39+07:00 · sesi Selasa 8 Des (pra-buka)_
 
 Peluang indeks naik **20%**, turun **80%** (skor −9,8 dari ±10, keyakinan 80%, 94% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
@@ -7,27 +7,27 @@ Peluang indeks naik **20%**, turun **80%** (skor −9,8 dari ±10, keyakinan 80%
 
 ## Alasan utama
 - **Berita berbobot** (−2,43): Skor rata-rata −1,94 dari 37 kejadian bernilai; 7% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Futures Nasdaq-100** (−2,00): −1,83% dari penutupan sebelumnya (26.444,50). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
+- **Futures Nasdaq-100** (−2,00): −1,81% dari penutupan sebelumnya (26.450,25). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
 - **Semikonduktor (SOX)** (−1,00): −3,96% dari penutupan sebelumnya (8.991,85). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
 - **VIX (volatilitas)** (−0,60): 23,26 (+7,3% dari sesi sebelumnya); VXN (Nasdaq-100) 30,33. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
-- **Futures S&P 500** (−0,50): −1,18% dari penutupan sebelumnya (7.218,75). S&P 500 ikut melemah, jadi tekanan meluas melampaui teknologi.
+- **Futures S&P 500** (−0,50): −1,15% dari penutupan sebelumnya (7.221,25). S&P 500 ikut melemah, jadi tekanan meluas melampaui teknologi.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −1,94 dari 37 kejadian bernilai; 7% bobot bullish | −1,62 | 30% | −2,43 |
-| Futures Nasdaq-100 | −1,83% dari penutupan sebelumnya (26.444,50) | −2,00 | 20% | −2,00 |
-| Futures S&P 500 | −1,18% dari penutupan sebelumnya (7.218,75) | −2,00 | 5% | −0,50 |
+| Futures Nasdaq-100 | −1,81% dari penutupan sebelumnya (26.450,25) | −2,00 | 20% | −2,00 |
+| Futures S&P 500 | −1,15% dari penutupan sebelumnya (7.221,25) | −2,00 | 5% | −0,50 |
 | Semikonduktor (SOX) | −3,96% dari penutupan sebelumnya (8.991,85) | −2,00 | 10% | −1,00 |
 | Yield obligasi 10 tahun | 5,004% (−1,8 bp dari sesi sebelumnya) | −0,05 | 10% | −0,03 |
 | VIX (volatilitas) | 23,26 (+7,3% dari sesi sebelumnya); VXN (Nasdaq-100) 30,33 | −1,20 | 10% | −0,60 |
-| Minyak Brent | $89,20 (−2,65% dari sesi sebelumnya) | +1,32 | 5% | +0,33 |
-| Indeks dolar | −0,25% dari penutupan sebelumnya (104,64) | −0,62 | 5% | −0,15 |
+| Minyak Brent | $89,24 (−2,61% dari sesi sebelumnya) | +1,30 | 5% | +0,33 |
+| Indeks dolar | −0,24% dari penutupan sebelumnya (104,65) | −0,60 | 5% | −0,15 |
 | Tren Nasdaq 5 sesi | −2,67% dalam 5 sesi; 14,1% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
 
 ## Level hari ini
 Pivot 23.839; resistensi 23.958 / 24.091; support 23.707 / 23.588.
-Perkiraan pembukaan dari futures: 23.390 (−1,83%).
+Perkiraan pembukaan dari futures: 23.395 (−1,81%).
 Rentang wajar 1σ (VXN): 23.371 sampai 24.281.
 
 ## Berita paling berdampak
@@ -38,7 +38,7 @@ Rentang wajar 1σ (VXN): 23.371 sampai 24.281.
 - **−1,5** Dow Falls for Third Straight Session, Down 340 Points as Nvidia Plunge Hits AI Trade (BigGo Finance). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,4** Nvidia, Tesla Double Whammy Drags New York Markets Lower; Philadelphia Semiconductor Index Plunges 4% (BigGo Finance). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,4** Tesla stock sinks after SpaceX merger talks end. What investors can expect next (CNBC). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
-- **−1,4** Alphabet, Apple, and Amazon Stocks Are Beating the Tech Slump (Barron's). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
+- **−1,3** Alphabet, Apple, and Amazon Stocks Are Beating the Tech Slump (Barron's). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,2** AI Capex 'Chicken Game' Shows Cracks: Anthropic's Rise, Price Collapse, Algorithmic Efficiency Emerge as Key Variables (BigGo Finance). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
 - **−1,2** Bloomberg Slashes AI Capex Forecasts: The $1.27 Trillion Reality Check (The Dark Side Of The Boom). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
 - **−1,2** Jobs report may resurface Fed debate over health of US labor market but won't stop rate hike (Reuters). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
