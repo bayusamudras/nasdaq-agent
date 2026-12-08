@@ -1,31 +1,31 @@
 # Bias Nasdaq: BEARISH
-_Diperbarui 2026-12-09T02:08:47+07:00 · sesi Selasa 8 Des (berjalan)_
+_Diperbarui 2026-12-09T02:09:58+07:00 · sesi Selasa 8 Des (berjalan)_
 
-Peluang indeks naik **33%**, turun **67%** (skor −5,4 dari ±10, keyakinan 67%, 58% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **34%**, turun **66%** (skor −5,2 dari ±10, keyakinan 67%, 60% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 **Catatan:** Ada rilis berdampak tinggi dalam 24 jam: Keputusan suku bunga FOMC
 
 ## Alasan utama
-- **Futures Nasdaq-100** (+1,36): +0,68% dari penutupan sebelumnya (26.671,00). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
-- **Berita berbobot** (−1,33): Skor rata-rata −1,07 dari 33 kejadian bernilai; 31% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Futures Nasdaq-100** (+1,42): +0,71% dari penutupan sebelumnya (26.677,75). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Berita berbobot** (−1,19): Skor rata-rata −0,94 dari 33 kejadian bernilai; 33% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
 - **Tren Nasdaq 5 sesi** (−0,50): −3,16% dalam 5 sesi; 13,4% di bawah puncak 52 minggu. Indeks melemah selama lima sesi terakhir, dan momentum jual cenderung berlanjut.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −1,07 dari 33 kejadian bernilai; 31% bobot bullish | −0,89 | 30% | −1,33 |
-| Futures Nasdaq-100 | +0,68% dari penutupan sebelumnya (26.671,00) | +1,36 | 20% | +1,36 |
-| Futures S&P 500 | +0,32% dari penutupan sebelumnya (7.254,25) | +0,80 | 5% | +0,20 |
-| Semikonduktor (SOX) | −0,28% dari penutupan sebelumnya (8.966,39) | −0,28 | 10% | −0,14 |
+| Berita berbobot | skor rata-rata −0,94 dari 33 kejadian bernilai; 33% bobot bullish | −0,79 | 30% | −1,19 |
+| Futures Nasdaq-100 | +0,71% dari penutupan sebelumnya (26.677,75) | +1,42 | 20% | +1,42 |
+| Futures S&P 500 | +0,35% dari penutupan sebelumnya (7.256,75) | +0,87 | 5% | +0,22 |
+| Semikonduktor (SOX) | −0,29% dari penutupan sebelumnya (8.966,08) | −0,29 | 10% | −0,14 |
 | Yield obligasi 10 tahun | 4,985% (−1,9 bp dari sesi sebelumnya) | +0,47 | 10% | +0,23 |
-| VIX (volatilitas) | 21,75 (−6,5% dari sesi sebelumnya); VXN (Nasdaq-100) 32,44 | −0,50 | 10% | −0,25 |
-| Minyak Brent | $90,33 (+0,49% dari sesi sebelumnya) | −0,24 | 5% | −0,06 |
-| Indeks dolar | +0,10% dari penutupan sebelumnya (104,74) | +0,25 | 5% | +0,06 |
+| VIX (volatilitas) | 21,78 (−6,4% dari sesi sebelumnya); VXN (Nasdaq-100) 32,44 | −0,50 | 10% | −0,25 |
+| Minyak Brent | $90,37 (+0,53% dari sesi sebelumnya) | −0,27 | 5% | −0,07 |
+| Indeks dolar | +0,10% dari penutupan sebelumnya (104,75) | +0,25 | 5% | +0,06 |
 | Tren Nasdaq 5 sesi | −3,16% dalam 5 sesi; 13,4% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
 
 ## Level hari ini
 Pivot 23.839; resistensi 23.958 / 24.091; support 23.707 / 23.588.
-Perkiraan pembukaan dari futures: 23.988 (+0,68%).
+Perkiraan pembukaan dari futures: 23.995 (+0,71%).
 Rentang wajar 1σ (VXN): 23.339 sampai 24.313.
 
 ## Berita paling berdampak
@@ -39,8 +39,8 @@ Rentang wajar 1σ (VXN): 23.339 sampai 24.313.
 - **−1,1** Tesla Stock Crashed 10.4 Percent After the SpaceX Deal Died. The Selloff Exposed Another Risk (Inc.com). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,1** Why Is the Kospi Up 2% at 5,328 as Seoul Plays Down a 25% US Tariff Threat for Korea (NYSEARCA:EWY)? (kalkine.ca). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,1** Bloomberg Intelligence Slashes Neocloud Spending Outlook 40% As Rate Hikes Widen AI's Capital Divide For Nvidia (NASDAQ: NVDA), Microsoft (NASDAQ: MSFT) And Rivals (Foreign Policy Journal). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
-- **−0,9** Bloomberg Cuts Neocloud Capex Forecast by 40% Amid Financing Constraints (KuCoin). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
 - **−0,9** Oil Prices Rise for a Fifth Day on Supply Concerns Amid Chokepoint Threats (EnergyNow.com). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
+- **−0,9** Tesla stock falls after SpaceX merger cancellation triggers downgrade (Investing.com). Penurunan peringkat menggerakkan arus dana institusi keluar dari saham itu. Dampak ke indeks kecil kecuali emitennya mega-cap.
 
 ## Kalender risiko
 - 2026-12-09: Keputusan suku bunga FOMC (tinggi)
