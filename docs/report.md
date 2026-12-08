@@ -1,5 +1,5 @@
 # Bias Nasdaq: BEARISH
-_Diperbarui 2026-12-08T07:16:21+07:00 · sesi Selasa 8 Des (pra-buka)_
+_Diperbarui 2026-12-08T07:17:20+07:00 · sesi Selasa 8 Des (pra-buka)_
 
 Peluang indeks naik **21%**, turun **79%** (skor −9,4 dari ±10, keyakinan 80%, 94% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
@@ -7,27 +7,27 @@ Peluang indeks naik **21%**, turun **79%** (skor −9,4 dari ±10, keyakinan 80%
 
 ## Alasan utama
 - **Berita berbobot** (−2,23): Skor rata-rata −1,79 dari 36 kejadian bernilai; 11% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Futures Nasdaq-100** (−2,00): −1,79% dari penutupan sebelumnya (26.455,00). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
+- **Futures Nasdaq-100** (−2,00): −1,84% dari penutupan sebelumnya (26.441,75). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
 - **Semikonduktor (SOX)** (−1,00): −3,96% dari penutupan sebelumnya (8.991,85). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
 - **VIX (volatilitas)** (−0,60): 23,26 (+7,3% dari sesi sebelumnya); VXN (Nasdaq-100) 30,33. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
-- **Futures S&P 500** (−0,50): −1,20% dari penutupan sebelumnya (7.217,25). S&P 500 ikut melemah, jadi tekanan meluas melampaui teknologi.
+- **Futures S&P 500** (−0,50): −1,22% dari penutupan sebelumnya (7.215,75). S&P 500 ikut melemah, jadi tekanan meluas melampaui teknologi.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −1,79 dari 36 kejadian bernilai; 11% bobot bullish | −1,49 | 30% | −2,23 |
-| Futures Nasdaq-100 | −1,79% dari penutupan sebelumnya (26.455,00) | −2,00 | 20% | −2,00 |
-| Futures S&P 500 | −1,20% dari penutupan sebelumnya (7.217,25) | −2,00 | 5% | −0,50 |
+| Futures Nasdaq-100 | −1,84% dari penutupan sebelumnya (26.441,75) | −2,00 | 20% | −2,00 |
+| Futures S&P 500 | −1,22% dari penutupan sebelumnya (7.215,75) | −2,00 | 5% | −0,50 |
 | Semikonduktor (SOX) | −3,96% dari penutupan sebelumnya (8.991,85) | −2,00 | 10% | −1,00 |
 | Yield obligasi 10 tahun | 5,004% (−1,8 bp dari sesi sebelumnya) | −0,05 | 10% | −0,03 |
 | VIX (volatilitas) | 23,26 (+7,3% dari sesi sebelumnya); VXN (Nasdaq-100) 30,33 | −1,20 | 10% | −0,60 |
-| Minyak Brent | $89,33 (−2,51% dari sesi sebelumnya) | +1,25 | 5% | +0,31 |
+| Minyak Brent | $89,36 (−2,48% dari sesi sebelumnya) | +1,24 | 5% | +0,31 |
 | Indeks dolar | −0,21% dari penutupan sebelumnya (104,67) | −0,52 | 5% | −0,13 |
 | Tren Nasdaq 5 sesi | −2,67% dalam 5 sesi; 14,1% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
 
 ## Level hari ini
 Pivot 23.839; resistensi 23.958 / 24.091; support 23.707 / 23.588.
-Perkiraan pembukaan dari futures: 23.400 (−1,79%).
+Perkiraan pembukaan dari futures: 23.388 (−1,84%).
 Rentang wajar 1σ (VXN): 23.371 sampai 24.281.
 
 ## Berita paling berdampak
@@ -36,7 +36,7 @@ Rentang wajar 1σ (VXN): 23.371 sampai 24.281.
 - **−1,8** Trump Says Warsh Has 'Never Seen an Economy Like This.' So Why Is a Rate Hike Expected? (Yahoo Finance). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−1,8** Tesla stock sinks after SpaceX merger talks end. What investors can expect next (CNBC). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,6** Tesla and Nvidia Plunge as U.S. Tech Stocks Wobble (조선일보). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
-- **−1,6** Nvidia, Tesla Double Whammy Drags New York Markets Lower; Philadelphia Semiconductor Index Plunges 4% (BigGo Finance). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
+- **−1,5** Nvidia, Tesla Double Whammy Drags New York Markets Lower; Philadelphia Semiconductor Index Plunges 4% (BigGo Finance). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,4** Alphabet, Apple, and Amazon Stocks Are Beating the Tech Slump (Barron's). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,3** Jobs report may resurface Fed debate over health of US labor market but won't stop rate hike (Reuters). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−1,3** Stock Market Today, Dec. 7: Nasdaq Tumbles as Nvidia's CEO Controversy and Anthropic's AI Slowdown Warning Rattle Wall Street (Nasdaq). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
