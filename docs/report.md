@@ -1,5 +1,5 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-09T05:25:05+07:00 · sesi Rabu 9 Des (pra-buka)_
+_Diperbarui 2026-12-09T05:26:05+07:00 · sesi Rabu 9 Des (pra-buka)_
 
 Peluang indeks naik **46%**, turun **54%** (skor −2,0 dari ±10, keyakinan 64%, 70% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
@@ -21,7 +21,7 @@ Peluang indeks naik **46%**, turun **54%** (skor −2,0 dari ±10, keyakinan 64%
 | Yield obligasi 10 tahun | 5,004% (0,0 bp dari sesi sebelumnya) | −0,50 | 10% | −0,25 |
 | VIX (volatilitas) | 21,83 (−6,2% dari sesi sebelumnya); VXN (Nasdaq-100) 32,44 | −0,50 | 10% | −0,25 |
 | Minyak Brent | $90,72 (+0,92% dari sesi sebelumnya) | −0,46 | 5% | −0,12 |
-| Indeks dolar | +0,10% dari penutupan sebelumnya (104,74) | +0,25 | 5% | +0,06 |
+| Indeks dolar | +0,10% dari penutupan sebelumnya (104,75) | +0,25 | 5% | +0,06 |
 | Tren Nasdaq 5 sesi | −3,12% dalam 5 sesi; 13,3% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
 
 ## Level hari ini
@@ -34,7 +34,7 @@ Rentang wajar 1σ (VXN): 23.535 sampai 24.517.
 - **−1,9** Nvidia, Oracle, CoreWeave Bonds Slump Below Par on AI Spending Fears (JournalArta). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
 - **−1,6** AI Chip Stocks: Nvidia, AMD and Broadcom Attempt Recovery After Selloff (CryptoRank). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,3** Fed interest rate hike anticipated with inflation remaining stubbornly persistent (Mainline Media News). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
-- **−1,3** US Launches Section 301 Investigation into Vietnam with Proposed 35% Tariff; Taiwan External Trade Development Council Flags Two Major Tariff Risks for Taiwanese Manufacturers (BigGo Finance). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
+- **−1,2** US Launches Section 301 Investigation into Vietnam with Proposed 35% Tariff; Taiwan External Trade Development Council Flags Two Major Tariff Risks for Taiwanese Manufacturers (BigGo Finance). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,0** Citi's Tyler Radke Still Sees $270 for Oracle Even After Cutting His Target. The Stock Is Up 2% After a 50% Tumble This Year. Here's What It Means for a 65-Year-Old With $100,000 in Oracle (24/7 Wall St.). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−0,9** Why Vera Therapeutics Stock Slumped Today (Nasdaq). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−0,9** Tesla Stock Crashed 10.4 Percent After the SpaceX Deal Died. The Selloff Exposed Another Risk (Inc.com). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
