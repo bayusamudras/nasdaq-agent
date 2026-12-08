@@ -1,33 +1,33 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-08T19:29:19+07:00 · sesi Selasa 8 Des (pra-buka)_
+_Diperbarui 2026-12-08T19:30:19+07:00 · sesi Selasa 8 Des (pra-buka)_
 
 Peluang indeks naik **46%**, turun **54%** (skor −2,0 dari ±10, keyakinan 65%, 67% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
-**Catatan:** Volatilitas tinggi membuat arah lebih mudah berbalik; Bias bearish kuat, tetapi struktur harga NQ berbalik: Harga tertahan di bullish FVG 26,669–26,688. Skor dipangkas dari -5.6 menjadi -2.0.
+**Catatan:** Volatilitas tinggi membuat arah lebih mudah berbalik; Bias bearish kuat, tetapi struktur harga NQ berbalik: Harga tertahan di bullish FVG 26,669–26,688. Skor dipangkas dari -6.6 menjadi -2.0.
 
 ## Alasan utama
-- **Berita berbobot** (−1,75): Skor rata-rata −1,41 dari 31 kejadian bernilai; 24% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Futures Nasdaq-100** (+1,62): +0,81% dari penutupan sebelumnya (26.705,00). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Futures Nasdaq-100** (+1,64): +0,82% dari penutupan sebelumnya (26.708,50). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Berita berbobot** (−1,53): Skor rata-rata −1,22 dari 34 kejadian bernilai; 29% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
 - **Semikonduktor (SOX)** (−1,00): −3,96% dari penutupan sebelumnya (8.991,85). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
-- **VIX (volatilitas)** (−0,60): 22,23 (−4,4% dari sesi sebelumnya); VXN (Nasdaq-100) 32,44. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
+- **VIX (volatilitas)** (−0,60): 22,24 (−4,4% dari sesi sebelumnya); VXN (Nasdaq-100) 32,44. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
 - **Tren Nasdaq 5 sesi** (−0,50): −2,67% dalam 5 sesi; 14,1% di bawah puncak 52 minggu. Indeks melemah selama lima sesi terakhir, dan momentum jual cenderung berlanjut.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −1,41 dari 31 kejadian bernilai; 24% bobot bullish | −1,17 | 30% | −1,75 |
-| Futures Nasdaq-100 | +0,81% dari penutupan sebelumnya (26.705,00) | +1,62 | 20% | +1,62 |
-| Futures S&P 500 | +0,48% dari penutupan sebelumnya (7.265,75) | +1,20 | 5% | +0,30 |
+| Berita berbobot | skor rata-rata −1,22 dari 34 kejadian bernilai; 29% bobot bullish | −1,02 | 30% | −1,53 |
+| Futures Nasdaq-100 | +0,82% dari penutupan sebelumnya (26.708,50) | +1,64 | 20% | +1,64 |
+| Futures S&P 500 | +0,49% dari penutupan sebelumnya (7.267,00) | +1,22 | 5% | +0,30 |
 | Semikonduktor (SOX) | −3,96% dari penutupan sebelumnya (8.991,85) | −2,00 | 10% | −1,00 |
 | Yield obligasi 10 tahun | 5,004% (−1,8 bp dari sesi sebelumnya) | −0,05 | 10% | −0,03 |
-| VIX (volatilitas) | 22,23 (−4,4% dari sesi sebelumnya); VXN (Nasdaq-100) 32,44 | −1,20 | 10% | −0,60 |
-| Minyak Brent | $90,44 (+0,61% dari sesi sebelumnya) | −0,30 | 5% | −0,07 |
+| VIX (volatilitas) | 22,24 (−4,4% dari sesi sebelumnya); VXN (Nasdaq-100) 32,44 | −1,20 | 10% | −0,60 |
+| Minyak Brent | $90,45 (+0,62% dari sesi sebelumnya) | −0,31 | 5% | −0,08 |
 | Indeks dolar | +0,27% dari penutupan sebelumnya (104,93) | +0,68 | 5% | +0,17 |
 | Tren Nasdaq 5 sesi | −2,67% dalam 5 sesi; 14,1% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
 
 ## Level hari ini
 Pivot 23.839; resistensi 23.958 / 24.091; support 23.707 / 23.588.
-Perkiraan pembukaan dari futures: 24.019 (+0,81%).
+Perkiraan pembukaan dari futures: 24.021 (+0,82%).
 Rentang wajar 1σ (VXN): 23.339 sampai 24.313.
 
 ## Berita paling berdampak
@@ -41,7 +41,7 @@ Rentang wajar 1σ (VXN): 23.339 sampai 24.313.
 - **−1,3** Fed December Decision: David Rosenberg Warns Rate Hike Would Come Amid Weakest Job Growth In 30 Years, While James Thorne Backs Trump’s Call For A Cut (TradingView). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−1,2** Fed interest rate hike anticipated with inflation remaining stubbornly persistent (Times Union). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−1,2** Advanced chips: Taiwan plans tough export curbs (News Today). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
-- **+1,1** Trump Wants Warsh to Deliver 'Giant' Rate Cut (Correct) (Moomoo). Peluang pelonggaran menurunkan biaya modal dan menopang valuasi saham growth.
+- **+1,1** Nvidia’s Rally Sets Up a Bigger Test Ahead of Earnings (Investing.com). Pemulihan harga menandakan pembeli masuk. Rebound setelah aksi jual besar sering tidak berlanjut tanpa katalis baru.
 - **−1,1** Tesla stock falls after SpaceX merger cancellation triggers downgrade (Investing.com). Penurunan peringkat menggerakkan arus dana institusi keluar dari saham itu. Dampak ke indeks kecil kecuali emitennya mega-cap.
 
 ## Kalender risiko
