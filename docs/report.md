@@ -1,5 +1,5 @@
 # Bias Nasdaq: BEARISH
-_Diperbarui 2026-12-08T19:17:08+07:00 · sesi Selasa 8 Des (pra-buka)_
+_Diperbarui 2026-12-08T19:18:08+07:00 · sesi Selasa 8 Des (pra-buka)_
 
 Peluang indeks naik **27%**, turun **73%** (skor −7,2 dari ±10, keyakinan 75%, 67% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
@@ -7,27 +7,27 @@ Peluang indeks naik **27%**, turun **73%** (skor −7,2 dari ±10, keyakinan 75%
 
 ## Alasan utama
 - **Berita berbobot** (−1,56): Skor rata-rata −1,25 dari 31 kejadian bernilai; 30% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Futures Nasdaq-100** (+1,26): +0,63% dari penutupan sebelumnya (26.658,00). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Futures Nasdaq-100** (+1,24): +0,62% dari penutupan sebelumnya (26.654,25). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
 - **Semikonduktor (SOX)** (−1,00): −3,96% dari penutupan sebelumnya (8.991,85). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
-- **VIX (volatilitas)** (−0,60): 22,21 (−4,5% dari sesi sebelumnya); VXN (Nasdaq-100) 32,44. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
+- **VIX (volatilitas)** (−0,60): 22,25 (−4,3% dari sesi sebelumnya); VXN (Nasdaq-100) 32,44. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
 - **Tren Nasdaq 5 sesi** (−0,50): −2,67% dalam 5 sesi; 14,1% di bawah puncak 52 minggu. Indeks melemah selama lima sesi terakhir, dan momentum jual cenderung berlanjut.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −1,25 dari 31 kejadian bernilai; 30% bobot bullish | −1,04 | 30% | −1,56 |
-| Futures Nasdaq-100 | +0,63% dari penutupan sebelumnya (26.658,00) | +1,26 | 20% | +1,26 |
-| Futures S&P 500 | +0,36% dari penutupan sebelumnya (7.257,25) | +0,90 | 5% | +0,22 |
+| Futures Nasdaq-100 | +0,62% dari penutupan sebelumnya (26.654,25) | +1,24 | 20% | +1,24 |
+| Futures S&P 500 | +0,35% dari penutupan sebelumnya (7.256,75) | +0,87 | 5% | +0,22 |
 | Semikonduktor (SOX) | −3,96% dari penutupan sebelumnya (8.991,85) | −2,00 | 10% | −1,00 |
 | Yield obligasi 10 tahun | 5,004% (−1,8 bp dari sesi sebelumnya) | −0,05 | 10% | −0,03 |
-| VIX (volatilitas) | 22,21 (−4,5% dari sesi sebelumnya); VXN (Nasdaq-100) 32,44 | −1,20 | 10% | −0,60 |
-| Minyak Brent | $90,62 (+0,81% dari sesi sebelumnya) | −0,41 | 5% | −0,10 |
-| Indeks dolar | +0,24% dari penutupan sebelumnya (104,89) | +0,60 | 5% | +0,15 |
+| VIX (volatilitas) | 22,25 (−4,3% dari sesi sebelumnya); VXN (Nasdaq-100) 32,44 | −1,20 | 10% | −0,60 |
+| Minyak Brent | $90,58 (+0,77% dari sesi sebelumnya) | −0,39 | 5% | −0,10 |
+| Indeks dolar | +0,23% dari penutupan sebelumnya (104,89) | +0,57 | 5% | +0,14 |
 | Tren Nasdaq 5 sesi | −2,67% dalam 5 sesi; 14,1% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
 
 ## Level hari ini
 Pivot 23.839; resistensi 23.958 / 24.091; support 23.707 / 23.588.
-Perkiraan pembukaan dari futures: 23.976 (+0,63%).
+Perkiraan pembukaan dari futures: 23.974 (+0,62%).
 Rentang wajar 1σ (VXN): 23.339 sampai 24.313.
 
 ## Berita paling berdampak
