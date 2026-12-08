@@ -1,12 +1,12 @@
 # Bias Nasdaq: BEARISH
-_Diperbarui 2026-12-09T06:50:32+07:00 · sesi Rabu 9 Des (pra-buka)_
+_Diperbarui 2026-12-09T06:51:32+07:00 · sesi Rabu 9 Des (pra-buka)_
 
 Peluang indeks naik **30%**, turun **70%** (skor −6,2 dari ±10, keyakinan 75%, 74% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 **Catatan:** Ada rilis berdampak tinggi dalam 24 jam: Keputusan suku bunga FOMC
 
 ## Alasan utama
-- **Berita berbobot** (−1,33): Skor rata-rata −1,07 dari 31 kejadian bernilai; 34% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Berita berbobot** (−1,44): Skor rata-rata −1,16 dari 31 kejadian bernilai; 31% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
 - **Futures Nasdaq-100** (+0,80): +0,40% dari penutupan sebelumnya (26.597,75). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
 - **Tren Nasdaq 5 sesi** (−0,50): −3,12% dalam 5 sesi; 13,3% di bawah puncak 52 minggu. Indeks melemah selama lima sesi terakhir, dan momentum jual cenderung berlanjut.
 - **Semikonduktor (SOX)** (−0,33): −0,65% dari penutupan sebelumnya (8.933,82). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
@@ -14,7 +14,7 @@ Peluang indeks naik **30%**, turun **70%** (skor −6,2 dari ±10, keyakinan 75%
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −1,07 dari 31 kejadian bernilai; 34% bobot bullish | −0,89 | 30% | −1,33 |
+| Berita berbobot | skor rata-rata −1,16 dari 31 kejadian bernilai; 31% bobot bullish | −0,96 | 30% | −1,44 |
 | Futures Nasdaq-100 | +0,40% dari penutupan sebelumnya (26.597,75) | +0,80 | 20% | +0,80 |
 | Futures S&P 500 | +0,06% dari penutupan sebelumnya (7.235,25) | +0,15 | 5% | +0,04 |
 | Semikonduktor (SOX) | −0,65% dari penutupan sebelumnya (8.933,82) | −0,65 | 10% | −0,33 |
