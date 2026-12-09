@@ -1,37 +1,36 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-10T03:24:01+07:00 · sesi Rabu 9 Des (berjalan)_
+_Diperbarui 2026-12-10T03:25:01+07:00 · sesi Rabu 9 Des (berjalan)_
 
-Peluang indeks naik **46%**, turun **54%** (skor −2,0 dari ±10, keyakinan 62%, 82% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **36%**, turun **64%** (skor −4,7 dari ±10, keyakinan 69%, 82% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
-**Catatan:** Ada rilis berdampak tinggi dalam 24 jam: Keputusan suku bunga FOMC, CPI; Bias bearish kuat, tetapi struktur harga NQ berbalik: Harga tertahan di bullish FVG 26,504–26,544. Skor dipangkas dari -5.1 menjadi -2.0.
+**Catatan:** Ada rilis berdampak tinggi dalam 24 jam: Keputusan suku bunga FOMC, CPI
 
 ## Alasan utama
-- **Berita berbobot** (−1,54): Skor rata-rata −1,24 dari 26 kejadian bernilai; 24% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Berita berbobot** (−1,45): Skor rata-rata −1,16 dari 28 kejadian bernilai; 26% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
 - **Yield obligasi 10 tahun** (+0,84): 4,937% (−6,7 bp dari sesi sebelumnya). Yield turun, sehingga tekanan diskonto pada saham growth berkurang.
-- **Tren Nasdaq 5 sesi** (−0,50): −3,77% dalam 5 sesi; 14,3% di bawah puncak 52 minggu. Indeks melemah selama lima sesi terakhir, dan momentum jual cenderung berlanjut.
+- **Tren Nasdaq 5 sesi** (−0,50): −3,78% dalam 5 sesi; 14,3% di bawah puncak 52 minggu. Indeks melemah selama lima sesi terakhir, dan momentum jual cenderung berlanjut.
+- **Futures Nasdaq-100** (−0,44): −0,22% dari penutupan sebelumnya (26.653,75). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
 - **Minyak Brent** (+0,38): $87,69 (−3,37% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
-- **Futures S&P 500** (−0,33): −0,53% dari penutupan sebelumnya (7.222,75). S&P 500 ikut melemah, jadi tekanan meluas melampaui teknologi.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −1,24 dari 26 kejadian bernilai; 24% bobot bullish | −1,03 | 30% | −1,54 |
-| Futures Nasdaq-100 | −0,14% dari penutupan sebelumnya (26.675,50) | −0,28 | 20% | −0,28 |
-| Futures S&P 500 | −0,53% dari penutupan sebelumnya (7.222,75) | −1,32 | 5% | −0,33 |
-| Semikonduktor (SOX) | −0,10% dari penutupan sebelumnya (8.924,82) | −0,10 | 10% | −0,05 |
+| Berita berbobot | skor rata-rata −1,16 dari 28 kejadian bernilai; 26% bobot bullish | −0,97 | 30% | −1,45 |
+| Futures Nasdaq-100 | −0,22% dari penutupan sebelumnya (26.653,75) | −0,44 | 20% | −0,44 |
+| Futures S&P 500 | −0,57% dari penutupan sebelumnya (7.219,75) | −1,42 | 5% | −0,35 |
+| Semikonduktor (SOX) | −0,01% dari penutupan sebelumnya (8.932,61) | −0,01 | 10% | −0,01 |
 | Yield obligasi 10 tahun | 4,937% (−6,7 bp dari sesi sebelumnya) | +1,68 | 10% | +0,84 |
-| VIX (volatilitas) | 21,44 (−1,8% dari sesi sebelumnya); VXN (Nasdaq-100) 30,50 | −0,50 | 10% | −0,25 |
+| VIX (volatilitas) | 21,67 (−0,7% dari sesi sebelumnya); VXN (Nasdaq-100) 30,50 | −0,50 | 10% | −0,25 |
 | Minyak Brent | $87,69 (−3,37% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
-| Indeks dolar | −0,02% dari penutupan sebelumnya (104,71) | −0,05 | 5% | −0,01 |
-| Tren Nasdaq 5 sesi | −3,77% dalam 5 sesi; 14,3% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
+| Indeks dolar | +0,01% dari penutupan sebelumnya (104,75) | +0,02 | 5% | +0,01 |
+| Tren Nasdaq 5 sesi | −3,78% dalam 5 sesi; 14,3% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
 
 ## Level hari ini
 Pivot 23.973; resistensi 24.140 / 24.255; support 23.858 / 23.690.
-Perkiraan pembukaan dari futures: 23.992 (−0,14%).
+Perkiraan pembukaan dari futures: 23.973 (−0,22%).
 Rentang wajar 1σ (VXN): 23.564 sampai 24.488.
 
 ## Berita paling berdampak
-- **−1,9** Warsh says critics who say Fed is late on rate hikes are 'wrong' (The Detroit News). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−1,8** Fed Rate Decision Brings a Second Rate Hike in Three Months (StockTitan). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−1,6** US Congress Looks to Tighten Export Controls on Advanced Chips (Bloomberg.com). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **+1,4** 10-year Treasury yield falls as investors bet more hikes from the Fed will knock out inflation (CNBC). Yield turun mengurangi tekanan diskonto pada saham growth. Jika turunnya karena lari ke aset aman saat saham jatuh, efek positifnya hanya sebagian.
@@ -43,6 +42,7 @@ Rentang wajar 1σ (VXN): 23.564 sampai 24.488.
 - **−1,2** Making Sense Of The AI Sell-Off (Seeking Alpha). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,2** Bitcoin Price Faces the Risk of Two More Fed Rate Hikes in 2027 (CryptoRank). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−1,2** Why Photronics Stock Is Crashing Today (Nasdaq). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
+- **−1,1** Without A SpaceX Merger, Tesla Faces Pressure From 'Immense Future Cash Burn' (Investor's Business Daily). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
 
 ## Kalender risiko
 - 2026-12-09: Keputusan suku bunga FOMC (tinggi)
