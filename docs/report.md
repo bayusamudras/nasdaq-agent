@@ -1,5 +1,5 @@
 # Bias Nasdaq: BEARISH
-_Diperbarui 2026-12-09T18:48:13+07:00 · sesi Rabu 9 Des (pra-buka)_
+_Diperbarui 2026-12-09T18:49:13+07:00 · sesi Rabu 9 Des (pra-buka)_
 
 Peluang indeks naik **26%**, turun **74%** (skor −7,6 dari ±10, keyakinan 80%, 95% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
@@ -7,27 +7,27 @@ Peluang indeks naik **26%**, turun **74%** (skor −7,6 dari ±10, keyakinan 80%
 
 ## Alasan utama
 - **Berita berbobot** (−1,95): Skor rata-rata −1,55 dari 27 kejadian bernilai; 19% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Futures Nasdaq-100** (−1,76): −0,88% dari penutupan sebelumnya (26.478,25). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
+- **Futures Nasdaq-100** (−1,78): −0,89% dari penutupan sebelumnya (26.474,50). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
 - **VIX (volatilitas)** (−0,60): 22,63 (+3,7% dari sesi sebelumnya); VXN (Nasdaq-100) 30,50. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
 - **Tren Nasdaq 5 sesi** (−0,50): −3,12% dalam 5 sesi; 13,3% di bawah puncak 52 minggu. Indeks melemah selama lima sesi terakhir, dan momentum jual cenderung berlanjut.
-- **Minyak Brent** (+0,36): $88,16 (−2,85% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
+- **Minyak Brent** (+0,37): $88,08 (−2,94% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −1,55 dari 27 kejadian bernilai; 19% bobot bullish | −1,30 | 30% | −1,95 |
-| Futures Nasdaq-100 | −0,88% dari penutupan sebelumnya (26.478,25) | −1,76 | 20% | −1,76 |
-| Futures S&P 500 | −0,49% dari penutupan sebelumnya (7.226,25) | −1,22 | 5% | −0,30 |
+| Futures Nasdaq-100 | −0,89% dari penutupan sebelumnya (26.474,50) | −1,78 | 20% | −1,78 |
+| Futures S&P 500 | −0,50% dari penutupan sebelumnya (7.225,25) | −1,25 | 5% | −0,31 |
 | Semikonduktor (SOX) | −0,65% dari penutupan sebelumnya (8.933,82) | −0,65 | 10% | −0,33 |
 | Yield obligasi 10 tahun | 5,004% (0,0 bp dari sesi sebelumnya) | −0,50 | 10% | −0,25 |
 | VIX (volatilitas) | 22,63 (+3,7% dari sesi sebelumnya); VXN (Nasdaq-100) 30,50 | −1,20 | 10% | −0,60 |
-| Minyak Brent | $88,16 (−2,85% dari sesi sebelumnya) | +1,43 | 5% | +0,36 |
-| Indeks dolar | +0,05% dari penutupan sebelumnya (104,79) | +0,12 | 5% | +0,03 |
+| Minyak Brent | $88,08 (−2,94% dari sesi sebelumnya) | +1,47 | 5% | +0,37 |
+| Indeks dolar | +0,04% dari penutupan sebelumnya (104,79) | +0,10 | 5% | +0,03 |
 | Tren Nasdaq 5 sesi | −3,12% dalam 5 sesi; 13,3% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
 
 ## Level hari ini
 Pivot 23.973; resistensi 24.140 / 24.255; support 23.858 / 23.690.
-Perkiraan pembukaan dari futures: 23.815 (−0,88%).
+Perkiraan pembukaan dari futures: 23.812 (−0,89%).
 Rentang wajar 1σ (VXN): 23.564 sampai 24.488.
 
 ## Berita paling berdampak
@@ -39,7 +39,7 @@ Rentang wajar 1σ (VXN): 23.564 sampai 24.488.
 - **+1,6** Trump aide Natalie Harp emailed Fed board members to demand interest-rate cuts (CNBC). Peluang pelonggaran menurunkan biaya modal dan menopang valuasi saham growth.
 - **−1,4** Oil Rises Despite Growing Supply Buffer Against Middle East Disruptions (WSJ). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
 - **−1,4** Japanese Stocks Fall Amid Semiconductor Selloff Ahead of Nvidia Results; Oil Gains (marketscreener.com). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
-- **−1,3** Chip Stocks Plunged in November. Is It Time to Buy Semiconductor Stocks for 2027? (Nasdaq). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
+- **−1,2** Chip Stocks Plunged in November. Is It Time to Buy Semiconductor Stocks for 2027? (Nasdaq). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **+1,2** Strong Demand Keeps Hyperscalers in Buildout Mode | Morningstar UK (Morningstar). Laba dan panduan di atas perkiraan menaikkan estimasi laba dan sering memicu pembelian institusi. Dampak ke indeks besar bila emitennya mega-cap.
 - **−1,2** AI Boom Shifts Into Deep Debt Waters: Free Cash Flow at All Four Major Cloud Providers Under Strain, Bank of America Warns Capex Is Peaking (BigGo Finance). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
 - **−1,1** 3 Taiwan Chip Stocks That Could Benefit From Lower US Tariffs (Simply Wall St). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
