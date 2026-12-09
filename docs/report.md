@@ -1,33 +1,33 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-10T02:54:14+07:00 · sesi Rabu 9 Des (berjalan)_
+_Diperbarui 2026-12-10T02:55:13+07:00 · sesi Rabu 9 Des (berjalan)_
 
-Peluang indeks naik **38%**, turun **62%** (skor −4,1 dari ±10, keyakinan 63%, 74% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **38%**, turun **62%** (skor −4,2 dari ±10, keyakinan 55%, 67% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
-**Catatan:** Ada rilis berdampak tinggi dalam 24 jam: Keputusan suku bunga FOMC, CPI
+**Catatan:** Ada rilis berdampak tinggi dalam 24 jam: Keputusan suku bunga FOMC, CPI; Volatilitas tinggi membuat arah lebih mudah berbalik
 
 ## Alasan utama
 - **Berita berbobot** (−0,98): Skor rata-rata −0,79 dari 31 kejadian bernilai; 33% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Yield obligasi 10 tahun** (+0,76): 4,943% (−6,1 bp dari sesi sebelumnya). Yield turun, sehingga tekanan diskonto pada saham growth berkurang.
-- **Semikonduktor (SOX)** (+0,73): +1,47% dari penutupan sebelumnya (9.065,34). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
-- **Tren Nasdaq 5 sesi** (−0,50): −3,14% dalam 5 sesi; 13,7% di bawah puncak 52 minggu. Indeks melemah selama lima sesi terakhir, dan momentum jual cenderung berlanjut.
-- **Futures Nasdaq-100** (−0,44): −0,22% dari penutupan sebelumnya (26.653,00). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
+- **Semikonduktor (SOX)** (+0,78): +1,55% dari penutupan sebelumnya (9.072,68). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
+- **Yield obligasi 10 tahun** (+0,71): 4,947% (−5,7 bp dari sesi sebelumnya). Yield turun, sehingga tekanan diskonto pada saham growth berkurang.
+- **VIX (volatilitas)** (−0,60): 22,07 (+1,1% dari sesi sebelumnya); VXN (Nasdaq-100) 30,50. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
+- **Tren Nasdaq 5 sesi** (−0,50): −3,07% dalam 5 sesi; 13,7% di bawah puncak 52 minggu. Indeks melemah selama lima sesi terakhir, dan momentum jual cenderung berlanjut.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −0,79 dari 31 kejadian bernilai; 33% bobot bullish | −0,65 | 30% | −0,98 |
-| Futures Nasdaq-100 | −0,22% dari penutupan sebelumnya (26.653,00) | −0,44 | 20% | −0,44 |
-| Futures S&P 500 | −0,63% dari penutupan sebelumnya (7.215,50) | −1,57 | 5% | −0,39 |
-| Semikonduktor (SOX) | +1,47% dari penutupan sebelumnya (9.065,34) | +1,47 | 10% | +0,73 |
-| Yield obligasi 10 tahun | 4,943% (−6,1 bp dari sesi sebelumnya) | +1,52 | 10% | +0,76 |
-| VIX (volatilitas) | 21,80 (−0,1% dari sesi sebelumnya); VXN (Nasdaq-100) 30,50 | −0,50 | 10% | −0,25 |
-| Minyak Brent | $87,80 (−3,25% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
-| Indeks dolar | +0,07% dari penutupan sebelumnya (104,81) | +0,18 | 5% | +0,04 |
-| Tren Nasdaq 5 sesi | −3,14% dalam 5 sesi; 13,7% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
+| Futures Nasdaq-100 | −0,10% dari penutupan sebelumnya (26.685,00) | −0,20 | 20% | −0,20 |
+| Futures S&P 500 | −0,54% dari penutupan sebelumnya (7.222,50) | −1,35 | 5% | −0,34 |
+| Semikonduktor (SOX) | +1,55% dari penutupan sebelumnya (9.072,68) | +1,55 | 10% | +0,78 |
+| Yield obligasi 10 tahun | 4,947% (−5,7 bp dari sesi sebelumnya) | +1,43 | 10% | +0,71 |
+| VIX (volatilitas) | 22,07 (+1,1% dari sesi sebelumnya); VXN (Nasdaq-100) 30,50 | −1,20 | 10% | −0,60 |
+| Minyak Brent | $87,78 (−3,27% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
+| Indeks dolar | +0,03% dari penutupan sebelumnya (104,77) | +0,07 | 5% | +0,02 |
+| Tren Nasdaq 5 sesi | −3,07% dalam 5 sesi; 13,7% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
 
 ## Level hari ini
 Pivot 23.973; resistensi 24.140 / 24.255; support 23.858 / 23.690.
-Perkiraan pembukaan dari futures: 23.973 (−0,22%).
+Perkiraan pembukaan dari futures: 24.002 (−0,10%).
 Rentang wajar 1σ (VXN): 23.564 sampai 24.488.
 
 ## Berita paling berdampak
