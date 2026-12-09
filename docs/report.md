@@ -1,13 +1,13 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-09T10:10:41+07:00 · sesi Rabu 9 Des (pra-buka)_
+_Diperbarui 2026-12-09T10:11:41+07:00 · sesi Rabu 9 Des (pra-buka)_
 
 Peluang indeks naik **36%**, turun **64%** (skor −4,7 dari ±10, keyakinan 80%, 100% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 **Catatan:** Ada rilis berdampak tinggi dalam 24 jam: Keputusan suku bunga FOMC
 
 ## Alasan utama
-- **Futures Nasdaq-100** (−2,00): −1,00% dari penutupan sebelumnya (26.445,50). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
-- **Berita berbobot** (−1,44): Skor rata-rata −1,15 dari 27 kejadian bernilai; 29% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Futures Nasdaq-100** (−2,00): −1,00% dari penutupan sebelumnya (26.444,75). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
+- **Berita berbobot** (−1,41): Skor rata-rata −1,12 dari 26 kejadian bernilai; 30% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
 - **Tren Nasdaq 5 sesi** (−0,50): −3,12% dalam 5 sesi; 13,3% di bawah puncak 52 minggu. Indeks melemah selama lima sesi terakhir, dan momentum jual cenderung berlanjut.
 - **Futures S&P 500** (−0,34): −0,54% dari penutupan sebelumnya (7.222,25). S&P 500 ikut melemah, jadi tekanan meluas melampaui teknologi.
 - **Semikonduktor (SOX)** (−0,33): −0,65% dari penutupan sebelumnya (8.933,82). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
@@ -15,14 +15,14 @@ Peluang indeks naik **36%**, turun **64%** (skor −4,7 dari ±10, keyakinan 80%
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −1,15 dari 27 kejadian bernilai; 29% bobot bullish | −0,96 | 30% | −1,44 |
-| Futures Nasdaq-100 | −1,00% dari penutupan sebelumnya (26.445,50) | −2,00 | 20% | −2,00 |
+| Berita berbobot | skor rata-rata −1,12 dari 26 kejadian bernilai; 30% bobot bullish | −0,94 | 30% | −1,41 |
+| Futures Nasdaq-100 | −1,00% dari penutupan sebelumnya (26.444,75) | −2,00 | 20% | −2,00 |
 | Futures S&P 500 | −0,54% dari penutupan sebelumnya (7.222,25) | −1,35 | 5% | −0,34 |
 | Semikonduktor (SOX) | −0,65% dari penutupan sebelumnya (8.933,82) | −0,65 | 10% | −0,33 |
 | Yield obligasi 10 tahun | 5,004% (0,0 bp dari sesi sebelumnya) | −0,50 | 10% | −0,25 |
 | VIX (volatilitas) | 21,83 (−6,2% dari sesi sebelumnya); VXN (Nasdaq-100) 32,44 | −0,50 | 10% | −0,25 |
-| Minyak Brent | $90,52 (−0,25% dari sesi sebelumnya) | +0,12 | 5% | +0,03 |
-| Indeks dolar | −0,04% dari penutupan sebelumnya (104,70) | −0,10 | 5% | −0,03 |
+| Minyak Brent | $90,51 (−0,26% dari sesi sebelumnya) | +0,13 | 5% | +0,03 |
+| Indeks dolar | −0,04% dari penutupan sebelumnya (104,69) | −0,10 | 5% | −0,03 |
 | Tren Nasdaq 5 sesi | −3,12% dalam 5 sesi; 13,3% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
 
 ## Level hari ini
@@ -31,7 +31,7 @@ Perkiraan pembukaan dari futures: 23.786 (−1,00%).
 Rentang wajar 1σ (VXN): 23.535 sampai 24.517.
 
 ## Berita paling berdampak
-- **+3,0** Trump aide Natalie Harp emailed Fed board members demand for interest-rate cuts (CNBC). Peluang pelonggaran menurunkan biaya modal dan menopang valuasi saham growth.
+- **+2,9** Trump aide Natalie Harp emailed Fed board members demand for interest-rate cuts (CNBC). Peluang pelonggaran menurunkan biaya modal dan menopang valuasi saham growth.
 - **−1,4** Smuggling of Nvidia Chips by Megaspeed Puts U.S. Export Controls Under New Pressure, Expert Says (Yahoo Finance). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,4** Nvidia, Oracle, CoreWeave Bonds Slump Below Par on AI Spending Fears (JournalArta). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
 - **−1,3** Oil prices rise as Middle East supply concerns offset demand fears (Reuters). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
