@@ -1,33 +1,33 @@
 # Bias Nasdaq: BEARISH
-_Diperbarui 2026-12-09T19:10:26+07:00 · sesi Rabu 9 Des (pra-buka)_
+_Diperbarui 2026-12-09T19:11:26+07:00 · sesi Rabu 9 Des (pra-buka)_
 
 Peluang indeks naik **25%**, turun **75%** (skor −7,8 dari ±10, keyakinan 80%, 95% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 **Catatan:** Ada rilis berdampak tinggi dalam 24 jam: Keputusan suku bunga FOMC; Volatilitas tinggi membuat arah lebih mudah berbalik
 
 ## Alasan utama
-- **Berita berbobot** (−2,03): Skor rata-rata −1,62 dari 28 kejadian bernilai; 16% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Futures Nasdaq-100** (−2,00): −1,07% dari penutupan sebelumnya (26.427,75). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
-- **VIX (volatilitas)** (−0,60): 22,78 (+4,3% dari sesi sebelumnya); VXN (Nasdaq-100) 30,50. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
+- **Futures Nasdaq-100** (−2,00): −1,02% dari penutupan sebelumnya (26.439,75). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
+- **Berita berbobot** (−1,95): Skor rata-rata −1,56 dari 29 kejadian bernilai; 18% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **VIX (volatilitas)** (−0,60): 22,77 (+4,3% dari sesi sebelumnya); VXN (Nasdaq-100) 30,50. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
 - **Tren Nasdaq 5 sesi** (−0,50): −3,12% dalam 5 sesi; 13,3% di bawah puncak 52 minggu. Indeks melemah selama lima sesi terakhir, dan momentum jual cenderung berlanjut.
-- **Futures S&P 500** (−0,36): −0,58% dari penutupan sebelumnya (7.219,50). S&P 500 ikut melemah, jadi tekanan meluas melampaui teknologi.
+- **Futures S&P 500** (−0,35): −0,56% dari penutupan sebelumnya (7.220,50). S&P 500 ikut melemah, jadi tekanan meluas melampaui teknologi.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −1,62 dari 28 kejadian bernilai; 16% bobot bullish | −1,35 | 30% | −2,03 |
-| Futures Nasdaq-100 | −1,07% dari penutupan sebelumnya (26.427,75) | −2,00 | 20% | −2,00 |
-| Futures S&P 500 | −0,58% dari penutupan sebelumnya (7.219,50) | −1,45 | 5% | −0,36 |
+| Berita berbobot | skor rata-rata −1,56 dari 29 kejadian bernilai; 18% bobot bullish | −1,30 | 30% | −1,95 |
+| Futures Nasdaq-100 | −1,02% dari penutupan sebelumnya (26.439,75) | −2,00 | 20% | −2,00 |
+| Futures S&P 500 | −0,56% dari penutupan sebelumnya (7.220,50) | −1,40 | 5% | −0,35 |
 | Semikonduktor (SOX) | −0,65% dari penutupan sebelumnya (8.933,82) | −0,65 | 10% | −0,33 |
 | Yield obligasi 10 tahun | 5,004% (0,0 bp dari sesi sebelumnya) | −0,50 | 10% | −0,25 |
-| VIX (volatilitas) | 22,78 (+4,3% dari sesi sebelumnya); VXN (Nasdaq-100) 30,50 | −1,20 | 10% | −0,60 |
-| Minyak Brent | $88,23 (−2,78% dari sesi sebelumnya) | +1,39 | 5% | +0,35 |
-| Indeks dolar | −0,03% dari penutupan sebelumnya (104,71) | −0,07 | 5% | −0,02 |
+| VIX (volatilitas) | 22,77 (+4,3% dari sesi sebelumnya); VXN (Nasdaq-100) 30,50 | −1,20 | 10% | −0,60 |
+| Minyak Brent | $88,28 (−2,72% dari sesi sebelumnya) | +1,36 | 5% | +0,34 |
+| Indeks dolar | −0,02% dari penutupan sebelumnya (104,72) | −0,05 | 5% | −0,01 |
 | Tren Nasdaq 5 sesi | −3,12% dalam 5 sesi; 13,3% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
 
 ## Level hari ini
 Pivot 23.973; resistensi 24.140 / 24.255; support 23.858 / 23.690.
-Perkiraan pembukaan dari futures: 23.769 (−1,07%).
+Perkiraan pembukaan dari futures: 23.781 (−1,02%).
 Rentang wajar 1σ (VXN): 23.564 sampai 24.488.
 
 ## Berita paling berdampak
@@ -39,10 +39,10 @@ Rentang wajar 1σ (VXN): 23.564 sampai 24.488.
 - **+1,6** ‘Very Unfair!’: Trump Sends Message to Fed Urging Rate Cut Ahead of Expected Hike (Time Magazine). Peluang pelonggaran menurunkan biaya modal dan menopang valuasi saham growth.
 - **+1,6** Trump aide Natalie Harp emailed Fed board members to demand interest-rate cuts (CNBC). Peluang pelonggaran menurunkan biaya modal dan menopang valuasi saham growth.
 - **−1,4** Oil Rises Despite Growing Supply Buffer Against Middle East Disruptions (WSJ). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
+- **−1,4** TSLA Stock Slips Overnight: Retail Debates A SpaceX Selloff As The Lockup On Tesla’s Stake Ends This Month (Stocktwits). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,3** Japanese Stocks Fall Amid Semiconductor Selloff Ahead of Nvidia Results; Oil Gains (marketscreener.com). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,2** Chip Stocks Plunged in November. Is It Time to Buy Semiconductor Stocks for 2027? (Nasdaq). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **+1,2** Strong Demand Keeps Hyperscalers in Buildout Mode | Morningstar UK (Morningstar). Laba dan panduan di atas perkiraan menaikkan estimasi laba dan sering memicu pembelian institusi. Dampak ke indeks besar bila emitennya mega-cap.
-- **−1,2** AI Boom Shifts Into Deep Debt Waters: Free Cash Flow at All Four Major Cloud Providers Under Strain, Bank of America Warns Capex Is Peaking (BigGo Finance). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
 
 ## Kalender risiko
 - 2026-12-09: Keputusan suku bunga FOMC (tinggi)
