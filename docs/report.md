@@ -1,5 +1,5 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-10T04:27:21+07:00 · sesi Kamis 10 Des (pra-buka)_
+_Diperbarui 2026-12-10T04:28:21+07:00 · sesi Kamis 10 Des (pra-buka)_
 
 Peluang indeks naik **43%**, turun **57%** (skor −2,9 dari ±10, keyakinan 57%, 50% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
@@ -7,7 +7,7 @@ Peluang indeks naik **43%**, turun **57%** (skor −2,9 dari ±10, keyakinan 57%
 
 ## Alasan utama
 - **Berita berbobot** (−1,71): Skor rata-rata −1,37 dari 25 kejadian bernilai; 21% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Futures Nasdaq-100** (+1,66): +0,83% dari penutupan sebelumnya (26.934,50). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Futures Nasdaq-100** (+1,66): +0,83% dari penutupan sebelumnya (26.935,25). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
 - **Semikonduktor (SOX)** (+1,00): +3,29% dari penutupan sebelumnya (9.228,15). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
 - **Yield obligasi 10 tahun** (+0,84): 4,937% (−6,7 bp dari sesi sebelumnya). Yield turun, sehingga tekanan diskonto pada saham growth berkurang.
 - **Tren Nasdaq 5 sesi** (−0,50): −2,53% dalam 5 sesi; 13,2% di bawah puncak 52 minggu. Indeks melemah selama lima sesi terakhir, dan momentum jual cenderung berlanjut.
@@ -16,13 +16,13 @@ Peluang indeks naik **43%**, turun **57%** (skor −2,9 dari ±10, keyakinan 57%
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −1,37 dari 25 kejadian bernilai; 21% bobot bullish | −1,14 | 30% | −1,71 |
-| Futures Nasdaq-100 | +0,83% dari penutupan sebelumnya (26.934,50) | +1,66 | 20% | +1,66 |
-| Futures S&P 500 | +0,21% dari penutupan sebelumnya (7.276,50) | +0,52 | 5% | +0,13 |
+| Futures Nasdaq-100 | +0,83% dari penutupan sebelumnya (26.935,25) | +1,66 | 20% | +1,66 |
+| Futures S&P 500 | +0,23% dari penutupan sebelumnya (7.278,00) | +0,57 | 5% | +0,14 |
 | Semikonduktor (SOX) | +3,29% dari penutupan sebelumnya (9.228,15) | +2,00 | 10% | +1,00 |
 | Yield obligasi 10 tahun | 4,937% (−6,7 bp dari sesi sebelumnya) | +1,68 | 10% | +0,84 |
 | VIX (volatilitas) | 20,77 (−4,9% dari sesi sebelumnya); VXN (Nasdaq-100) 30,50 | −0,50 | 10% | −0,25 |
-| Minyak Brent | $88,16 (−2,85% dari sesi sebelumnya) | +1,43 | 5% | +0,36 |
-| Indeks dolar | −0,12% dari penutupan sebelumnya (104,61) | −0,30 | 5% | −0,07 |
+| Minyak Brent | $88,19 (−2,82% dari sesi sebelumnya) | +1,41 | 5% | +0,35 |
+| Indeks dolar | −0,13% dari penutupan sebelumnya (104,61) | −0,33 | 5% | −0,08 |
 | Tren Nasdaq 5 sesi | −2,53% dalam 5 sesi; 13,2% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
 
 ## Level hari ini
