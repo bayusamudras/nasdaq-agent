@@ -1,33 +1,33 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-09T15:34:10+07:00 · sesi Rabu 9 Des (pra-buka)_
+_Diperbarui 2026-12-09T15:35:10+07:00 · sesi Rabu 9 Des (pra-buka)_
 
 Peluang indeks naik **46%**, turun **54%** (skor −2,0 dari ±10, keyakinan 70%, 95% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 **Catatan:** Ada rilis berdampak tinggi dalam 24 jam: Keputusan suku bunga FOMC; Volatilitas tinggi membuat arah lebih mudah berbalik; Bias bearish kuat, tetapi struktur harga NQ berbalik: Harga tertolak di bearish FVG 26,501–26,537. Liquidity sweep di bawah 26,409 lalu ditolak (4 jam lalu). Skor dipangkas dari -8.1 menjadi -2.0.
 
 ## Alasan utama
-- **Futures Nasdaq-100** (−1,96): −0,98% dari penutupan sebelumnya (26.452,00). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
+- **Futures Nasdaq-100** (−1,98): −0,99% dari penutupan sebelumnya (26.448,00). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
 - **Berita berbobot** (−1,68): Skor rata-rata −1,34 dari 28 kejadian bernilai; 23% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **VIX (volatilitas)** (−0,60): 22,65 (+3,8% dari sesi sebelumnya); VXN (Nasdaq-100) 30,50. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
+- **VIX (volatilitas)** (−0,60): 22,69 (+3,9% dari sesi sebelumnya); VXN (Nasdaq-100) 30,50. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
 - **Tren Nasdaq 5 sesi** (−0,50): −3,12% dalam 5 sesi; 13,3% di bawah puncak 52 minggu. Indeks melemah selama lima sesi terakhir, dan momentum jual cenderung berlanjut.
-- **Futures S&P 500** (−0,34): −0,54% dari penutupan sebelumnya (7.222,50). S&P 500 ikut melemah, jadi tekanan meluas melampaui teknologi.
+- **Futures S&P 500** (−0,33): −0,53% dari penutupan sebelumnya (7.223,00). S&P 500 ikut melemah, jadi tekanan meluas melampaui teknologi.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −1,34 dari 28 kejadian bernilai; 23% bobot bullish | −1,12 | 30% | −1,68 |
-| Futures Nasdaq-100 | −0,98% dari penutupan sebelumnya (26.452,00) | −1,96 | 20% | −1,96 |
-| Futures S&P 500 | −0,54% dari penutupan sebelumnya (7.222,50) | −1,35 | 5% | −0,34 |
+| Futures Nasdaq-100 | −0,99% dari penutupan sebelumnya (26.448,00) | −1,98 | 20% | −1,98 |
+| Futures S&P 500 | −0,53% dari penutupan sebelumnya (7.223,00) | −1,32 | 5% | −0,33 |
 | Semikonduktor (SOX) | −0,65% dari penutupan sebelumnya (8.933,82) | −0,65 | 10% | −0,33 |
 | Yield obligasi 10 tahun | 5,004% (0,0 bp dari sesi sebelumnya) | −0,50 | 10% | −0,25 |
-| VIX (volatilitas) | 22,65 (+3,8% dari sesi sebelumnya); VXN (Nasdaq-100) 30,50 | −1,20 | 10% | −0,60 |
+| VIX (volatilitas) | 22,69 (+3,9% dari sesi sebelumnya); VXN (Nasdaq-100) 30,50 | −1,20 | 10% | −0,60 |
 | Minyak Brent | $88,78 (−2,17% dari sesi sebelumnya) | +1,08 | 5% | +0,27 |
-| Indeks dolar | +0,02% dari penutupan sebelumnya (104,77) | +0,05 | 5% | +0,01 |
+| Indeks dolar | +0,02% dari penutupan sebelumnya (104,76) | +0,05 | 5% | +0,01 |
 | Tren Nasdaq 5 sesi | −3,12% dalam 5 sesi; 13,3% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
 
 ## Level hari ini
 Pivot 23.973; resistensi 24.140 / 24.255; support 23.858 / 23.690.
-Perkiraan pembukaan dari futures: 23.791 (−0,98%).
+Perkiraan pembukaan dari futures: 23.788 (−0,99%).
 Rentang wajar 1σ (VXN): 23.564 sampai 24.488.
 
 ## Berita paling berdampak
@@ -42,7 +42,7 @@ Rentang wajar 1σ (VXN): 23.564 sampai 24.488.
 - **−1,1** U.S. Labor Productivity Revised Up to 4.9%; Unit Labor Costs at -2.0%, Clouding Expectations for Fed Rate Hike Next Year (BigGo Finance). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−1,0** Trump's 300% Tariff Threat Names South Korea; Seoul's Stance: Companies Decide for Themselves on U.S. Investment (BigGo Finance). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,0** Smuggling of Nvidia Chips by Megaspeed Puts U.S. Export Controls Under New Pressure, Expert Says (Yahoo Finance). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
-- **−1,0** Nvidia, Oracle, CoreWeave Bonds Slump Below Par on AI Spending Fears (JournalArta). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
+- **−0,9** Nvidia, Oracle, CoreWeave Bonds Slump Below Par on AI Spending Fears (JournalArta). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
 
 ## Kalender risiko
 - 2026-12-09: Keputusan suku bunga FOMC (tinggi)
