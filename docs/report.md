@@ -1,5 +1,5 @@
 # Bias Nasdaq: BEARISH
-_Diperbarui 2026-12-11T05:48:54+07:00 · sesi Jumat 11 Des (pra-buka)_
+_Diperbarui 2026-12-11T05:49:55+07:00 · sesi Jumat 11 Des (pra-buka)_
 
 Peluang indeks naik **19%**, turun **81%** (skor −10,0 dari ±10, keyakinan 80%, 94% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
@@ -33,7 +33,7 @@ Rentang wajar 1σ (VXN): 22.833 sampai 23.836.
 ## Berita paling berdampak
 - **−1,8** Stock market sell-off wipes $1.5 trillion off Wall Street as Nvidia sinks to November low (Yahoo Finance). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,8** Stocks Slump on AI Funding Concerns and Fears of Tighter Fed Policy (Nasdaq). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
-- **−1,8** Dow Sinks Over 1,200 Points As AI Trade Unravels, Rate Hike Concerns Hurt Sentiment — Musk Says Debt Crisis ‘Already Here’ (TradingView). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
+- **−1,7** Dow Sinks Over 1,200 Points As AI Trade Unravels, Rate Hike Concerns Hurt Sentiment — Musk Says Debt Crisis ‘Already Here’ (TradingView). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−1,7** Trump chastises Fed chair after interest rate hike: 'He doesn't want to take on the board' (Fox Business). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−1,6** Opinion: Fed rate hikes are flattening the yield curve again. Could a recession warning be next? (MarketWatch). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **+1,6** Stitch Fix climbs 15% after hours amid Q1 earnings beat and Q2 guidance (SFIX:NASDAQ) (Seeking Alpha). Laba dan panduan di atas perkiraan menaikkan estimasi laba dan sering memicu pembelian institusi. Dampak ke indeks besar bila emitennya mega-cap.
