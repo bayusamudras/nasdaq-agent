@@ -1,5 +1,5 @@
 # Bias Nasdaq: BEARISH
-_Diperbarui 2026-12-11T02:57:47+07:00 · sesi Kamis 10 Des (berjalan)_
+_Diperbarui 2026-12-11T02:58:47+07:00 · sesi Kamis 10 Des (berjalan)_
 
 Peluang indeks naik **19%**, turun **81%** (skor −10,0 dari ±10, keyakinan 80%, 94% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
@@ -7,28 +7,28 @@ Peluang indeks naik **19%**, turun **81%** (skor −10,0 dari ±10, keyakinan 80
 
 ## Alasan utama
 - **Berita berbobot** (−2,03): Skor rata-rata −1,61 dari 21 kejadian bernilai; 16% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Futures Nasdaq-100** (−2,00): −2,82% dari penutupan sebelumnya (26.126,00). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
-- **Semikonduktor (SOX)** (−1,00): −3,66% dari penutupan sebelumnya (8.890,82). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
-- **VIX (volatilitas)** (−0,85): 25,51 (+23,1% dari sesi sebelumnya); VXN (Nasdaq-100) 33,53. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
-- **Futures S&P 500** (−0,50): −2,58% dari penutupan sebelumnya (7.077,00). S&P 500 ikut melemah, jadi tekanan meluas melampaui teknologi.
+- **Futures Nasdaq-100** (−2,00): −2,83% dari penutupan sebelumnya (26.124,25). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
+- **Semikonduktor (SOX)** (−1,00): −3,69% dari penutupan sebelumnya (8.887,84). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
+- **VIX (volatilitas)** (−0,85): 25,48 (+22,9% dari sesi sebelumnya); VXN (Nasdaq-100) 33,52. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
+- **Futures S&P 500** (−0,50): −2,58% dari penutupan sebelumnya (7.076,75). S&P 500 ikut melemah, jadi tekanan meluas melampaui teknologi.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −1,61 dari 21 kejadian bernilai; 16% bobot bullish | −1,35 | 30% | −2,03 |
-| Futures Nasdaq-100 | −2,82% dari penutupan sebelumnya (26.126,00) | −2,00 | 20% | −2,00 |
-| Futures S&P 500 | −2,58% dari penutupan sebelumnya (7.077,00) | −2,00 | 5% | −0,50 |
-| Semikonduktor (SOX) | −3,66% dari penutupan sebelumnya (8.890,82) | −2,00 | 10% | −1,00 |
-| Yield obligasi 10 tahun | 4,923% (−1,4 bp dari sesi sebelumnya) | +0,14 | 10% | +0,07 |
-| VIX (volatilitas) | 25,51 (+23,1% dari sesi sebelumnya); VXN (Nasdaq-100) 33,53 | −1,70 | 10% | −0,85 |
-| Minyak Brent | $89,88 (+0,20% dari sesi sebelumnya) | −0,10 | 5% | −0,03 |
-| Indeks dolar | +1,00% dari penutupan sebelumnya (105,70) | +2,00 | 5% | +0,50 |
-| Tren Nasdaq 5 sesi | −5,56% dalam 5 sesi; 15,6% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
+| Futures Nasdaq-100 | −2,83% dari penutupan sebelumnya (26.124,25) | −2,00 | 20% | −2,00 |
+| Futures S&P 500 | −2,58% dari penutupan sebelumnya (7.076,75) | −2,00 | 5% | −0,50 |
+| Semikonduktor (SOX) | −3,69% dari penutupan sebelumnya (8.887,84) | −2,00 | 10% | −1,00 |
+| Yield obligasi 10 tahun | 4,925% (−1,2 bp dari sesi sebelumnya) | +0,12 | 10% | +0,06 |
+| VIX (volatilitas) | 25,48 (+22,9% dari sesi sebelumnya); VXN (Nasdaq-100) 33,52 | −1,70 | 10% | −0,85 |
+| Minyak Brent | $89,85 (+0,17% dari sesi sebelumnya) | −0,09 | 5% | −0,02 |
+| Indeks dolar | +1,01% dari penutupan sebelumnya (105,71) | +2,00 | 5% | +0,50 |
+| Tren Nasdaq 5 sesi | −5,59% dalam 5 sesi; 15,6% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
 
 ## Level hari ini
 Pivot 23.966; resistensi 24.257 / 24.450; support 23.772 / 23.481.
-Perkiraan pembukaan dari futures: 23.385 (−2,82%).
-Rentang wajar 1σ (VXN): 23.555 sampai 24.572.
+Perkiraan pembukaan dari futures: 23.382 (−2,83%).
+Rentang wajar 1σ (VXN): 23.555 sampai 24.571.
 
 ## Berita paling berdampak
 - **−2,5** Stock market sell-off wipes $1.5 trillion off Wall Street as Nvidia sinks to November low (Yahoo Finance). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
