@@ -1,34 +1,34 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-11T00:03:33+07:00 · sesi Kamis 10 Des (berjalan)_
+_Diperbarui 2026-12-11T00:04:32+07:00 · sesi Kamis 10 Des (berjalan)_
 
 Peluang indeks naik **46%**, turun **54%** (skor −2,0 dari ±10, keyakinan 77%, 94% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
-**Catatan:** Volatilitas tinggi membuat arah lebih mudah berbalik; Bias bearish kuat, tetapi struktur harga NQ berbalik: Liquidity sweep di bawah 26,310 lalu ditolak (1 jam lalu). Skor dipangkas dari -9.9 menjadi -2.0.
+**Catatan:** Volatilitas tinggi membuat arah lebih mudah berbalik; Bias bearish kuat, tetapi struktur harga NQ berbalik: Liquidity sweep di bawah 26,310 lalu ditolak (1 jam lalu). Skor dipangkas dari -10.0 menjadi -2.0.
 
 ## Alasan utama
-- **Futures Nasdaq-100** (−2,00): −2,02% dari penutupan sebelumnya (26.340,00). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
-- **Semikonduktor (SOX)** (−1,00): −2,39% dari penutupan sebelumnya (9.007,75). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
-- **VIX (volatilitas)** (−0,85): 24,23 (+16,9% dari sesi sebelumnya); VXN (Nasdaq-100) 32,96. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
-- **Berita berbobot** (−0,60): Skor rata-rata −0,48 dari 19 kejadian bernilai; 42% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Futures S&P 500** (−0,50): −1,96% dari penutupan sebelumnya (7.121,75). S&P 500 ikut melemah, jadi tekanan meluas melampaui teknologi.
+- **Futures Nasdaq-100** (−2,00): −1,92% dari penutupan sebelumnya (26.368,25). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
+- **Semikonduktor (SOX)** (−1,00): −2,52% dari penutupan sebelumnya (8.995,15). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
+- **VIX (volatilitas)** (−0,85): 24,29 (+17,2% dari sesi sebelumnya); VXN (Nasdaq-100) 33,00. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
+- **Berita berbobot** (−0,70): Skor rata-rata −0,56 dari 19 kejadian bernilai; 40% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Futures S&P 500** (−0,50): −1,89% dari penutupan sebelumnya (7.127,25). S&P 500 ikut melemah, jadi tekanan meluas melampaui teknologi.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −0,48 dari 19 kejadian bernilai; 42% bobot bullish | −0,40 | 30% | −0,60 |
-| Futures Nasdaq-100 | −2,02% dari penutupan sebelumnya (26.340,00) | −2,00 | 20% | −2,00 |
-| Futures S&P 500 | −1,96% dari penutupan sebelumnya (7.121,75) | −2,00 | 5% | −0,50 |
-| Semikonduktor (SOX) | −2,39% dari penutupan sebelumnya (9.007,75) | −2,00 | 10% | −1,00 |
+| Berita berbobot | skor rata-rata −0,56 dari 19 kejadian bernilai; 40% bobot bullish | −0,47 | 30% | −0,70 |
+| Futures Nasdaq-100 | −1,92% dari penutupan sebelumnya (26.368,25) | −2,00 | 20% | −2,00 |
+| Futures S&P 500 | −1,89% dari penutupan sebelumnya (7.127,25) | −2,00 | 5% | −0,50 |
+| Semikonduktor (SOX) | −2,52% dari penutupan sebelumnya (8.995,15) | −2,00 | 10% | −1,00 |
 | Yield obligasi 10 tahun | 4,913% (−2,4 bp dari sesi sebelumnya) | +0,24 | 10% | +0,12 |
-| VIX (volatilitas) | 24,23 (+16,9% dari sesi sebelumnya); VXN (Nasdaq-100) 32,96 | −1,70 | 10% | −0,85 |
-| Minyak Brent | $89,64 (−0,07% dari sesi sebelumnya) | +0,04 | 5% | +0,01 |
-| Indeks dolar | +0,71% dari penutupan sebelumnya (105,39) | +1,77 | 5% | +0,44 |
-| Tren Nasdaq 5 sesi | −4,55% dalam 5 sesi; 14,7% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
+| VIX (volatilitas) | 24,29 (+17,2% dari sesi sebelumnya); VXN (Nasdaq-100) 33,00 | −1,70 | 10% | −0,85 |
+| Minyak Brent | $89,80 (+0,11% dari sesi sebelumnya) | −0,06 | 5% | −0,01 |
+| Indeks dolar | +0,69% dari penutupan sebelumnya (105,37) | +1,72 | 5% | +0,43 |
+| Tren Nasdaq 5 sesi | −4,60% dalam 5 sesi; 14,7% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
 
 ## Level hari ini
 Pivot 23.966; resistensi 24.257 / 24.450; support 23.772 / 23.481.
-Perkiraan pembukaan dari futures: 23.577 (−2,02%).
-Rentang wajar 1σ (VXN): 23.564 sampai 24.563.
+Perkiraan pembukaan dari futures: 23.601 (−1,92%).
+Rentang wajar 1σ (VXN): 23.563 sampai 24.564.
 
 ## Berita paling berdampak
 - **−2,5** Treasury, Eurozone Bond Yields Move in Opposite Directions After Fed’s Hawkish Shift, CPI Data (WSJ). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
@@ -41,8 +41,8 @@ Rentang wajar 1σ (VXN): 23.564 sampai 24.563.
 - **−1,1** Trump Says No Iran Deal Needed; Oil Prices Jump (Investor's Business Daily). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
 - **−1,1** Gold Sticks To Intraday Losses Below $3,800 As USD Bulls Await US CPI Amid Hawkish Fed - TalkMarkets (Howl.Link). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−1,0** Oil Prices Extend Gains on Escalating Middle East Hostilities (EnergyNow.com). Eskalasi militer mendorong harga minyak dan memicu lari ke aset aman, sehingga saham bervaluasi tinggi tertekan.
-- **+0,9** OPEC+ Agrees to Boost Oil Output When Strait of Hormuz Reopens (EnergyNow). Minyak lebih murah dan risiko Timur Tengah yang mereda meredakan inflasi, membuka ruang bagi Fed, dan menaikkan selera risiko.
 - **+0,8** US stocks end flat, yields fall after Fed hikes; Nvidia up after hours (Reuters). Yield turun mengurangi tekanan diskonto pada saham growth. Jika turunnya karena lari ke aset aman saat saham jatuh, efek positifnya hanya sebagian.
+- **−0,8** Big Tech AI Capex Hits $725B in 2026 Plans (shattered.io). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
 
 ## Kalender risiko
 - 2026-12-10: CPI (tinggi)
