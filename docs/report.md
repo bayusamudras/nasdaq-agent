@@ -1,34 +1,34 @@
 # Bias Nasdaq: BEARISH
-_Diperbarui 2026-12-11T01:05:53+07:00 · sesi Kamis 10 Des (berjalan)_
+_Diperbarui 2026-12-11T01:06:53+07:00 · sesi Kamis 10 Des (berjalan)_
 
 Peluang indeks naik **19%**, turun **81%** (skor −10,0 dari ±10, keyakinan 80%, 94% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 **Catatan:** Volatilitas tinggi membuat arah lebih mudah berbalik
 
 ## Alasan utama
-- **Futures Nasdaq-100** (−2,00): −2,45% dari penutupan sebelumnya (26.226,25). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
-- **Berita berbobot** (−1,16): Skor rata-rata −0,93 dari 19 kejadian bernilai; 33% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Semikonduktor (SOX)** (−1,00): −3,56% dari penutupan sebelumnya (8.899,20). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
-- **VIX (volatilitas)** (−0,85): 24,93 (+20,3% dari sesi sebelumnya); VXN (Nasdaq-100) 33,05. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
-- **Futures S&P 500** (−0,50): −2,32% dari penutupan sebelumnya (7.096,00). S&P 500 ikut melemah, jadi tekanan meluas melampaui teknologi.
+- **Futures Nasdaq-100** (−2,00): −2,39% dari penutupan sebelumnya (26.241,00). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
+- **Berita berbobot** (−1,20): Skor rata-rata −0,96 dari 20 kejadian bernilai; 32% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Semikonduktor (SOX)** (−1,00): −3,35% dari penutupan sebelumnya (8.918,84). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
+- **VIX (volatilitas)** (−0,85): 24,88 (+20,0% dari sesi sebelumnya); VXN (Nasdaq-100) 33,04. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
+- **Futures S&P 500** (−0,50): −2,30% dari penutupan sebelumnya (7.097,50). S&P 500 ikut melemah, jadi tekanan meluas melampaui teknologi.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −0,93 dari 19 kejadian bernilai; 33% bobot bullish | −0,77 | 30% | −1,16 |
-| Futures Nasdaq-100 | −2,45% dari penutupan sebelumnya (26.226,25) | −2,00 | 20% | −2,00 |
-| Futures S&P 500 | −2,32% dari penutupan sebelumnya (7.096,00) | −2,00 | 5% | −0,50 |
-| Semikonduktor (SOX) | −3,56% dari penutupan sebelumnya (8.899,20) | −2,00 | 10% | −1,00 |
-| Yield obligasi 10 tahun | 4,919% (−1,8 bp dari sesi sebelumnya) | +0,18 | 10% | +0,09 |
-| VIX (volatilitas) | 24,93 (+20,3% dari sesi sebelumnya); VXN (Nasdaq-100) 33,05 | −1,70 | 10% | −0,85 |
-| Minyak Brent | $89,83 (+0,14% dari sesi sebelumnya) | −0,07 | 5% | −0,02 |
-| Indeks dolar | +0,78% dari penutupan sebelumnya (105,47) | +1,95 | 5% | +0,49 |
-| Tren Nasdaq 5 sesi | −5,38% dalam 5 sesi; 15,4% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
+| Berita berbobot | skor rata-rata −0,96 dari 20 kejadian bernilai; 32% bobot bullish | −0,80 | 30% | −1,20 |
+| Futures Nasdaq-100 | −2,39% dari penutupan sebelumnya (26.241,00) | −2,00 | 20% | −2,00 |
+| Futures S&P 500 | −2,30% dari penutupan sebelumnya (7.097,50) | −2,00 | 5% | −0,50 |
+| Semikonduktor (SOX) | −3,35% dari penutupan sebelumnya (8.918,84) | −2,00 | 10% | −1,00 |
+| Yield obligasi 10 tahun | 4,917% (−2,0 bp dari sesi sebelumnya) | +0,20 | 10% | +0,10 |
+| VIX (volatilitas) | 24,88 (+20,0% dari sesi sebelumnya); VXN (Nasdaq-100) 33,04 | −1,70 | 10% | −0,85 |
+| Minyak Brent | $89,80 (+0,11% dari sesi sebelumnya) | −0,06 | 5% | −0,01 |
+| Indeks dolar | +0,79% dari penutupan sebelumnya (105,47) | +1,98 | 5% | +0,49 |
+| Tren Nasdaq 5 sesi | −5,26% dalam 5 sesi; 15,3% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
 
 ## Level hari ini
 Pivot 23.966; resistensi 24.257 / 24.450; support 23.772 / 23.481.
-Perkiraan pembukaan dari futures: 23.474 (−2,45%).
-Rentang wajar 1σ (VXN): 23.562 sampai 24.564.
+Perkiraan pembukaan dari futures: 23.488 (−2,39%).
+Rentang wajar 1σ (VXN): 23.563 sampai 24.564.
 
 ## Berita paling berdampak
 - **−2,3** Stock market sell-off wipes $1 trillion off Wall Street as Nvidia slides and Anthropic jumps (Yahoo Finance). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
