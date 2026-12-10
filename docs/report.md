@@ -1,34 +1,34 @@
 # Bias Nasdaq: BEARISH
-_Diperbarui 2026-12-10T23:52:21+07:00 · sesi Kamis 10 Des (berjalan)_
+_Diperbarui 2026-12-10T23:53:21+07:00 · sesi Kamis 10 Des (berjalan)_
 
 Peluang indeks naik **20%**, turun **80%** (skor −9,8 dari ±10, keyakinan 80%, 94% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 **Catatan:** Volatilitas tinggi membuat arah lebih mudah berbalik
 
 ## Alasan utama
-- **Futures Nasdaq-100** (−2,00): −1,96% dari penutupan sebelumnya (26.356,75). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
-- **Semikonduktor (SOX)** (−1,00): −2,78% dari penutupan sebelumnya (8.971,58). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
-- **VIX (volatilitas)** (−0,85): 24,12 (+16,4% dari sesi sebelumnya); VXN (Nasdaq-100) 32,53. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
+- **Futures Nasdaq-100** (−2,00): −2,08% dari penutupan sebelumnya (26.326,00). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
+- **Semikonduktor (SOX)** (−1,00): −2,54% dari penutupan sebelumnya (8.994,05). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
+- **VIX (volatilitas)** (−0,85): 23,95 (+15,5% dari sesi sebelumnya); VXN (Nasdaq-100) 32,48. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
 - **Berita berbobot** (−0,51): Skor rata-rata −0,41 dari 17 kejadian bernilai; 45% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Futures S&P 500** (−0,50): −1,90% dari penutupan sebelumnya (7.126,00). S&P 500 ikut melemah, jadi tekanan meluas melampaui teknologi.
+- **Futures S&P 500** (−0,50): −2,01% dari penutupan sebelumnya (7.118,50). S&P 500 ikut melemah, jadi tekanan meluas melampaui teknologi.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −0,41 dari 17 kejadian bernilai; 45% bobot bullish | −0,34 | 30% | −0,51 |
-| Futures Nasdaq-100 | −1,96% dari penutupan sebelumnya (26.356,75) | −2,00 | 20% | −2,00 |
-| Futures S&P 500 | −1,90% dari penutupan sebelumnya (7.126,00) | −2,00 | 5% | −0,50 |
-| Semikonduktor (SOX) | −2,78% dari penutupan sebelumnya (8.971,58) | −2,00 | 10% | −1,00 |
-| Yield obligasi 10 tahun | 4,921% (−1,6 bp dari sesi sebelumnya) | +0,16 | 10% | +0,08 |
-| VIX (volatilitas) | 24,12 (+16,4% dari sesi sebelumnya); VXN (Nasdaq-100) 32,53 | −1,70 | 10% | −0,85 |
-| Minyak Brent | $89,51 (−0,21% dari sesi sebelumnya) | +0,10 | 5% | +0,03 |
-| Indeks dolar | +0,67% dari penutupan sebelumnya (105,35) | +1,68 | 5% | +0,42 |
-| Tren Nasdaq 5 sesi | −4,77% dalam 5 sesi; 14,9% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
+| Futures Nasdaq-100 | −2,08% dari penutupan sebelumnya (26.326,00) | −2,00 | 20% | −2,00 |
+| Futures S&P 500 | −2,01% dari penutupan sebelumnya (7.118,50) | −2,00 | 5% | −0,50 |
+| Semikonduktor (SOX) | −2,54% dari penutupan sebelumnya (8.994,05) | −2,00 | 10% | −1,00 |
+| Yield obligasi 10 tahun | 4,919% (−1,8 bp dari sesi sebelumnya) | +0,18 | 10% | +0,09 |
+| VIX (volatilitas) | 23,95 (+15,5% dari sesi sebelumnya); VXN (Nasdaq-100) 32,48 | −1,70 | 10% | −0,85 |
+| Minyak Brent | $89,59 (−0,12% dari sesi sebelumnya) | +0,06 | 5% | +0,01 |
+| Indeks dolar | +0,66% dari penutupan sebelumnya (105,34) | +1,65 | 5% | +0,41 |
+| Tren Nasdaq 5 sesi | −4,64% dalam 5 sesi; 14,8% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
 
 ## Level hari ini
 Pivot 23.966; resistensi 24.257 / 24.450; support 23.772 / 23.481.
-Perkiraan pembukaan dari futures: 23.592 (−1,96%).
-Rentang wajar 1σ (VXN): 23.570 sampai 24.556.
+Perkiraan pembukaan dari futures: 23.563 (−2,08%).
+Rentang wajar 1σ (VXN): 23.571 sampai 24.556.
 
 ## Berita paling berdampak
 - **−2,6** Treasury, Eurozone Bond Yields Move in Opposite Directions After Fed’s Hawkish Shift, CPI Data (WSJ). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
