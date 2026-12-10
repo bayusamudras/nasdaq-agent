@@ -1,12 +1,12 @@
 # Bias Nasdaq: BEARISH
-_Diperbarui 2026-12-10T11:58:23+07:00 · sesi Kamis 10 Des (pra-buka)_
+_Diperbarui 2026-12-10T11:59:23+07:00 · sesi Kamis 10 Des (pra-buka)_
 
-Peluang indeks naik **29%**, turun **71%** (skor −6,6 dari ±10, keyakinan 75%, 74% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **28%**, turun **72%** (skor −6,8 dari ±10, keyakinan 75%, 74% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 **Catatan:** Ada rilis berdampak tinggi dalam 24 jam: CPI
 
 ## Alasan utama
-- **Futures Nasdaq-100** (−1,44): −0,72% dari penutupan sebelumnya (26.691,75). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
+- **Futures Nasdaq-100** (−1,52): −0,76% dari penutupan sebelumnya (26.680,50). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
 - **Berita berbobot** (−1,26): Skor rata-rata −1,00 dari 27 kejadian bernilai; 34% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
 - **Semikonduktor (SOX)** (+1,00): +3,29% dari penutupan sebelumnya (9.228,15). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
 - **Yield obligasi 10 tahun** (+0,84): 4,937% (−6,7 bp dari sesi sebelumnya). Yield turun, sehingga tekanan diskonto pada saham growth berkurang.
@@ -16,8 +16,8 @@ Peluang indeks naik **29%**, turun **71%** (skor −6,6 dari ±10, keyakinan 75%
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −1,00 dari 27 kejadian bernilai; 34% bobot bullish | −0,84 | 30% | −1,26 |
-| Futures Nasdaq-100 | −0,72% dari penutupan sebelumnya (26.691,75) | −1,44 | 20% | −1,44 |
-| Futures S&P 500 | −0,49% dari penutupan sebelumnya (7.228,50) | −1,22 | 5% | −0,30 |
+| Futures Nasdaq-100 | −0,76% dari penutupan sebelumnya (26.680,50) | −1,52 | 20% | −1,52 |
+| Futures S&P 500 | −0,52% dari penutupan sebelumnya (7.226,50) | −1,30 | 5% | −0,33 |
 | Semikonduktor (SOX) | +3,29% dari penutupan sebelumnya (9.228,15) | +2,00 | 10% | +1,00 |
 | Yield obligasi 10 tahun | 4,937% (−6,7 bp dari sesi sebelumnya) | +1,68 | 10% | +0,84 |
 | VIX (volatilitas) | 20,73 (−5,0% dari sesi sebelumnya); VXN (Nasdaq-100) 28,87 | −0,50 | 10% | −0,25 |
@@ -27,7 +27,7 @@ Peluang indeks naik **29%**, turun **71%** (skor −6,6 dari ±10, keyakinan 75%
 
 ## Level hari ini
 Pivot 23.966; resistensi 24.257 / 24.450; support 23.772 / 23.481.
-Perkiraan pembukaan dari futures: 23.890 (−0,72%).
+Perkiraan pembukaan dari futures: 23.880 (−0,76%).
 Rentang wajar 1σ (VXN): 23.626 sampai 24.501.
 
 ## Berita paling berdampak
@@ -45,7 +45,6 @@ Rentang wajar 1σ (VXN): 23.626 sampai 24.501.
 - **+0,8** KOSPI Opens 3.1% Higher on U.S. Semiconductor Rally (조선일보). Pemulihan harga menandakan pembeli masuk. Rebound setelah aksi jual besar sering tidak berlanjut tanpa katalis baru.
 
 ## Kalender risiko
-- 2026-12-09: Keputusan suku bunga FOMC (tinggi)
 - 2026-12-10: CPI (tinggi)
 - 2026-12-15: PPI (sedang)
 - 2026-12-16: Penjualan ritel (sedang)
@@ -53,6 +52,7 @@ Rentang wajar 1σ (VXN): 23.626 sampai 24.501.
 - 2026-12-23: PDB (tinggi)
 - 2027-01-27: Laporan laba Microsoft (MSFT) (tinggi)
 - 2027-01-27: Laporan laba Meta (META) (tinggi)
+- 2027-01-27: Laporan laba Tesla (TSLA) (tinggi)
 
 ## Rekam jejak
 14 benar dari 25 prediksi terevaluasi.
