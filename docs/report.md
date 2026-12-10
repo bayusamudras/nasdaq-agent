@@ -1,38 +1,38 @@
 # Bias Nasdaq: BEARISH
-_Diperbarui 2026-12-11T01:36:03+07:00 · sesi Kamis 10 Des (berjalan)_
+_Diperbarui 2026-12-11T01:37:03+07:00 · sesi Kamis 10 Des (berjalan)_
 
 Peluang indeks naik **19%**, turun **81%** (skor −10,0 dari ±10, keyakinan 80%, 94% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 **Catatan:** Volatilitas tinggi membuat arah lebih mudah berbalik
 
 ## Alasan utama
-- **Futures Nasdaq-100** (−2,00): −2,77% dari penutupan sebelumnya (26.139,50). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
+- **Futures Nasdaq-100** (−2,00): −2,82% dari penutupan sebelumnya (26.125,75). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
 - **Berita berbobot** (−1,32): Skor rata-rata −1,06 dari 22 kejadian bernilai; 29% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Semikonduktor (SOX)** (−1,00): −3,95% dari penutupan sebelumnya (8.864,02). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
-- **VIX (volatilitas)** (−0,85): 25,58 (+23,4% dari sesi sebelumnya); VXN (Nasdaq-100) 33,71. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
-- **Futures S&P 500** (−0,50): −2,53% dari penutupan sebelumnya (7.080,25). S&P 500 ikut melemah, jadi tekanan meluas melampaui teknologi.
+- **Semikonduktor (SOX)** (−1,00): −3,91% dari penutupan sebelumnya (8.867,15). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
+- **VIX (volatilitas)** (−0,85): 25,52 (+23,1% dari sesi sebelumnya); VXN (Nasdaq-100) 33,68. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
+- **Futures S&P 500** (−0,50): −2,56% dari penutupan sebelumnya (7.078,50). S&P 500 ikut melemah, jadi tekanan meluas melampaui teknologi.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −1,06 dari 22 kejadian bernilai; 29% bobot bullish | −0,88 | 30% | −1,32 |
-| Futures Nasdaq-100 | −2,77% dari penutupan sebelumnya (26.139,50) | −2,00 | 20% | −2,00 |
-| Futures S&P 500 | −2,53% dari penutupan sebelumnya (7.080,25) | −2,00 | 5% | −0,50 |
-| Semikonduktor (SOX) | −3,95% dari penutupan sebelumnya (8.864,02) | −2,00 | 10% | −1,00 |
+| Futures Nasdaq-100 | −2,82% dari penutupan sebelumnya (26.125,75) | −2,00 | 20% | −2,00 |
+| Futures S&P 500 | −2,56% dari penutupan sebelumnya (7.078,50) | −2,00 | 5% | −0,50 |
+| Semikonduktor (SOX) | −3,91% dari penutupan sebelumnya (8.867,15) | −2,00 | 10% | −1,00 |
 | Yield obligasi 10 tahun | 4,915% (−2,2 bp dari sesi sebelumnya) | +0,22 | 10% | +0,11 |
-| VIX (volatilitas) | 25,58 (+23,4% dari sesi sebelumnya); VXN (Nasdaq-100) 33,71 | −1,70 | 10% | −0,85 |
-| Minyak Brent | $89,69 (−0,01% dari sesi sebelumnya) | +0,01 | 5% | 0,00 |
+| VIX (volatilitas) | 25,52 (+23,1% dari sesi sebelumnya); VXN (Nasdaq-100) 33,68 | −1,70 | 10% | −0,85 |
+| Minyak Brent | $89,70 (0,00% dari sesi sebelumnya) | 0,00 | 5% | 0,00 |
 | Indeks dolar | +0,79% dari penutupan sebelumnya (105,47) | +1,98 | 5% | +0,49 |
-| Tren Nasdaq 5 sesi | −5,55% dalam 5 sesi; 15,6% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
+| Tren Nasdaq 5 sesi | −5,56% dalam 5 sesi; 15,6% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
 
 ## Level hari ini
 Pivot 23.966; resistensi 24.257 / 24.450; support 23.772 / 23.481.
-Perkiraan pembukaan dari futures: 23.397 (−2,77%).
-Rentang wajar 1σ (VXN): 23.552 sampai 24.574.
+Perkiraan pembukaan dari futures: 23.385 (−2,82%).
+Rentang wajar 1σ (VXN): 23.553 sampai 24.574.
 
 ## Berita paling berdampak
 - **−2,3** Stock market sell-off wipes $1 trillion off Wall Street as Nvidia slides and Anthropic jumps (Yahoo Finance). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
-- **−1,8** Mortgage Rates Hit 7.23% After Another Fed Rate Hike (Realtor.com). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
+- **−1,7** Mortgage Rates Hit 7.23% After Another Fed Rate Hike (Realtor.com). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−1,7** The Fed's December rate hike follows a year of rising mortgage rates (qz.com). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−1,6** Export controls don’t work, computer chip edition (Competitive Enterprise Institute). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,3** Treasury, Eurozone Bond Yields Move in Opposite Directions After Fed’s Hawkish Shift (Yahoo Finance). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
