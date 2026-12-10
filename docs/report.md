@@ -1,34 +1,34 @@
 # Bias Nasdaq: BEARISH
-_Diperbarui 2026-12-10T23:35:21+07:00 · sesi Kamis 10 Des (berjalan)_
+_Diperbarui 2026-12-10T23:36:21+07:00 · sesi Kamis 10 Des (berjalan)_
 
 Peluang indeks naik **22%**, turun **78%** (skor −8,9 dari ±10, keyakinan 71%, 59% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 **Catatan:** Volatilitas tinggi membuat arah lebih mudah berbalik
 
 ## Alasan utama
-- **Futures Nasdaq-100** (−2,00): −1,79% dari penutupan sebelumnya (26.402,25). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
-- **Semikonduktor (SOX)** (−1,00): −2,33% dari penutupan sebelumnya (9.013,56). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
-- **VIX (volatilitas)** (−0,85): 23,42 (+13,0% dari sesi sebelumnya); VXN (Nasdaq-100) 31,89. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
-- **Futures S&P 500** (−0,50): −1,75% dari penutupan sebelumnya (7.137,25). S&P 500 ikut melemah, jadi tekanan meluas melampaui teknologi.
-- **Tren Nasdaq 5 sesi** (−0,50): −4,49% dalam 5 sesi; 14,7% di bawah puncak 52 minggu. Indeks melemah selama lima sesi terakhir, dan momentum jual cenderung berlanjut.
+- **Futures Nasdaq-100** (−2,00): −1,76% dari penutupan sebelumnya (26.411,25). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
+- **Semikonduktor (SOX)** (−1,00): −2,66% dari penutupan sebelumnya (8.982,36). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
+- **VIX (volatilitas)** (−0,85): 23,40 (+12,9% dari sesi sebelumnya); VXN (Nasdaq-100) 32,02. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
+- **Futures S&P 500** (−0,50): −1,74% dari penutupan sebelumnya (7.138,00). S&P 500 ikut melemah, jadi tekanan meluas melampaui teknologi.
+- **Tren Nasdaq 5 sesi** (−0,50): −4,66% dalam 5 sesi; 14,8% di bawah puncak 52 minggu. Indeks melemah selama lima sesi terakhir, dan momentum jual cenderung berlanjut.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata +0,32 dari 18 kejadian bernilai; 54% bobot bullish | +0,26 | 30% | +0,39 |
-| Futures Nasdaq-100 | −1,79% dari penutupan sebelumnya (26.402,25) | −2,00 | 20% | −2,00 |
-| Futures S&P 500 | −1,75% dari penutupan sebelumnya (7.137,25) | −2,00 | 5% | −0,50 |
-| Semikonduktor (SOX) | −2,33% dari penutupan sebelumnya (9.013,56) | −2,00 | 10% | −1,00 |
-| Yield obligasi 10 tahun | 4,935% (−0,2 bp dari sesi sebelumnya) | +0,02 | 10% | +0,01 |
-| VIX (volatilitas) | 23,42 (+13,0% dari sesi sebelumnya); VXN (Nasdaq-100) 31,89 | −1,70 | 10% | −0,85 |
-| Minyak Brent | $89,46 (−0,27% dari sesi sebelumnya) | +0,14 | 5% | +0,04 |
+| Futures Nasdaq-100 | −1,76% dari penutupan sebelumnya (26.411,25) | −2,00 | 20% | −2,00 |
+| Futures S&P 500 | −1,74% dari penutupan sebelumnya (7.138,00) | −2,00 | 5% | −0,50 |
+| Semikonduktor (SOX) | −2,66% dari penutupan sebelumnya (8.982,36) | −2,00 | 10% | −1,00 |
+| Yield obligasi 10 tahun | 4,937% (0,0 bp dari sesi sebelumnya) | 0,00 | 10% | 0,00 |
+| VIX (volatilitas) | 23,40 (+12,9% dari sesi sebelumnya); VXN (Nasdaq-100) 32,02 | −1,70 | 10% | −0,85 |
+| Minyak Brent | $89,41 (−0,32% dari sesi sebelumnya) | +0,16 | 5% | +0,04 |
 | Indeks dolar | +0,76% dari penutupan sebelumnya (105,44) | +1,90 | 5% | +0,47 |
-| Tren Nasdaq 5 sesi | −4,49% dalam 5 sesi; 14,7% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
+| Tren Nasdaq 5 sesi | −4,66% dalam 5 sesi; 14,8% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
 
 ## Level hari ini
 Pivot 23.966; resistensi 24.257 / 24.450; support 23.772 / 23.481.
-Perkiraan pembukaan dari futures: 23.633 (−1,79%).
-Rentang wajar 1σ (VXN): 23.580 sampai 24.547.
+Perkiraan pembukaan dari futures: 23.640 (−1,76%).
+Rentang wajar 1σ (VXN): 23.578 sampai 24.549.
 
 ## Berita paling berdampak
 - **+3,5** Cracks in the AI Boom Are Heralding a Bond Rally (Bloomberg.com). Yield turun mengurangi tekanan diskonto pada saham growth. Jika turunnya karena lari ke aset aman saat saham jatuh, efek positifnya hanya sebagian.
