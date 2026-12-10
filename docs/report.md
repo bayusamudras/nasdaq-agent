@@ -1,34 +1,34 @@
 # Bias Nasdaq: BEARISH
-_Diperbarui 2026-12-10T23:13:07+07:00 · sesi Kamis 10 Des (berjalan)_
+_Diperbarui 2026-12-10T23:14:07+07:00 · sesi Kamis 10 Des (berjalan)_
 
 Peluang indeks naik **23%**, turun **77%** (skor −8,6 dari ±10, keyakinan 71%, 59% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 **Catatan:** Volatilitas tinggi membuat arah lebih mudah berbalik
 
 ## Alasan utama
-- **Futures Nasdaq-100** (−2,00): −1,92% dari penutupan sebelumnya (26.369,25). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
-- **Semikonduktor (SOX)** (−1,00): −2,47% dari penutupan sebelumnya (8.999,96). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
-- **VIX (volatilitas)** (−0,85): 23,17 (+11,8% dari sesi sebelumnya); VXN (Nasdaq-100) 31,63. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
-- **Berita berbobot** (+0,75): Skor rata-rata +0,59 dari 16 kejadian bernilai; 57% bobot bullish. Arus berita lebih banyak membawa dampak positif ke valuasi dan laba.
-- **Futures S&P 500** (−0,50): −1,77% dari penutupan sebelumnya (7.136,00). S&P 500 ikut melemah, jadi tekanan meluas melampaui teknologi.
+- **Futures Nasdaq-100** (−2,00): −1,92% dari penutupan sebelumnya (26.367,75). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
+- **Semikonduktor (SOX)** (−1,00): −2,50% dari penutupan sebelumnya (8.997,69). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
+- **VIX (volatilitas)** (−0,85): 23,49 (+13,3% dari sesi sebelumnya); VXN (Nasdaq-100) 32,00. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
+- **Berita berbobot** (+0,78): Skor rata-rata +0,62 dari 17 kejadian bernilai; 58% bobot bullish. Arus berita lebih banyak membawa dampak positif ke valuasi dan laba.
+- **Futures S&P 500** (−0,50): −1,77% dari penutupan sebelumnya (7.135,75). S&P 500 ikut melemah, jadi tekanan meluas melampaui teknologi.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata +0,59 dari 16 kejadian bernilai; 57% bobot bullish | +0,50 | 30% | +0,75 |
-| Futures Nasdaq-100 | −1,92% dari penutupan sebelumnya (26.369,25) | −2,00 | 20% | −2,00 |
-| Futures S&P 500 | −1,77% dari penutupan sebelumnya (7.136,00) | −2,00 | 5% | −0,50 |
-| Semikonduktor (SOX) | −2,47% dari penutupan sebelumnya (8.999,96) | −2,00 | 10% | −1,00 |
+| Berita berbobot | skor rata-rata +0,62 dari 17 kejadian bernilai; 58% bobot bullish | +0,52 | 30% | +0,78 |
+| Futures Nasdaq-100 | −1,92% dari penutupan sebelumnya (26.367,75) | −2,00 | 20% | −2,00 |
+| Futures S&P 500 | −1,77% dari penutupan sebelumnya (7.135,75) | −2,00 | 5% | −0,50 |
+| Semikonduktor (SOX) | −2,50% dari penutupan sebelumnya (8.997,69) | −2,00 | 10% | −1,00 |
 | Yield obligasi 10 tahun | 4,935% (−0,2 bp dari sesi sebelumnya) | +0,02 | 10% | +0,01 |
-| VIX (volatilitas) | 23,17 (+11,8% dari sesi sebelumnya); VXN (Nasdaq-100) 31,63 | −1,70 | 10% | −0,85 |
-| Minyak Brent | $89,57 (−0,14% dari sesi sebelumnya) | +0,07 | 5% | +0,02 |
-| Indeks dolar | +0,80% dari penutupan sebelumnya (105,48) | +2,00 | 5% | +0,50 |
-| Tren Nasdaq 5 sesi | −4,42% dalam 5 sesi; 14,6% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
+| VIX (volatilitas) | 23,49 (+13,3% dari sesi sebelumnya); VXN (Nasdaq-100) 32,00 | −1,70 | 10% | −0,85 |
+| Minyak Brent | $89,50 (−0,22% dari sesi sebelumnya) | +0,11 | 5% | +0,03 |
+| Indeks dolar | +0,75% dari penutupan sebelumnya (105,44) | +1,88 | 5% | +0,47 |
+| Tren Nasdaq 5 sesi | −4,41% dalam 5 sesi; 14,6% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
 
 ## Level hari ini
 Pivot 23.966; resistensi 24.257 / 24.450; support 23.772 / 23.481.
 Perkiraan pembukaan dari futures: 23.601 (−1,92%).
-Rentang wajar 1σ (VXN): 23.584 sampai 24.543.
+Rentang wajar 1σ (VXN): 23.578 sampai 24.548.
 
 ## Berita paling berdampak
 - **+3,6** Cracks in the AI Boom Are Heralding a Bond Rally (Bloomberg.com). Yield turun mengurangi tekanan diskonto pada saham growth. Jika turunnya karena lari ke aset aman saat saham jatuh, efek positifnya hanya sebagian.
