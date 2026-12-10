@@ -1,33 +1,33 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-11T03:42:13+07:00 · sesi Kamis 10 Des (berjalan)_
+_Diperbarui 2026-12-11T03:43:14+07:00 · sesi Kamis 10 Des (berjalan)_
 
 Peluang indeks naik **46%**, turun **54%** (skor −2,0 dari ±10, keyakinan 77%, 94% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 **Catatan:** Volatilitas tinggi membuat arah lebih mudah berbalik; Bias bearish kuat, tetapi struktur harga NQ berbalik: Liquidity sweep di bawah 26,055 lalu ditolak (1 jam lalu). Skor dipangkas dari -10.0 menjadi -2.0.
 
 ## Alasan utama
-- **Berita berbobot** (−2,22): Skor rata-rata −1,77 dari 21 kejadian bernilai; 14% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Futures Nasdaq-100** (−2,00): −2,84% dari penutupan sebelumnya (26.120,75). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
-- **Semikonduktor (SOX)** (−1,00): −3,40% dari penutupan sebelumnya (8.914,44). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
-- **VIX (volatilitas)** (−0,85): 26,11 (+25,9% dari sesi sebelumnya); VXN (Nasdaq-100) 33,87. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
-- **Futures S&P 500** (−0,50): −2,67% dari penutupan sebelumnya (7.070,00). S&P 500 ikut melemah, jadi tekanan meluas melampaui teknologi.
+- **Berita berbobot** (−2,11): Skor rata-rata −1,69 dari 23 kejadian bernilai; 18% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Futures Nasdaq-100** (−2,00): −2,78% dari penutupan sebelumnya (26.136,50). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
+- **Semikonduktor (SOX)** (−1,00): −3,37% dari penutupan sebelumnya (8.917,12). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
+- **VIX (volatilitas)** (−0,85): 26,10 (+25,9% dari sesi sebelumnya); VXN (Nasdaq-100) 33,89. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
+- **Futures S&P 500** (−0,50): −2,61% dari penutupan sebelumnya (7.075,00). S&P 500 ikut melemah, jadi tekanan meluas melampaui teknologi.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −1,77 dari 21 kejadian bernilai; 14% bobot bullish | −1,48 | 30% | −2,22 |
-| Futures Nasdaq-100 | −2,84% dari penutupan sebelumnya (26.120,75) | −2,00 | 20% | −2,00 |
-| Futures S&P 500 | −2,67% dari penutupan sebelumnya (7.070,00) | −2,00 | 5% | −0,50 |
-| Semikonduktor (SOX) | −3,40% dari penutupan sebelumnya (8.914,44) | −2,00 | 10% | −1,00 |
+| Berita berbobot | skor rata-rata −1,69 dari 23 kejadian bernilai; 18% bobot bullish | −1,41 | 30% | −2,11 |
+| Futures Nasdaq-100 | −2,78% dari penutupan sebelumnya (26.136,50) | −2,00 | 20% | −2,00 |
+| Futures S&P 500 | −2,61% dari penutupan sebelumnya (7.075,00) | −2,00 | 5% | −0,50 |
+| Semikonduktor (SOX) | −3,37% dari penutupan sebelumnya (8.917,12) | −2,00 | 10% | −1,00 |
 | Yield obligasi 10 tahun | 4,929% (−0,8 bp dari sesi sebelumnya) | +0,08 | 10% | +0,04 |
-| VIX (volatilitas) | 26,11 (+25,9% dari sesi sebelumnya); VXN (Nasdaq-100) 33,87 | −1,70 | 10% | −0,85 |
+| VIX (volatilitas) | 26,10 (+25,9% dari sesi sebelumnya); VXN (Nasdaq-100) 33,89 | −1,70 | 10% | −0,85 |
 | Minyak Brent | $89,91 (+0,23% dari sesi sebelumnya) | −0,12 | 5% | −0,03 |
-| Indeks dolar | +1,00% dari penutupan sebelumnya (105,69) | +2,00 | 5% | +0,50 |
-| Tren Nasdaq 5 sesi | −5,46% dalam 5 sesi; 15,5% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
+| Indeks dolar | +1,00% dari penutupan sebelumnya (105,70) | +2,00 | 5% | +0,50 |
+| Tren Nasdaq 5 sesi | −5,45% dalam 5 sesi; 15,5% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
 
 ## Level hari ini
 Pivot 23.966; resistensi 24.257 / 24.450; support 23.772 / 23.481.
-Perkiraan pembukaan dari futures: 23.380 (−2,84%).
+Perkiraan pembukaan dari futures: 23.394 (−2,78%).
 Rentang wajar 1σ (VXN): 23.550 sampai 24.577.
 
 ## Berita paling berdampak
@@ -40,9 +40,9 @@ Rentang wajar 1σ (VXN): 23.550 sampai 24.577.
 - **−1,6** Applied Materials Stocks Fall 4.35% as Nvidia Filing Revives Export Control Fears (TradingView). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,6** Applied Materials Tumbles 8% as a Broad Tech Selloff Deepens, Leaving the Chip Equipment Maker Down 19% in a Month (24/7 Wall St.). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,5** U.S. Treasury Yields Rise on Wall Street Optimism; Eurozone Yields Shake off Lower Inflation Data (WSJ). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
+- **−1,5** Mortgage Rates Hit 7.23% After Another Fed Rate Hike (Realtor.com). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
+- **−1,5** The Fed's December rate hike follows a year of rising mortgage rates (qz.com). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−1,4** Export controls don’t work, computer chip edition (Competitive Enterprise Institute). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
-- **−1,4** Caterpillar falls as data center construction halt raises AI spending concerns (CAT:NYSE) (Seeking Alpha). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
-- **−1,1** Why Birkenstock Plunged Today (Nasdaq). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 
 ## Kalender risiko
 - 2026-12-10: CPI (tinggi)
