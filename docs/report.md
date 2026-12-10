@@ -1,34 +1,34 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-11T04:21:23+07:00 · sesi Jumat 11 Des (pra-buka)_
+_Diperbarui 2026-12-11T04:22:23+07:00 · sesi Jumat 11 Des (pra-buka)_
 
 Peluang indeks naik **46%**, turun **54%** (skor −2,0 dari ±10, keyakinan 77%, 94% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 **Catatan:** Volatilitas tinggi membuat arah lebih mudah berbalik; Bias bearish kuat, tetapi struktur harga NQ berbalik: Liquidity sweep di bawah 25,968 lalu ditolak (1 jam lalu). Skor dipangkas dari -10.0 menjadi -2.0.
 
 ## Alasan utama
-- **Futures Nasdaq-100** (−2,00): −3,26% dari penutupan sebelumnya (26.008,25). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
+- **Futures Nasdaq-100** (−2,00): −3,31% dari penutupan sebelumnya (25.993,25). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
 - **Berita berbobot** (−1,94): Skor rata-rata −1,55 dari 24 kejadian bernilai; 18% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
 - **Semikonduktor (SOX)** (−1,00): −4,69% dari penutupan sebelumnya (8.794,94). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
-- **VIX (volatilitas)** (−0,85): 26,33 (+27,0% dari sesi sebelumnya); VXN (Nasdaq-100) 34,30. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
-- **Futures S&P 500** (−0,50): −2,93% dari penutupan sebelumnya (7.051,75). S&P 500 ikut melemah, jadi tekanan meluas melampaui teknologi.
+- **VIX (volatilitas)** (−0,85): 26,25 (+26,6% dari sesi sebelumnya); VXN (Nasdaq-100) 34,27. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
+- **Futures S&P 500** (−0,50): −2,96% dari penutupan sebelumnya (7.049,50). S&P 500 ikut melemah, jadi tekanan meluas melampaui teknologi.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −1,55 dari 24 kejadian bernilai; 18% bobot bullish | −1,29 | 30% | −1,94 |
-| Futures Nasdaq-100 | −3,26% dari penutupan sebelumnya (26.008,25) | −2,00 | 20% | −2,00 |
-| Futures S&P 500 | −2,93% dari penutupan sebelumnya (7.051,75) | −2,00 | 5% | −0,50 |
+| Futures Nasdaq-100 | −3,31% dari penutupan sebelumnya (25.993,25) | −2,00 | 20% | −2,00 |
+| Futures S&P 500 | −2,96% dari penutupan sebelumnya (7.049,50) | −2,00 | 5% | −0,50 |
 | Semikonduktor (SOX) | −4,69% dari penutupan sebelumnya (8.794,94) | −2,00 | 10% | −1,00 |
 | Yield obligasi 10 tahun | 4,929% (−0,8 bp dari sesi sebelumnya) | +0,08 | 10% | +0,04 |
-| VIX (volatilitas) | 26,33 (+27,0% dari sesi sebelumnya); VXN (Nasdaq-100) 34,30 | −1,70 | 10% | −0,85 |
-| Minyak Brent | $89,69 (−0,01% dari sesi sebelumnya) | +0,01 | 5% | 0,00 |
+| VIX (volatilitas) | 26,25 (+26,6% dari sesi sebelumnya); VXN (Nasdaq-100) 34,27 | −1,70 | 10% | −0,85 |
+| Minyak Brent | $89,70 (0,00% dari sesi sebelumnya) | 0,00 | 5% | 0,00 |
 | Indeks dolar | +1,04% dari penutupan sebelumnya (105,74) | +2,00 | 5% | +0,50 |
 | Tren Nasdaq 5 sesi | −5,81% dalam 5 sesi; 15,8% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
 
 ## Level hari ini
 Pivot 23.611; resistensi 23.918 / 24.502; support 23.027 / 22.719.
-Perkiraan pembukaan dari futures: 22.574 (−3,26%).
-Rentang wajar 1σ (VXN): 22.830 sampai 23.839.
+Perkiraan pembukaan dari futures: 22.562 (−3,31%).
+Rentang wajar 1σ (VXN): 22.831 sampai 23.838.
 
 ## Berita paling berdampak
 - **−2,7** Nasdaq 100 Plunges as Angst Around CPI, Fed Path Creeps Back (Bloomberg). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
@@ -40,7 +40,7 @@ Rentang wajar 1σ (VXN): 22.830 sampai 23.839.
 - **−1,6** Fed rate hike puts Trump's patience with Warsh to the test (Mortgage Professional America). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−1,6** Applied Materials Stocks Fall 4.35% as Nvidia Filing Revives Export Control Fears (TradingView). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,6** Applied Materials Tumbles 8% as a Broad Tech Selloff Deepens, Leaving the Chip Equipment Maker Down 19% in a Month (24/7 Wall St.). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
-- **+1,6** Broadcom Q4 Earnings Beat: Is AVGO the Next Big AI Stock Winner? (TradingView). Laba dan panduan di atas perkiraan menaikkan estimasi laba dan sering memicu pembelian institusi. Dampak ke indeks besar bila emitennya mega-cap.
+- **+1,5** Broadcom Q4 Earnings Beat: Is AVGO the Next Big AI Stock Winner? (TradingView). Laba dan panduan di atas perkiraan menaikkan estimasi laba dan sering memicu pembelian institusi. Dampak ke indeks besar bila emitennya mega-cap.
 - **−1,4** U.S. Treasury Yields Rise on Wall Street Optimism; Eurozone Yields Shake off Lower Inflation Data (WSJ). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
 - **−1,4** Mortgage Rates Hit 7.23% After Another Fed Rate Hike (Realtor.com). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 
