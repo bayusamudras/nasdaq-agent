@@ -1,34 +1,34 @@
 # Bias Nasdaq: BEARISH
-_Diperbarui 2026-12-10T23:04:10+07:00 · sesi Kamis 10 Des (berjalan)_
+_Diperbarui 2026-12-10T23:05:07+07:00 · sesi Kamis 10 Des (berjalan)_
 
-Peluang indeks naik **22%**, turun **78%** (skor −8,7 dari ±10, keyakinan 73%, 63% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **23%**, turun **77%** (skor −8,7 dari ±10, keyakinan 73%, 63% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 **Catatan:** Volatilitas tinggi membuat arah lebih mudah berbalik
 
 ## Alasan utama
-- **Futures Nasdaq-100** (−2,00): −1,30% dari penutupan sebelumnya (26.534,25). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
-- **Semikonduktor (SOX)** (−1,00): −2,71% dari penutupan sebelumnya (8.978,17). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
-- **VIX (volatilitas)** (−0,60): 22,24 (+7,3% dari sesi sebelumnya); VXN (Nasdaq-100) 30,98. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
+- **Futures Nasdaq-100** (−2,00): −1,39% dari penutupan sebelumnya (26.511,00). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
+- **Semikonduktor (SOX)** (−1,00): −2,80% dari penutupan sebelumnya (8.969,51). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
+- **VIX (volatilitas)** (−0,60): 22,40 (+8,1% dari sesi sebelumnya); VXN (Nasdaq-100) 31,05. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
 - **Berita berbobot** (+0,51): Skor rata-rata +0,41 dari 17 kejadian bernilai; 53% bobot bullish. Arus berita lebih banyak membawa dampak positif ke valuasi dan laba.
-- **Futures S&P 500** (−0,50): −1,34% dari penutupan sebelumnya (7.166,75). S&P 500 ikut melemah, jadi tekanan meluas melampaui teknologi.
+- **Futures S&P 500** (−0,50): −1,41% dari penutupan sebelumnya (7.161,50). S&P 500 ikut melemah, jadi tekanan meluas melampaui teknologi.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata +0,41 dari 17 kejadian bernilai; 53% bobot bullish | +0,34 | 30% | +0,51 |
-| Futures Nasdaq-100 | −1,30% dari penutupan sebelumnya (26.534,25) | −2,00 | 20% | −2,00 |
-| Futures S&P 500 | −1,34% dari penutupan sebelumnya (7.166,75) | −2,00 | 5% | −0,50 |
-| Semikonduktor (SOX) | −2,71% dari penutupan sebelumnya (8.978,17) | −2,00 | 10% | −1,00 |
-| Yield obligasi 10 tahun | 4,951% (+1,4 bp dari sesi sebelumnya) | −0,35 | 10% | −0,18 |
-| VIX (volatilitas) | 22,24 (+7,3% dari sesi sebelumnya); VXN (Nasdaq-100) 30,98 | −1,20 | 10% | −0,60 |
-| Minyak Brent | $89,48 (−0,25% dari sesi sebelumnya) | +0,12 | 5% | +0,03 |
+| Futures Nasdaq-100 | −1,39% dari penutupan sebelumnya (26.511,00) | −2,00 | 20% | −2,00 |
+| Futures S&P 500 | −1,41% dari penutupan sebelumnya (7.161,50) | −2,00 | 5% | −0,50 |
+| Semikonduktor (SOX) | −2,80% dari penutupan sebelumnya (8.969,51) | −2,00 | 10% | −1,00 |
+| Yield obligasi 10 tahun | 4,947% (+1,0 bp dari sesi sebelumnya) | −0,25 | 10% | −0,12 |
+| VIX (volatilitas) | 22,40 (+8,1% dari sesi sebelumnya); VXN (Nasdaq-100) 31,05 | −1,20 | 10% | −0,60 |
+| Minyak Brent | $89,42 (−0,31% dari sesi sebelumnya) | +0,15 | 5% | +0,04 |
 | Indeks dolar | +0,82% dari penutupan sebelumnya (105,51) | +2,00 | 5% | +0,50 |
-| Tren Nasdaq 5 sesi | −4,52% dalam 5 sesi; 14,7% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
+| Tren Nasdaq 5 sesi | −4,62% dalam 5 sesi; 14,8% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
 
 ## Level hari ini
 Pivot 23.966; resistensi 24.257 / 24.450; support 23.772 / 23.481.
-Perkiraan pembukaan dari futures: 23.751 (−1,30%).
-Rentang wajar 1σ (VXN): 23.594 sampai 24.533.
+Perkiraan pembukaan dari futures: 23.729 (−1,39%).
+Rentang wajar 1σ (VXN): 23.593 sampai 24.534.
 
 ## Berita paling berdampak
 - **+3,6** Cracks in the AI Boom Are Heralding a Bond Rally (Bloomberg.com). Yield turun mengurangi tekanan diskonto pada saham growth. Jika turunnya karena lari ke aset aman saat saham jatuh, efek positifnya hanya sebagian.
