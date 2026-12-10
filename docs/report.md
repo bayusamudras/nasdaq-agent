@@ -1,34 +1,34 @@
 # Bias Nasdaq: BEARISH
-_Diperbarui 2026-12-11T01:55:13+07:00 · sesi Kamis 10 Des (berjalan)_
+_Diperbarui 2026-12-11T01:56:13+07:00 · sesi Kamis 10 Des (berjalan)_
 
 Peluang indeks naik **19%**, turun **81%** (skor −10,0 dari ±10, keyakinan 80%, 94% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 **Catatan:** Volatilitas tinggi membuat arah lebih mudah berbalik
 
 ## Alasan utama
-- **Futures Nasdaq-100** (−2,00): −2,90% dari penutupan sebelumnya (26.105,75). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
+- **Futures Nasdaq-100** (−2,00): −2,84% dari penutupan sebelumnya (26.121,00). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
 - **Berita berbobot** (−1,01): Skor rata-rata −0,81 dari 22 kejadian bernilai; 37% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Semikonduktor (SOX)** (−1,00): −3,59% dari penutupan sebelumnya (8.896,85). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
-- **VIX (volatilitas)** (−0,85): 26,53 (+28,0% dari sesi sebelumnya); VXN (Nasdaq-100) 34,64. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
-- **Futures S&P 500** (−0,50): −2,61% dari penutupan sebelumnya (7.075,00). S&P 500 ikut melemah, jadi tekanan meluas melampaui teknologi.
+- **Semikonduktor (SOX)** (−1,00): −3,64% dari penutupan sebelumnya (8.892,64). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
+- **VIX (volatilitas)** (−0,85): 26,48 (+27,7% dari sesi sebelumnya); VXN (Nasdaq-100) 34,60. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
+- **Futures S&P 500** (−0,50): −2,57% dari penutupan sebelumnya (7.077,75). S&P 500 ikut melemah, jadi tekanan meluas melampaui teknologi.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −0,81 dari 22 kejadian bernilai; 37% bobot bullish | −0,67 | 30% | −1,01 |
-| Futures Nasdaq-100 | −2,90% dari penutupan sebelumnya (26.105,75) | −2,00 | 20% | −2,00 |
-| Futures S&P 500 | −2,61% dari penutupan sebelumnya (7.075,00) | −2,00 | 5% | −0,50 |
-| Semikonduktor (SOX) | −3,59% dari penutupan sebelumnya (8.896,85) | −2,00 | 10% | −1,00 |
-| Yield obligasi 10 tahun | 4,915% (−2,2 bp dari sesi sebelumnya) | +0,22 | 10% | +0,11 |
-| VIX (volatilitas) | 26,53 (+28,0% dari sesi sebelumnya); VXN (Nasdaq-100) 34,64 | −1,70 | 10% | −0,85 |
-| Minyak Brent | $89,95 (+0,28% dari sesi sebelumnya) | −0,14 | 5% | −0,04 |
-| Indeks dolar | +0,82% dari penutupan sebelumnya (105,50) | +2,00 | 5% | +0,50 |
-| Tren Nasdaq 5 sesi | −5,34% dalam 5 sesi; 15,4% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
+| Futures Nasdaq-100 | −2,84% dari penutupan sebelumnya (26.121,00) | −2,00 | 20% | −2,00 |
+| Futures S&P 500 | −2,57% dari penutupan sebelumnya (7.077,75) | −2,00 | 5% | −0,50 |
+| Semikonduktor (SOX) | −3,64% dari penutupan sebelumnya (8.892,64) | −2,00 | 10% | −1,00 |
+| Yield obligasi 10 tahun | 4,917% (−2,0 bp dari sesi sebelumnya) | +0,20 | 10% | +0,10 |
+| VIX (volatilitas) | 26,48 (+27,7% dari sesi sebelumnya); VXN (Nasdaq-100) 34,60 | −1,70 | 10% | −0,85 |
+| Minyak Brent | $89,99 (+0,32% dari sesi sebelumnya) | −0,16 | 5% | −0,04 |
+| Indeks dolar | +0,80% dari penutupan sebelumnya (105,49) | +2,00 | 5% | +0,50 |
+| Tren Nasdaq 5 sesi | −5,38% dalam 5 sesi; 15,5% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
 
 ## Level hari ini
 Pivot 23.966; resistensi 24.257 / 24.450; support 23.772 / 23.481.
-Perkiraan pembukaan dari futures: 23.366 (−2,90%).
-Rentang wajar 1σ (VXN): 23.538 sampai 24.588.
+Perkiraan pembukaan dari futures: 23.380 (−2,84%).
+Rentang wajar 1σ (VXN): 23.539 sampai 24.588.
 
 ## Berita paling berdampak
 - **−2,2** Stock market sell-off wipes $1 trillion off Wall Street as Nvidia slides and Anthropic jumps (Yahoo Finance). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
