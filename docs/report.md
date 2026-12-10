@@ -1,34 +1,32 @@
 # Bias Nasdaq: BEARISH
-_Diperbarui 2026-12-10T22:32:29+07:00 · sesi Kamis 10 Des (berjalan)_
+_Diperbarui 2026-12-10T22:33:29+07:00 · sesi Kamis 10 Des (berjalan)_
 
-Peluang indeks naik **23%**, turun **77%** (skor −8,7 dari ±10, keyakinan 80%, 93% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
-
-**Catatan:** Ada rilis berdampak tinggi dalam 24 jam: CPI
+Peluang indeks naik **23%**, turun **77%** (skor −8,7 dari ±10, keyakinan 80%, 92% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
-- **Futures Nasdaq-100** (−2,00): −1,20% dari penutupan sebelumnya (26.561,75). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
-- **Semikonduktor (SOX)** (−1,00): −2,45% dari penutupan sebelumnya (9.002,42). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
-- **Futures S&P 500** (−0,50): −1,18% dari penutupan sebelumnya (7.178,50). S&P 500 ikut melemah, jadi tekanan meluas melampaui teknologi.
-- **Tren Nasdaq 5 sesi** (−0,50): −4,25% dalam 5 sesi; 14,4% di bawah puncak 52 minggu. Indeks melemah selama lima sesi terakhir, dan momentum jual cenderung berlanjut.
-- **Indeks dolar** (+0,43): +0,68% dari penutupan sebelumnya (105,36). Dolar melemah, melonggarkan kondisi keuangan global.
+- **Futures Nasdaq-100** (−2,00): −1,17% dari penutupan sebelumnya (26.569,75). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
+- **Semikonduktor (SOX)** (−1,00): −2,53% dari penutupan sebelumnya (8.994,23). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
+- **Futures S&P 500** (−0,50): −1,20% dari penutupan sebelumnya (7.177,00). S&P 500 ikut melemah, jadi tekanan meluas melampaui teknologi.
+- **Tren Nasdaq 5 sesi** (−0,50): −4,28% dalam 5 sesi; 14,5% di bawah puncak 52 minggu. Indeks melemah selama lima sesi terakhir, dan momentum jual cenderung berlanjut.
+- **Indeks dolar** (+0,42): +0,67% dari penutupan sebelumnya (105,35). Dolar melemah, melonggarkan kondisi keuangan global.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata +0,27 dari 17 kejadian bernilai; 49% bobot bullish | +0,23 | 30% | +0,35 |
-| Futures Nasdaq-100 | −1,20% dari penutupan sebelumnya (26.561,75) | −2,00 | 20% | −2,00 |
-| Futures S&P 500 | −1,18% dari penutupan sebelumnya (7.178,50) | −2,00 | 5% | −0,50 |
-| Semikonduktor (SOX) | −2,45% dari penutupan sebelumnya (9.002,42) | −2,00 | 10% | −1,00 |
-| Yield obligasi 10 tahun | 4,951% (+1,4 bp dari sesi sebelumnya) | −0,35 | 10% | −0,18 |
-| VIX (volatilitas) | 21,87 (+5,5% dari sesi sebelumnya); VXN (Nasdaq-100) 30,72 | −0,50 | 10% | −0,25 |
-| Minyak Brent | $90,15 (+0,50% dari sesi sebelumnya) | −0,25 | 5% | −0,06 |
-| Indeks dolar | +0,68% dari penutupan sebelumnya (105,36) | +1,70 | 5% | +0,43 |
-| Tren Nasdaq 5 sesi | −4,25% dalam 5 sesi; 14,4% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
+| Futures Nasdaq-100 | −1,17% dari penutupan sebelumnya (26.569,75) | −2,00 | 20% | −2,00 |
+| Futures S&P 500 | −1,20% dari penutupan sebelumnya (7.177,00) | −2,00 | 5% | −0,50 |
+| Semikonduktor (SOX) | −2,53% dari penutupan sebelumnya (8.994,23) | −2,00 | 10% | −1,00 |
+| Yield obligasi 10 tahun | 4,947% (+1,0 bp dari sesi sebelumnya) | −0,25 | 10% | −0,12 |
+| VIX (volatilitas) | 21,93 (+5,8% dari sesi sebelumnya); VXN (Nasdaq-100) 30,78 | −0,50 | 10% | −0,25 |
+| Minyak Brent | $90,14 (+0,49% dari sesi sebelumnya) | −0,24 | 5% | −0,06 |
+| Indeks dolar | +0,67% dari penutupan sebelumnya (105,35) | +1,68 | 5% | +0,42 |
+| Tren Nasdaq 5 sesi | −4,28% dalam 5 sesi; 14,5% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
 
 ## Level hari ini
 Pivot 23.966; resistensi 24.257 / 24.450; support 23.772 / 23.481.
-Perkiraan pembukaan dari futures: 23.775 (−1,20%).
-Rentang wajar 1σ (VXN): 23.598 sampai 24.529.
+Perkiraan pembukaan dari futures: 23.782 (−1,17%).
+Rentang wajar 1σ (VXN): 23.597 sampai 24.530.
 
 ## Berita paling berdampak
 - **+3,7** Cracks in the AI Boom Are Heralding a Bond Rally (Bloomberg.com). Yield turun mengurangi tekanan diskonto pada saham growth. Jika turunnya karena lari ke aset aman saat saham jatuh, efek positifnya hanya sebagian.
