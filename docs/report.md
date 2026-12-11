@@ -1,10 +1,10 @@
 # Bias Nasdaq: NETRAL
-_Diperbarui 2026-12-12T05:03:13+07:00 · sesi Senin 14 Des (pra-buka)_
+_Diperbarui 2026-12-12T05:04:13+07:00 · sesi Senin 14 Des (pra-buka)_
 
 Peluang indeks naik **56%**, turun **44%** (skor +0,4 dari ±10, keyakinan 58%, 50% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
-- **Futures Nasdaq-100** (+2,00): +1,29% dari penutupan sebelumnya (26.349,50). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Futures Nasdaq-100** (+2,00): +1,29% dari penutupan sebelumnya (26.350,25). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
 - **Semikonduktor (SOX)** (+1,00): +4,24% dari penutupan sebelumnya (9.167,84). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
 - **Yield obligasi 10 tahun** (+0,58): 4,883% (−4,6 bp dari sesi sebelumnya). Yield turun, sehingga tekanan diskonto pada saham growth berkurang.
 - **Tren Nasdaq 5 sesi** (−0,50): −2,48% dalam 5 sesi; 14,9% di bawah puncak 52 minggu. Indeks melemah selama lima sesi terakhir, dan momentum jual cenderung berlanjut.
@@ -14,7 +14,7 @@ Peluang indeks naik **56%**, turun **44%** (skor +0,4 dari ±10, keyakinan 58%, 
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −0,37 dari 36 kejadian bernilai; 45% bobot bullish | −0,31 | 30% | −0,47 |
-| Futures Nasdaq-100 | +1,29% dari penutupan sebelumnya (26.349,50) | +2,00 | 20% | +2,00 |
+| Futures Nasdaq-100 | +1,29% dari penutupan sebelumnya (26.350,25) | +2,00 | 20% | +2,00 |
 | Futures S&P 500 | +0,46% dari penutupan sebelumnya (7.085,25) | +1,15 | 5% | +0,29 |
 | Semikonduktor (SOX) | +4,24% dari penutupan sebelumnya (9.167,84) | +2,00 | 10% | +1,00 |
 | Yield obligasi 10 tahun | 4,883% (−4,6 bp dari sesi sebelumnya) | +1,15 | 10% | +0,58 |
