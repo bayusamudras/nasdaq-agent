@@ -1,43 +1,43 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-11T16:00:22+07:00 · sesi Jumat 11 Des (pra-buka)_
+_Diperbarui 2026-12-11T16:01:23+07:00 · sesi Jumat 11 Des (pra-buka)_
 
 Peluang indeks naik **46%**, turun **54%** (skor −2,0 dari ±10, keyakinan 78%, 94% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 **Catatan:** Volatilitas tinggi membuat arah lebih mudah berbalik; Bias bearish kuat, tetapi struktur harga NQ berbalik: Liquidity sweep di bawah 25,725 lalu ditolak (1 jam lalu). Skor dipangkas dari -10.0 menjadi -2.0.
 
 ## Alasan utama
-- **Futures Nasdaq-100** (−2,00): −1,02% dari penutupan sebelumnya (25.750,00). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
-- **Berita berbobot** (−1,29): Skor rata-rata −1,03 dari 39 kejadian bernilai; 27% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Futures Nasdaq-100** (−2,00): −1,05% dari penutupan sebelumnya (25.741,00). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
+- **Berita berbobot** (−1,25): Skor rata-rata −0,99 dari 39 kejadian bernilai; 28% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
 - **Semikonduktor (SOX)** (−1,00): −4,69% dari penutupan sebelumnya (8.794,94). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
-- **VIX (volatilitas)** (−0,60): 27,13 (+3,4% dari sesi sebelumnya); VXN (Nasdaq-100) 34,14. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
+- **VIX (volatilitas)** (−0,60): 27,12 (+3,4% dari sesi sebelumnya); VXN (Nasdaq-100) 34,14. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
 - **Tren Nasdaq 5 sesi** (−0,50): −5,81% dalam 5 sesi; 15,8% di bawah puncak 52 minggu. Indeks melemah selama lima sesi terakhir, dan momentum jual cenderung berlanjut.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −1,03 dari 39 kejadian bernilai; 27% bobot bullish | −0,86 | 30% | −1,29 |
-| Futures Nasdaq-100 | −1,02% dari penutupan sebelumnya (25.750,00) | −2,00 | 20% | −2,00 |
-| Futures S&P 500 | −0,64% dari penutupan sebelumnya (7.008,00) | −1,60 | 5% | −0,40 |
+| Berita berbobot | skor rata-rata −0,99 dari 39 kejadian bernilai; 28% bobot bullish | −0,83 | 30% | −1,25 |
+| Futures Nasdaq-100 | −1,05% dari penutupan sebelumnya (25.741,00) | −2,00 | 20% | −2,00 |
+| Futures S&P 500 | −0,65% dari penutupan sebelumnya (7.007,00) | −1,62 | 5% | −0,41 |
 | Semikonduktor (SOX) | −4,69% dari penutupan sebelumnya (8.794,94) | −2,00 | 10% | −1,00 |
 | Yield obligasi 10 tahun | 4,929% (−0,8 bp dari sesi sebelumnya) | +0,08 | 10% | +0,04 |
-| VIX (volatilitas) | 27,13 (+3,4% dari sesi sebelumnya); VXN (Nasdaq-100) 34,14 | −1,20 | 10% | −0,60 |
-| Minyak Brent | $84,04 (−6,81% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
-| Indeks dolar | −0,53% dari penutupan sebelumnya (105,11) | −1,32 | 5% | −0,33 |
+| VIX (volatilitas) | 27,12 (+3,4% dari sesi sebelumnya); VXN (Nasdaq-100) 34,14 | −1,20 | 10% | −0,60 |
+| Minyak Brent | $84,12 (−6,72% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
+| Indeks dolar | −0,54% dari penutupan sebelumnya (105,09) | −1,35 | 5% | −0,34 |
 | Tren Nasdaq 5 sesi | −5,81% dalam 5 sesi; 15,8% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
 
 ## Level hari ini
 Pivot 23.611; resistensi 23.918 / 24.502; support 23.027 / 22.719.
-Perkiraan pembukaan dari futures: 23.096 (−1,02%).
+Perkiraan pembukaan dari futures: 23.089 (−1,05%).
 Rentang wajar 1σ (VXN): 22.833 sampai 23.836.
 
 ## Berita paling berdampak
 - **−1,8** Long-Dated U.S. Treasury Yields Hit Two-Week Low (WSJ). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
-- **−1,8** Gold slumps as US Dollar rallies on hawkish Federal Reserve (Business Standard). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
+- **−1,7** Gold slumps as US Dollar rallies on hawkish Federal Reserve (Business Standard). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−1,5** Stock Market Today: Nasdaq Drops; Nvidia Slumps After CEO's Exit With Earnings Report On Tap (Investor's Business Daily). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,4** Nvidia and Broadcom: Is the balance of power in AI chips shifting? Why Broadcom is rising against the trend while Nvidia slumps (AktienCheck.de). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **+1,4** Oil falls after U.S. House vote to curb Iran war, Netanyahu ouster (CNBC). Minyak lebih murah dan risiko Timur Tengah yang mereda meredakan inflasi, membuka ruang bagi Fed, dan menaikkan selera risiko.
 - **−1,3** Stock Market Today, Dec. 10: Stocks Tumble as Hot Inflation Data and AI Spending Doubts Weigh on Markets (Nasdaq). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
-- **+1,3** Oil prices slide 4% after Netanyahu departs as Israeli PM (www.thenationalnews.com). Minyak lebih murah dan risiko Timur Tengah yang mereda meredakan inflasi, membuka ruang bagi Fed, dan menaikkan selera risiko.
+- **+1,2** Oil prices slide 4% after Netanyahu departs as Israeli PM (www.thenationalnews.com). Minyak lebih murah dan risiko Timur Tengah yang mereda meredakan inflasi, membuka ruang bagi Fed, dan menaikkan selera risiko.
 - **+1,2** 10-Year T-Note futures rise as yields drop to 4.93% after CPI. (CME Group). Yield turun mengurangi tekanan diskonto pada saham growth. Jika turunnya karena lari ke aset aman saat saham jatuh, efek positifnya hanya sebagian.
 - **−1,1** Stocks Plunge, Bonds Rally as AI Concerns Mount: Markets Wrap (Bloomberg.com). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,1** KOSPI Opens 3.95% Lower on AI Investment Concerns and Fed Tightening Fears (조선일보). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
