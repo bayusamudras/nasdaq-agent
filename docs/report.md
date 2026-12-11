@@ -1,34 +1,34 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-11T22:29:35+07:00 · sesi Jumat 11 Des (berjalan)_
+_Diperbarui 2026-12-11T22:30:35+07:00 · sesi Jumat 11 Des (berjalan)_
 
-Peluang indeks naik **37%**, turun **63%** (skor −4,3 dari ±10, keyakinan 72%, 69% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **39%**, turun **61%** (skor −3,8 dari ±10, keyakinan 63%, 53% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 **Catatan:** Volatilitas tinggi membuat arah lebih mudah berbalik
 
 ## Alasan utama
-- **Semikonduktor (SOX)** (+1,00): +2,17% dari penutupan sebelumnya (8.985,65). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
+- **Semikonduktor (SOX)** (+1,00): +2,43% dari penutupan sebelumnya (9.008,35). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
 - **Berita berbobot** (−0,83): Skor rata-rata −0,66 dari 38 kejadian bernilai; 35% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Yield obligasi 10 tahun** (+0,78): 4,867% (−6,2 bp dari sesi sebelumnya). Yield turun, sehingga tekanan diskonto pada saham growth berkurang.
-- **VIX (volatilitas)** (−0,60): 25,27 (−3,7% dari sesi sebelumnya); VXN (Nasdaq-100) 32,82. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
-- **Tren Nasdaq 5 sesi** (−0,50): −3,03% dalam 5 sesi; 15,4% di bawah puncak 52 minggu. Indeks melemah selama lima sesi terakhir, dan momentum jual cenderung berlanjut.
+- **Yield obligasi 10 tahun** (+0,83): 4,863% (−6,6 bp dari sesi sebelumnya). Yield turun, sehingga tekanan diskonto pada saham growth berkurang.
+- **VIX (volatilitas)** (−0,60): 25,46 (−2,9% dari sesi sebelumnya); VXN (Nasdaq-100) 32,91. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
+- **Futures Nasdaq-100** (+0,50): +0,25% dari penutupan sebelumnya (26.081,00). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −0,66 dari 38 kejadian bernilai; 35% bobot bullish | −0,55 | 30% | −0,83 |
-| Futures Nasdaq-100 | +0,07% dari penutupan sebelumnya (26.034,00) | +0,14 | 20% | +0,14 |
-| Futures S&P 500 | −0,12% dari penutupan sebelumnya (7.044,25) | −0,30 | 5% | −0,07 |
-| Semikonduktor (SOX) | +2,17% dari penutupan sebelumnya (8.985,65) | +2,00 | 10% | +1,00 |
-| Yield obligasi 10 tahun | 4,867% (−6,2 bp dari sesi sebelumnya) | +1,55 | 10% | +0,78 |
-| VIX (volatilitas) | 25,27 (−3,7% dari sesi sebelumnya); VXN (Nasdaq-100) 32,82 | −1,20 | 10% | −0,60 |
-| Minyak Brent | $82,53 (−8,48% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
+| Futures Nasdaq-100 | +0,25% dari penutupan sebelumnya (26.081,00) | +0,50 | 20% | +0,50 |
+| Futures S&P 500 | 0,00% dari penutupan sebelumnya (7.053,00) | 0,00 | 5% | 0,00 |
+| Semikonduktor (SOX) | +2,43% dari penutupan sebelumnya (9.008,35) | +2,00 | 10% | +1,00 |
+| Yield obligasi 10 tahun | 4,863% (−6,6 bp dari sesi sebelumnya) | +1,65 | 10% | +0,83 |
+| VIX (volatilitas) | 25,46 (−2,9% dari sesi sebelumnya); VXN (Nasdaq-100) 32,91 | −1,20 | 10% | −0,60 |
+| Minyak Brent | $82,55 (−8,46% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
 | Indeks dolar | −0,22% dari penutupan sebelumnya (105,44) | −0,55 | 5% | −0,14 |
-| Tren Nasdaq 5 sesi | −3,03% dalam 5 sesi; 15,4% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
+| Tren Nasdaq 5 sesi | −2,90% dalam 5 sesi; 15,3% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
 
 ## Level hari ini
 Pivot 23.611; resistensi 23.918 / 24.502; support 23.027 / 22.719.
-Perkiraan pembukaan dari futures: 23.351 (+0,07%).
-Rentang wajar 1σ (VXN): 22.852 sampai 23.817.
+Perkiraan pembukaan dari futures: 23.393 (+0,25%).
+Rentang wajar 1σ (VXN): 22.851 sampai 23.818.
 
 ## Berita paling berdampak
 - **+2,8** Gold rebounds as dollar, Treasury yields retreat, on track for weekly loss (Reuters). Yield turun mengurangi tekanan diskonto pada saham growth. Jika turunnya karena lari ke aset aman saat saham jatuh, efek positifnya hanya sebagian.
