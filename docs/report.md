@@ -1,13 +1,13 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-11T11:58:44+07:00 · sesi Jumat 11 Des (pra-buka)_
+_Diperbarui 2026-12-11T11:59:44+07:00 · sesi Jumat 11 Des (pra-buka)_
 
 Peluang indeks naik **46%**, turun **54%** (skor −2,0 dari ±10, keyakinan 77%, 94% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
-**Catatan:** Volatilitas tinggi membuat arah lebih mudah berbalik; Bias bearish kuat, tetapi struktur harga NQ berbalik: Liquidity sweep di bawah 25,821 lalu ditolak (5 jam lalu). Skor dipangkas dari -10.0 menjadi -2.0.
+**Catatan:** Volatilitas tinggi membuat arah lebih mudah berbalik; Bias bearish kuat, tetapi struktur harga NQ berbalik: Liquidity sweep di bawah 25,821 lalu ditolak (4 jam lalu). Skor dipangkas dari -10.0 menjadi -2.0.
 
 ## Alasan utama
-- **Berita berbobot** (−1,54): Skor rata-rata −1,23 dari 34 kejadian bernilai; 26% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Futures Nasdaq-100** (−1,48): −0,74% dari penutupan sebelumnya (25.822,25). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
+- **Berita berbobot** (−1,69): Skor rata-rata −1,35 dari 33 kejadian bernilai; 23% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Futures Nasdaq-100** (−1,52): −0,76% dari penutupan sebelumnya (25.817,25). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
 - **Semikonduktor (SOX)** (−1,00): −4,69% dari penutupan sebelumnya (8.794,94). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
 - **VIX (volatilitas)** (−0,85): 26,23 (+26,5% dari sesi sebelumnya); VXN (Nasdaq-100) 34,14. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
 - **Tren Nasdaq 5 sesi** (−0,50): −5,81% dalam 5 sesi; 15,8% di bawah puncak 52 minggu. Indeks melemah selama lima sesi terakhir, dan momentum jual cenderung berlanjut.
@@ -15,19 +15,19 @@ Peluang indeks naik **46%**, turun **54%** (skor −2,0 dari ±10, keyakinan 77%
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −1,23 dari 34 kejadian bernilai; 26% bobot bullish | −1,03 | 30% | −1,54 |
-| Futures Nasdaq-100 | −0,74% dari penutupan sebelumnya (25.822,25) | −1,48 | 20% | −1,48 |
-| Futures S&P 500 | −0,34% dari penutupan sebelumnya (7.029,00) | −0,85 | 5% | −0,21 |
+| Berita berbobot | skor rata-rata −1,35 dari 33 kejadian bernilai; 23% bobot bullish | −1,13 | 30% | −1,69 |
+| Futures Nasdaq-100 | −0,76% dari penutupan sebelumnya (25.817,25) | −1,52 | 20% | −1,52 |
+| Futures S&P 500 | −0,35% dari penutupan sebelumnya (7.028,00) | −0,87 | 5% | −0,22 |
 | Semikonduktor (SOX) | −4,69% dari penutupan sebelumnya (8.794,94) | −2,00 | 10% | −1,00 |
 | Yield obligasi 10 tahun | 4,929% (−0,8 bp dari sesi sebelumnya) | +0,20 | 10% | +0,10 |
 | VIX (volatilitas) | 26,23 (+26,5% dari sesi sebelumnya); VXN (Nasdaq-100) 34,14 | −1,70 | 10% | −0,85 |
-| Minyak Brent | $88,00 (−2,42% dari sesi sebelumnya) | +1,21 | 5% | +0,30 |
+| Minyak Brent | $88,03 (−2,38% dari sesi sebelumnya) | +1,19 | 5% | +0,30 |
 | Indeks dolar | −0,02% dari penutupan sebelumnya (105,65) | −0,05 | 5% | −0,01 |
 | Tren Nasdaq 5 sesi | −5,81% dalam 5 sesi; 15,8% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
 
 ## Level hari ini
 Pivot 23.611; resistensi 23.918 / 24.502; support 23.027 / 22.719.
-Perkiraan pembukaan dari futures: 23.162 (−0,74%).
+Perkiraan pembukaan dari futures: 23.157 (−0,76%).
 Rentang wajar 1σ (VXN): 22.833 sampai 23.836.
 
 ## Berita paling berdampak
@@ -45,7 +45,6 @@ Rentang wajar 1σ (VXN): 22.833 sampai 23.836.
 - **−1,0** Why TKO Group Holdings Stock Slumped Today (Nasdaq). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 
 ## Kalender risiko
-- 2026-12-10: CPI (tinggi)
 - 2026-12-15: PPI (sedang)
 - 2026-12-16: Penjualan ritel (sedang)
 - 2026-12-23: PCE (pendapatan dan pengeluaran pribadi) (tinggi)
@@ -53,6 +52,7 @@ Rentang wajar 1σ (VXN): 22.833 sampai 23.836.
 - 2027-01-27: Laporan laba Microsoft (MSFT) (tinggi)
 - 2027-01-27: Laporan laba Meta (META) (tinggi)
 - 2027-01-27: Laporan laba Tesla (TSLA) (tinggi)
+- 2027-01-28: Laporan laba Apple (AAPL) (tinggi)
 
 ## Rekam jejak
 15 benar dari 26 prediksi terevaluasi.
