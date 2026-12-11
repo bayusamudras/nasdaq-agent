@@ -1,31 +1,31 @@
-# Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-12T01:06:35+07:00 · sesi Jumat 11 Des (berjalan)_
+# Bias Nasdaq: NETRAL
+_Diperbarui 2026-12-12T01:07:35+07:00 · sesi Jumat 11 Des (berjalan)_
 
-Peluang indeks naik **48%**, turun **52%** (skor −1,5 dari ±10, keyakinan 61%, 50% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **49%**, turun **51%** (skor −1,4 dari ±10, keyakinan 61%, 50% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
-- **Futures Nasdaq-100** (+2,00): +1,68% dari penutupan sebelumnya (26.451,00). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
-- **Semikonduktor (SOX)** (+1,00): +4,39% dari penutupan sebelumnya (9.181,26). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
-- **Berita berbobot** (−0,69): Skor rata-rata −0,55 dari 40 kejadian bernilai; 42% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Yield obligasi 10 tahun** (+0,62): 4,879% (−5,0 bp dari sesi sebelumnya). Yield turun, sehingga tekanan diskonto pada saham growth berkurang.
-- **Futures S&P 500** (+0,50): +0,83% dari penutupan sebelumnya (7.111,25). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
+- **Futures Nasdaq-100** (+2,00): +1,65% dari penutupan sebelumnya (26.445,00). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Semikonduktor (SOX)** (+1,00): +4,49% dari penutupan sebelumnya (9.190,11). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
+- **Yield obligasi 10 tahun** (+0,60): 4,881% (−4,8 bp dari sesi sebelumnya). Yield turun, sehingga tekanan diskonto pada saham growth berkurang.
+- **Berita berbobot** (−0,56): Skor rata-rata −0,44 dari 37 kejadian bernilai; 45% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Futures S&P 500** (+0,50): +0,80% dari penutupan sebelumnya (7.109,50). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −0,55 dari 40 kejadian bernilai; 42% bobot bullish | −0,46 | 30% | −0,69 |
-| Futures Nasdaq-100 | +1,68% dari penutupan sebelumnya (26.451,00) | +2,00 | 20% | +2,00 |
-| Futures S&P 500 | +0,83% dari penutupan sebelumnya (7.111,25) | +2,00 | 5% | +0,50 |
-| Semikonduktor (SOX) | +4,39% dari penutupan sebelumnya (9.181,26) | +2,00 | 10% | +1,00 |
-| Yield obligasi 10 tahun | 4,879% (−5,0 bp dari sesi sebelumnya) | +1,25 | 10% | +0,62 |
-| VIX (volatilitas) | 23,16 (−11,7% dari sesi sebelumnya); VXN (Nasdaq-100) 30,99 | −0,70 | 10% | −0,35 |
-| Minyak Brent | $83,51 (−7,40% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
-| Indeks dolar | −0,11% dari penutupan sebelumnya (105,56) | −0,27 | 5% | −0,07 |
-| Tren Nasdaq 5 sesi | −2,28% dalam 5 sesi; 14,7% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
+| Berita berbobot | skor rata-rata −0,44 dari 37 kejadian bernilai; 45% bobot bullish | −0,37 | 30% | −0,56 |
+| Futures Nasdaq-100 | +1,65% dari penutupan sebelumnya (26.445,00) | +2,00 | 20% | +2,00 |
+| Futures S&P 500 | +0,80% dari penutupan sebelumnya (7.109,50) | +2,00 | 5% | +0,50 |
+| Semikonduktor (SOX) | +4,49% dari penutupan sebelumnya (9.190,11) | +2,00 | 10% | +1,00 |
+| Yield obligasi 10 tahun | 4,881% (−4,8 bp dari sesi sebelumnya) | +1,20 | 10% | +0,60 |
+| VIX (volatilitas) | 23,13 (−11,8% dari sesi sebelumnya); VXN (Nasdaq-100) 30,97 | −0,70 | 10% | −0,35 |
+| Minyak Brent | $83,46 (−7,45% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
+| Indeks dolar | −0,10% dari penutupan sebelumnya (105,56) | −0,25 | 5% | −0,06 |
+| Tren Nasdaq 5 sesi | −2,24% dalam 5 sesi; 14,7% di bawah puncak 52 minggu | −1,99 | 5% | −0,50 |
 
 ## Level hari ini
 Pivot 23.611; resistensi 23.918 / 24.502; support 23.027 / 22.719.
-Perkiraan pembukaan dari futures: 23.726 (+1,68%).
+Perkiraan pembukaan dari futures: 23.719 (+1,65%).
 Rentang wajar 1σ (VXN): 22.879 sampai 23.790.
 
 ## Berita paling berdampak
