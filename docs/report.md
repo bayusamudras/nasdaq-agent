@@ -1,34 +1,34 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-11T22:38:45+07:00 · sesi Jumat 11 Des (berjalan)_
+_Diperbarui 2026-12-11T22:39:45+07:00 · sesi Jumat 11 Des (berjalan)_
 
-Peluang indeks naik **41%**, turun **59%** (skor −3,3 dari ±10, keyakinan 61%, 50% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **41%**, turun **59%** (skor −3,2 dari ±10, keyakinan 60%, 50% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 **Catatan:** Volatilitas tinggi membuat arah lebih mudah berbalik
 
 ## Alasan utama
-- **Futures Nasdaq-100** (+1,10): +0,55% dari penutupan sebelumnya (26.157,50). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
-- **Semikonduktor (SOX)** (+1,00): +2,11% dari penutupan sebelumnya (8.980,93). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
-- **Berita berbobot** (−0,94): Skor rata-rata −0,76 dari 37 kejadian bernilai; 33% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Yield obligasi 10 tahun** (+0,85): 4,861% (−6,8 bp dari sesi sebelumnya). Yield turun, sehingga tekanan diskonto pada saham growth berkurang.
-- **VIX (volatilitas)** (−0,60): 25,05 (−4,5% dari sesi sebelumnya); VXN (Nasdaq-100) 32,64. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
+- **Futures Nasdaq-100** (+1,26): +0,63% dari penutupan sebelumnya (26.178,50). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Semikonduktor (SOX)** (+1,00): +2,19% dari penutupan sebelumnya (8.987,55). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
+- **Berita berbobot** (−0,94): Skor rata-rata −0,75 dari 37 kejadian bernilai; 35% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Yield obligasi 10 tahun** (+0,83): 4,863% (−6,6 bp dari sesi sebelumnya). Yield turun, sehingga tekanan diskonto pada saham growth berkurang.
+- **VIX (volatilitas)** (−0,60): 24,86 (−5,2% dari sesi sebelumnya); VXN (Nasdaq-100) 32,33. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −0,76 dari 37 kejadian bernilai; 33% bobot bullish | −0,63 | 30% | −0,94 |
-| Futures Nasdaq-100 | +0,55% dari penutupan sebelumnya (26.157,50) | +1,10 | 20% | +1,10 |
-| Futures S&P 500 | +0,15% dari penutupan sebelumnya (7.063,50) | +0,37 | 5% | +0,09 |
-| Semikonduktor (SOX) | +2,11% dari penutupan sebelumnya (8.980,93) | +2,00 | 10% | +1,00 |
-| Yield obligasi 10 tahun | 4,861% (−6,8 bp dari sesi sebelumnya) | +1,70 | 10% | +0,85 |
-| VIX (volatilitas) | 25,05 (−4,5% dari sesi sebelumnya); VXN (Nasdaq-100) 32,64 | −1,20 | 10% | −0,60 |
-| Minyak Brent | $82,62 (−8,38% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
-| Indeks dolar | −0,26% dari penutupan sebelumnya (105,40) | −0,65 | 5% | −0,16 |
-| Tren Nasdaq 5 sesi | −2,95% dalam 5 sesi; 15,3% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
+| Berita berbobot | skor rata-rata −0,75 dari 37 kejadian bernilai; 35% bobot bullish | −0,63 | 30% | −0,94 |
+| Futures Nasdaq-100 | +0,63% dari penutupan sebelumnya (26.178,50) | +1,26 | 20% | +1,26 |
+| Futures S&P 500 | +0,20% dari penutupan sebelumnya (7.067,00) | +0,50 | 5% | +0,12 |
+| Semikonduktor (SOX) | +2,19% dari penutupan sebelumnya (8.987,55) | +2,00 | 10% | +1,00 |
+| Yield obligasi 10 tahun | 4,863% (−6,6 bp dari sesi sebelumnya) | +1,65 | 10% | +0,83 |
+| VIX (volatilitas) | 24,86 (−5,2% dari sesi sebelumnya); VXN (Nasdaq-100) 32,33 | −1,20 | 10% | −0,60 |
+| Minyak Brent | $82,68 (−8,32% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
+| Indeks dolar | −0,26% dari penutupan sebelumnya (105,39) | −0,65 | 5% | −0,16 |
+| Tren Nasdaq 5 sesi | −2,91% dalam 5 sesi; 15,3% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
 
 ## Level hari ini
 Pivot 23.611; resistensi 23.918 / 24.502; support 23.027 / 22.719.
-Perkiraan pembukaan dari futures: 23.463 (+0,55%).
-Rentang wajar 1σ (VXN): 22.855 sampai 23.814.
+Perkiraan pembukaan dari futures: 23.481 (+0,63%).
+Rentang wajar 1σ (VXN): 22.859 sampai 23.810.
 
 ## Berita paling berdampak
 - **+2,8** Gold rebounds as dollar, Treasury yields retreat, on track for weekly loss (Reuters). Yield turun mengurangi tekanan diskonto pada saham growth. Jika turunnya karena lari ke aset aman saat saham jatuh, efek positifnya hanya sebagian.
