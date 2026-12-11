@@ -1,38 +1,37 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-12T00:31:24+07:00 · sesi Jumat 11 Des (berjalan)_
+_Diperbarui 2026-12-12T00:32:24+07:00 · sesi Jumat 11 Des (berjalan)_
 
-Peluang indeks naik **47%**, turun **53%** (skor −1,7 dari ±10, keyakinan 62%, 50% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **48%**, turun **52%** (skor −1,6 dari ±10, keyakinan 62%, 50% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
-- **Futures Nasdaq-100** (+2,00): +1,50% dari penutupan sebelumnya (26.404,50). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
-- **Semikonduktor (SOX)** (+1,00): +4,14% dari penutupan sebelumnya (9.158,94). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
+- **Futures Nasdaq-100** (+2,00): +1,43% dari penutupan sebelumnya (26.386,25). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Semikonduktor (SOX)** (+1,00): +4,12% dari penutupan sebelumnya (9.157,44). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
 - **Berita berbobot** (−0,68): Skor rata-rata −0,54 dari 40 kejadian bernilai; 43% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Yield obligasi 10 tahun** (+0,65): 4,877% (−5,2 bp dari sesi sebelumnya). Yield turun, sehingga tekanan diskonto pada saham growth berkurang.
-- **Tren Nasdaq 5 sesi** (−0,50): −2,30% dalam 5 sesi; 14,8% di bawah puncak 52 minggu. Indeks melemah selama lima sesi terakhir, dan momentum jual cenderung berlanjut.
+- **Yield obligasi 10 tahun** (+0,68): 4,875% (−5,4 bp dari sesi sebelumnya). Yield turun, sehingga tekanan diskonto pada saham growth berkurang.
+- **Tren Nasdaq 5 sesi** (−0,50): −2,32% dalam 5 sesi; 14,8% di bawah puncak 52 minggu. Indeks melemah selama lima sesi terakhir, dan momentum jual cenderung berlanjut.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −0,54 dari 40 kejadian bernilai; 43% bobot bullish | −0,45 | 30% | −0,68 |
-| Futures Nasdaq-100 | +1,50% dari penutupan sebelumnya (26.404,50) | +2,00 | 20% | +2,00 |
-| Futures S&P 500 | +0,74% dari penutupan sebelumnya (7.105,25) | +1,85 | 5% | +0,46 |
-| Semikonduktor (SOX) | +4,14% dari penutupan sebelumnya (9.158,94) | +2,00 | 10% | +1,00 |
-| Yield obligasi 10 tahun | 4,877% (−5,2 bp dari sesi sebelumnya) | +1,30 | 10% | +0,65 |
-| VIX (volatilitas) | 23,24 (−11,4% dari sesi sebelumnya); VXN (Nasdaq-100) 31,09 | −0,70 | 10% | −0,35 |
-| Minyak Brent | $83,35 (−7,57% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
-| Indeks dolar | −0,13% dari penutupan sebelumnya (105,53) | −0,33 | 5% | −0,08 |
-| Tren Nasdaq 5 sesi | −2,30% dalam 5 sesi; 14,8% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
+| Futures Nasdaq-100 | +1,43% dari penutupan sebelumnya (26.386,25) | +2,00 | 20% | +2,00 |
+| Futures S&P 500 | +0,70% dari penutupan sebelumnya (7.102,50) | +1,75 | 5% | +0,44 |
+| Semikonduktor (SOX) | +4,12% dari penutupan sebelumnya (9.157,44) | +2,00 | 10% | +1,00 |
+| Yield obligasi 10 tahun | 4,875% (−5,4 bp dari sesi sebelumnya) | +1,35 | 10% | +0,68 |
+| VIX (volatilitas) | 23,35 (−11,0% dari sesi sebelumnya); VXN (Nasdaq-100) 31,10 | −0,70 | 10% | −0,35 |
+| Minyak Brent | $83,30 (−7,63% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
+| Indeks dolar | −0,12% dari penutupan sebelumnya (105,54) | −0,30 | 5% | −0,07 |
+| Tren Nasdaq 5 sesi | −2,32% dalam 5 sesi; 14,8% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
 
 ## Level hari ini
 Pivot 23.611; resistensi 23.918 / 24.502; support 23.027 / 22.719.
-Perkiraan pembukaan dari futures: 23.684 (+1,50%).
+Perkiraan pembukaan dari futures: 23.668 (+1,43%).
 Rentang wajar 1σ (VXN): 22.877 sampai 23.791.
 
 ## Berita paling berdampak
 - **−3,4** Stock Market Tumbles Amid Hawkish Fed, Nvidia Woes; Tesla Dives As SpaceX Talks End: Weekly Review (Investor's Business Daily). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **+2,5** Gold rebounds as dollar, Treasury yields retreat, on track for weekly loss (Reuters). Yield turun mengurangi tekanan diskonto pada saham growth. Jika turunnya karena lari ke aset aman saat saham jatuh, efek positifnya hanya sebagian.
 - **−1,5** Stock Futures Steady as Investors Catch Breath After Thursday Selloff (WSJ). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
-- **−1,5** Bill Ackman is worried the Fed’s rate hike is a recession-sized mistake—and some on Wall Street are inclined to agree (Fortune). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−1,4** Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street (Yahoo Finance). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,4** Nvidia CEO Huang lays out sweeping export controls in statement to House Intelligence Committee (Yahoo Finance). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,4** European Semiconductor Shares Decline as US Interest Rate Outlook and AI Financing Concerns Weigh on Markets (Yahoo Finance UK). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
@@ -41,6 +40,7 @@ Rentang wajar 1σ (VXN): 22.877 sampai 23.791.
 - **−1,2** Oracle stock forms death cross, H&S as earnings loom: will it crash further? (Invezz). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,2** Treasury yields slide as investors seek shelter from stock sell-off (CNBC). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,2** Why RH Stock Tumbled Today (Nasdaq). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
+- **−1,2** Ives Calls AI Rout a 'Category 5 Hurricane' and Says the Pullback Is a Buying Window (BigGo Finance). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 
 ## Kalender risiko
 - 2026-12-15: PPI (sedang)
