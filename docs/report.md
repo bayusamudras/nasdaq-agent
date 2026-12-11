@@ -1,5 +1,5 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-12T02:29:06+07:00 · sesi Jumat 11 Des (berjalan)_
+_Diperbarui 2026-12-12T02:30:06+07:00 · sesi Jumat 11 Des (berjalan)_
 
 Peluang indeks naik **47%**, turun **53%** (skor −1,9 dari ±10, keyakinan 53%, 29% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
@@ -13,7 +13,7 @@ Peluang indeks naik **47%**, turun **53%** (skor −1,9 dari ±10, keyakinan 53%
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −0,13 dari 34 kejadian bernilai; 51% bobot bullish | −0,11 | 30% | −0,17 |
+| Berita berbobot | skor rata-rata −0,13 dari 36 kejadian bernilai; 52% bobot bullish | −0,11 | 30% | −0,17 |
 | Futures Nasdaq-100 | +1,43% dari penutupan sebelumnya (26.387,00) | +2,00 | 20% | +2,00 |
 | Futures S&P 500 | +0,63% dari penutupan sebelumnya (7.097,25) | +1,57 | 5% | +0,39 |
 | Semikonduktor (SOX) | +4,33% dari penutupan sebelumnya (9.175,69) | +2,00 | 10% | +1,00 |
@@ -39,8 +39,8 @@ Rentang wajar 1σ (VXN): 22.880 sampai 23.789.
 - **+1,1** Oil price falls to lowest since August on US-Iran war peace hopes (BBC). Minyak lebih murah dan risiko Timur Tengah yang mereda meredakan inflasi, membuka ruang bagi Fed, dan menaikkan selera risiko.
 - **−1,1** Global equity funds see renewed outflows on AI concerns, Fed rate hike bets (The State). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−1,1** Treasury yields slide as investors seek shelter from stock sell-off (CNBC). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
-- **−1,1** Oil Prices Rise for a Fifth Day on Supply Concerns Amid Chokepoint Threats (EnergyNow.com). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
 - **−1,0** Why RH Stock Tumbled Today (Nasdaq). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
+- **−1,0** Ives Calls AI Rout a 'Category 5 Hurricane' and Says the Pullback Is a Buying Window (BigGo Finance). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 
 ## Kalender risiko
 - 2026-12-15: PPI (sedang)
