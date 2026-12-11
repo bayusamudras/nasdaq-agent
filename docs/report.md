@@ -1,34 +1,34 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-11T21:53:26+07:00 · sesi Jumat 11 Des (berjalan)_
+_Diperbarui 2026-12-11T21:54:25+07:00 · sesi Jumat 11 Des (berjalan)_
 
 Peluang indeks naik **46%**, turun **54%** (skor −2,0 dari ±10, keyakinan 65%, 67% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
-**Catatan:** Volatilitas tinggi membuat arah lebih mudah berbalik; Berita negatif, tetapi yield dan dolar sama-sama turun sehingga gravitasi valuasi justru mendukung NQ.
+**Catatan:** Volatilitas tinggi membuat arah lebih mudah berbalik; Bias bearish kuat, tetapi struktur harga NQ berbalik: Harga tertahan di bullish FVG 25,902–26,033. Skor dipangkas dari -5.2 menjadi -2.0.
 
 ## Alasan utama
 - **Berita berbobot** (−1,32): Skor rata-rata −1,05 dari 39 kejadian bernilai; 28% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Semikonduktor (SOX)** (+0,83): +1,67% dari penutupan sebelumnya (8.941,57). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
-- **Yield obligasi 10 tahun** (+0,62): 4,879% (−5,0 bp dari sesi sebelumnya). Yield turun, sehingga tekanan diskonto pada saham growth berkurang.
-- **VIX (volatilitas)** (−0,60): 26,03 (−0,8% dari sesi sebelumnya); VXN (Nasdaq-100) 33,65. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
-- **Tren Nasdaq 5 sesi** (−0,50): −3,33% dalam 5 sesi; 15,7% di bawah puncak 52 minggu. Indeks melemah selama lima sesi terakhir, dan momentum jual cenderung berlanjut.
+- **Semikonduktor (SOX)** (+0,88): +1,75% dari penutupan sebelumnya (8.948,59). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
+- **VIX (volatilitas)** (−0,60): 26,01 (−0,8% dari sesi sebelumnya); VXN (Nasdaq-100) 33,54. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
+- **Yield obligasi 10 tahun** (+0,58): 4,883% (−4,6 bp dari sesi sebelumnya). Yield turun, sehingga tekanan diskonto pada saham growth berkurang.
+- **Tren Nasdaq 5 sesi** (−0,50): −3,25% dalam 5 sesi; 15,6% di bawah puncak 52 minggu. Indeks melemah selama lima sesi terakhir, dan momentum jual cenderung berlanjut.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −1,05 dari 39 kejadian bernilai; 28% bobot bullish | −0,88 | 30% | −1,32 |
-| Futures Nasdaq-100 | +0,11% dari penutupan sebelumnya (26.043,75) | +0,22 | 20% | +0,22 |
-| Futures S&P 500 | +0,01% dari penutupan sebelumnya (7.053,75) | +0,02 | 5% | +0,01 |
-| Semikonduktor (SOX) | +1,67% dari penutupan sebelumnya (8.941,57) | +1,67 | 10% | +0,83 |
-| Yield obligasi 10 tahun | 4,879% (−5,0 bp dari sesi sebelumnya) | +1,25 | 10% | +0,62 |
-| VIX (volatilitas) | 26,03 (−0,8% dari sesi sebelumnya); VXN (Nasdaq-100) 33,65 | −1,20 | 10% | −0,60 |
-| Minyak Brent | $82,78 (−8,21% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
-| Indeks dolar | −0,31% dari penutupan sebelumnya (105,34) | −0,77 | 5% | −0,19 |
-| Tren Nasdaq 5 sesi | −3,33% dalam 5 sesi; 15,7% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
+| Futures Nasdaq-100 | +0,04% dari penutupan sebelumnya (26.024,75) | +0,08 | 20% | +0,08 |
+| Futures S&P 500 | −0,03% dari penutupan sebelumnya (7.050,75) | −0,07 | 5% | −0,02 |
+| Semikonduktor (SOX) | +1,75% dari penutupan sebelumnya (8.948,59) | +1,75 | 10% | +0,88 |
+| Yield obligasi 10 tahun | 4,883% (−4,6 bp dari sesi sebelumnya) | +1,15 | 10% | +0,58 |
+| VIX (volatilitas) | 26,01 (−0,8% dari sesi sebelumnya); VXN (Nasdaq-100) 33,54 | −1,20 | 10% | −0,60 |
+| Minyak Brent | $82,55 (−8,46% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
+| Indeks dolar | −0,30% dari penutupan sebelumnya (105,35) | −0,75 | 5% | −0,19 |
+| Tren Nasdaq 5 sesi | −3,25% dalam 5 sesi; 15,6% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
 
 ## Level hari ini
 Pivot 23.611; resistensi 23.918 / 24.502; support 23.027 / 22.719.
-Perkiraan pembukaan dari futures: 23.360 (+0,11%).
-Rentang wajar 1σ (VXN): 22.840 sampai 23.829.
+Perkiraan pembukaan dari futures: 23.344 (+0,04%).
+Rentang wajar 1σ (VXN): 22.841 sampai 23.827.
 
 ## Berita paling berdampak
 - **−1,8** Stock Futures Steady as Investors Catch Breath After Thursday Selloff (WSJ). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
