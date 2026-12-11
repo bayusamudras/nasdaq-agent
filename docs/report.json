@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated_at": "2026-12-12T04:46:04+07:00",
+ "generated_at": "2026-12-12T04:47:04+07:00",
  "session": {
   "date": "2026-12-14",
   "phase": "pra-buka",
@@ -9,10 +9,10 @@
  },
  "verdict": {
   "bias": "NETRAL",
-  "score10": 0.43,
-  "p_up": 0.557,
-  "p_down": 0.443,
-  "confidence_pct": 59,
+  "score10": 0.3,
+  "p_up": 0.552,
+  "p_down": 0.448,
+  "confidence_pct": 58,
   "agreement_pct": 50,
   "factors_available": 9,
   "factors_total": 9,
@@ -20,9 +20,9 @@
   "breaker": {
    "active": false
   },
-  "base_score": 2.86,
+  "base_score": 2.73,
   "fed_overlay": -2.43,
-  "pre_gate_score": 0.43,
+  "pre_gate_score": 0.3,
   "gates": [
    {
     "key": "validator",
@@ -40,8 +40,8 @@
    }
   ],
   "calibrated": false,
-  "avg_score": -0.335,
-  "total": -9.12,
+  "avg_score": -0.43,
+  "total": -10.38,
   "scored_items": 35
  },
  "factors": [
@@ -49,20 +49,20 @@
    "key": "news",
    "name": "Berita berbobot",
    "weight": 30,
-   "signal": -0.28,
-   "detail": "skor rata-rata −0,34 dari 35 kejadian bernilai; 44% bobot bullish",
+   "signal": -0.36,
+   "detail": "skor rata-rata −0,43 dari 35 kejadian bernilai; 42% bobot bullish",
    "what": "Skor rata-rata berita yang sudah digabung per kejadian, dibobot kredibilitas sumber dan kesegaran. Menangkap katalis yang belum tercermin penuh di harga.",
    "why_bear": "Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.",
    "why_bull": "Arus berita lebih banyak membawa dampak positif ke valuasi dan laba.",
    "note": null,
-   "contribution": -0.42
+   "contribution": -0.54
   },
   {
    "key": "nq_fut",
    "name": "Futures Nasdaq-100",
    "weight": 20,
    "signal": 2.0,
-   "detail": "+1,29% dari penutupan sebelumnya (26.351,25)",
+   "detail": "+1,27% dari penutupan sebelumnya (26.346,50)",
    "what": "Penanda terdekat arah pembukaan sesi AS. Diperdagangkan hampir 24 jam sehingga bereaksi lebih dulu pada berita.",
    "why_bear": "Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.",
    "why_bull": "Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.",
@@ -73,13 +73,13 @@
    "key": "es_fut",
    "name": "Futures S&P 500",
    "weight": 5,
-   "signal": 1.1,
-   "detail": "+0,44% dari penutupan sebelumnya (7.084,00)",
+   "signal": 1.07,
+   "detail": "+0,43% dari penutupan sebelumnya (7.083,25)",
    "what": "Pembanding luas. Jika S&P ikut turun, tekanan bukan hanya di teknologi.",
    "why_bear": "S&P 500 ikut melemah, jadi tekanan meluas melampaui teknologi.",
    "why_bull": "S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.",
    "note": null,
-   "contribution": 0.28
+   "contribution": 0.27
   },
   {
    "key": "sox",
@@ -158,7 +158,7 @@
   {
    "dir": "bullish",
    "title": "Futures Nasdaq-100",
-   "text": "+1,29% dari penutupan sebelumnya (26.351,25). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.",
+   "text": "+1,27% dari penutupan sebelumnya (26.346,50). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.",
    "contribution": 2.0
   },
   {
@@ -175,15 +175,15 @@
   },
   {
    "dir": "bearish",
-   "title": "Tren Nasdaq 5 sesi",
-   "text": "−2,48% dalam 5 sesi; 14,9% di bawah puncak 52 minggu. Indeks melemah selama lima sesi terakhir, dan momentum jual cenderung berlanjut.",
-   "contribution": -0.5
+   "title": "Berita berbobot",
+   "text": "Skor rata-rata −0,43 dari 35 kejadian bernilai; 42% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.",
+   "contribution": -0.54
   },
   {
    "dir": "bearish",
-   "title": "Berita berbobot",
-   "text": "Skor rata-rata −0,34 dari 35 kejadian bernilai; 44% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.",
-   "contribution": -0.42
+   "title": "Tren Nasdaq 5 sesi",
+   "text": "−2,48% dalam 5 sesi; 14,9% di bawah puncak 52 minggu. Indeks melemah selama lima sesi terakhir, dan momentum jual cenderung berlanjut.",
+   "contribution": -0.5
   }
  ],
  "integrations": [
@@ -284,7 +284,7 @@
     "when": "now",
     "sev": "waspada",
     "cat": "Keyakinan rendah",
-    "title": "Faktor tidak sepakat (kesepakatan 50%, keyakinan 59%)",
+    "title": "Faktor tidak sepakat (kesepakatan 50%, keyakinan 58%)",
     "text": "Sinyal bercampur, sehingga bias lebih rapuh.",
     "action": "Kurangi ukuran posisi atau tunggu sinyal lebih searah."
    },
@@ -293,7 +293,7 @@
     "sev": "waspada",
     "cat": "Intermarket",
     "title": "NQ lebih kuat dari ES",
-    "text": "Selisih +0.85 poin persen: pergerakan didorong sektor teknologi saja.",
+    "text": "Selisih +0.84 poin persen: pergerakan didorong sektor teknologi saja.",
     "action": "Tunggu ES dan NQ kembali searah sebelum entry."
    },
    {
@@ -379,7 +379,7 @@
     "key": "esnq",
     "tone": "warn",
     "label": "NQ lebih kuat dari ES",
-    "text": "Selisih +0.85 poin persen: pergerakan didorong sektor teknologi saja."
+    "text": "Selisih +0.84 poin persen: pergerakan didorong sektor teknologi saja."
    }
   ],
   "matrix": [
@@ -392,7 +392,7 @@
    },
    {
     "pair": "NQ vs DXY",
-    "corr": 0.08,
+    "corr": 0.06,
     "expected": "negatif",
     "n": 48,
     "state": "lemah"
@@ -473,7 +473,7 @@
     "title": "Debt-Funded AI Build-Out Is “Much More Sensitive to Interest Rate Hikes,” per Diane Swonk. Oracle and CoreWeave Feel It First",
     "source": "TIKR.com",
     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPTHFSUlgyV3NDN0s0bngxR29ScnVyQ05nckJXQzBneUJjZkNhdU1KOVlCUW5SQjVJZGVXTDA3OS1aLXJVTVF0TUdJZXRvQVRLLUNCWUNYRU1vbG9jY0dRTDFDQ3I2UjBZd2ktU3BtbzAyYzhKckFKYnpZVDN2WC1FSV8xem9EYVRqSjM2TGczbGhPdVFYT2RiQmFJRXU0cGZUMDZrdnZ0cHdsVWlJWG95MkZLMVNfN1pRbEtlQjJLRVF6ZDduTUk1cm1seV84bWNqNlhPcFYzX1lWSTNrQ3p1cQ?oc=5",
-    "age_h": 11.1,
+    "age_h": 11.2,
     "tone": -2,
     "label": "Hawkish",
     "weight": 0.3,
@@ -495,7 +495,7 @@
     "title": "Trump blasts Fed Chair Warsh over rate hike: 'Nobody has the courage'",
     "source": "헤럴드경제",
     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5Gbk1WbjYtYTVuQWl5eWkzeTFxb3ZQUHpRSkVibzhFUVJqR1BZTUNhaTNpczF3bkJ2enJjOFl3emY2V0NIN0ZxT0FrUGRsMlgtV2ZvRURGVQ?oc=5",
-    "age_h": 20.9,
+    "age_h": 21.0,
     "tone": -2,
     "label": "Hawkish",
     "weight": 0.15,
@@ -793,47 +793,47 @@
  "options": {
   "underlying": "QQQ",
   "spot": 640.57,
-  "nq_ratio": 41.137,
+  "nq_ratio": 41.13,
   "pcr_oi": 1.41,
   "pcr_vol": 1.22,
   "sentiment": "Takut berlebihan (sinyal kontrarian bullish)",
   "call_wall": 639.0,
   "put_wall": 640.0,
   "gamma_flip": 640.0,
-  "call_wall_nq": 26287.0,
-  "put_wall_nq": 26328.0,
-  "gamma_flip_nq": 26328.0,
+  "call_wall_nq": 26282.0,
+  "put_wall_nq": 26323.0,
+  "gamma_flip_nq": 26323.0,
   "net_gex_musd": -4170.7,
   "regime": "gamma negatif (memperbesar gerak)",
   "top": [
    {
     "strike": 635.0,
-    "nq": 26122.0,
+    "nq": 26117.0,
     "gex_musd": 40.2
    },
    {
     "strike": 639.0,
-    "nq": 26287.0,
+    "nq": 26282.0,
     "gex_musd": 209.6
    },
    {
     "strike": 640.0,
-    "nq": 26328.0,
+    "nq": 26323.0,
     "gex_musd": -4899.4
    },
    {
     "strike": 641.0,
-    "nq": 26369.0,
+    "nq": 26364.0,
     "gex_musd": 178.3
    },
    {
     "strike": 642.0,
-    "nq": 26410.0,
+    "nq": 26405.0,
     "gex_musd": 107.2
    },
    {
     "strike": 655.0,
-    "nq": 26945.0,
+    "nq": 26940.0,
     "gex_musd": 38.8
    }
   ],
@@ -842,7 +842,7 @@
  },
  "volume": {
   "z": -0.53,
-  "last_volume": 17526,
+  "last_volume": 17695,
   "avg_volume": 38368,
   "spike": false,
   "direction": "naik",
@@ -889,7 +889,7 @@
   "equilibrium": 26348.1,
   "position_pct": 50,
   "zone": "equilibrium",
-  "price": 26351.2
+  "price": 26346.5
  },
  "alerts": [
   {
@@ -1093,121 +1093,121 @@
    "sent": true
   }
  ],
- "fetched_at": "2026-12-12T04:46:04+07:00",
+ "fetched_at": "2026-12-12T04:47:04+07:00",
  "feeds": {
   "nasdaq": {
    "ok": true,
-   "at": "2026-12-12T04:46:09+07:00",
+   "at": "2026-12-12T04:47:08+07:00",
    "err": null
   },
   "nq_fut": {
    "ok": true,
-   "at": "2026-12-12T04:46:09+07:00",
+   "at": "2026-12-12T04:47:08+07:00",
    "err": null
   },
   "es_fut": {
    "ok": true,
-   "at": "2026-12-12T04:46:09+07:00",
+   "at": "2026-12-12T04:47:08+07:00",
    "err": null
   },
   "sox": {
    "ok": true,
-   "at": "2026-12-12T04:46:09+07:00",
+   "at": "2026-12-12T04:47:08+07:00",
    "err": null
   },
   "vix": {
    "ok": true,
-   "at": "2026-12-12T04:46:10+07:00",
+   "at": "2026-12-12T04:47:08+07:00",
    "err": null
   },
   "vxn": {
    "ok": true,
-   "at": "2026-12-12T04:46:10+07:00",
+   "at": "2026-12-12T04:47:08+07:00",
    "err": null
   },
   "yield10": {
    "ok": true,
-   "at": "2026-12-12T04:46:10+07:00",
+   "at": "2026-12-12T04:47:08+07:00",
    "err": null
   },
   "brent": {
    "ok": true,
-   "at": "2026-12-12T04:46:10+07:00",
+   "at": "2026-12-12T04:47:08+07:00",
    "err": null
   },
   "dxy": {
    "ok": true,
-   "at": "2026-12-12T04:46:10+07:00",
+   "at": "2026-12-12T04:47:09+07:00",
    "err": null
   },
   "nvda": {
    "ok": true,
-   "at": "2026-12-12T04:46:10+07:00",
+   "at": "2026-12-12T04:47:09+07:00",
    "err": null
   },
   "irx": {
    "ok": true,
-   "at": "2026-12-12T04:46:10+07:00",
+   "at": "2026-12-12T04:47:09+07:00",
    "err": null
   },
   "fvx": {
    "ok": true,
-   "at": "2026-12-12T04:46:10+07:00",
+   "at": "2026-12-12T04:47:09+07:00",
    "err": null
   },
   "vix3m": {
    "ok": true,
-   "at": "2026-12-12T04:46:10+07:00",
+   "at": "2026-12-12T04:47:09+07:00",
    "err": null
   },
   "vix9d": {
    "ok": true,
-   "at": "2026-12-12T04:46:10+07:00",
+   "at": "2026-12-12T04:47:09+07:00",
    "err": null
   },
   "skew": {
    "ok": true,
-   "at": "2026-12-12T04:46:10+07:00",
+   "at": "2026-12-12T04:47:09+07:00",
    "err": null
   },
   "qqqe": {
    "ok": true,
-   "at": "2026-12-12T04:46:10+07:00",
+   "at": "2026-12-12T04:47:09+07:00",
    "err": null
   },
   "soxx": {
    "ok": true,
-   "at": "2026-12-12T04:46:10+07:00",
+   "at": "2026-12-12T04:47:09+07:00",
    "err": null
   },
   "qqq_y": {
    "ok": true,
-   "at": "2026-12-12T04:46:10+07:00",
+   "at": "2026-12-12T04:47:09+07:00",
    "err": null
   },
   "nq_hourly": {
    "ok": true,
-   "at": "2026-12-12T04:46:11+07:00",
+   "at": "2026-12-12T04:47:09+07:00",
    "err": null
   },
   "alpaca": {
    "ok": true,
-   "at": "2026-12-12T04:46:11+07:00",
+   "at": "2026-12-12T04:47:10+07:00",
    "err": null
   },
   "fred": {
    "ok": true,
-   "at": "2026-12-12T04:46:14+07:00",
+   "at": "2026-12-12T04:47:12+07:00",
    "err": null
   },
   "mag7_earnings": {
    "ok": true,
-   "at": "2026-12-12T04:46:15+07:00",
+   "at": "2026-12-12T04:47:13+07:00",
    "err": null
   },
   "options": {
    "ok": true,
-   "at": "2026-12-12T04:46:15+07:00",
+   "at": "2026-12-12T04:47:13+07:00",
    "err": null
   }
  },
@@ -1226,46 +1226,46 @@
   "sigma_source": "VXN",
   "band_low": 23127.03,
   "band_high": 24048.89,
-  "implied_open": 23892.25,
-  "implied_open_pct": 1.29
+  "implied_open": 23887.53,
+  "implied_open_pct": 1.27
  },
  "forecast": {
-  "ref": 26351.25,
+  "ref": 26346.5,
   "ref_name": "NQ=F (MNQH2027)",
   "sigma_pct": 1.95,
-  "p_up": 0.557,
-  "news_pts": -17.3,
-  "total_pts": 17.7,
+  "p_up": 0.552,
+  "news_pts": -22.2,
+  "total_pts": 12.3,
   "horizons": [
    {
     "label": "Sisa sesi / 1 hari",
-    "exp_pts": 17.7,
-    "exp_pct": 0.07,
-    "target": 26368.9,
-    "low": 25855.1,
-    "high": 26882.8,
+    "exp_pts": 12.3,
+    "exp_pct": 0.05,
+    "target": 26358.8,
+    "low": 25845.1,
+    "high": 26872.6,
     "sigma_pct": 1.95
    },
    {
     "label": "5 sesi ke depan",
-    "exp_pts": 35.4,
-    "exp_pct": 0.13,
-    "target": 26386.6,
-    "low": 25237.6,
-    "high": 27535.6,
+    "exp_pts": 24.7,
+    "exp_pct": 0.09,
+    "target": 26371.2,
+    "low": 25222.4,
+    "high": 27520.0,
     "sigma_pct": 4.36
    }
   ],
   "news_moves": [
    {
     "title": "Stock Market Tumbles Amid Hawkish Fed, Nvidia Woes; Tesla Dives As SpaceX Talks End: Weekly Review",
-    "pts": -8.9,
+    "pts": -8.8,
     "direction": "bearish",
     "horizon": "Beberapa hari sampai rapat Fed berikutnya"
    },
    {
     "title": "Gold rebounds as dollar, Treasury yields retreat, on track for weekly loss",
-    "pts": 7.5,
+    "pts": 7.4,
     "direction": "bullish",
     "horizon": "Hari ini sampai beberapa pekan"
    },
@@ -1298,7 +1298,7 @@
  },
  "scenarios": {
   "bull": [
-   "Futures Nasdaq-100 memangkas penurunan atau berbalik naik sebelum pembukaan AS (sekarang +1,29%).",
+   "Futures Nasdaq-100 memangkas penurunan atau berbalik naik sebelum pembukaan AS (sekarang +1,27%).",
    "Yield 10 tahun turun di bawah 4,83% bukan karena lari ke aset aman.",
    "VIX turun di bawah 17 dan tetap di sana saat sesi berjalan.",
    "Nasdaq menutup di atas pivot 23.528, lalu menguji 23.778.",
@@ -1488,7 +1488,7 @@
   "pending": {
    "date": "2026-12-14",
    "bias": "NETRAL",
-   "p_up": 0.557
+   "p_up": 0.552
   },
   "metrics": {
    "n_trades": 27,
@@ -1824,7 +1824,7 @@
      "brier_naive": 0.2497
     }
    ],
-   "updated_at": "2026-12-12T04:46+07:00"
+   "updated_at": "2026-12-12T04:47+07:00"
   }
  },
  "market": {
@@ -2078,19 +2078,19 @@
    ]
   },
   "nq_fut": {
-   "last": 26351.25,
+   "last": 26346.5,
    "prev": 26015.0,
-   "change_pct": 1.29,
-   "change5_pct": -2.18,
+   "change_pct": 1.27,
+   "change5_pct": -2.19,
    "contract": "NQ=F (MNQH2027)",
    "tv": "CME_MINI:MNQH2027",
    "expiry": "2027-03-19"
   },
   "es_fut": {
-   "last": 7084.0,
+   "last": 7083.25,
    "prev": 7053.0,
-   "change_pct": 0.44,
-   "change5_pct": -3.03
+   "change_pct": 0.43,
+   "change5_pct": -3.04
   },
   "sox": {
    "last": 9167.838,
@@ -2235,10 +2235,10 @@
   }
  },
  "news_stats": {
-  "avg": -0.335,
+  "avg": -0.43,
   "n_scored": 35,
-  "n_total": 134,
-  "bull_share": 0.442
+  "n_total": 133,
+  "bull_share": 0.422
  },
  "items": [
   {
@@ -2296,7 +2296,7 @@
    "published": "2026-12-11T16:48+00:00",
    "age_h": 5.0,
    "score": 3.0,
-   "weighted": 2.13,
+   "weighted": 2.12,
    "direction": "bullish",
    "strength": "kuat",
    "theme": "Fed dan yield",
@@ -3025,7 +3025,7 @@
    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPTHFSUlgyV3NDN0s0bngxR29ScnVyQ05nckJXQzBneUJjZkNhdU1KOVlCUW5SQjVJZGVXTDA3OS1aLXJVTVF0TUdJZXRvQVRLLUNCWUNYRU1vbG9jY0dRTDFDQ3I2UjBZd2ktU3BtbzAyYzhKckFKYnpZVDN2WC1FSV8xem9EYVRqSjM2TGczbGhPdVFYT2RiQmFJRXU0cGZUMDZrdnZ0cHdsVWlJWG95MkZLMVNfN1pRbEtlQjJLRVF6ZDduTUk1cm1seV84bWNqNlhPcFYzX1lWSTNrQ3p1cQ?oc=5",
    "source": "TIKR.com",
    "published": "2026-12-11T10:37+00:00",
-   "age_h": 11.1,
+   "age_h": 11.2,
    "score": -2.6,
    "weighted": -0.78,
    "direction": "bearish",
@@ -3233,6 +3233,88 @@
    "theme_v1": null
   },
   {
+   "title": "Prabowo to meet Anwar in KL ahead of G20 talks on US tariffs, chip curbs",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRG1fOVUwbVYtM0ZUc2NvWmFhaTFnNzk4VUxFYTA1TGdsQVZrQnBGNFFpdUJONFpwWXkxTTJ1ZlVBWEczMW5IblZ6OGNkcXg3QmRFdm5DSmVFU2swcHRhX3lCb1RWQjJzbzZvRU9ZZmNJS0dUVUMxSkxoT1dDaFNEOFFYeWtiUTNnV2FVNENCeHg3a3l0WXpITFJPcVlfZVZlMEZFT0E4dk1tMEZ5Ti0tYmJEVnAyUTlqNWc?oc=5",
+   "source": "The Vibes",
+   "published": "2026-12-11T05:49+00:00",
+   "age_h": 16.0,
+   "score": -2.8,
+   "weighted": -0.6,
+   "direction": "bearish",
+   "strength": "sedang",
+   "theme": "Semikonduktor",
+   "fed_speak": false,
+   "sources_count": 1,
+   "sources": [
+    "The Vibes"
+   ],
+   "labels": [
+    "Risiko regulasi atau tarif"
+   ],
+   "impacts": [
+    {
+     "label": "Risiko regulasi atau tarif",
+     "direction": "bearish",
+     "why": "Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok."
+    }
+   ],
+   "who": [
+    "NVDA",
+    "AMD",
+    "AVGO",
+    "TSM",
+    "AAPL"
+   ],
+   "horizon": "Hari ini sampai beberapa pekan",
+   "small": true,
+   "small_note": "Hanya satu sumber non-utama yang memuat pola berdampak kuat ini. Bisa jadi sinyal dini, tetapi belum terkonfirmasi, jadi bobotnya diturunkan.",
+   "why": "Risiko regulasi atau tarif",
+   "tags": [
+    "Risiko regulasi atau tarif"
+   ],
+   "theme_v1": null
+  },
+  {
+   "title": "Nvidia and Broadcom: Is the balance of power in AI chips shifting? Why Broadcom is rising against the trend while Nvidia slumps",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaFlIYk5HbVhOSGhWcnBIbEphUUtSZFQxc0dhR3NHX1RXTXRSQVJnZXFTa3NrRkhJR0t6N2xqU294bk9tTmYxclVEMDJ0bWZpeHJiVVhJN2JJYTFRTk5TNURfcllPYWJOMEE3Y2hMS0tlUUhyd245ZHExZlNJVnR6LUlRUjZPbWlmYkVvOV9oQnVWYl92Z0lPMW5wb0h5bkt1QTg0azRGSU8yWXdxUFk4bw?oc=5",
+   "source": "AktienCheck.de",
+   "published": "2026-12-11T05:42+00:00",
+   "age_h": 16.1,
+   "score": -2.8,
+   "weighted": -0.6,
+   "direction": "bearish",
+   "strength": "sedang",
+   "theme": "Semikonduktor",
+   "fed_speak": false,
+   "sources_count": 1,
+   "sources": [
+    "AktienCheck.de"
+   ],
+   "labels": [
+    "Aksi jual besar"
+   ],
+   "impacts": [
+    {
+     "label": "Aksi jual besar",
+     "direction": "bearish",
+     "why": "Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah."
+    }
+   ],
+   "who": [
+    "NVDA",
+    "AVGO",
+    "QQQ"
+   ],
+   "horizon": "1 sampai 3 hari",
+   "small": true,
+   "small_note": "Hanya satu sumber non-utama yang memuat pola berdampak kuat ini. Bisa jadi sinyal dini, tetapi belum terkonfirmasi, jadi bobotnya diturunkan.",
+   "why": "Aksi jual besar",
+   "tags": [
+    "Aksi jual besar"
+   ],
+   "theme_v1": null
+  },
+  {
    "title": "US 10-Year Treasury Yield Drops 2.2 Basis Points to 4.91%, 2-Year Rate Declines 3.3 Basis Points to 4.74% Early Friday",
    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOQzBNaWp1Tmx6XzZlRm83Z2gxcjVkRjBsT0l3aFU1Y29yanNvSF9TYUdhNzdSTmVRN2NBQ3lFZXlZZ2tXMmo3MHA2QnBFUUV4MzliR1pUaUxwdEhLaUdjY0lQUVRsaFlQd2pLcmhNWVRwS2tuZ3lYZzVKQ1JwNHFZcXRVeTBYeVdDakthV3c0dzVNMXJFR3ZNRnVuaVE5bldmVUgzNHJVUWtpd3ZmUU04TXMtSzdDVWd4eW11UFZVX1pnSjNILWo4eVh5bkxua0EyY0ZNbVpKWjlQMkpBSzFyVzF1ZzU?oc=5",
    "source": "marketscreener.com",
@@ -3356,7 +3438,7 @@
    "published": "2026-12-11T19:14+00:00",
    "age_h": 2.5,
    "score": -1.0,
-   "weighted": -0.55,
+   "weighted": -0.54,
    "direction": "bearish",
    "strength": "lemah",
    "theme": "Sentimen pasar",
@@ -3517,45 +3599,6 @@
    "theme_v1": null
   },
   {
-   "title": "Oil Prices Drop 4% after Qatar, Bessent Raise Hopes of a US-Iran Deal",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRjZicmtPeG9nUzk1bG9iLVhUS2ppUllzcGhEVDdGWUV5UkZtWUEwUUQyYmttTl81SFNxa3BOM09KaFpIU1VkcG84N0NhUW5oOTFNSkdHUHhka0drVDl6czUzdjRMd3F0djJhRWNNS3F2UEtrUDJNc3I2Z0dzWC1MS2g0Vk1kS0xoc2pQTHVQZ1pUTUl0dWw4?oc=5",
-   "source": "EnergyNow.com",
-   "published": "2026-12-11T08:30+00:00",
-   "age_h": 13.3,
-   "score": 2.0,
-   "weighted": 0.52,
-   "direction": "bullish",
-   "strength": "sedang",
-   "theme": "Energi dan geopolitik",
-   "fed_speak": false,
-   "sources_count": 1,
-   "sources": [
-    "EnergyNow.com"
-   ],
-   "labels": [
-    "Minyak turun atau de-eskalasi"
-   ],
-   "impacts": [
-    {
-     "label": "Minyak turun atau de-eskalasi",
-     "direction": "bullish",
-     "why": "Minyak lebih murah dan risiko Timur Tengah yang mereda meredakan inflasi, membuka ruang bagi Fed, dan menaikkan selera risiko."
-    }
-   ],
-   "who": [
-    "QQQ",
-    "SPY"
-   ],
-   "horizon": "Hari ini sampai beberapa pekan",
-   "small": true,
-   "small_note": "Hanya satu sumber non-utama yang memuat pola berdampak kuat ini. Bisa jadi sinyal dini, tetapi belum terkonfirmasi, jadi bobotnya diturunkan.",
-   "why": "Minyak turun atau de-eskalasi",
-   "tags": [
-    "Minyak turun atau de-eskalasi"
-   ],
-   "theme_v1": null
-  },
-  {
    "title": "10-Year T-Note futures rise as yields drop to 4.93% after CPI.",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaU03SExYX213SWlocWNUZU5CRjc3dGx0UGNJNFl4Z2Y5bTBSS0V6dzVTZHdCdFV2NlpGV2liOGRna2s2b0hwNWkxNHg1eWpKRmV2aURqY29wU2dVcF9tTTBER1NCWEYxMHk1Zk5DdUFaYmdZRlJQNndZZnpiVllObWNOeE9rbmotMUIzSXc0ckhnc3pGS2xpY214R1dRQmFtRV9LTEFVZWFRXzZud1hr?oc=5",
    "source": "CME Group",
@@ -3684,7 +3727,7 @@
    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQT3JDUVhzTFBtcXZDZzhLYmNsZ2dVVklXZi1yV0lCTEZ0T203RmF6Tk4wWWdRYmNSSkxMWnNvUnN5MWRHUEJzRTMwektrTlFncVhuOXFmMS1wOGxtNHhqWk1jcjJPbVIxZ0pxLUl6dXBrYm5RdlBrVGoyM2JrVFRLYVpUSjkzSGRHRndmRXRzY3RZM3pWQkZ1dkxEbm9ZZjJ4SHY4bUJrLThldDNGdkI1UVNWMk1Jd094RU0ycVRrZEh2TkFjWmd5M0JjUmhjdU1qeGhzMDAxOXRnenp1TGfSAeMBQVVfeXFMUDZlOEFjU2JEdXNHQkdmNm0ybWp3RUJTWjFveDBXQTllSzRIVkFEQ3JMeWptYUt6c3h5Rlc2UGwwN0sydTNFWkg5SWRQQTdFS0pOYTA5SURFTWRWTElsclFNN09VdEF3dERYYmFOcU40VWt2MGk4VG41M0F4Q1l2RGxhRG9pSmM4aU8zSUdSWXh5RF9mbUVfQnk4eGVkdzd5SlU0c1N4OWRINHNsNjA2Zi14NEFHNGZwek83Z2dwR2tIQjVjYTZLalFJRGxLR3BZdURQYW1MWnB0dW82Q004MF9VYms?oc=5",
    "source": "Simply Wall St",
    "published": "2026-12-11T17:13+00:00",
-   "age_h": 4.5,
+   "age_h": 4.6,
    "score": 1.0,
    "weighted": 0.47,
    "direction": "bullish",
@@ -3720,7 +3763,7 @@
    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5Gbk1WbjYtYTVuQWl5eWkzeTFxb3ZQUHpRSkVibzhFUVJqR1BZTUNhaTNpczF3bkJ2enJjOFl3emY2V0NIN0ZxT0FrUGRsMlgtV2ZvRURGVQ?oc=5",
    "source": "헤럴드경제",
    "published": "2026-12-11T00:49+00:00",
-   "age_h": 20.9,
+   "age_h": 21.0,
    "score": -3.0,
    "weighted": -0.46,
    "direction": "bearish",
@@ -3753,45 +3796,6 @@
    "why": "Risiko kenaikan suku bunga",
    "tags": [
     "Risiko kenaikan suku bunga"
-   ],
-   "theme_v1": null
-  },
-  {
-   "title": "U.S. Stock Trend (December 11): Dow Plunges 1,586 Points, Nvidia Falls 5.46% Nearing Yearly Lows, AI Data Center Financ…",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNanFuZVI4aDZoZmtyQVd4aGxLdDBHRFd5ZW9Idzl4VGZDbUJLNGZRcThBR2VyVlRPWF9MeHlRZFQ0VEt5R0kxd1JqUnB3WXNibUdFR3pmZUw5MVpwSDdxNnBIbE5OOENIaENxckZad0hqOHlleWszLVZ5R3VOV01wS3EwVGFDWTFyejZLLTZhVXRkdUUzZUFySlc0OG5QckYwckxVNjc1ZTU2YXpPT3FGRm9lQUEyTmJpU3U5ZGdSZ0NCV1Q4QVM0?oc=5",
-   "source": "深潮TechFlow",
-   "published": "2026-12-11T01:18+00:00",
-   "age_h": 20.5,
-   "score": -2.8,
-   "weighted": -0.44,
-   "direction": "bearish",
-   "strength": "sedang",
-   "theme": "Semikonduktor",
-   "fed_speak": false,
-   "sources_count": 1,
-   "sources": [
-    "深潮TechFlow"
-   ],
-   "labels": [
-    "Aksi jual besar"
-   ],
-   "impacts": [
-    {
-     "label": "Aksi jual besar",
-     "direction": "bearish",
-     "why": "Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah."
-    }
-   ],
-   "who": [
-    "NVDA",
-    "QQQ"
-   ],
-   "horizon": "1 sampai 3 hari",
-   "small": true,
-   "small_note": "Hanya satu sumber non-utama yang memuat pola berdampak kuat ini. Bisa jadi sinyal dini, tetapi belum terkonfirmasi, jadi bobotnya diturunkan.",
-   "why": "Aksi jual besar",
-   "tags": [
-    "Aksi jual besar"
    ],
    "theme_v1": null
   },
@@ -4984,10 +4988,9 @@
    "sources": [
     "BigGo Finance",
     "Bloomberg",
-    "Hindustan Times",
+    "Demokratis.co.id",
     "NewsCord",
-    "Semafor",
-    "SuaraGarut.ID"
+    "Semafor"
    ],
    "theme": "Sentimen pasar",
    "label": null,
@@ -5250,6 +5253,21 @@
    "fed": false
   },
   {
+   "title": "Global Oil Prices Plunge as Iran War Fears and AI Market Concerns Rattle Investors",
+   "source": "Kurdistan24",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE43ZkVSSHFWRzJBeXpOUU84bHRDRUw0c1hVRW1CT2NIc2djRFBraG02RzM2NDRSUlJ5cE9nQXBHclR1Q0Z6Tjg1c1F5NjIzbEhJU0Z3UUtn?oc=5",
+   "published": "2026-12-11T09:59+00:00",
+   "score": 0.0,
+   "direction": "netral",
+   "sources": [
+    "Kurdistan24"
+   ],
+   "theme": "Energi dan geopolitik",
+   "label": "Minyak turun atau de-eskalasi",
+   "why": "Minyak lebih murah dan risiko Timur Tengah yang mereda meredakan inflasi, membuka ruang bagi Fed, dan menaikkan selera risiko.",
+   "fed": false
+  },
+  {
    "title": "How Fed chairman Warsh is viewing financial risk",
    "source": "Axios",
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5UNWtLQnNuY1JUeGs5RG1RZzE0WVdidmgzMDRyZjljbzlMWlQ3OGY0ZzRNMWk4Q0lBbExYcEptZ09BRlNRbzVyaWI5bGRmODZ6d3k0QmdsTTNVOWExZjJ1MzBRVjVzcnV3M2I2UXpPN0ZPTHp2dU1YenBMbw?oc=5",
@@ -5430,21 +5448,6 @@
    "fed": false
   },
   {
-   "title": "Oil Prices Drop 4% after Qatar, Bessent Raise Hopes of a US-Iran Deal",
-   "source": "EnergyNow.com",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRjZicmtPeG9nUzk1bG9iLVhUS2ppUllzcGhEVDdGWUV5UkZtWUEwUUQyYmttTl81SFNxa3BOM09KaFpIU1VkcG84N0NhUW5oOTFNSkdHUHhka0drVDl6czUzdjRMd3F0djJhRWNNS3F2UEtrUDJNc3I2Z0dzWC1MS2g0Vk1kS0xoc2pQTHVQZ1pUTUl0dWw4?oc=5",
-   "published": "2026-12-11T08:30+00:00",
-   "score": 2.0,
-   "direction": "bullish",
-   "sources": [
-    "EnergyNow.com"
-   ],
-   "theme": "Energi dan geopolitik",
-   "label": "Minyak turun atau de-eskalasi",
-   "why": "Minyak lebih murah dan risiko Timur Tengah yang mereda meredakan inflasi, membuka ruang bagi Fed, dan menaikkan selera risiko.",
-   "fed": false
-  },
-  {
    "title": "10-Year T-Note futures rise as yields drop to 4.93% after CPI.",
    "source": "CME Group",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaU03SExYX213SWlocWNUZU5CRjc3dGx0UGNJNFl4Z2Y5bTBSS0V6dzVTZHdCdFV2NlpGV2liOGRna2s2b0hwNWkxNHg1eWpKRmV2aURqY29wU2dVcF9tTTBER1NCWEYxMHk1Zk5DdUFaYmdZRlJQNndZZnpiVllObWNOeE9rbmotMUIzSXc0ckhnc3pGS2xpY214R1dRQmFtRV9LTEFVZWFRXzZud1hr?oc=5",
@@ -5521,21 +5524,6 @@
    "fed": false
   },
   {
-   "title": "Xi’s Trump Card: Play Nice With the President and Tune Out Washington",
-   "source": "The New York Times",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQd2puMnhHTHZTX2ExT2FVQ2FxMFhTNzRwblotU3FOTkE4V0FLb3ZlYk5pdXlKZzVuUmowYTNQbWpualJVMzRld2htdExvWXV3d09fV0VyekpCemU3dUZVcXV0bl90VTlodHJ5dlBuV2RaY2x5VzM5UmdmX21hNkdtMw?oc=5",
-   "published": "2026-12-11T07:48+00:00",
-   "score": 0.0,
-   "direction": "netral",
-   "sources": [
-    "The New York Times"
-   ],
-   "theme": "Sentimen pasar",
-   "label": null,
-   "why": null,
-   "fed": false
-  },
-  {
    "title": "Trump: US, China to extend truce",
    "source": "Northwest Arkansas Democrat-Gazette",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAwSmtyT0M2STlDMno1QUtoMF9WbXRvRjh6czRRYjlmUGhkUjFWeGxBZlVXNE5RbVU5MG1YaDZKenZUcmRjMlY3NVY4RkQ3Smo1RW1HeGRReklfR19jSlZUb0gxTGhKWEV2Zkc5ZzdOUDRaRndUY3lTVmN0MWF6TFE?oc=5",
@@ -5543,7 +5531,8 @@
    "score": 0.0,
    "direction": "netral",
    "sources": [
-    "Northwest Arkansas Democrat-Gazette"
+    "Northwest Arkansas Democrat-Gazette",
+    "Vietnam.vn"
    ],
    "theme": "Sentimen pasar",
    "label": null,
@@ -5611,6 +5600,36 @@
    "fed": false
   },
   {
+   "title": "Prabowo to meet Anwar in KL ahead of G20 talks on US tariffs, chip curbs",
+   "source": "The Vibes",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRG1fOVUwbVYtM0ZUc2NvWmFhaTFnNzk4VUxFYTA1TGdsQVZrQnBGNFFpdUJONFpwWXkxTTJ1ZlVBWEczMW5IblZ6OGNkcXg3QmRFdm5DSmVFU2swcHRhX3lCb1RWQjJzbzZvRU9ZZmNJS0dUVUMxSkxoT1dDaFNEOFFYeWtiUTNnV2FVNENCeHg3a3l0WXpITFJPcVlfZVZlMEZFT0E4dk1tMEZ5Ti0tYmJEVnAyUTlqNWc?oc=5",
+   "published": "2026-12-11T05:49+00:00",
+   "score": -2.8,
+   "direction": "bearish",
+   "sources": [
+    "The Vibes"
+   ],
+   "theme": "Semikonduktor",
+   "label": "Risiko regulasi atau tarif",
+   "why": "Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.",
+   "fed": false
+  },
+  {
+   "title": "Nvidia and Broadcom: Is the balance of power in AI chips shifting? Why Broadcom is rising against the trend while Nvidia slumps",
+   "source": "AktienCheck.de",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaFlIYk5HbVhOSGhWcnBIbEphUUtSZFQxc0dhR3NHX1RXTXRSQVJnZXFTa3NrRkhJR0t6N2xqU294bk9tTmYxclVEMDJ0bWZpeHJiVVhJN2JJYTFRTk5TNURfcllPYWJOMEE3Y2hMS0tlUUhyd245ZHExZlNJVnR6LUlRUjZPbWlmYkVvOV9oQnVWYl92Z0lPMW5wb0h5bkt1QTg0azRGSU8yWXdxUFk4bw?oc=5",
+   "published": "2026-12-11T05:42+00:00",
+   "score": -2.8,
+   "direction": "bearish",
+   "sources": [
+    "AktienCheck.de"
+   ],
+   "theme": "Semikonduktor",
+   "label": "Aksi jual besar",
+   "why": "Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.",
+   "fed": false
+  },
+  {
    "title": "OpenAI names Uber's Georgie Jeffreys as CMO ahead of IPO",
    "source": "Dealroom",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYkZFYk9iZHBQdVlyRFo2d1k4cUpoNF9OSnhmZnJrOVRuRUN4TW5ZMUI3UERhS1JDbzZmTk1uSEgtcGxIWnVNZGJPYW9RQ0c0VEV5RUtUbnBCRm1acURPc1FkLVN4cGZ4b2M0MVpMbEZfSXdDT2JQenpEa00yZ0NiWFBzM3Y3VzctaTkxWFpmRDZpV0dQ?oc=5",
@@ -5619,21 +5638,6 @@
    "direction": "netral",
    "sources": [
     "Dealroom"
-   ],
-   "theme": "Sentimen pasar",
-   "label": null,
-   "why": null,
-   "fed": false
-  },
-  {
-   "title": "US and China signal trade easing ahead of summit as tensions persist",
-   "source": "Chosunbiz",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPLW40RlVSLVAwWWFiOU9RSnVOVURQTEFDakFoOE5LSXg3VW1zaThfZE91a2hoTmVndW1MUmt4SDlBOU1sNGJpQlpueUtFQ1AzWnlyeEM0Z0d0VmhJZkN4VEtHSTVucWk2TmxFNmxxN2xFVmJoVS1KM3k0aXVhbmNxeS1JNkVxS25NYVhJWk9RU1ZYZUZxV0RfSWFrM1rSAZwBQVVfeXFMTy1uNEZVUi1QMFlhYjlPUUp1TlVEUExBQ2pBaDhOS0l4N1Vtc2k4X2RPdWtoaE5lZ3VtTFJreEg5QTlNbDRiaUJabnlLRUNQM1p5cnhDNGdHdFZoSWZDeFRLR0k1bnFpNk5sRTZscTdsRVZiaFUtSjN5NGl1YW5jcXktSTZFcUtuTWFYSVpPUVNWWGVGcVdEX0lhazNa?oc=5",
-   "published": "2026-12-11T04:32+00:00",
-   "score": 0.0,
-   "direction": "netral",
-   "sources": [
-    "Chosunbiz"
    ],
    "theme": "Sentimen pasar",
    "label": null,
@@ -5803,21 +5807,6 @@
    "theme": "Semikonduktor",
    "label": null,
    "why": null,
-   "fed": false
-  },
-  {
-   "title": "U.S. Stock Trend (December 11): Dow Plunges 1,586 Points, Nvidia Falls 5.46% Nearing Yearly Lows, AI Data Center Financ…",
-   "source": "深潮TechFlow",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNanFuZVI4aDZoZmtyQVd4aGxLdDBHRFd5ZW9Idzl4VGZDbUJLNGZRcThBR2VyVlRPWF9MeHlRZFQ0VEt5R0kxd1JqUnB3WXNibUdFR3pmZUw5MVpwSDdxNnBIbE5OOENIaENxckZad0hqOHlleWszLVZ5R3VOV01wS3EwVGFDWTFyejZLLTZhVXRkdUUzZUFySlc0OG5QckYwckxVNjc1ZTU2YXpPT3FGRm9lQUEyTmJpU3U5ZGdSZ0NCV1Q4QVM0?oc=5",
-   "published": "2026-12-11T01:18+00:00",
-   "score": -2.8,
-   "direction": "bearish",
-   "sources": [
-    "深潮TechFlow"
-   ],
-   "theme": "Semikonduktor",
-   "label": "Aksi jual besar",
-   "why": "Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.",
    "fed": false
   },
   {
