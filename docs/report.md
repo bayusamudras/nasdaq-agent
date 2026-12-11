@@ -1,37 +1,38 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-11T22:36:35+07:00 · sesi Jumat 11 Des (berjalan)_
+_Diperbarui 2026-12-11T22:37:45+07:00 · sesi Jumat 11 Des (berjalan)_
 
-Peluang indeks naik **44%**, turun **56%** (skor −2,5 dari ±10, keyakinan 59%, 50% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **42%**, turun **58%** (skor −3,0 dari ±10, keyakinan 60%, 50% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 **Catatan:** Volatilitas tinggi membuat arah lebih mudah berbalik
 
 ## Alasan utama
-- **Futures Nasdaq-100** (+1,48): +0,74% dari penutupan sebelumnya (26.206,75). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
-- **Semikonduktor (SOX)** (+1,00): +2,36% dari penutupan sebelumnya (9.002,92). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
-- **Yield obligasi 10 tahun** (+0,93): 4,855% (−7,4 bp dari sesi sebelumnya). Yield turun, sehingga tekanan diskonto pada saham growth berkurang.
-- **Berita berbobot** (−0,81): Skor rata-rata −0,65 dari 38 kejadian bernilai; 36% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **VIX (volatilitas)** (−0,60): 25,28 (−3,6% dari sesi sebelumnya); VXN (Nasdaq-100) 32,91. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
+- **Futures Nasdaq-100** (+1,32): +0,66% dari penutupan sebelumnya (26.187,00). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Semikonduktor (SOX)** (+1,00): +2,19% dari penutupan sebelumnya (8.987,30). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
+- **Berita berbobot** (−0,94): Skor rata-rata −0,76 dari 37 kejadian bernilai; 33% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Yield obligasi 10 tahun** (+0,88): 4,859% (−7,0 bp dari sesi sebelumnya). Yield turun, sehingga tekanan diskonto pada saham growth berkurang.
+- **VIX (volatilitas)** (−0,60): 25,17 (−4,0% dari sesi sebelumnya); VXN (Nasdaq-100) 32,85. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −0,65 dari 38 kejadian bernilai; 36% bobot bullish | −0,54 | 30% | −0,81 |
-| Futures Nasdaq-100 | +0,74% dari penutupan sebelumnya (26.206,75) | +1,48 | 20% | +1,48 |
-| Futures S&P 500 | +0,28% dari penutupan sebelumnya (7.073,00) | +0,70 | 5% | +0,18 |
-| Semikonduktor (SOX) | +2,36% dari penutupan sebelumnya (9.002,92) | +2,00 | 10% | +1,00 |
-| Yield obligasi 10 tahun | 4,855% (−7,4 bp dari sesi sebelumnya) | +1,85 | 10% | +0,93 |
-| VIX (volatilitas) | 25,28 (−3,6% dari sesi sebelumnya); VXN (Nasdaq-100) 32,91 | −1,20 | 10% | −0,60 |
-| Minyak Brent | $82,63 (−8,37% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
+| Berita berbobot | skor rata-rata −0,76 dari 37 kejadian bernilai; 33% bobot bullish | −0,63 | 30% | −0,94 |
+| Futures Nasdaq-100 | +0,66% dari penutupan sebelumnya (26.187,00) | +1,32 | 20% | +1,32 |
+| Futures S&P 500 | +0,24% dari penutupan sebelumnya (7.070,00) | +0,60 | 5% | +0,15 |
+| Semikonduktor (SOX) | +2,19% dari penutupan sebelumnya (8.987,30) | +2,00 | 10% | +1,00 |
+| Yield obligasi 10 tahun | 4,859% (−7,0 bp dari sesi sebelumnya) | +1,75 | 10% | +0,88 |
+| VIX (volatilitas) | 25,17 (−4,0% dari sesi sebelumnya); VXN (Nasdaq-100) 32,85 | −1,20 | 10% | −0,60 |
+| Minyak Brent | $82,58 (−8,43% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
 | Indeks dolar | −0,25% dari penutupan sebelumnya (105,41) | −0,62 | 5% | −0,15 |
-| Tren Nasdaq 5 sesi | −2,86% dalam 5 sesi; 15,2% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
+| Tren Nasdaq 5 sesi | −2,93% dalam 5 sesi; 15,3% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
 
 ## Level hari ini
 Pivot 23.611; resistensi 23.918 / 24.502; support 23.027 / 22.719.
-Perkiraan pembukaan dari futures: 23.507 (+0,74%).
-Rentang wajar 1σ (VXN): 22.851 sampai 23.818.
+Perkiraan pembukaan dari futures: 23.488 (+0,66%).
+Rentang wajar 1σ (VXN): 22.851 sampai 23.817.
 
 ## Berita paling berdampak
 - **+2,8** Gold rebounds as dollar, Treasury yields retreat, on track for weekly loss (Reuters). Yield turun mengurangi tekanan diskonto pada saham growth. Jika turunnya karena lari ke aset aman saat saham jatuh, efek positifnya hanya sebagian.
+- **−1,9** Stocks Skid Amid Hawkish Fed, AI Woes; Tesla Dives: Weekly Review (Investor's Business Daily). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−1,7** Stock Futures Steady as Investors Catch Breath After Thursday Selloff (WSJ). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,7** Bill Ackman is worried the Fed’s rate hike is a recession-sized mistake—and some on Wall Street are inclined to agree (Fortune). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−1,6** Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street (Yahoo Finance). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
@@ -42,7 +43,6 @@ Rentang wajar 1σ (VXN): 22.851 sampai 23.818.
 - **+1,3** Oil prices drop to lowest level since August amid hopes of de-escalation in Iran war (The Guardian). Minyak lebih murah dan risiko Timur Tengah yang mereda meredakan inflasi, membuka ruang bagi Fed, dan menaikkan selera risiko.
 - **−1,3** Nvidia, AMD and Micron stocks tumble as OpenAI revenue growth stalls (Beinsure). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,2** Big Tech's AI Bill Nears $1 Trillion as Cash Burn Echoes Dot-Com Telecom (BigGo Finance). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
-- **+1,2** Oil Prices Fall 6% On Hopes For Iran War De-Escalation (The Globe and Mail). Minyak lebih murah dan risiko Timur Tengah yang mereda meredakan inflasi, membuka ruang bagi Fed, dan menaikkan selera risiko.
 
 ## Kalender risiko
 - 2026-12-15: PPI (sedang)
