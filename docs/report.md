@@ -1,5 +1,5 @@
 # Bias Nasdaq: BEARISH
-_Diperbarui 2026-12-11T12:40:04+07:00 · sesi Jumat 11 Des (pra-buka)_
+_Diperbarui 2026-12-11T12:41:04+07:00 · sesi Jumat 11 Des (pra-buka)_
 
 Peluang indeks naik **19%**, turun **81%** (skor −10,0 dari ±10, keyakinan 80%, 94% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
@@ -7,7 +7,7 @@ Peluang indeks naik **19%**, turun **81%** (skor −10,0 dari ±10, keyakinan 80
 
 ## Alasan utama
 - **Berita berbobot** (−1,65): Skor rata-rata −1,32 dari 35 kejadian bernilai; 22% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Futures Nasdaq-100** (−1,56): −0,78% dari penutupan sebelumnya (25.812,25). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
+- **Futures Nasdaq-100** (−1,62): −0,81% dari penutupan sebelumnya (25.805,00). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
 - **Semikonduktor (SOX)** (−1,00): −4,69% dari penutupan sebelumnya (8.794,94). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
 - **VIX (volatilitas)** (−0,85): 26,23 (+26,5% dari sesi sebelumnya); VXN (Nasdaq-100) 34,14. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
 - **Tren Nasdaq 5 sesi** (−0,50): −5,81% dalam 5 sesi; 15,8% di bawah puncak 52 minggu. Indeks melemah selama lima sesi terakhir, dan momentum jual cenderung berlanjut.
@@ -16,18 +16,18 @@ Peluang indeks naik **19%**, turun **81%** (skor −10,0 dari ±10, keyakinan 80
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −1,32 dari 35 kejadian bernilai; 22% bobot bullish | −1,10 | 30% | −1,65 |
-| Futures Nasdaq-100 | −0,78% dari penutupan sebelumnya (25.812,25) | −1,56 | 20% | −1,56 |
-| Futures S&P 500 | −0,37% dari penutupan sebelumnya (7.027,00) | −0,92 | 5% | −0,23 |
+| Futures Nasdaq-100 | −0,81% dari penutupan sebelumnya (25.805,00) | −1,62 | 20% | −1,62 |
+| Futures S&P 500 | −0,38% dari penutupan sebelumnya (7.026,25) | −0,95 | 5% | −0,24 |
 | Semikonduktor (SOX) | −4,69% dari penutupan sebelumnya (8.794,94) | −2,00 | 10% | −1,00 |
 | Yield obligasi 10 tahun | 4,929% (−0,8 bp dari sesi sebelumnya) | +0,20 | 10% | +0,10 |
 | VIX (volatilitas) | 26,23 (+26,5% dari sesi sebelumnya); VXN (Nasdaq-100) 34,14 | −1,70 | 10% | −0,85 |
-| Minyak Brent | $87,60 (−2,86% dari sesi sebelumnya) | +1,43 | 5% | +0,36 |
+| Minyak Brent | $87,59 (−2,87% dari sesi sebelumnya) | +1,44 | 5% | +0,36 |
 | Indeks dolar | −0,06% dari penutupan sebelumnya (105,60) | −0,15 | 5% | −0,04 |
 | Tren Nasdaq 5 sesi | −5,81% dalam 5 sesi; 15,8% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
 
 ## Level hari ini
 Pivot 23.611; resistensi 23.918 / 24.502; support 23.027 / 22.719.
-Perkiraan pembukaan dari futures: 23.152 (−0,78%).
+Perkiraan pembukaan dari futures: 23.145 (−0,81%).
 Rentang wajar 1σ (VXN): 22.833 sampai 23.836.
 
 ## Berita paling berdampak
@@ -35,7 +35,7 @@ Rentang wajar 1σ (VXN): 22.833 sampai 23.836.
 - **+1,7** Oil falls after U.S. House vote to curb Iran war, Netanyahu ouster (CNBC). Minyak lebih murah dan risiko Timur Tengah yang mereda meredakan inflasi, membuka ruang bagi Fed, dan menaikkan selera risiko.
 - **−1,6** Stock Market Today, Dec. 10: Stocks Tumble as Hot Inflation Data and AI Spending Doubts Weigh on Markets (Nasdaq). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
 - **−1,4** Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street (Yahoo Finance). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
-- **−1,4** U.S. Stock Trend (December 11): Dow Plunges 1,586 Points, Nvidia Falls 5.46% Nearing Yearly Lows, AI Data Center Financ… (深潮TechFlow). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
+- **−1,3** U.S. Stock Trend (December 11): Dow Plunges 1,586 Points, Nvidia Falls 5.46% Nearing Yearly Lows, AI Data Center Financ… (深潮TechFlow). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **+1,3** Oil Prices Fall 2% After US Vote On Iran War And Netanyahu Ouster (Arise News). Minyak lebih murah dan risiko Timur Tengah yang mereda meredakan inflasi, membuka ruang bagi Fed, dan menaikkan selera risiko.
 - **−1,3** Why South Korea’s KOSPI is facing another brutal AI-driven sell-off (Invezz). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,2** Why Was the Philippines Left Out of Washington’s Latest Tariff Offensive? (The Diplomat – Asia-Pacific Current Affairs Magazine). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
