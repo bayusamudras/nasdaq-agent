@@ -1,38 +1,38 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-12T03:20:31+07:00 · sesi Jumat 11 Des (berjalan)_
+_Diperbarui 2026-12-12T03:21:31+07:00 · sesi Jumat 11 Des (berjalan)_
 
 Peluang indeks naik **44%**, turun **56%** (skor −2,5 dari ±10, keyakinan 59%, 50% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 **Catatan:** Volatilitas tinggi membuat arah lebih mudah berbalik
 
 ## Alasan utama
-- **Futures Nasdaq-100** (+2,00): +1,11% dari penutupan sebelumnya (26.303,25). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
-- **Semikonduktor (SOX)** (+1,00): +3,77% dari penutupan sebelumnya (9.126,24). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
-- **VIX (volatilitas)** (−0,60): 23,90 (−8,9% dari sesi sebelumnya); VXN (Nasdaq-100) 31,04. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
+- **Futures Nasdaq-100** (+2,00): +1,13% dari penutupan sebelumnya (26.308,25). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Semikonduktor (SOX)** (+1,00): +3,65% dari penutupan sebelumnya (9.116,40). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
+- **VIX (volatilitas)** (−0,60): 24,00 (−8,5% dari sesi sebelumnya); VXN (Nasdaq-100) 31,11. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
 - **Yield obligasi 10 tahun** (+0,58): 4,883% (−4,6 bp dari sesi sebelumnya). Yield turun, sehingga tekanan diskonto pada saham growth berkurang.
-- **Tren Nasdaq 5 sesi** (−0,50): −2,58% dalam 5 sesi; 15,0% di bawah puncak 52 minggu. Indeks melemah selama lima sesi terakhir, dan momentum jual cenderung berlanjut.
+- **Tren Nasdaq 5 sesi** (−0,50): −2,61% dalam 5 sesi; 15,0% di bawah puncak 52 minggu. Indeks melemah selama lima sesi terakhir, dan momentum jual cenderung berlanjut.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −0,40 dari 36 kejadian bernilai; 43% bobot bullish | −0,33 | 30% | −0,49 |
-| Futures Nasdaq-100 | +1,11% dari penutupan sebelumnya (26.303,25) | +2,00 | 20% | +2,00 |
+| Berita berbobot | skor rata-rata −0,39 dari 36 kejadian bernilai; 43% bobot bullish | −0,33 | 30% | −0,49 |
+| Futures Nasdaq-100 | +1,13% dari penutupan sebelumnya (26.308,25) | +2,00 | 20% | +2,00 |
 | Futures S&P 500 | +0,31% dari penutupan sebelumnya (7.074,75) | +0,77 | 5% | +0,19 |
-| Semikonduktor (SOX) | +3,77% dari penutupan sebelumnya (9.126,24) | +2,00 | 10% | +1,00 |
+| Semikonduktor (SOX) | +3,65% dari penutupan sebelumnya (9.116,40) | +2,00 | 10% | +1,00 |
 | Yield obligasi 10 tahun | 4,883% (−4,6 bp dari sesi sebelumnya) | +1,15 | 10% | +0,58 |
-| VIX (volatilitas) | 23,90 (−8,9% dari sesi sebelumnya); VXN (Nasdaq-100) 31,04 | −1,20 | 10% | −0,60 |
-| Minyak Brent | $82,80 (−8,18% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
+| VIX (volatilitas) | 24,00 (−8,5% dari sesi sebelumnya); VXN (Nasdaq-100) 31,11 | −1,20 | 10% | −0,60 |
+| Minyak Brent | $82,79 (−8,19% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
 | Indeks dolar | −0,15% dari penutupan sebelumnya (105,51) | −0,37 | 5% | −0,09 |
-| Tren Nasdaq 5 sesi | −2,58% dalam 5 sesi; 15,0% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
+| Tren Nasdaq 5 sesi | −2,61% dalam 5 sesi; 15,0% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
 
 ## Level hari ini
 Pivot 23.611; resistensi 23.918 / 24.502; support 23.027 / 22.719.
-Perkiraan pembukaan dari futures: 23.593 (+1,11%).
-Rentang wajar 1σ (VXN): 22.878 sampai 23.791.
+Perkiraan pembukaan dari futures: 23.598 (+1,13%).
+Rentang wajar 1σ (VXN): 22.877 sampai 23.792.
 
 ## Berita paling berdampak
 - **−2,8** Stock Market Tumbles Amid Hawkish Fed, Nvidia Woes; Tesla Dives As SpaceX Talks End: Weekly Review (Investor's Business Daily). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
-- **+2,4** Gold rebounds as dollar, Treasury yields retreat, on track for weekly loss (Reuters). Yield turun mengurangi tekanan diskonto pada saham growth. Jika turunnya karena lari ke aset aman saat saham jatuh, efek positifnya hanya sebagian.
+- **+2,3** Gold rebounds as dollar, Treasury yields retreat, on track for weekly loss (Reuters). Yield turun mengurangi tekanan diskonto pada saham growth. Jika turunnya karena lari ke aset aman saat saham jatuh, efek positifnya hanya sebagian.
 - **−1,8** U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue (CNBC). Eskalasi militer mendorong harga minyak dan memicu lari ke aset aman, sehingga saham bervaluasi tinggi tertekan.
 - **−1,8** AMD Is Down 19% in a Month as NVIDIA's Turmoil Hits AI Chip Stocks. What Will It Take to Get AMD Stock Back to $500? (24/7 Wall St.). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
 - **+1,4** Oil prices drop to lowest level since August amid hopes of de-escalation in Iran war (The Guardian). Minyak lebih murah dan risiko Timur Tengah yang mereda meredakan inflasi, membuka ruang bagi Fed, dan menaikkan selera risiko.
