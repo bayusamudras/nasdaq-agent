@@ -1,31 +1,31 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-12T01:46:45+07:00 · sesi Jumat 11 Des (berjalan)_
+_Diperbarui 2026-12-12T01:47:56+07:00 · sesi Jumat 11 Des (berjalan)_
 
-Peluang indeks naik **46%**, turun **54%** (skor −2,0 dari ±10, keyakinan 63%, 50% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **45%**, turun **55%** (skor −2,3 dari ±10, keyakinan 63%, 50% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
-- **Futures Nasdaq-100** (+2,00): +1,77% dari penutupan sebelumnya (26.474,25). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
-- **Semikonduktor (SOX)** (+1,00): +4,56% dari penutupan sebelumnya (9.195,91). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
-- **Berita berbobot** (−0,54): Skor rata-rata −0,44 dari 37 kejadian bernilai; 44% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Futures Nasdaq-100** (+2,00): +1,74% dari penutupan sebelumnya (26.468,00). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Semikonduktor (SOX)** (+1,00): +4,61% dari penutupan sebelumnya (9.200,46). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
+- **Berita berbobot** (−0,77): Skor rata-rata −0,61 dari 36 kejadian bernilai; 39% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
 - **Yield obligasi 10 tahun** (+0,53): 4,887% (−4,2 bp dari sesi sebelumnya). Yield turun, sehingga tekanan diskonto pada saham growth berkurang.
-- **Futures S&P 500** (+0,50): +0,87% dari penutupan sebelumnya (7.114,50). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
+- **Futures S&P 500** (+0,50): +0,85% dari penutupan sebelumnya (7.112,75). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −0,44 dari 37 kejadian bernilai; 44% bobot bullish | −0,36 | 30% | −0,54 |
-| Futures Nasdaq-100 | +1,77% dari penutupan sebelumnya (26.474,25) | +2,00 | 20% | +2,00 |
-| Futures S&P 500 | +0,87% dari penutupan sebelumnya (7.114,50) | +2,00 | 5% | +0,50 |
-| Semikonduktor (SOX) | +4,56% dari penutupan sebelumnya (9.195,91) | +2,00 | 10% | +1,00 |
+| Berita berbobot | skor rata-rata −0,61 dari 36 kejadian bernilai; 39% bobot bullish | −0,51 | 30% | −0,77 |
+| Futures Nasdaq-100 | +1,74% dari penutupan sebelumnya (26.468,00) | +2,00 | 20% | +2,00 |
+| Futures S&P 500 | +0,85% dari penutupan sebelumnya (7.112,75) | +2,00 | 5% | +0,50 |
+| Semikonduktor (SOX) | +4,61% dari penutupan sebelumnya (9.200,46) | +2,00 | 10% | +1,00 |
 | Yield obligasi 10 tahun | 4,887% (−4,2 bp dari sesi sebelumnya) | +1,05 | 10% | +0,53 |
-| VIX (volatilitas) | 22,91 (−12,7% dari sesi sebelumnya); VXN (Nasdaq-100) 30,72 | −0,70 | 10% | −0,35 |
-| Minyak Brent | $83,38 (−7,54% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
-| Indeks dolar | −0,12% dari penutupan sebelumnya (105,54) | −0,30 | 5% | −0,07 |
-| Tren Nasdaq 5 sesi | −2,11% dalam 5 sesi; 14,6% di bawah puncak 52 minggu | −1,91 | 5% | −0,48 |
+| VIX (volatilitas) | 22,91 (−12,7% dari sesi sebelumnya); VXN (Nasdaq-100) 30,71 | −0,70 | 10% | −0,35 |
+| Minyak Brent | $83,36 (−7,56% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
+| Indeks dolar | −0,13% dari penutupan sebelumnya (105,54) | −0,33 | 5% | −0,08 |
+| Tren Nasdaq 5 sesi | −2,08% dalam 5 sesi; 14,6% di bawah puncak 52 minggu | −1,89 | 5% | −0,47 |
 
 ## Level hari ini
 Pivot 23.611; resistensi 23.918 / 24.502; support 23.027 / 22.719.
-Perkiraan pembukaan dari futures: 23.747 (+1,77%).
+Perkiraan pembukaan dari futures: 23.740 (+1,74%).
 Rentang wajar 1σ (VXN): 22.883 sampai 23.786.
 
 ## Berita paling berdampak
@@ -40,7 +40,7 @@ Rentang wajar 1σ (VXN): 22.883 sampai 23.786.
 - **−1,1** Why RH Stock Tumbled Today (Nasdaq). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,1** Ives Calls AI Rout a 'Category 5 Hurricane' and Says the Pullback Is a Buying Window (BigGo Finance). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **+1,0** Oil prices drop to lowest level since August amid hopes of de-escalation in Iran war (The Guardian). Minyak lebih murah dan risiko Timur Tengah yang mereda meredakan inflasi, membuka ruang bagi Fed, dan menaikkan selera risiko.
-- **−1,0** Nvidia, AMD and Micron stocks tumble as OpenAI revenue growth stalls (Beinsure). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
+- **−1,0** US Trade Representative Targets South Korean Cars, Alleging "Chinese Parts Origin Laundering"…Pressure via Targeted Tariffs (BigGo Finance). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 
 ## Kalender risiko
 - 2026-12-15: PPI (sedang)
