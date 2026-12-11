@@ -1,33 +1,33 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-11T21:59:25+07:00 · sesi Jumat 11 Des (berjalan)_
+_Diperbarui 2026-12-11T22:00:25+07:00 · sesi Jumat 11 Des (berjalan)_
 
 Peluang indeks naik **46%**, turun **54%** (skor −2,0 dari ±10, keyakinan 59%, 53% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
-**Catatan:** Volatilitas tinggi membuat arah lebih mudah berbalik; Bias bearish kuat, tetapi struktur harga NQ berbalik: Harga tertahan di bullish FVG 25,902–26,033. Skor dipangkas dari -5.4 menjadi -2.0.
+**Catatan:** Volatilitas tinggi membuat arah lebih mudah berbalik; Bias bearish kuat, tetapi struktur harga NQ berbalik: Harga tertahan di bullish FVG 25,902–26,033. Skor dipangkas dari -5.1 menjadi -2.0.
 
 ## Alasan utama
 - **Berita berbobot** (−1,31): Skor rata-rata −1,05 dari 39 kejadian bernilai; 28% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **VIX (volatilitas)** (−0,60): 25,92 (−1,2% dari sesi sebelumnya); VXN (Nasdaq-100) 33,39. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
-- **Yield obligasi 10 tahun** (+0,58): 4,883% (−4,6 bp dari sesi sebelumnya). Yield turun, sehingga tekanan diskonto pada saham growth berkurang.
-- **Tren Nasdaq 5 sesi** (−0,50): −3,62% dalam 5 sesi; 15,9% di bawah puncak 52 minggu. Indeks melemah selama lima sesi terakhir, dan momentum jual cenderung berlanjut.
-- **Futures Nasdaq-100** (+0,40): +0,20% dari penutupan sebelumnya (26.068,25). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Futures Nasdaq-100** (+0,68): +0,34% dari penutupan sebelumnya (26.104,00). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Yield obligasi 10 tahun** (+0,65): 4,877% (−5,2 bp dari sesi sebelumnya). Yield turun, sehingga tekanan diskonto pada saham growth berkurang.
+- **VIX (volatilitas)** (−0,60): 26,01 (−0,8% dari sesi sebelumnya); VXN (Nasdaq-100) 33,38. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
+- **Tren Nasdaq 5 sesi** (−0,50): −3,68% dalam 5 sesi; 16,0% di bawah puncak 52 minggu. Indeks melemah selama lima sesi terakhir, dan momentum jual cenderung berlanjut.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −1,05 dari 39 kejadian bernilai; 28% bobot bullish | −0,87 | 30% | −1,31 |
-| Futures Nasdaq-100 | +0,20% dari penutupan sebelumnya (26.068,25) | +0,40 | 20% | +0,40 |
-| Futures S&P 500 | −0,08% dari penutupan sebelumnya (7.047,50) | −0,20 | 5% | −0,05 |
-| Semikonduktor (SOX) | +0,62% dari penutupan sebelumnya (8.849,78) | +0,62 | 10% | +0,31 |
-| Yield obligasi 10 tahun | 4,883% (−4,6 bp dari sesi sebelumnya) | +1,15 | 10% | +0,58 |
-| VIX (volatilitas) | 25,92 (−1,2% dari sesi sebelumnya); VXN (Nasdaq-100) 33,39 | −1,20 | 10% | −0,60 |
-| Minyak Brent | $82,38 (−8,65% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
-| Indeks dolar | −0,26% dari penutupan sebelumnya (105,40) | −0,65 | 5% | −0,16 |
-| Tren Nasdaq 5 sesi | −3,62% dalam 5 sesi; 15,9% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
+| Futures Nasdaq-100 | +0,34% dari penutupan sebelumnya (26.104,00) | +0,68 | 20% | +0,68 |
+| Futures S&P 500 | +0,01% dari penutupan sebelumnya (7.053,50) | +0,02 | 5% | +0,01 |
+| Semikonduktor (SOX) | +0,45% dari penutupan sebelumnya (8.834,56) | +0,45 | 10% | +0,22 |
+| Yield obligasi 10 tahun | 4,877% (−5,2 bp dari sesi sebelumnya) | +1,30 | 10% | +0,65 |
+| VIX (volatilitas) | 26,01 (−0,8% dari sesi sebelumnya); VXN (Nasdaq-100) 33,38 | −1,20 | 10% | −0,60 |
+| Minyak Brent | $82,42 (−8,61% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
+| Indeks dolar | −0,26% dari penutupan sebelumnya (105,39) | −0,65 | 5% | −0,16 |
+| Tren Nasdaq 5 sesi | −3,68% dalam 5 sesi; 16,0% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
 
 ## Level hari ini
 Pivot 23.611; resistensi 23.918 / 24.502; support 23.027 / 22.719.
-Perkiraan pembukaan dari futures: 23.381 (+0,20%).
+Perkiraan pembukaan dari futures: 23.414 (+0,34%).
 Rentang wajar 1σ (VXN): 22.844 sampai 23.825.
 
 ## Berita paling berdampak
