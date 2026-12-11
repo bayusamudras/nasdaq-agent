@@ -1,34 +1,34 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-11T22:16:35+07:00 · sesi Jumat 11 Des (berjalan)_
+_Diperbarui 2026-12-11T22:17:35+07:00 · sesi Jumat 11 Des (berjalan)_
 
-Peluang indeks naik **35%**, turun **65%** (skor −4,9 dari ±10, keyakinan 67%, 55% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **36%**, turun **64%** (skor −4,6 dari ±10, keyakinan 65%, 53% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 **Catatan:** Volatilitas tinggi membuat arah lebih mudah berbalik
 
 ## Alasan utama
 - **Berita berbobot** (−1,20): Skor rata-rata −0,96 dari 39 kejadian bernilai; 30% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Yield obligasi 10 tahun** (+0,83): 4,863% (−6,6 bp dari sesi sebelumnya). Yield turun, sehingga tekanan diskonto pada saham growth berkurang.
-- **Semikonduktor (SOX)** (+0,60): +1,20% dari penutupan sebelumnya (8.900,31). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
-- **VIX (volatilitas)** (−0,60): 26,00 (−0,9% dari sesi sebelumnya); VXN (Nasdaq-100) 33,36. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
-- **Tren Nasdaq 5 sesi** (−0,50): −3,38% dalam 5 sesi; 15,7% di bawah puncak 52 minggu. Indeks melemah selama lima sesi terakhir, dan momentum jual cenderung berlanjut.
+- **Yield obligasi 10 tahun** (+0,78): 4,867% (−6,2 bp dari sesi sebelumnya). Yield turun, sehingga tekanan diskonto pada saham growth berkurang.
+- **Futures Nasdaq-100** (+0,60): +0,30% dari penutupan sebelumnya (26.093,50). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **VIX (volatilitas)** (−0,60): 25,85 (−1,4% dari sesi sebelumnya); VXN (Nasdaq-100) 33,29. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
+- **Semikonduktor (SOX)** (+0,56): +1,12% dari penutupan sebelumnya (8.893,10). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −0,96 dari 39 kejadian bernilai; 30% bobot bullish | −0,80 | 30% | −1,20 |
-| Futures Nasdaq-100 | +0,15% dari penutupan sebelumnya (26.053,00) | +0,30 | 20% | +0,30 |
-| Futures S&P 500 | −0,15% dari penutupan sebelumnya (7.042,50) | −0,37 | 5% | −0,09 |
-| Semikonduktor (SOX) | +1,20% dari penutupan sebelumnya (8.900,31) | +1,20 | 10% | +0,60 |
-| Yield obligasi 10 tahun | 4,863% (−6,6 bp dari sesi sebelumnya) | +1,65 | 10% | +0,83 |
-| VIX (volatilitas) | 26,00 (−0,9% dari sesi sebelumnya); VXN (Nasdaq-100) 33,36 | −1,20 | 10% | −0,60 |
-| Minyak Brent | $82,08 (−8,98% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
+| Futures Nasdaq-100 | +0,30% dari penutupan sebelumnya (26.093,50) | +0,60 | 20% | +0,60 |
+| Futures S&P 500 | −0,05% dari penutupan sebelumnya (7.049,25) | −0,12 | 5% | −0,03 |
+| Semikonduktor (SOX) | +1,12% dari penutupan sebelumnya (8.893,10) | +1,12 | 10% | +0,56 |
+| Yield obligasi 10 tahun | 4,867% (−6,2 bp dari sesi sebelumnya) | +1,55 | 10% | +0,78 |
+| VIX (volatilitas) | 25,85 (−1,4% dari sesi sebelumnya); VXN (Nasdaq-100) 33,29 | −1,20 | 10% | −0,60 |
+| Minyak Brent | $82,07 (−8,99% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
 | Indeks dolar | −0,23% dari penutupan sebelumnya (105,43) | −0,57 | 5% | −0,14 |
-| Tren Nasdaq 5 sesi | −3,38% dalam 5 sesi; 15,7% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
+| Tren Nasdaq 5 sesi | −3,40% dalam 5 sesi; 15,7% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
 
 ## Level hari ini
 Pivot 23.611; resistensi 23.918 / 24.502; support 23.027 / 22.719.
-Perkiraan pembukaan dari futures: 23.369 (+0,15%).
-Rentang wajar 1σ (VXN): 22.844 sampai 23.825.
+Perkiraan pembukaan dari futures: 23.404 (+0,30%).
+Rentang wajar 1σ (VXN): 22.845 sampai 23.824.
 
 ## Berita paling berdampak
 - **−1,8** Stock Futures Steady as Investors Catch Breath After Thursday Selloff (WSJ). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
