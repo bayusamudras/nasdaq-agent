@@ -1,31 +1,31 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-12T02:32:06+07:00 · sesi Jumat 11 Des (berjalan)_
+_Diperbarui 2026-12-12T02:33:06+07:00 · sesi Jumat 11 Des (berjalan)_
 
-Peluang indeks naik **46%**, turun **54%** (skor −1,9 dari ±10, keyakinan 53%, 29% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **46%**, turun **54%** (skor −2,0 dari ±10, keyakinan 53%, 29% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
-- **Futures Nasdaq-100** (+2,00): +1,43% dari penutupan sebelumnya (26.387,00). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
-- **Semikonduktor (SOX)** (+1,00): +4,42% dari penutupan sebelumnya (9.183,59). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
+- **Futures Nasdaq-100** (+2,00): +1,28% dari penutupan sebelumnya (26.348,75). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Semikonduktor (SOX)** (+1,00): +4,40% dari penutupan sebelumnya (9.181,58). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
 - **Tren Nasdaq 5 sesi** (−0,50): −2,34% dalam 5 sesi; 14,8% di bawah puncak 52 minggu. Indeks melemah selama lima sesi terakhir, dan momentum jual cenderung berlanjut.
 - **Yield obligasi 10 tahun** (+0,47): 4,891% (−3,8 bp dari sesi sebelumnya). Yield turun, sehingga tekanan diskonto pada saham growth berkurang.
-- **Futures S&P 500** (+0,39): +0,63% dari penutupan sebelumnya (7.097,25). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
+- **Minyak Brent** (+0,38): $83,05 (−7,91% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −0,13 dari 36 kejadian bernilai; 52% bobot bullish | −0,11 | 30% | −0,17 |
-| Futures Nasdaq-100 | +1,43% dari penutupan sebelumnya (26.387,00) | +2,00 | 20% | +2,00 |
-| Futures S&P 500 | +0,63% dari penutupan sebelumnya (7.097,25) | +1,57 | 5% | +0,39 |
-| Semikonduktor (SOX) | +4,42% dari penutupan sebelumnya (9.183,59) | +2,00 | 10% | +1,00 |
+| Berita berbobot | skor rata-rata −0,16 dari 37 kejadian bernilai; 51% bobot bullish | −0,14 | 30% | −0,21 |
+| Futures Nasdaq-100 | +1,28% dari penutupan sebelumnya (26.348,75) | +2,00 | 20% | +2,00 |
+| Futures S&P 500 | +0,54% dari penutupan sebelumnya (7.091,00) | +1,35 | 5% | +0,34 |
+| Semikonduktor (SOX) | +4,40% dari penutupan sebelumnya (9.181,58) | +2,00 | 10% | +1,00 |
 | Yield obligasi 10 tahun | 4,891% (−3,8 bp dari sesi sebelumnya) | +0,95 | 10% | +0,47 |
 | VIX (volatilitas) | 23,32 (−11,1% dari sesi sebelumnya); VXN (Nasdaq-100) 30,90 | −0,70 | 10% | −0,35 |
-| Minyak Brent | $83,19 (−7,75% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
+| Minyak Brent | $83,05 (−7,91% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
 | Indeks dolar | −0,14% dari penutupan sebelumnya (105,52) | −0,35 | 5% | −0,09 |
 | Tren Nasdaq 5 sesi | −2,34% dalam 5 sesi; 14,8% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
 
 ## Level hari ini
 Pivot 23.611; resistensi 23.918 / 24.502; support 23.027 / 22.719.
-Perkiraan pembukaan dari futures: 23.668 (+1,43%).
+Perkiraan pembukaan dari futures: 23.633 (+1,28%).
 Rentang wajar 1σ (VXN): 22.880 sampai 23.789.
 
 ## Berita paling berdampak
@@ -39,8 +39,8 @@ Rentang wajar 1σ (VXN): 22.880 sampai 23.789.
 - **+1,1** Oil price falls to lowest since August on US-Iran war peace hopes (BBC). Minyak lebih murah dan risiko Timur Tengah yang mereda meredakan inflasi, membuka ruang bagi Fed, dan menaikkan selera risiko.
 - **−1,1** Global equity funds see renewed outflows on AI concerns, Fed rate hike bets (The State). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−1,1** Treasury yields slide as investors seek shelter from stock sell-off (CNBC). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
+- **+1,1** Oil prices fall nearly 6% on hopes of Iran war de-escalation (Livemint). Minyak lebih murah dan risiko Timur Tengah yang mereda meredakan inflasi, membuka ruang bagi Fed, dan menaikkan selera risiko.
 - **−1,0** Why RH Stock Tumbled Today (Nasdaq). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
-- **−1,0** Ives Calls AI Rout a 'Category 5 Hurricane' and Says the Pullback Is a Buying Window (BigGo Finance). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 
 ## Kalender risiko
 - 2026-12-15: PPI (sedang)
