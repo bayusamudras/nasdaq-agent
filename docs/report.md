@@ -1,28 +1,28 @@
 # Bias Nasdaq: BEARISH
-_Diperbarui 2026-12-11T17:15:54+07:00 · sesi Jumat 11 Des (pra-buka)_
+_Diperbarui 2026-12-11T17:16:54+07:00 · sesi Jumat 11 Des (pra-buka)_
 
 Peluang indeks naik **20%**, turun **80%** (skor −9,8 dari ±10, keyakinan 80%, 94% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 **Catatan:** Volatilitas tinggi membuat arah lebih mudah berbalik
 
 ## Alasan utama
-- **Berita berbobot** (−1,42): Skor rata-rata −1,14 dari 36 kejadian bernilai; 25% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Berita berbobot** (−1,41): Skor rata-rata −1,13 dari 35 kejadian bernilai; 26% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
 - **Futures Nasdaq-100** (−1,10): −0,55% dari penutupan sebelumnya (25.872,00). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
 - **Semikonduktor (SOX)** (−1,00): −4,69% dari penutupan sebelumnya (8.794,94). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
-- **VIX (volatilitas)** (−0,60): 26,83 (+2,3% dari sesi sebelumnya); VXN (Nasdaq-100) 34,14. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
+- **VIX (volatilitas)** (−0,60): 26,84 (+2,3% dari sesi sebelumnya); VXN (Nasdaq-100) 34,14. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
 - **Tren Nasdaq 5 sesi** (−0,50): −5,81% dalam 5 sesi; 15,8% di bawah puncak 52 minggu. Indeks melemah selama lima sesi terakhir, dan momentum jual cenderung berlanjut.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −1,14 dari 36 kejadian bernilai; 25% bobot bullish | −0,95 | 30% | −1,42 |
+| Berita berbobot | skor rata-rata −1,13 dari 35 kejadian bernilai; 26% bobot bullish | −0,94 | 30% | −1,41 |
 | Futures Nasdaq-100 | −0,55% dari penutupan sebelumnya (25.872,00) | −1,10 | 20% | −1,10 |
-| Futures S&P 500 | −0,47% dari penutupan sebelumnya (7.019,50) | −1,17 | 5% | −0,29 |
+| Futures S&P 500 | −0,45% dari penutupan sebelumnya (7.021,00) | −1,12 | 5% | −0,28 |
 | Semikonduktor (SOX) | −4,69% dari penutupan sebelumnya (8.794,94) | −2,00 | 10% | −1,00 |
 | Yield obligasi 10 tahun | 4,929% (−0,8 bp dari sesi sebelumnya) | +0,20 | 10% | +0,10 |
-| VIX (volatilitas) | 26,83 (+2,3% dari sesi sebelumnya); VXN (Nasdaq-100) 34,14 | −1,20 | 10% | −0,60 |
-| Minyak Brent | $84,18 (−6,65% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
-| Indeks dolar | −0,65% dari penutupan sebelumnya (104,98) | −1,62 | 5% | −0,41 |
+| VIX (volatilitas) | 26,84 (+2,3% dari sesi sebelumnya); VXN (Nasdaq-100) 34,14 | −1,20 | 10% | −0,60 |
+| Minyak Brent | $84,25 (−6,58% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
+| Indeks dolar | −0,66% dari penutupan sebelumnya (104,97) | −1,65 | 5% | −0,41 |
 | Tren Nasdaq 5 sesi | −5,81% dalam 5 sesi; 15,8% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
 
 ## Level hari ini
@@ -38,7 +38,7 @@ Rentang wajar 1σ (VXN): 22.833 sampai 23.836.
 - **−1,4** Stock Market Today: Nasdaq Drops; Nvidia Slumps After CEO's Exit With Earnings Report On Tap (Investor's Business Daily). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,3** Nvidia and Broadcom: Is the balance of power in AI chips shifting? Why Broadcom is rising against the trend while Nvidia slumps (AktienCheck.de). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,2** Stock Market Today, Dec. 10: Stocks Tumble as Hot Inflation Data and AI Spending Doubts Weigh on Markets (Nasdaq). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
-- **−1,2** Stocks Plunge, Bonds Rally as AI Concerns Mount: Markets Wrap (Bloomberg.com). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
+- **−1,1** Stocks Plunge, Bonds Rally as AI Concerns Mount: Markets Wrap (Bloomberg.com). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **+1,1** Oil prices fall as US moves to curb Iran war powers, Israel changes leadership (Anadolu Ajansı). Minyak lebih murah dan risiko Timur Tengah yang mereda meredakan inflasi, membuka ruang bagi Fed, dan menaikkan selera risiko.
 - **+1,1** Oil prices slide 4% after Netanyahu departs as Israeli PM (www.thenationalnews.com). Minyak lebih murah dan risiko Timur Tengah yang mereda meredakan inflasi, membuka ruang bagi Fed, dan menaikkan selera risiko.
 - **+1,1** 10-Year T-Note futures rise as yields drop to 4.93% after CPI. (CME Group). Yield turun mengurangi tekanan diskonto pada saham growth. Jika turunnya karena lari ke aset aman saat saham jatuh, efek positifnya hanya sebagian.
