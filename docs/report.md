@@ -1,33 +1,33 @@
 # Bias Nasdaq: BEARISH
-_Diperbarui 2026-12-11T18:48:18+07:00 · sesi Jumat 11 Des (pra-buka)_
+_Diperbarui 2026-12-11T18:49:18+07:00 · sesi Jumat 11 Des (pra-buka)_
 
-Peluang indeks naik **26%**, turun **74%** (skor −7,4 dari ±10, keyakinan 75%, 67% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **27%**, turun **73%** (skor −7,3 dari ±10, keyakinan 75%, 67% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 **Catatan:** Volatilitas tinggi membuat arah lebih mudah berbalik
 
 ## Alasan utama
 - **Berita berbobot** (−1,27): Skor rata-rata −1,02 dari 37 kejadian bernilai; 30% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
 - **Semikonduktor (SOX)** (−1,00): −4,69% dari penutupan sebelumnya (8.794,94). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
-- **Futures Nasdaq-100** (+0,72): +0,36% dari penutupan sebelumnya (26.109,00). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
-- **VIX (volatilitas)** (−0,60): 25,63 (−2,3% dari sesi sebelumnya); VXN (Nasdaq-100) 34,14. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
+- **Futures Nasdaq-100** (+0,80): +0,40% dari penutupan sebelumnya (26.118,50). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **VIX (volatilitas)** (−0,60): 25,58 (−2,5% dari sesi sebelumnya); VXN (Nasdaq-100) 34,14. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
 - **Tren Nasdaq 5 sesi** (−0,50): −5,81% dalam 5 sesi; 15,8% di bawah puncak 52 minggu. Indeks melemah selama lima sesi terakhir, dan momentum jual cenderung berlanjut.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −1,02 dari 37 kejadian bernilai; 30% bobot bullish | −0,85 | 30% | −1,27 |
-| Futures Nasdaq-100 | +0,36% dari penutupan sebelumnya (26.109,00) | +0,72 | 20% | +0,72 |
-| Futures S&P 500 | +0,16% dari penutupan sebelumnya (7.064,25) | +0,40 | 5% | +0,10 |
+| Futures Nasdaq-100 | +0,40% dari penutupan sebelumnya (26.118,50) | +0,80 | 20% | +0,80 |
+| Futures S&P 500 | +0,17% dari penutupan sebelumnya (7.064,75) | +0,42 | 5% | +0,11 |
 | Semikonduktor (SOX) | −4,69% dari penutupan sebelumnya (8.794,94) | −2,00 | 10% | −1,00 |
 | Yield obligasi 10 tahun | 4,929% (−0,8 bp dari sesi sebelumnya) | +0,20 | 10% | +0,10 |
-| VIX (volatilitas) | 25,63 (−2,3% dari sesi sebelumnya); VXN (Nasdaq-100) 34,14 | −1,20 | 10% | −0,60 |
-| Minyak Brent | $83,48 (−7,43% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
+| VIX (volatilitas) | 25,58 (−2,5% dari sesi sebelumnya); VXN (Nasdaq-100) 34,14 | −1,20 | 10% | −0,60 |
+| Minyak Brent | $83,50 (−7,41% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
 | Indeks dolar | −0,50% dari penutupan sebelumnya (105,14) | −1,25 | 5% | −0,31 |
 | Tren Nasdaq 5 sesi | −5,81% dalam 5 sesi; 15,8% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
 
 ## Level hari ini
 Pivot 23.611; resistensi 23.918 / 24.502; support 23.027 / 22.719.
-Perkiraan pembukaan dari futures: 23.418 (+0,36%).
+Perkiraan pembukaan dari futures: 23.428 (+0,40%).
 Rentang wajar 1σ (VXN): 22.833 sampai 23.836.
 
 ## Berita paling berdampak
@@ -36,7 +36,7 @@ Rentang wajar 1σ (VXN): 22.833 sampai 23.836.
 - **−1,9** Treasury yields slide as investors seek shelter from stock sell-off (CNBC). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,7** Opinion | The Working Man’s Interest Rate Hike (WSJ). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **+1,7** Oil prices drop to lowest level since August amid hopes of de-escalation in Iran war (The Guardian). Minyak lebih murah dan risiko Timur Tengah yang mereda meredakan inflasi, membuka ruang bagi Fed, dan menaikkan selera risiko.
-- **−1,7** Nvidia, AMD and Micron stocks tumble as OpenAI revenue growth stalls (Beinsure). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
+- **−1,6** Nvidia, AMD and Micron stocks tumble as OpenAI revenue growth stalls (Beinsure). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,6** Debt-Funded AI Build-Out Is “Much More Sensitive to Interest Rate Hikes,” per Diane Swonk. Oracle and CoreWeave Feel It First (TIKR.com). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−1,4** Gold slumps as US Dollar rallies on hawkish Federal Reserve (Business Standard). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−1,3** Stock Market Today: Nasdaq Drops; Nvidia Slumps After CEO's Exit With Earnings Report On Tap (Investor's Business Daily). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
