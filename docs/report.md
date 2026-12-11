@@ -1,34 +1,34 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-11T22:21:35+07:00 · sesi Jumat 11 Des (berjalan)_
+_Diperbarui 2026-12-11T22:22:35+07:00 · sesi Jumat 11 Des (berjalan)_
 
-Peluang indeks naik **37%**, turun **63%** (skor −4,4 dari ±10, keyakinan 65%, 53% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **38%**, turun **62%** (skor −4,2 dari ±10, keyakinan 64%, 53% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 **Catatan:** Volatilitas tinggi membuat arah lebih mudah berbalik
 
 ## Alasan utama
 - **Berita berbobot** (−1,20): Skor rata-rata −0,96 dari 39 kejadian bernilai; 30% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Yield obligasi 10 tahun** (+0,93): 4,855% (−7,4 bp dari sesi sebelumnya). Yield turun, sehingga tekanan diskonto pada saham growth berkurang.
-- **Semikonduktor (SOX)** (+0,77): +1,54% dari penutupan sebelumnya (8.930,09). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
-- **VIX (volatilitas)** (−0,60): 25,74 (−1,9% dari sesi sebelumnya); VXN (Nasdaq-100) 33,23. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
-- **Futures Nasdaq-100** (+0,50): +0,25% dari penutupan sebelumnya (26.080,75). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Yield obligasi 10 tahun** (+0,88): 4,859% (−7,0 bp dari sesi sebelumnya). Yield turun, sehingga tekanan diskonto pada saham growth berkurang.
+- **Semikonduktor (SOX)** (+0,84): +1,68% dari penutupan sebelumnya (8.943,10). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
+- **Futures Nasdaq-100** (+0,66): +0,33% dari penutupan sebelumnya (26.101,50). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **VIX (volatilitas)** (−0,60): 25,58 (−2,5% dari sesi sebelumnya); VXN (Nasdaq-100) 33,18. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −0,96 dari 39 kejadian bernilai; 30% bobot bullish | −0,80 | 30% | −1,20 |
-| Futures Nasdaq-100 | +0,25% dari penutupan sebelumnya (26.080,75) | +0,50 | 20% | +0,50 |
-| Futures S&P 500 | −0,09% dari penutupan sebelumnya (7.046,75) | −0,22 | 5% | −0,06 |
-| Semikonduktor (SOX) | +1,54% dari penutupan sebelumnya (8.930,09) | +1,54 | 10% | +0,77 |
-| Yield obligasi 10 tahun | 4,855% (−7,4 bp dari sesi sebelumnya) | +1,85 | 10% | +0,93 |
-| VIX (volatilitas) | 25,74 (−1,9% dari sesi sebelumnya); VXN (Nasdaq-100) 33,23 | −1,20 | 10% | −0,60 |
+| Futures Nasdaq-100 | +0,33% dari penutupan sebelumnya (26.101,50) | +0,66 | 20% | +0,66 |
+| Futures S&P 500 | −0,04% dari penutupan sebelumnya (7.050,25) | −0,10 | 5% | −0,03 |
+| Semikonduktor (SOX) | +1,68% dari penutupan sebelumnya (8.943,10) | +1,68 | 10% | +0,84 |
+| Yield obligasi 10 tahun | 4,859% (−7,0 bp dari sesi sebelumnya) | +1,75 | 10% | +0,88 |
+| VIX (volatilitas) | 25,58 (−2,5% dari sesi sebelumnya); VXN (Nasdaq-100) 33,18 | −1,20 | 10% | −0,60 |
 | Minyak Brent | $82,15 (−8,90% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
-| Indeks dolar | −0,24% dari penutupan sebelumnya (105,41) | −0,60 | 5% | −0,15 |
-| Tren Nasdaq 5 sesi | −3,29% dalam 5 sesi; 15,6% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
+| Indeks dolar | −0,22% dari penutupan sebelumnya (105,44) | −0,55 | 5% | −0,14 |
+| Tren Nasdaq 5 sesi | −3,21% dalam 5 sesi; 15,6% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
 
 ## Level hari ini
 Pivot 23.611; resistensi 23.918 / 24.502; support 23.027 / 22.719.
-Perkiraan pembukaan dari futures: 23.393 (+0,25%).
-Rentang wajar 1σ (VXN): 22.846 sampai 23.823.
+Perkiraan pembukaan dari futures: 23.411 (+0,33%).
+Rentang wajar 1σ (VXN): 22.847 sampai 23.822.
 
 ## Berita paling berdampak
 - **−1,7** Stock Futures Steady as Investors Catch Breath After Thursday Selloff (WSJ). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
