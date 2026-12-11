@@ -1,32 +1,32 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-11T23:36:02+07:00 · sesi Jumat 11 Des (berjalan)_
+_Diperbarui 2026-12-11T23:37:02+07:00 · sesi Jumat 11 Des (berjalan)_
 
-Peluang indeks naik **45%**, turun **55%** (skor −2,2 dari ±10, keyakinan 63%, 50% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **46%**, turun **54%** (skor −2,1 dari ±10, keyakinan 63%, 50% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
-- **Futures Nasdaq-100** (+2,00): +1,63% dari penutupan sebelumnya (26.438,50). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
-- **Semikonduktor (SOX)** (+1,00): +4,14% dari penutupan sebelumnya (9.158,81). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
-- **Berita berbobot** (−0,78): Skor rata-rata −0,62 dari 42 kejadian bernilai; 37% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Yield obligasi 10 tahun** (+0,68): 4,875% (−5,4 bp dari sesi sebelumnya). Yield turun, sehingga tekanan diskonto pada saham growth berkurang.
-- **Futures S&P 500** (+0,50): +0,89% dari penutupan sebelumnya (7.116,00). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
+- **Futures Nasdaq-100** (+2,00): +1,60% dari penutupan sebelumnya (26.430,00). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Semikonduktor (SOX)** (+1,00): +4,20% dari penutupan sebelumnya (9.164,36). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
+- **Berita berbobot** (−0,73): Skor rata-rata −0,59 dari 40 kejadian bernilai; 38% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Yield obligasi 10 tahun** (+0,70): 4,873% (−5,6 bp dari sesi sebelumnya). Yield turun, sehingga tekanan diskonto pada saham growth berkurang.
+- **Futures S&P 500** (+0,50): +0,85% dari penutupan sebelumnya (7.113,00). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −0,62 dari 42 kejadian bernilai; 37% bobot bullish | −0,52 | 30% | −0,78 |
-| Futures Nasdaq-100 | +1,63% dari penutupan sebelumnya (26.438,50) | +2,00 | 20% | +2,00 |
-| Futures S&P 500 | +0,89% dari penutupan sebelumnya (7.116,00) | +2,00 | 5% | +0,50 |
-| Semikonduktor (SOX) | +4,14% dari penutupan sebelumnya (9.158,81) | +2,00 | 10% | +1,00 |
-| Yield obligasi 10 tahun | 4,875% (−5,4 bp dari sesi sebelumnya) | +1,35 | 10% | +0,68 |
-| VIX (volatilitas) | 23,57 (−10,1% dari sesi sebelumnya); VXN (Nasdaq-100) 31,35 | −0,70 | 10% | −0,35 |
-| Minyak Brent | $83,10 (−7,85% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
-| Indeks dolar | −0,24% dari penutupan sebelumnya (105,42) | −0,60 | 5% | −0,15 |
-| Tren Nasdaq 5 sesi | −2,07% dalam 5 sesi; 14,6% di bawah puncak 52 minggu | −1,88 | 5% | −0,47 |
+| Berita berbobot | skor rata-rata −0,59 dari 40 kejadian bernilai; 38% bobot bullish | −0,49 | 30% | −0,73 |
+| Futures Nasdaq-100 | +1,60% dari penutupan sebelumnya (26.430,00) | +2,00 | 20% | +2,00 |
+| Futures S&P 500 | +0,85% dari penutupan sebelumnya (7.113,00) | +2,00 | 5% | +0,50 |
+| Semikonduktor (SOX) | +4,20% dari penutupan sebelumnya (9.164,36) | +2,00 | 10% | +1,00 |
+| Yield obligasi 10 tahun | 4,873% (−5,6 bp dari sesi sebelumnya) | +1,40 | 10% | +0,70 |
+| VIX (volatilitas) | 23,54 (−10,3% dari sesi sebelumnya); VXN (Nasdaq-100) 31,30 | −0,70 | 10% | −0,35 |
+| Minyak Brent | $83,07 (−7,88% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
+| Indeks dolar | −0,23% dari penutupan sebelumnya (105,43) | −0,57 | 5% | −0,14 |
+| Tren Nasdaq 5 sesi | −2,08% dalam 5 sesi; 14,6% di bawah puncak 52 minggu | −1,89 | 5% | −0,47 |
 
 ## Level hari ini
 Pivot 23.611; resistensi 23.918 / 24.502; support 23.027 / 22.719.
-Perkiraan pembukaan dari futures: 23.715 (+1,63%).
-Rentang wajar 1σ (VXN): 22.874 sampai 23.795.
+Perkiraan pembukaan dari futures: 23.708 (+1,60%).
+Rentang wajar 1σ (VXN): 22.874 sampai 23.794.
 
 ## Berita paling berdampak
 - **−3,6** Stock Market Tumbles Amid Hawkish Fed, Nvidia Woes; Tesla Dives As SpaceX Talks End: Weekly Review (Investor's Business Daily). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
