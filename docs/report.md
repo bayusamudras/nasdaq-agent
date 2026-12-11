@@ -1,23 +1,23 @@
 # Bias Nasdaq: BEARISH
-_Diperbarui 2026-12-11T09:56:59+07:00 · sesi Jumat 11 Des (pra-buka)_
+_Diperbarui 2026-12-11T09:57:58+07:00 · sesi Jumat 11 Des (pra-buka)_
 
 Peluang indeks naik **19%**, turun **81%** (skor −10,0 dari ±10, keyakinan 80%, 94% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 **Catatan:** Volatilitas tinggi membuat arah lebih mudah berbalik
 
 ## Alasan utama
-- **Futures Nasdaq-100** (−2,00): −4,10% dari penutupan sebelumnya (25.782,25). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
+- **Futures Nasdaq-100** (−2,00): −4,15% dari penutupan sebelumnya (25.768,50). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
 - **Berita berbobot** (−1,97): Skor rata-rata −1,57 dari 30 kejadian bernilai; 21% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
 - **Semikonduktor (SOX)** (−1,00): −4,69% dari penutupan sebelumnya (8.794,94). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
 - **VIX (volatilitas)** (−0,85): 26,23 (+26,5% dari sesi sebelumnya); VXN (Nasdaq-100) 34,14. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
-- **Futures S&P 500** (−0,50): −3,35% dari penutupan sebelumnya (7.021,25). S&P 500 ikut melemah, jadi tekanan meluas melampaui teknologi.
+- **Futures S&P 500** (−0,50): −3,38% dari penutupan sebelumnya (7.019,00). S&P 500 ikut melemah, jadi tekanan meluas melampaui teknologi.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −1,57 dari 30 kejadian bernilai; 21% bobot bullish | −1,31 | 30% | −1,97 |
-| Futures Nasdaq-100 | −4,10% dari penutupan sebelumnya (25.782,25) | −2,00 | 20% | −2,00 |
-| Futures S&P 500 | −3,35% dari penutupan sebelumnya (7.021,25) | −2,00 | 5% | −0,50 |
+| Futures Nasdaq-100 | −4,15% dari penutupan sebelumnya (25.768,50) | −2,00 | 20% | −2,00 |
+| Futures S&P 500 | −3,38% dari penutupan sebelumnya (7.019,00) | −2,00 | 5% | −0,50 |
 | Semikonduktor (SOX) | −4,69% dari penutupan sebelumnya (8.794,94) | −2,00 | 10% | −1,00 |
 | Yield obligasi 10 tahun | 4,929% (−0,8 bp dari sesi sebelumnya) | +0,08 | 10% | +0,04 |
 | VIX (volatilitas) | 26,23 (+26,5% dari sesi sebelumnya); VXN (Nasdaq-100) 34,14 | −1,70 | 10% | −0,85 |
@@ -27,7 +27,7 @@ Peluang indeks naik **19%**, turun **81%** (skor −10,0 dari ±10, keyakinan 80
 
 ## Level hari ini
 Pivot 23.611; resistensi 23.918 / 24.502; support 23.027 / 22.719.
-Perkiraan pembukaan dari futures: 22.378 (−4,10%).
+Perkiraan pembukaan dari futures: 22.366 (−4,15%).
 Rentang wajar 1σ (VXN): 22.833 sampai 23.836.
 
 ## Berita paling berdampak
@@ -36,7 +36,7 @@ Rentang wajar 1σ (VXN): 22.833 sampai 23.836.
 - **−1,7** Why US stock market crashes today? Dow drops 502 points as Fed signals two more rate hikes, while S&P 500 (The Economic Times). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−1,6** U.S. Stock Trend (December 11): Dow Plunges 1,586 Points, Nvidia Falls 5.46% Nearing Yearly Lows, AI Data Center Financ… (深潮TechFlow). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,4** Stock market sell-off wipes $1.5 trillion off Wall Street as Nvidia sinks to November low (Yahoo Finance). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
-- **−1,4** Stocks Slump on AI Funding Concerns and Fears of Tighter Fed Policy (Nasdaq). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
+- **−1,3** Stocks Slump on AI Funding Concerns and Fears of Tighter Fed Policy (Nasdaq). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,3** Dow Sinks Over 1,200 Points As AI Trade Unravels, Rate Hike Concerns Hurt Sentiment — Musk Says Debt Crisis ‘Already Here’ (TradingView). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−1,3** Trump chastises Fed chair after interest rate hike: 'He doesn't want to take on the board' (Fox Business). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−1,2** Opinion: Fed rate hikes are flattening the yield curve again. Could a recession warning be next? (MarketWatch). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
