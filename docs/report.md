@@ -1,7 +1,7 @@
-# Bias Nasdaq: BULLISH TIPIS
-_Diperbarui 2026-12-12T23:40:39+07:00 · sesi Senin 14 Des (pra-buka)_
+# Bias Nasdaq: NETRAL
+_Diperbarui 2026-12-12T23:45:39+07:00 · sesi Senin 14 Des (pra-buka)_
 
-Peluang indeks naik **63%**, turun **37%** (skor +2,3 dari ±10, keyakinan 73%, 71% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **58%**, turun **42%** (skor +1,1 dari ±10, keyakinan 70%, 71% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
 - **Futures Nasdaq-100** (+2,00): +1,18% dari penutupan sebelumnya (26.322,50). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
@@ -13,7 +13,7 @@ Peluang indeks naik **63%**, turun **37%** (skor +2,3 dari ±10, keyakinan 73%, 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata +0,20 dari 28 kejadian bernilai; 56% bobot bullish | +0,17 | 30% | +0,26 |
+| Berita berbobot | skor rata-rata +0,14 dari 30 kejadian bernilai; 56% bobot bullish | +0,12 | 30% | +0,18 |
 | Futures Nasdaq-100 | +1,18% dari penutupan sebelumnya (26.322,50) | +2,00 | 20% | +2,00 |
 | Futures S&P 500 | +0,22% dari penutupan sebelumnya (7.068,75) | +0,55 | 5% | +0,14 |
 | Semikonduktor (SOX) | +4,24% dari penutupan sebelumnya (9.167,84) | +2,00 | 10% | +1,00 |
@@ -29,6 +29,7 @@ Perkiraan pembukaan dari futures: 23.866 (+1,18%).
 Rentang wajar 1σ (VXN): 23.127 sampai 24.049.
 
 ## Berita paling berdampak
+- **−1,6** Charting the Global Economy: Fed Signals More Rate Hikes in 2027 (Yahoo Finance UK). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−1,5** “We Haven’t Done Enough”: Fed’s Lisa Cook Wants More Rate Hikes (24/7 Wall St.). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **+1,5** Prediction: This Artificial Intelligence (AI) Stock Will Beat Nvidia and AMD in 2027 (The Motley Fool). Laba dan panduan di atas perkiraan menaikkan estimasi laba dan sering memicu pembelian institusi. Dampak ke indeks besar bila emitennya mega-cap.
 - **−1,5** Should You Buy the iShares Semiconductor ETF After Its 38% Crash? The Answer Might Surprise You. (Nasdaq). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
@@ -40,7 +41,6 @@ Rentang wajar 1σ (VXN): 23.127 sampai 24.049.
 - **+0,7** Oil Prices Fall as New Israeli Government Eases Risk of Unilateral Iran Attack (Haaretz). Minyak lebih murah dan risiko Timur Tengah yang mereda meredakan inflasi, membuka ruang bagi Fed, dan menaikkan selera risiko.
 - **+0,6** Nvidia and Micron rebound… Nasdaq rises after previous day's sharp decline (재경일보). Pemulihan harga menandakan pembeli masuk. Rebound setelah aksi jual besar sering tidak berlanjut tanpa katalis baru.
 - **−0,6** Tesla Hit With Autopilot Wrongful-Death Suit Right After SpaceX Merger Collapses; Shares Plunge 10.4% (BigGo Finance). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
-- **+0,6** Humana Targets $42 in 2028 Earnings as Medicare Advantage Growth Boosts Outlook (TradingView). Laba dan panduan di atas perkiraan menaikkan estimasi laba dan sering memicu pembelian institusi. Dampak ke indeks besar bila emitennya mega-cap.
 
 ## Kalender risiko
 - 2026-12-15: PPI (sedang)
