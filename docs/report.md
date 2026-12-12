@@ -1,5 +1,5 @@
 # Bias Nasdaq: NETRAL
-_Diperbarui 2026-12-12T20:34:37+07:00 · sesi Senin 14 Des (pra-buka)_
+_Diperbarui 2026-12-12T20:39:36+07:00 · sesi Senin 14 Des (pra-buka)_
 
 Peluang indeks naik **55%**, turun **45%** (skor +0,2 dari ±10, keyakinan 72%, 80% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
@@ -8,12 +8,12 @@ Peluang indeks naik **55%**, turun **45%** (skor +0,2 dari ±10, keyakinan 72%, 
 - **Semikonduktor (SOX)** (+1,00): +4,24% dari penutupan sebelumnya (9.167,84). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
 - **Yield obligasi 10 tahun** (+0,58): 4,883% (−4,6 bp dari sesi sebelumnya). Yield turun, sehingga tekanan diskonto pada saham growth berkurang.
 - **Tren Nasdaq 5 sesi** (−0,50): −2,48% dalam 5 sesi; 14,9% di bawah puncak 52 minggu. Indeks melemah selama lima sesi terakhir, dan momentum jual cenderung berlanjut.
-- **Berita berbobot** (+0,41): Skor rata-rata +0,32 dari 31 kejadian bernilai; 58% bobot bullish. Arus berita lebih banyak membawa dampak positif ke valuasi dan laba.
+- **Berita berbobot** (+0,42): Skor rata-rata +0,33 dari 29 kejadian bernilai; 58% bobot bullish. Arus berita lebih banyak membawa dampak positif ke valuasi dan laba.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata +0,32 dari 31 kejadian bernilai; 58% bobot bullish | +0,27 | 30% | +0,41 |
+| Berita berbobot | skor rata-rata +0,33 dari 29 kejadian bernilai; 58% bobot bullish | +0,28 | 30% | +0,42 |
 | Futures Nasdaq-100 | +1,18% dari penutupan sebelumnya (26.322,50) | +2,00 | 20% | +2,00 |
 | Futures S&P 500 | +0,22% dari penutupan sebelumnya (7.068,75) | +0,55 | 5% | +0,14 |
 | Semikonduktor (SOX) | +4,24% dari penutupan sebelumnya (9.167,84) | +2,00 | 10% | +1,00 |
@@ -35,7 +35,7 @@ Rentang wajar 1σ (VXN): 23.127 sampai 24.049.
 - **−0,8** Stock Market Tumbles Amid Hawkish Fed, Nvidia Woes; Tesla Dives As SpaceX Talks End: Weekly Review (Investor's Business Daily). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **+0,8** Gold rebounds as dollar, Treasury yields retreat; on track for weekly loss (Reuters). Yield turun mengurangi tekanan diskonto pada saham growth. Jika turunnya karena lari ke aset aman saat saham jatuh, efek positifnya hanya sebagian.
 - **+0,8** Oil Prices Fall as New Israeli Government Eases Risk of Unilateral Iran Attack (Haaretz). Minyak lebih murah dan risiko Timur Tengah yang mereda meredakan inflasi, membuka ruang bagi Fed, dan menaikkan selera risiko.
-- **+0,8** Nvidia and Micron rebound… Nasdaq rises after previous day's sharp decline (재경일보). Pemulihan harga menandakan pembeli masuk. Rebound setelah aksi jual besar sering tidak berlanjut tanpa katalis baru.
+- **+0,7** Nvidia and Micron rebound… Nasdaq rises after previous day's sharp decline (재경일보). Pemulihan harga menandakan pembeli masuk. Rebound setelah aksi jual besar sering tidak berlanjut tanpa katalis baru.
 - **+0,7** Humana Targets $42 in 2028 Earnings as Medicare Advantage Growth Boosts Outlook (TradingView). Laba dan panduan di atas perkiraan menaikkan estimasi laba dan sering memicu pembelian institusi. Dampak ke indeks besar bila emitennya mega-cap.
 - **+0,7** 10-year Treasury yield falls below September level after Fed hike (PrimeXBT). Yield turun mengurangi tekanan diskonto pada saham growth. Jika turunnya karena lari ke aset aman saat saham jatuh, efek positifnya hanya sebagian.
 - **−0,7** US Chip Investments: Tariff or Market Driven? (Center for European Policy Analysis (CEPA)). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
