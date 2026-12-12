@@ -1,19 +1,19 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-13T04:32:27+07:00 · sesi Senin 14 Des (pra-buka)_
+_Diperbarui 2026-12-13T04:37:27+07:00 · sesi Senin 14 Des (pra-buka)_
 
-Peluang indeks naik **47%**, turun **53%** (skor −1,6 dari ±10, keyakinan 52%, 29% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **47%**, turun **53%** (skor −1,7 dari ±10, keyakinan 62%, 50% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
 - **Futures Nasdaq-100** (+2,00): +1,18% dari penutupan sebelumnya (26.322,50). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
 - **Semikonduktor (SOX)** (+1,00): +4,24% dari penutupan sebelumnya (9.167,84). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
 - **Yield obligasi 10 tahun** (+0,58): 4,883% (−4,6 bp dari sesi sebelumnya). Yield turun, sehingga tekanan diskonto pada saham growth berkurang.
 - **Tren Nasdaq 5 sesi** (−0,50): −2,48% dalam 5 sesi; 14,9% di bawah puncak 52 minggu. Indeks melemah selama lima sesi terakhir, dan momentum jual cenderung berlanjut.
-- **Minyak Brent** (+0,38): $83,04 (−7,92% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
+- **Berita berbobot** (−0,39): Skor rata-rata −0,32 dari 31 kejadian bernilai; 45% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −0,29 dari 30 kejadian bernilai; 45% bobot bullish | −0,24 | 30% | −0,36 |
+| Berita berbobot | skor rata-rata −0,32 dari 31 kejadian bernilai; 45% bobot bullish | −0,26 | 30% | −0,39 |
 | Futures Nasdaq-100 | +1,18% dari penutupan sebelumnya (26.322,50) | +2,00 | 20% | +2,00 |
 | Futures S&P 500 | +0,22% dari penutupan sebelumnya (7.068,75) | +0,55 | 5% | +0,14 |
 | Semikonduktor (SOX) | +4,24% dari penutupan sebelumnya (9.167,84) | +2,00 | 10% | +1,00 |
@@ -31,7 +31,7 @@ Rentang wajar 1σ (VXN): 23.127 sampai 24.049.
 ## Berita paling berdampak
 - **−1,8** The AI boom's debt bonanza is drying up amid Fed rate hikes, raising fears of a credit bust and contagion (Fortune). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−1,5** “The Bid That Carried This Stock for Six Weeks Is Gone”: Tesla Sinks 11% in a Month as SpaceX Talks End (TIKR.com). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
-- **−1,4** Charting the Global Economy: Fed Signals More Rate Hikes in 2027 (Bloomberg). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
+- **−1,3** Charting the Global Economy: Fed Signals More Rate Hikes in 2027 (Bloomberg). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−1,3** ‘We Should Audit the Fed,’ Says Rand Paul: Mohamed El-Erian Calls Interest Rate Hike ‘More Hawkish Than the Consensus Expectation’ (Yahoo Finance). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−1,1** “$1.6 Trillion in Hyperscaler Capex” in 2027, Up From About $1 Trillion, per Morgan Stanley’s Mike Gapen (TIKR.com). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
 - **+1,1** Prediction: This Artificial Intelligence (AI) Stock Will Beat Nvidia and AMD in 2027 (The Globe and Mail). Laba dan panduan di atas perkiraan menaikkan estimasi laba dan sering memicu pembelian institusi. Dampak ke indeks besar bila emitennya mega-cap.
