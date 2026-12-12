@@ -1,7 +1,7 @@
 # Bias Nasdaq: NETRAL
-_Diperbarui 2026-12-12T11:21:20+07:00 · sesi Senin 14 Des (pra-buka)_
+_Diperbarui 2026-12-12T11:26:20+07:00 · sesi Senin 14 Des (pra-buka)_
 
-Peluang indeks naik **57%**, turun **43%** (skor +0,7 dari ±10, keyakinan 69%, 71% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **56%**, turun **44%** (skor +0,6 dari ±10, keyakinan 69%, 71% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
 - **Futures Nasdaq-100** (+2,00): +1,18% dari penutupan sebelumnya (26.322,50). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
@@ -13,7 +13,7 @@ Peluang indeks naik **57%**, turun **43%** (skor +0,7 dari ±10, keyakinan 69%, 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata +0,02 dari 33 kejadian bernilai; 48% bobot bullish | +0,02 | 30% | +0,03 |
+| Berita berbobot | skor rata-rata −0,11 dari 34 kejadian bernilai; 45% bobot bullish | −0,09 | 30% | −0,13 |
 | Futures Nasdaq-100 | +1,18% dari penutupan sebelumnya (26.322,50) | +2,00 | 20% | +2,00 |
 | Futures S&P 500 | +0,22% dari penutupan sebelumnya (7.068,75) | +0,55 | 5% | +0,14 |
 | Semikonduktor (SOX) | +4,24% dari penutupan sebelumnya (9.167,84) | +2,00 | 10% | +1,00 |
@@ -34,7 +34,7 @@ Rentang wajar 1σ (VXN): 23.127 sampai 24.049.
 - **−1,6** Stock Market Tumbles Amid Hawkish Fed, Nvidia Woes; Tesla Dives As SpaceX Talks End: Weekly Review (Investor's Business Daily). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **+1,6** Gold rebounds as dollar, Treasury yields retreat; on track for weekly loss (Reuters). Yield turun mengurangi tekanan diskonto pada saham growth. Jika turunnya karena lari ke aset aman saat saham jatuh, efek positifnya hanya sebagian.
 - **−1,4** Tesla Hit With 'Autopilot Death' Lawsuit Right After SpaceX Merger Collapses; Stock Plunges 10.4% (BigGo Finance). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
-- **+1,3** 10-year Treasury yield falls below September level after Fed hike (PrimeXBT). Yield turun mengurangi tekanan diskonto pada saham growth. Jika turunnya karena lari ke aset aman saat saham jatuh, efek positifnya hanya sebagian.
+- **+1,2** 10-year Treasury yield falls below September level after Fed hike (PrimeXBT). Yield turun mengurangi tekanan diskonto pada saham growth. Jika turunnya karena lari ke aset aman saat saham jatuh, efek positifnya hanya sebagian.
 - **−1,2** US Chip Investments: Tariff or Market Driven? (Center for European Policy Analysis (CEPA)). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **+1,2** Fed’s Waller says he ‘deleted’ Trump email demanding interest rate cut (CFO Dive). Peluang pelonggaran menurunkan biaya modal dan menopang valuasi saham growth.
 - **+1,2** US bond market hit by lower yields: Benchmark 10-year Treasury note, 30-year, 2-year yield note down (The Economic Times). Yield turun mengurangi tekanan diskonto pada saham growth. Jika turunnya karena lari ke aset aman saat saham jatuh, efek positifnya hanya sebagian.
