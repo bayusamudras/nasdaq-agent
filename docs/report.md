@@ -1,7 +1,7 @@
 # Bias Nasdaq: NETRAL
-_Diperbarui 2026-12-12T10:36:01+07:00 · sesi Senin 14 Des (pra-buka)_
+_Diperbarui 2026-12-12T10:41:01+07:00 · sesi Senin 14 Des (pra-buka)_
 
-Peluang indeks naik **58%**, turun **42%** (skor +0,9 dari ±10, keyakinan 70%, 71% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **57%**, turun **42%** (skor +0,9 dari ±10, keyakinan 69%, 71% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
 - **Futures Nasdaq-100** (+2,00): +1,28% dari penutupan sebelumnya (26.348,50). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
@@ -13,7 +13,7 @@ Peluang indeks naik **58%**, turun **42%** (skor +0,9 dari ±10, keyakinan 70%, 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata +0,12 dari 35 kejadian bernilai; 50% bobot bullish | +0,10 | 30% | +0,15 |
+| Berita berbobot | skor rata-rata +0,07 dari 36 kejadian bernilai; 51% bobot bullish | +0,06 | 30% | +0,09 |
 | Futures Nasdaq-100 | +1,28% dari penutupan sebelumnya (26.348,50) | +2,00 | 20% | +2,00 |
 | Futures S&P 500 | +0,42% dari penutupan sebelumnya (7.082,75) | +1,05 | 5% | +0,26 |
 | Semikonduktor (SOX) | +4,24% dari penutupan sebelumnya (9.167,84) | +2,00 | 10% | +1,00 |
@@ -37,10 +37,10 @@ Rentang wajar 1σ (VXN): 23.127 sampai 24.049.
 - **+1,3** 10-year Treasury yield falls below September level after Fed hike (PrimeXBT). Yield turun mengurangi tekanan diskonto pada saham growth. Jika turunnya karena lari ke aset aman saat saham jatuh, efek positifnya hanya sebagian.
 - **−1,3** US Chip Investments: Tariff or Market Driven? (Center for European Policy Analysis (CEPA)). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **+1,3** Fed’s Waller says he ‘deleted’ Trump email demanding interest rate cut (CFO Dive). Peluang pelonggaran menurunkan biaya modal dan menopang valuasi saham growth.
-- **+1,3** US bond market hit by lower yields: Benchmark 10-year Treasury note, 30-year, 2-year yield note down (The Economic Times). Yield turun mengurangi tekanan diskonto pada saham growth. Jika turunnya karena lari ke aset aman saat saham jatuh, efek positifnya hanya sebagian.
 - **+1,2** Chewy (NYSE:CHWY) Fetches A Big Rally On An Earnings Beat And Raised Guidance (Kalkine Media). Laba dan panduan di atas perkiraan menaikkan estimasi laba dan sering memicu pembelian institusi. Dampak ke indeks besar bila emitennya mega-cap.
 - **−1,1** U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue (CNBC). Eskalasi militer mendorong harga minyak dan memicu lari ke aset aman, sehingga saham bervaluasi tinggi tertekan.
 - **−1,1** AMD Is Down 19% in a Month as NVIDIA's Turmoil Hits AI Chip Stocks. What Will It Take to Get AMD Stock Back to $500? (24/7 Wall St.). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
+- **+0,9** US dollar index dips below 105, 10-year yield falls under 4.9% (China Labour Bulletin). Yield turun mengurangi tekanan diskonto pada saham growth. Jika turunnya karena lari ke aset aman saat saham jatuh, efek positifnya hanya sebagian.
 
 ## Kalender risiko
 - 2026-12-15: PPI (sedang)
