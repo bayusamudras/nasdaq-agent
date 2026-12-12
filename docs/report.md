@@ -1,7 +1,7 @@
-# Bias Nasdaq: BULLISH TIPIS
-_Diperbarui 2026-12-12T08:25:14+07:00 · sesi Senin 14 Des (pra-buka)_
+# Bias Nasdaq: NETRAL
+_Diperbarui 2026-12-12T08:30:14+07:00 · sesi Senin 14 Des (pra-buka)_
 
-Peluang indeks naik **63%**, turun **37%** (skor +2,4 dari ±10, keyakinan 73%, 71% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **57%**, turun **43%** (skor +0,7 dari ±10, keyakinan 69%, 71% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
 - **Futures Nasdaq-100** (+2,00): +1,28% dari penutupan sebelumnya (26.348,50). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
@@ -13,7 +13,7 @@ Peluang indeks naik **63%**, turun **37%** (skor +2,4 dari ±10, keyakinan 73%, 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata +0,07 dari 37 kejadian bernilai; 50% bobot bullish | +0,06 | 30% | +0,09 |
+| Berita berbobot | skor rata-rata +0,11 dari 36 kejadian bernilai; 52% bobot bullish | +0,09 | 30% | +0,13 |
 | Futures Nasdaq-100 | +1,28% dari penutupan sebelumnya (26.348,50) | +2,00 | 20% | +2,00 |
 | Futures S&P 500 | +0,42% dari penutupan sebelumnya (7.082,75) | +1,05 | 5% | +0,26 |
 | Semikonduktor (SOX) | +4,24% dari penutupan sebelumnya (9.167,84) | +2,00 | 10% | +1,00 |
@@ -30,6 +30,7 @@ Rentang wajar 1σ (VXN): 23.127 sampai 24.049.
 
 ## Berita paling berdampak
 - **+3,2** The Weekly Spread: Oil Slide and AI Jitters Fuel US Bond Rally, Dollar Extends Longest Streak Since 2024 (TradingView). Yield turun mengurangi tekanan diskonto pada saham growth. Jika turunnya karena lari ke aset aman saat saham jatuh, efek positifnya hanya sebagian.
+- **−2,2** Fed's Cook says central bank has more rate hikes ahead of it (Reuters). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−2,0** Stock Market Tumbles Amid Hawkish Fed, Nvidia Woes; Tesla Dives As SpaceX Talks End: Weekly Review (Investor's Business Daily). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **+1,9** Gold rebounds as dollar, Treasury yields retreat; on track for weekly loss (Reuters). Yield turun mengurangi tekanan diskonto pada saham growth. Jika turunnya karena lari ke aset aman saat saham jatuh, efek positifnya hanya sebagian.
 - **+1,5** 10-year Treasury yield falls below September level after Fed hike (PrimeXBT). Yield turun mengurangi tekanan diskonto pada saham growth. Jika turunnya karena lari ke aset aman saat saham jatuh, efek positifnya hanya sebagian.
@@ -39,8 +40,7 @@ Rentang wajar 1σ (VXN): 23.127 sampai 24.049.
 - **−1,3** U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue (CNBC). Eskalasi militer mendorong harga minyak dan memicu lari ke aset aman, sehingga saham bervaluasi tinggi tertekan.
 - **−1,3** AMD Is Down 19% in a Month as NVIDIA's Turmoil Hits AI Chip Stocks. What Will It Take to Get AMD Stock Back to $500? (24/7 Wall St.). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
 - **+1,1** Oil tumbles 6.06% on WTI, Brent sinks 8.25% as Treasury yields slip (CEO Economy). Yield turun mengurangi tekanan diskonto pada saham growth. Jika turunnya karena lari ke aset aman saat saham jatuh, efek positifnya hanya sebagian.
-- **−1,1** AI Buildout Pushes US Trade Deficit to Post-Tariff High (Global Finance Magazine). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
-- **+1,0** Oil prices drop to lowest level since August amid hopes of de-escalation in Iran war (The Guardian). Minyak lebih murah dan risiko Timur Tengah yang mereda meredakan inflasi, membuka ruang bagi Fed, dan menaikkan selera risiko.
+- **−1,0** AI Buildout Pushes US Trade Deficit to Post-Tariff High (Global Finance Magazine). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 
 ## Kalender risiko
 - 2026-12-15: PPI (sedang)
