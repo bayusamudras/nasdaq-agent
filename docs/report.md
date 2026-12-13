@@ -1,7 +1,7 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-13T11:04:41+07:00 · sesi Senin 14 Des (pra-buka)_
+_Diperbarui 2026-12-13T11:09:41+07:00 · sesi Senin 14 Des (pra-buka)_
 
-Peluang indeks naik **46%**, turun **54%** (skor −2,1 dari ±10, keyakinan 53%, 29% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **46%**, turun **54%** (skor −1,9 dari ±10, keyakinan 53%, 29% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
 - **Futures Nasdaq-100** (+2,00): +1,18% dari penutupan sebelumnya (26.322,50). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
@@ -13,7 +13,7 @@ Peluang indeks naik **46%**, turun **54%** (skor −2,1 dari ±10, keyakinan 53%
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −0,17 dari 17 kejadian bernilai; 50% bobot bullish | −0,14 | 30% | −0,21 |
+| Berita berbobot | skor rata-rata −0,04 dari 19 kejadian bernilai; 54% bobot bullish | −0,03 | 30% | −0,04 |
 | Futures Nasdaq-100 | +1,18% dari penutupan sebelumnya (26.322,50) | +2,00 | 20% | +2,00 |
 | Futures S&P 500 | +0,22% dari penutupan sebelumnya (7.068,75) | +0,55 | 5% | +0,14 |
 | Semikonduktor (SOX) | +4,24% dari penutupan sebelumnya (9.167,84) | +2,00 | 10% | +1,00 |
@@ -29,11 +29,11 @@ Perkiraan pembukaan dari futures: 23.866 (+1,18%).
 Rentang wajar 1σ (VXN): 23.127 sampai 24.049.
 
 ## Berita paling berdampak
-- **−2,3** U.S. Treasury Yields Choppy After Fed Rate Hike (WSJ). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
+- **−2,2** U.S. Treasury Yields Choppy After Fed Rate Hike (WSJ). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−1,3** Taiwan Stocks Plunge More Than 2,000 Points in a Single Day; Fund Managers Say P/E Has Fallen Below 10-Year Average and 2027 AI Monetization Will Be the Key Watershed (BigGo Finance). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,2** The AI boom's debt bonanza is drying up amid Fed rate hikes, raising fears of a credit bust and contagion (Fortune). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−0,9** “The Bid That Carried This Stock for Six Weeks Is Gone”: Tesla Sinks 11% in a Month as SpaceX Talks End (TIKR.com). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
-- **−0,9** Charting the Global Economy: Fed Signals More Rate Hikes in 2027 (Bloomberg). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
+- **−0,8** Charting the Global Economy: Fed Signals More Rate Hikes in 2027 (Bloomberg). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−0,8** ‘We Should Audit the Fed,’ Says Rand Paul: Mohamed El-Erian Calls Interest Rate Hike ‘More Hawkish Than the Consensus Expectation’ (Yahoo Finance). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **+0,8** Micron Technology Drops Over 50% From Record High, but It's Still Not Time to Buy the Dip (NewsBreak: Local News & Alerts). Pemulihan harga menandakan pembeli masuk. Rebound setelah aksi jual besar sering tidak berlanjut tanpa katalis baru.
 - **−0,7** “We Haven’t Done Enough”: Fed’s Lisa Cook Wants More Rate Hikes (24/7 Wall St.). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
