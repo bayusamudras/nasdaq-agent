@@ -1,5 +1,5 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-13T21:43:30+07:00 · sesi Senin 14 Des (pra-buka)_
+_Diperbarui 2026-12-13T21:48:30+07:00 · sesi Senin 14 Des (pra-buka)_
 
 Peluang indeks naik **41%**, turun **59%** (skor −3,2 dari ±10, keyakinan 65%, 50% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
@@ -32,8 +32,8 @@ Rentang wajar 1σ (VXN): 23.127 sampai 24.049.
 - **−3,9** Market Weekend Recap: Fed Rate Hike, Nasdaq Selloff, AI Risks And Debt Warnings (Benzinga). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−1,9** Trump calls Fed rate hike 'absolutely killing the market,' blames midterms for stock slide (CEO Economy). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−1,9** Today “Is the First Time” a Fund Manager Doubts AI Capex Estimates. Nvidia Holders Should Listen (Yahoo Finance). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
-- **−1,9** Fed Chair Kevin Warsh says rate hike aims to protect Americans’ buying power (Fox Business). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
-- **−1,8** Mortgage Rates Drop to Lowest Since November, Even After the Fed Rate Hike (Norada Real Estate Investments). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
+- **−1,8** Fed Chair Kevin Warsh says rate hike aims to protect Americans’ buying power (Fox Business). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
+- **−1,7** Mortgage Rates Drop to Lowest Since November, Even After the Fed Rate Hike (Norada Real Estate Investments). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−1,7** Wall Street Is Pricing More Fed Rate Hikes in 2027. Here's How It Affects My Investing Strategy. (The Motley Fool). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−1,4** G20 summit puts tariff deals and chip curbs in focus (Traders Union). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,4** The AI Sell-Off Puts "Magnificent Seven" Spending Under the Microscope. Meta Platforms Has the Most to Prove. (AOL.com). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
