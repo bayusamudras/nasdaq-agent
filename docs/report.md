@@ -1,5 +1,5 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-14T02:15:04+07:00 · sesi Senin 14 Des (pra-buka)_
+_Diperbarui 2026-12-14T02:20:04+07:00 · sesi Senin 14 Des (pra-buka)_
 
 Peluang indeks naik **38%**, turun **62%** (skor −4,1 dari ±10, keyakinan 68%, 50% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
@@ -30,6 +30,7 @@ Rentang wajar 1σ (VXN): 23.127 sampai 24.049.
 
 ## Berita paling berdampak
 - **−2,4** US Won’t Bow to China Threats Over Chip Curbs, Trade Chief Says (Bloomberg.com). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
+- **−2,3** Fed’s Kashkari reaffirms commitment to curbing inflation after rate hikes (US10Y) (Seeking Alpha). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−1,7** Greer defends tighter U.S. chip export controls despite China’s retaliation threats (TradingView). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,4** Vice premier discusses US tariffs, chips (Taipei Times). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,4** US Stock Market This Week: Can Oracle and Micron Earnings Stop the AI Stock Sell-Off? (Stocks Down Under). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
@@ -40,7 +41,6 @@ Rentang wajar 1σ (VXN): 23.127 sampai 24.049.
 - **+1,2** Iran Says Three Oil Tankers Hit Mines in Strait of Hormuz as Crude Slides (PrimeXBT). Minyak lebih murah dan risiko Timur Tengah yang mereda meredakan inflasi, membuka ruang bagi Fed, dan menaikkan selera risiko.
 - **−1,2** Jim Cramer on 10 Stocks After the Sell-Off and the Dips He’d Buy (Insider Monkey). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,1** Today “Is the First Time” a Fund Manager Doubts AI Capex Estimates. Nvidia Holders Should Listen (TIKR.com). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
-- **−1,1** The AI Sell-Off Puts "Magnificent Seven" Spending Under the Microscope. Meta Platforms Has the Most to Prove. (AOL.co.uk). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 
 ## Kalender risiko
 - 2026-12-15: PPI (sedang)
