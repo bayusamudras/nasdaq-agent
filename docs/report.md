@@ -1,5 +1,5 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-13T12:09:59+07:00 · sesi Senin 14 Des (pra-buka)_
+_Diperbarui 2026-12-13T12:14:59+07:00 · sesi Senin 14 Des (pra-buka)_
 
 Peluang indeks naik **46%**, turun **54%** (skor −1,9 dari ±10, keyakinan 53%, 29% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
@@ -13,7 +13,7 @@ Peluang indeks naik **46%**, turun **54%** (skor −1,9 dari ±10, keyakinan 53%
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −0,07 dari 18 kejadian bernilai; 55% bobot bullish | −0,06 | 30% | −0,09 |
+| Berita berbobot | skor rata-rata −0,03 dari 19 kejadian bernilai; 57% bobot bullish | −0,02 | 30% | −0,03 |
 | Futures Nasdaq-100 | +1,18% dari penutupan sebelumnya (26.322,50) | +2,00 | 20% | +2,00 |
 | Futures S&P 500 | +0,22% dari penutupan sebelumnya (7.068,75) | +0,55 | 5% | +0,14 |
 | Semikonduktor (SOX) | +4,24% dari penutupan sebelumnya (9.167,84) | +2,00 | 10% | +1,00 |
