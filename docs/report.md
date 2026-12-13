@@ -1,5 +1,5 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-13T16:26:43+07:00 · sesi Senin 14 Des (pra-buka)_
+_Diperbarui 2026-12-13T16:31:42+07:00 · sesi Senin 14 Des (pra-buka)_
 
 Peluang indeks naik **48%**, turun **52%** (skor −1,5 dari ±10, keyakinan 61%, 50% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
@@ -34,7 +34,7 @@ Rentang wajar 1σ (VXN): 23.127 sampai 24.049.
 - **−1,0** David Sacks flags high risk of US-China trade war in 2027 (scanx.trade). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−0,9** Taiwan Stocks Plunge More Than 2,000 Points in a Single Day; Fund Managers Say P/E Has Fallen Below 10-Year Average and 2027 AI Monetization Will Be the Key Watershed (BigGo Finance). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−0,8** The AI boom's debt bonanza is drying up amid Fed rate hikes, raising fears of a credit bust and contagion (Fortune). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
-- **−0,7** “The Bid That Carried This Stock for Six Weeks Is Gone”: Tesla Sinks 11% in a Month as SpaceX Talks End (TIKR.com). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
+- **−0,6** “The Bid That Carried This Stock for Six Weeks Is Gone”: Tesla Sinks 11% in a Month as SpaceX Talks End (TIKR.com). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **+0,6** Inflation Eased, but the Fed Raised Rates. This Week’s Economic Data Show Why Families Still Feel Squeezed (24/7 Wall St.). Peluang pelonggaran menurunkan biaya modal dan menopang valuasi saham growth.
 - **−0,6** ‘We Should Audit the Fed,’ Says Rand Paul: Mohamed El-Erian Calls Interest Rate Hike ‘More Hawkish Than the Consensus Expectation’ (Yahoo Finance). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **+0,5** Micron Technology Drops Over 50% From Record High, but It's Still Not Time to Buy the Dip (NewsBreak: Local News & Alerts). Pemulihan harga menandakan pembeli masuk. Rebound setelah aksi jual besar sering tidak berlanjut tanpa katalis baru.
