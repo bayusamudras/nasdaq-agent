@@ -1,34 +1,34 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-14T23:48:47+07:00 · sesi Senin 14 Des (berjalan)_
+_Diperbarui 2026-12-14T23:49:47+07:00 · sesi Senin 14 Des (berjalan)_
 
-Peluang indeks naik **44%**, turun **56%** (skor −2,5 dari ±10, keyakinan 62%, 58% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **44%**, turun **56%** (skor −2,5 dari ±10, keyakinan 63%, 60% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 **Catatan:** Volatilitas tinggi membuat arah lebih mudah berbalik
 
 ## Alasan utama
-- **Futures Nasdaq-100** (+2,00): +1,41% dari penutupan sebelumnya (26.693,00). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Futures Nasdaq-100** (+2,00): +1,45% dari penutupan sebelumnya (26.704,00). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
 - **Berita berbobot** (−1,50): Skor rata-rata −1,20 dari 30 kejadian bernilai; 34% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **VIX (volatilitas)** (−0,60): 22,66 (−2,5% dari sesi sebelumnya); VXN (Nasdaq-100) 29,68. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
-- **Futures S&P 500** (+0,50): +0,99% dari penutupan sebelumnya (7.138,50). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
-- **Tren Nasdaq 5 sesi** (−0,31): −1,11% dalam 5 sesi; 15,0% di bawah puncak 52 minggu. Indeks melemah selama lima sesi terakhir, dan momentum jual cenderung berlanjut.
+- **VIX (volatilitas)** (−0,60): 22,84 (−1,8% dari sesi sebelumnya); VXN (Nasdaq-100) 29,94. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
+- **Futures S&P 500** (+0,50): +1,03% dari penutupan sebelumnya (7.141,25). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
+- **Tren Nasdaq 5 sesi** (−0,32): −1,14% dalam 5 sesi; 15,0% di bawah puncak 52 minggu. Indeks melemah selama lima sesi terakhir, dan momentum jual cenderung berlanjut.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −1,20 dari 30 kejadian bernilai; 34% bobot bullish | −1,00 | 30% | −1,50 |
-| Futures Nasdaq-100 | +1,41% dari penutupan sebelumnya (26.693,00) | +2,00 | 20% | +2,00 |
-| Futures S&P 500 | +0,99% dari penutupan sebelumnya (7.138,50) | +2,00 | 5% | +0,50 |
-| Semikonduktor (SOX) | −0,52% dari penutupan sebelumnya (9.119,94) | −0,52 | 10% | −0,26 |
-| Yield obligasi 10 tahun | 4,863% (−2,0 bp dari sesi sebelumnya) | +0,50 | 10% | +0,25 |
-| VIX (volatilitas) | 22,66 (−2,5% dari sesi sebelumnya); VXN (Nasdaq-100) 29,68 | −1,20 | 10% | −0,60 |
-| Minyak Brent | $85,10 (+0,39% dari sesi sebelumnya) | −0,20 | 5% | −0,05 |
-| Indeks dolar | +0,36% dari penutupan sebelumnya (105,89) | +0,90 | 5% | +0,22 |
-| Tren Nasdaq 5 sesi | −1,11% dalam 5 sesi; 15,0% di bawah puncak 52 minggu | −1,24 | 5% | −0,31 |
+| Futures Nasdaq-100 | +1,45% dari penutupan sebelumnya (26.704,00) | +2,00 | 20% | +2,00 |
+| Futures S&P 500 | +1,03% dari penutupan sebelumnya (7.141,25) | +2,00 | 5% | +0,50 |
+| Semikonduktor (SOX) | −0,50% dari penutupan sebelumnya (9.121,61) | −0,50 | 10% | −0,25 |
+| Yield obligasi 10 tahun | 4,861% (−2,2 bp dari sesi sebelumnya) | +0,55 | 10% | +0,28 |
+| VIX (volatilitas) | 22,84 (−1,8% dari sesi sebelumnya); VXN (Nasdaq-100) 29,94 | −1,20 | 10% | −0,60 |
+| Minyak Brent | $85,26 (+0,58% dari sesi sebelumnya) | −0,29 | 5% | −0,07 |
+| Indeks dolar | +0,35% dari penutupan sebelumnya (105,88) | +0,87 | 5% | +0,22 |
+| Tren Nasdaq 5 sesi | −1,14% dalam 5 sesi; 15,0% di bawah puncak 52 minggu | −1,26 | 5% | −0,32 |
 
 ## Level hari ini
 Pivot 23.528; resistensi 23.778 / 23.967; support 23.338 / 23.088.
-Perkiraan pembukaan dari futures: 23.921 (+1,41%).
-Rentang wajar 1σ (VXN): 23.147 sampai 24.029.
+Perkiraan pembukaan dari futures: 23.930 (+1,45%).
+Rentang wajar 1σ (VXN): 23.143 sampai 24.033.
 
 ## Berita paling berdampak
 - **−1,6** Dutch leader Jetten will lobby Trump to block chip export control bill (POLITICO.eu). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
