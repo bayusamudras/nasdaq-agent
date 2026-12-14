@@ -1,34 +1,34 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-14T22:22:47+07:00 · sesi Senin 14 Des (berjalan)_
+_Diperbarui 2026-12-14T22:23:47+07:00 · sesi Senin 14 Des (berjalan)_
 
 Peluang indeks naik **44%**, turun **56%** (skor −2,4 dari ±10, keyakinan 63%, 60% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 **Catatan:** Volatilitas tinggi membuat arah lebih mudah berbalik
 
 ## Alasan utama
-- **Futures Nasdaq-100** (+2,00): +1,11% dari penutupan sebelumnya (26.614,25). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Futures Nasdaq-100** (+2,00): +1,01% dari penutupan sebelumnya (26.588,75). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
 - **Berita berbobot** (−1,89): Skor rata-rata −1,51 dari 27 kejadian bernilai; 24% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Semikonduktor (SOX)** (+0,83): +1,66% dari penutupan sebelumnya (9.319,72). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
-- **VIX (volatilitas)** (−0,60): 22,56 (−3,0% dari sesi sebelumnya); VXN (Nasdaq-100) 29,98. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
-- **Futures S&P 500** (+0,50): +1,54% dari penutupan sebelumnya (7.177,50). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
+- **Semikonduktor (SOX)** (+0,83): +1,65% dari penutupan sebelumnya (9.319,46). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
+- **VIX (volatilitas)** (−0,60): 22,54 (−3,0% dari sesi sebelumnya); VXN (Nasdaq-100) 30,01. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
+- **Futures S&P 500** (+0,50): +1,47% dari penutupan sebelumnya (7.173,00). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −1,51 dari 27 kejadian bernilai; 24% bobot bullish | −1,26 | 30% | −1,89 |
-| Futures Nasdaq-100 | +1,11% dari penutupan sebelumnya (26.614,25) | +2,00 | 20% | +2,00 |
-| Futures S&P 500 | +1,54% dari penutupan sebelumnya (7.177,50) | +2,00 | 5% | +0,50 |
-| Semikonduktor (SOX) | +1,66% dari penutupan sebelumnya (9.319,72) | +1,66 | 10% | +0,83 |
+| Futures Nasdaq-100 | +1,01% dari penutupan sebelumnya (26.588,75) | +2,00 | 20% | +2,00 |
+| Futures S&P 500 | +1,47% dari penutupan sebelumnya (7.173,00) | +2,00 | 5% | +0,50 |
+| Semikonduktor (SOX) | +1,65% dari penutupan sebelumnya (9.319,46) | +1,65 | 10% | +0,83 |
 | Yield obligasi 10 tahun | 4,899% (+1,6 bp dari sesi sebelumnya) | −0,40 | 10% | −0,20 |
-| VIX (volatilitas) | 22,56 (−3,0% dari sesi sebelumnya); VXN (Nasdaq-100) 29,98 | −1,20 | 10% | −0,60 |
-| Minyak Brent | $85,44 (+0,79% dari sesi sebelumnya) | −0,40 | 5% | −0,10 |
-| Indeks dolar | +0,32% dari penutupan sebelumnya (105,85) | +0,80 | 5% | +0,20 |
-| Tren Nasdaq 5 sesi | +0,08% dalam 5 sesi; 14,0% di bawah puncak 52 minggu | −0,45 | 5% | −0,11 |
+| VIX (volatilitas) | 22,54 (−3,0% dari sesi sebelumnya); VXN (Nasdaq-100) 30,01 | −1,20 | 10% | −0,60 |
+| Minyak Brent | $85,37 (+0,71% dari sesi sebelumnya) | −0,35 | 5% | −0,09 |
+| Indeks dolar | +0,33% dari penutupan sebelumnya (105,86) | +0,82 | 5% | +0,20 |
+| Tren Nasdaq 5 sesi | +0,09% dalam 5 sesi; 14,0% di bawah puncak 52 minggu | −0,44 | 5% | −0,11 |
 
 ## Level hari ini
 Pivot 23.528; resistensi 23.778 / 23.967; support 23.338 / 23.088.
-Perkiraan pembukaan dari futures: 23.850 (+1,11%).
-Rentang wajar 1σ (VXN): 23.142 sampai 24.033.
+Perkiraan pembukaan dari futures: 23.826 (+1,01%).
+Rentang wajar 1σ (VXN): 23.142 sampai 24.034.
 
 ## Berita paling berdampak
 - **−1,7** ‘Estimate Cuts Are Why the Multiple Keeps Shrinking,’ Says Jim Cramer. Nvidia Has Tumbled 26% in a Month. Here’s What It Means for a 65-Year-Old With $150,000 in NVDA (The Globe and Mail). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
