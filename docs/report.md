@@ -1,40 +1,40 @@
 # Bias Nasdaq: BEARISH
-_Diperbarui 2026-12-15T03:50:10+07:00 · sesi Senin 14 Des (berjalan)_
+_Diperbarui 2026-12-15T03:51:10+07:00 · sesi Senin 14 Des (berjalan)_
 
-Peluang indeks naik **28%**, turun **72%** (skor −7,0 dari ±10, keyakinan 71%, 58% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **34%**, turun **66%** (skor −5,1 dari ±10, keyakinan 69%, 58% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 **Catatan:** Volatilitas tinggi membuat arah lebih mudah berbalik
 
 ## Alasan utama
-- **Berita berbobot** (−1,72): Skor rata-rata −1,38 dari 34 kejadian bernilai; 27% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Semikonduktor (SOX)** (−0,81): −1,61% dari penutupan sebelumnya (9.019,85). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
-- **VIX (volatilitas)** (−0,60): 24,22 (+4,2% dari sesi sebelumnya); VXN (Nasdaq-100) 31,21. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
-- **Futures Nasdaq-100** (+0,56): +0,28% dari penutupan sebelumnya (26.396,50). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
-- **Tren Nasdaq 5 sesi** (−0,40): −1,64% dalam 5 sesi; 15,5% di bawah puncak 52 minggu. Indeks melemah selama lima sesi terakhir, dan momentum jual cenderung berlanjut.
+- **Berita berbobot** (−1,69): Skor rata-rata −1,35 dari 33 kejadian bernilai; 28% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Semikonduktor (SOX)** (−0,94): −1,87% dari penutupan sebelumnya (8.995,97). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
+- **VIX (volatilitas)** (−0,60): 24,20 (+4,1% dari sesi sebelumnya); VXN (Nasdaq-100) 31,44. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
+- **Futures Nasdaq-100** (+0,46): +0,23% dari penutupan sebelumnya (26.384,25). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Tren Nasdaq 5 sesi** (−0,41): −1,74% dalam 5 sesi; 15,6% di bawah puncak 52 minggu. Indeks melemah selama lima sesi terakhir, dan momentum jual cenderung berlanjut.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −1,38 dari 34 kejadian bernilai; 27% bobot bullish | −1,15 | 30% | −1,72 |
-| Futures Nasdaq-100 | +0,28% dari penutupan sebelumnya (26.396,50) | +0,56 | 20% | +0,56 |
-| Futures S&P 500 | +0,13% dari penutupan sebelumnya (7.078,00) | +0,33 | 5% | +0,08 |
-| Semikonduktor (SOX) | −1,61% dari penutupan sebelumnya (9.019,85) | −1,61 | 10% | −0,81 |
+| Berita berbobot | skor rata-rata −1,35 dari 33 kejadian bernilai; 28% bobot bullish | −1,13 | 30% | −1,69 |
+| Futures Nasdaq-100 | +0,23% dari penutupan sebelumnya (26.384,25) | +0,46 | 20% | +0,46 |
+| Futures S&P 500 | +0,10% dari penutupan sebelumnya (7.075,75) | +0,25 | 5% | +0,06 |
+| Semikonduktor (SOX) | −1,87% dari penutupan sebelumnya (8.995,97) | −1,87 | 10% | −0,94 |
 | Yield obligasi 10 tahun | 4,859% (−2,4 bp dari sesi sebelumnya) | +0,60 | 10% | +0,30 |
-| VIX (volatilitas) | 24,22 (+4,2% dari sesi sebelumnya); VXN (Nasdaq-100) 31,21 | −1,20 | 10% | −0,60 |
+| VIX (volatilitas) | 24,20 (+4,1% dari sesi sebelumnya); VXN (Nasdaq-100) 31,44 | −1,20 | 10% | −0,60 |
 | Minyak Brent | $84,85 (+0,09% dari sesi sebelumnya) | −0,04 | 5% | −0,01 |
-| Indeks dolar | +0,38% dari penutupan sebelumnya (105,91) | +0,95 | 5% | +0,24 |
-| Tren Nasdaq 5 sesi | −1,64% dalam 5 sesi; 15,5% di bawah puncak 52 minggu | −1,59 | 5% | −0,40 |
+| Indeks dolar | +0,39% dari penutupan sebelumnya (105,92) | +0,97 | 5% | +0,24 |
+| Tren Nasdaq 5 sesi | −1,74% dalam 5 sesi; 15,6% di bawah puncak 52 minggu | −1,66 | 5% | −0,41 |
 
 ## Level hari ini
 Pivot 23.528; resistensi 23.778 / 23.967; support 23.338 / 23.088.
-Perkiraan pembukaan dari futures: 23.654 (+0,28%).
-Rentang wajar 1σ (VXN): 23.124 sampai 24.052.
+Perkiraan pembukaan dari futures: 23.642 (+0,23%).
+Rentang wajar 1σ (VXN): 23.121 sampai 24.055.
 
 ## Berita paling berdampak
 - **−1,8** Xi, Trump split on tariffs ahead of trade talks at G20 summit (Reuters). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,6** Unpacking Broadcom Earnings, Export Control Whack-a-Mole, and TSMC's November Softness｜The Circuit (finance.biggo.com). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,4** Oracle Faces a Brutal Year as Shares Tumble 49%, Dan Ives Sounds the Alarm (24/7 Wall St.). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
-- **−1,4** Oracle Earnings, Nvidia Scrutiny Put AI Stocks to the Test After Market Selloff (Dawan Africa). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
+- **−1,3** Oracle Earnings, Nvidia Scrutiny Put AI Stocks to the Test After Market Selloff (Dawan Africa). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,2** Dutch leader Jetten will lobby Trump to block chip export control bill (POLITICO.eu). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,2** Xi and Trump Clash on Tariffs as G20 Trade Talks Loom (BigGo Finance). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,2** Anthropic's IPO banks are bullish despite a $60 billion cash burn forecast (Yahoo Finance). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
