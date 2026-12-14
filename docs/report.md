@@ -1,34 +1,34 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-14T22:36:02+07:00 · sesi Senin 14 Des (berjalan)_
+_Diperbarui 2026-12-14T22:37:02+07:00 · sesi Senin 14 Des (berjalan)_
 
-Peluang indeks naik **45%**, turun **55%** (skor −2,3 dari ±10, keyakinan 63%, 60% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **45%**, turun **55%** (skor −2,2 dari ±10, keyakinan 62%, 60% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 **Catatan:** Volatilitas tinggi membuat arah lebih mudah berbalik
 
 ## Alasan utama
-- **Futures Nasdaq-100** (+2,00): +1,21% dari penutupan sebelumnya (26.642,25). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
-- **Berita berbobot** (−1,77): Skor rata-rata −1,41 dari 30 kejadian bernilai; 28% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Semikonduktor (SOX)** (+0,71): +1,43% dari penutupan sebelumnya (9.298,96). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
-- **VIX (volatilitas)** (−0,60): 22,43 (−3,5% dari sesi sebelumnya); VXN (Nasdaq-100) 29,89. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
-- **Futures S&P 500** (+0,50): +1,58% dari penutupan sebelumnya (7.180,25). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
+- **Futures Nasdaq-100** (+2,00): +1,12% dari penutupan sebelumnya (26.616,00). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Berita berbobot** (−1,65): Skor rata-rata −1,32 dari 31 kejadian bernilai; 30% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Semikonduktor (SOX)** (+0,73): +1,47% dari penutupan sebelumnya (9.302,21). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
+- **VIX (volatilitas)** (−0,60): 22,35 (−3,9% dari sesi sebelumnya); VXN (Nasdaq-100) 29,83. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
+- **Futures S&P 500** (+0,50): +1,52% dari penutupan sebelumnya (7.176,00). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −1,41 dari 30 kejadian bernilai; 28% bobot bullish | −1,18 | 30% | −1,77 |
-| Futures Nasdaq-100 | +1,21% dari penutupan sebelumnya (26.642,25) | +2,00 | 20% | +2,00 |
-| Futures S&P 500 | +1,58% dari penutupan sebelumnya (7.180,25) | +2,00 | 5% | +0,50 |
-| Semikonduktor (SOX) | +1,43% dari penutupan sebelumnya (9.298,96) | +1,43 | 10% | +0,71 |
-| Yield obligasi 10 tahun | 4,895% (+1,2 bp dari sesi sebelumnya) | −0,30 | 10% | −0,15 |
-| VIX (volatilitas) | 22,43 (−3,5% dari sesi sebelumnya); VXN (Nasdaq-100) 29,89 | −1,20 | 10% | −0,60 |
+| Berita berbobot | skor rata-rata −1,32 dari 31 kejadian bernilai; 30% bobot bullish | −1,10 | 30% | −1,65 |
+| Futures Nasdaq-100 | +1,12% dari penutupan sebelumnya (26.616,00) | +2,00 | 20% | +2,00 |
+| Futures S&P 500 | +1,52% dari penutupan sebelumnya (7.176,00) | +2,00 | 5% | +0,50 |
+| Semikonduktor (SOX) | +1,47% dari penutupan sebelumnya (9.302,21) | +1,47 | 10% | +0,73 |
+| Yield obligasi 10 tahun | 4,899% (+1,6 bp dari sesi sebelumnya) | −0,40 | 10% | −0,20 |
+| VIX (volatilitas) | 22,35 (−3,9% dari sesi sebelumnya); VXN (Nasdaq-100) 29,83 | −1,20 | 10% | −0,60 |
 | Minyak Brent | $85,44 (+0,79% dari sesi sebelumnya) | −0,40 | 5% | −0,10 |
 | Indeks dolar | +0,37% dari penutupan sebelumnya (105,90) | +0,92 | 5% | +0,23 |
-| Tren Nasdaq 5 sesi | −0,09% dalam 5 sesi; 14,1% di bawah puncak 52 minggu | −0,56 | 5% | −0,14 |
+| Tren Nasdaq 5 sesi | −0,06% dalam 5 sesi; 14,1% di bawah puncak 52 minggu | −0,54 | 5% | −0,14 |
 
 ## Level hari ini
 Pivot 23.528; resistensi 23.778 / 23.967; support 23.338 / 23.088.
-Perkiraan pembukaan dari futures: 23.873 (+1,21%).
-Rentang wajar 1σ (VXN): 23.144 sampai 24.032.
+Perkiraan pembukaan dari futures: 23.852 (+1,12%).
+Rentang wajar 1σ (VXN): 23.145 sampai 24.031.
 
 ## Berita paling berdampak
 - **−1,7** Nvidia Price Target Cut Over Growing AI Financing Risks (TradingView). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
