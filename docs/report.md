@@ -1,34 +1,34 @@
 # Bias Nasdaq: BEARISH
-_Diperbarui 2026-12-15T03:59:18+07:00 · sesi Senin 14 Des (berjalan)_
+_Diperbarui 2026-12-15T04:00:18+07:00 · sesi Selasa 15 Des (pra-buka)_
 
-Peluang indeks naik **27%**, turun **73%** (skor −7,1 dari ±10, keyakinan 71%, 58% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **28%**, turun **72%** (skor −6,9 dari ±10, keyakinan 71%, 58% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 **Catatan:** Volatilitas tinggi membuat arah lebih mudah berbalik
 
 ## Alasan utama
 - **Berita berbobot** (−1,62): Skor rata-rata −1,30 dari 31 kejadian bernilai; 28% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Semikonduktor (SOX)** (−1,00): −2,96% dari penutupan sebelumnya (8.896,31). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
-- **VIX (volatilitas)** (−0,60): 24,18 (+4,0% dari sesi sebelumnya); VXN (Nasdaq-100) 31,47. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
-- **Futures Nasdaq-100** (+0,52): +0,26% dari penutupan sebelumnya (26.390,25). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
-- **Tren Nasdaq 5 sesi** (−0,47): −2,05% dalam 5 sesi; 15,8% di bawah puncak 52 minggu. Indeks melemah selama lima sesi terakhir, dan momentum jual cenderung berlanjut.
+- **Semikonduktor (SOX)** (−1,00): −3,07% dari penutupan sebelumnya (8.886,10). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
+- **Futures Nasdaq-100** (+0,66): +0,33% dari penutupan sebelumnya (26.410,50). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **VIX (volatilitas)** (−0,60): 24,21 (+4,1% dari sesi sebelumnya); VXN (Nasdaq-100) 31,48. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
+- **Tren Nasdaq 5 sesi** (−0,49): −2,17% dalam 5 sesi; 15,9% di bawah puncak 52 minggu. Indeks melemah selama lima sesi terakhir, dan momentum jual cenderung berlanjut.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −1,30 dari 31 kejadian bernilai; 28% bobot bullish | −1,08 | 30% | −1,62 |
-| Futures Nasdaq-100 | +0,26% dari penutupan sebelumnya (26.390,25) | +0,52 | 20% | +0,52 |
-| Futures S&P 500 | +0,15% dari penutupan sebelumnya (7.079,25) | +0,37 | 5% | +0,09 |
-| Semikonduktor (SOX) | −2,96% dari penutupan sebelumnya (8.896,31) | −2,00 | 10% | −1,00 |
+| Futures Nasdaq-100 | +0,33% dari penutupan sebelumnya (26.410,50) | +0,66 | 20% | +0,66 |
+| Futures S&P 500 | +0,17% dari penutupan sebelumnya (7.081,00) | +0,42 | 5% | +0,11 |
+| Semikonduktor (SOX) | −3,07% dari penutupan sebelumnya (8.886,10) | −2,00 | 10% | −1,00 |
 | Yield obligasi 10 tahun | 4,859% (−2,4 bp dari sesi sebelumnya) | +0,60 | 10% | +0,30 |
-| VIX (volatilitas) | 24,18 (+4,0% dari sesi sebelumnya); VXN (Nasdaq-100) 31,47 | −1,20 | 10% | −0,60 |
+| VIX (volatilitas) | 24,21 (+4,1% dari sesi sebelumnya); VXN (Nasdaq-100) 31,48 | −1,20 | 10% | −0,60 |
 | Minyak Brent | $84,81 (+0,05% dari sesi sebelumnya) | −0,03 | 5% | −0,01 |
-| Indeks dolar | +0,38% dari penutupan sebelumnya (105,91) | +0,95 | 5% | +0,24 |
-| Tren Nasdaq 5 sesi | −2,05% dalam 5 sesi; 15,8% di bawah puncak 52 minggu | −1,87 | 5% | −0,47 |
+| Indeks dolar | +0,39% dari penutupan sebelumnya (105,92) | +0,97 | 5% | +0,24 |
+| Tren Nasdaq 5 sesi | −2,17% dalam 5 sesi; 15,9% di bawah puncak 52 minggu | −1,95 | 5% | −0,49 |
 
 ## Level hari ini
-Pivot 23.528; resistensi 23.778 / 23.967; support 23.338 / 23.088.
-Perkiraan pembukaan dari futures: 23.649 (+0,26%).
-Rentang wajar 1σ (VXN): 23.120 sampai 24.056.
+Pivot 23.509; resistensi 23.713 / 24.118; support 23.105 / 22.901.
+Perkiraan pembukaan dari futures: 23.386 (+0,33%).
+Rentang wajar 1σ (VXN): 22.847 sampai 23.771.
 
 ## Berita paling berdampak
 - **−1,8** Xi, Trump split on tariffs ahead of trade talks at G20 summit (Reuters). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
