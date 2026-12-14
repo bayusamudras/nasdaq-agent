@@ -1,5 +1,5 @@
 # Bias Nasdaq: NETRAL
-_Diperbarui 2026-12-14T21:21:15+07:00 · sesi Senin 14 Des (pra-buka)_
+_Diperbarui 2026-12-14T21:22:15+07:00 · sesi Senin 14 Des (pra-buka)_
 
 Peluang indeks naik **59%**, turun **41%** (skor +1,3 dari ±10, keyakinan 56%, 50% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
@@ -8,26 +8,26 @@ Peluang indeks naik **59%**, turun **41%** (skor +1,3 dari ±10, keyakinan 56%, 
 ## Alasan utama
 - **Berita berbobot** (−2,60): Skor rata-rata −2,08 dari 29 kejadian bernilai; 11% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
 - **Semikonduktor (SOX)** (+1,00): +4,24% dari penutupan sebelumnya (9.167,84). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
-- **VIX (volatilitas)** (−0,60): 23,34 (+0,4% dari sesi sebelumnya); VXN (Nasdaq-100) 31,02. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
-- **Futures Nasdaq-100** (+0,56): +0,28% dari penutupan sebelumnya (26.396,00). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
-- **Futures S&P 500** (+0,50): +1,24% dari penutupan sebelumnya (7.156,75). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
+- **VIX (volatilitas)** (−0,60): 23,33 (+0,3% dari sesi sebelumnya); VXN (Nasdaq-100) 31,02. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
+- **Futures Nasdaq-100** (+0,54): +0,27% dari penutupan sebelumnya (26.392,50). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Futures S&P 500** (+0,50): +1,24% dari penutupan sebelumnya (7.156,50). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −2,08 dari 29 kejadian bernilai; 11% bobot bullish | −1,73 | 30% | −2,60 |
-| Futures Nasdaq-100 | +0,28% dari penutupan sebelumnya (26.396,00) | +0,56 | 20% | +0,56 |
-| Futures S&P 500 | +1,24% dari penutupan sebelumnya (7.156,75) | +2,00 | 5% | +0,50 |
+| Futures Nasdaq-100 | +0,27% dari penutupan sebelumnya (26.392,50) | +0,54 | 20% | +0,54 |
+| Futures S&P 500 | +1,24% dari penutupan sebelumnya (7.156,50) | +2,00 | 5% | +0,50 |
 | Semikonduktor (SOX) | +4,24% dari penutupan sebelumnya (9.167,84) | +2,00 | 10% | +1,00 |
 | Yield obligasi 10 tahun | 4,871% (−1,2 bp dari sesi sebelumnya) | +0,30 | 10% | +0,15 |
-| VIX (volatilitas) | 23,34 (+0,4% dari sesi sebelumnya); VXN (Nasdaq-100) 31,02 | −1,20 | 10% | −0,60 |
-| Minyak Brent | $85,57 (+0,94% dari sesi sebelumnya) | −0,47 | 5% | −0,12 |
-| Indeks dolar | +0,22% dari penutupan sebelumnya (105,74) | +0,55 | 5% | +0,14 |
+| VIX (volatilitas) | 23,33 (+0,3% dari sesi sebelumnya); VXN (Nasdaq-100) 31,02 | −1,20 | 10% | −0,60 |
+| Minyak Brent | $85,47 (+0,83% dari sesi sebelumnya) | −0,41 | 5% | −0,10 |
+| Indeks dolar | +0,23% dari penutupan sebelumnya (105,75) | +0,57 | 5% | +0,14 |
 | Tren Nasdaq 5 sesi | −2,48% dalam 5 sesi; 14,9% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
 
 ## Level hari ini
 Pivot 23.528; resistensi 23.778 / 23.967; support 23.338 / 23.088.
-Perkiraan pembukaan dari futures: 23.654 (+0,28%).
+Perkiraan pembukaan dari futures: 23.652 (+0,27%).
 Rentang wajar 1σ (VXN): 23.127 sampai 24.049.
 
 ## Berita paling berdampak
@@ -35,7 +35,7 @@ Rentang wajar 1σ (VXN): 23.127 sampai 24.049.
 - **−1,7** 'Oracle's a White Knuckle Sort of Moment,' Says Dan Ives. Oracle Stock Has Plunged 49% This Year on Fears Over Its Huge OpenAI Bet (24/7 Wall St.). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **+1,7** Realtor.com Forecasts Mortgage Rates Could Drop Even Without Fed Rate Cuts in 2027 (Norada Real Estate Investments). Peluang pelonggaran menurunkan biaya modal dan menopang valuasi saham growth.
 - **−1,6** Oracle stock has crashed this year: will today’s earnings turn the tide? (Invezz). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
-- **−1,6** 2026: The Year Export Controls Became a Bargaining Chip (Corporate Compliance Insights). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
+- **−1,5** 2026: The Year Export Controls Became a Bargaining Chip (Corporate Compliance Insights). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,5** Nvidia should do the chip sector a favor and cut its guidance, analyst says as peers slash earnings estimates (CNBC). Panduan lemah memotong estimasi laba ke depan. Mega-cap berbobot besar di indeks, jadi satu saham yang jatuh dalam bisa menyeret Nasdaq dan sentimen sektornya.
 - **−1,5** Oracle Earnings, Nvidia Scrutiny Put AI Stocks to the Test After Market Selloff (Dawan Africa). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,5** Nvidia Should Lower Its Guidance In 2027 To Help Semiconductor Industry Bottom, Says Klay Group Analyst (Yahoo Finance). Panduan lemah memotong estimasi laba ke depan. Mega-cap berbobot besar di indeks, jadi satu saham yang jatuh dalam bisa menyeret Nasdaq dan sentimen sektornya.
