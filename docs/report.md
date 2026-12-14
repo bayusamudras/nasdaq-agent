@@ -1,7 +1,7 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-14T15:53:01+07:00 · sesi Senin 14 Des (pra-buka)_
+_Diperbarui 2026-12-14T15:54:01+07:00 · sesi Senin 14 Des (pra-buka)_
 
-Peluang indeks naik **39%**, turun **61%** (skor −3,8 dari ±10, keyakinan 60%, 45% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **39%**, turun **61%** (skor −3,9 dari ±10, keyakinan 60%, 45% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 **Catatan:** Volatilitas tinggi membuat arah lebih mudah berbalik
 
@@ -17,12 +17,12 @@ Peluang indeks naik **39%**, turun **61%** (skor −3,8 dari ±10, keyakinan 60%
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −1,80 dari 31 kejadian bernilai; 17% bobot bullish | −1,50 | 30% | −2,25 |
 | Futures Nasdaq-100 | +0,53% dari penutupan sebelumnya (26.461,50) | +1,06 | 20% | +1,06 |
-| Futures S&P 500 | +0,60% dari penutupan sebelumnya (7.111,50) | +1,50 | 5% | +0,38 |
+| Futures S&P 500 | +0,61% dari penutupan sebelumnya (7.111,75) | +1,52 | 5% | +0,38 |
 | Semikonduktor (SOX) | +4,24% dari penutupan sebelumnya (9.167,84) | +2,00 | 10% | +1,00 |
 | Yield obligasi 10 tahun | 4,883% (−4,6 bp dari sesi sebelumnya) | +1,15 | 10% | +0,58 |
 | VIX (volatilitas) | 22,93 (−1,4% dari sesi sebelumnya); VXN (Nasdaq-100) 31,02 | −1,20 | 10% | −0,60 |
-| Minyak Brent | $83,85 (−1,09% dari sesi sebelumnya) | +0,55 | 5% | +0,14 |
-| Indeks dolar | +0,14% dari penutupan sebelumnya (105,66) | +0,35 | 5% | +0,09 |
+| Minyak Brent | $83,87 (−1,06% dari sesi sebelumnya) | +0,53 | 5% | +0,13 |
+| Indeks dolar | +0,13% dari penutupan sebelumnya (105,65) | +0,33 | 5% | +0,08 |
 | Tren Nasdaq 5 sesi | −2,48% dalam 5 sesi; 14,9% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
 
 ## Level hari ini
@@ -31,7 +31,7 @@ Perkiraan pembukaan dari futures: 23.713 (+0,53%).
 Rentang wajar 1σ (VXN): 23.127 sampai 24.049.
 
 ## Berita paling berdampak
-- **−2,3** Nvidia should do the chip sector a favor and cut its guidance, Klay’s Aadil Ebrahim says (CNBC). Panduan lemah memotong estimasi laba ke depan. Mega-cap berbobot besar di indeks, jadi satu saham yang jatuh dalam bisa menyeret Nasdaq dan sentimen sektornya.
+- **−2,2** Nvidia should do the chip sector a favor and cut its guidance, Klay’s Aadil Ebrahim says (CNBC). Panduan lemah memotong estimasi laba ke depan. Mega-cap berbobot besar di indeks, jadi satu saham yang jatuh dalam bisa menyeret Nasdaq dan sentimen sektornya.
 - **−2,2** Nvidia Should Lower Its Guidance In 2027 To Help Semiconductor Industry Bottom, Says Klay Group Analyst (Yahoo Finance). Panduan lemah memotong estimasi laba ke depan. Mega-cap berbobot besar di indeks, jadi satu saham yang jatuh dalam bisa menyeret Nasdaq dan sentimen sektornya.
 - **−1,8** Anthropic Shares Plunge 4% in Overnight Trading Ahead of Lockup Expiry as OpenAI's New Model Adds Pressure (BigGo Finance). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,6** US won't bow to China threats over chip curbs, says trade chief (The Economic Times). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
