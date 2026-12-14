@@ -1,34 +1,34 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-15T00:53:06+07:00 · sesi Senin 14 Des (berjalan)_
+_Diperbarui 2026-12-15T00:54:07+07:00 · sesi Senin 14 Des (berjalan)_
 
-Peluang indeks naik **38%**, turun **62%** (skor −4,2 dari ±10, keyakinan 67%, 58% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **37%**, turun **63%** (skor −4,4 dari ±10, keyakinan 68%, 60% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 **Catatan:** Volatilitas tinggi membuat arah lebih mudah berbalik
 
 ## Alasan utama
-- **Berita berbobot** (−1,86): Skor rata-rata −1,49 dari 30 kejadian bernilai; 28% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Futures Nasdaq-100** (+1,06): +0,53% dari penutupan sebelumnya (26.462,75). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
-- **Semikonduktor (SOX)** (−0,62): −1,25% dari penutupan sebelumnya (9.053,06). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
-- **VIX (volatilitas)** (−0,60): 24,32 (+4,6% dari sesi sebelumnya); VXN (Nasdaq-100) 31,88. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
-- **Yield obligasi 10 tahun** (+0,40): 4,851% (−3,2 bp dari sesi sebelumnya). Yield turun, sehingga tekanan diskonto pada saham growth berkurang.
+- **Berita berbobot** (−1,97): Skor rata-rata −1,57 dari 29 kejadian bernilai; 25% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Futures Nasdaq-100** (+1,00): +0,50% dari penutupan sebelumnya (26.455,00). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Semikonduktor (SOX)** (−0,62): −1,24% dari penutupan sebelumnya (9.054,01). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
+- **VIX (volatilitas)** (−0,60): 24,17 (+4,0% dari sesi sebelumnya); VXN (Nasdaq-100) 31,74. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
+- **Tren Nasdaq 5 sesi** (−0,37): −1,48% dalam 5 sesi; 15,3% di bawah puncak 52 minggu. Indeks melemah selama lima sesi terakhir, dan momentum jual cenderung berlanjut.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −1,49 dari 30 kejadian bernilai; 28% bobot bullish | −1,24 | 30% | −1,86 |
-| Futures Nasdaq-100 | +0,53% dari penutupan sebelumnya (26.462,75) | +1,06 | 20% | +1,06 |
-| Futures S&P 500 | +0,30% dari penutupan sebelumnya (7.090,00) | +0,75 | 5% | +0,19 |
-| Semikonduktor (SOX) | −1,25% dari penutupan sebelumnya (9.053,06) | −1,25 | 10% | −0,62 |
-| Yield obligasi 10 tahun | 4,851% (−3,2 bp dari sesi sebelumnya) | +0,80 | 10% | +0,40 |
-| VIX (volatilitas) | 24,32 (+4,6% dari sesi sebelumnya); VXN (Nasdaq-100) 31,88 | −1,20 | 10% | −0,60 |
-| Minyak Brent | $85,18 (+0,48% dari sesi sebelumnya) | −0,24 | 5% | −0,06 |
+| Berita berbobot | skor rata-rata −1,57 dari 29 kejadian bernilai; 25% bobot bullish | −1,31 | 30% | −1,97 |
+| Futures Nasdaq-100 | +0,50% dari penutupan sebelumnya (26.455,00) | +1,00 | 20% | +1,00 |
+| Futures S&P 500 | +0,28% dari penutupan sebelumnya (7.088,25) | +0,70 | 5% | +0,18 |
+| Semikonduktor (SOX) | −1,24% dari penutupan sebelumnya (9.054,01) | −1,24 | 10% | −0,62 |
+| Yield obligasi 10 tahun | 4,855% (−2,8 bp dari sesi sebelumnya) | +0,70 | 10% | +0,35 |
+| VIX (volatilitas) | 24,17 (+4,0% dari sesi sebelumnya); VXN (Nasdaq-100) 31,74 | −1,20 | 10% | −0,60 |
+| Minyak Brent | $85,21 (+0,52% dari sesi sebelumnya) | −0,26 | 5% | −0,07 |
 | Indeks dolar | +0,36% dari penutupan sebelumnya (105,89) | +0,90 | 5% | +0,22 |
-| Tren Nasdaq 5 sesi | −1,49% dalam 5 sesi; 15,3% di bawah puncak 52 minggu | −1,49 | 5% | −0,37 |
+| Tren Nasdaq 5 sesi | −1,48% dalam 5 sesi; 15,3% di bawah puncak 52 minggu | −1,49 | 5% | −0,37 |
 
 ## Level hari ini
 Pivot 23.528; resistensi 23.778 / 23.967; support 23.338 / 23.088.
-Perkiraan pembukaan dari futures: 23.713 (+0,53%).
-Rentang wajar 1σ (VXN): 23.114 sampai 24.062.
+Perkiraan pembukaan dari futures: 23.706 (+0,50%).
+Rentang wajar 1σ (VXN): 23.116 sampai 24.060.
 
 ## Berita paling berdampak
 - **−1,5** Nvidia Price Target Cut Over Growing AI Financing Risks (TradingView). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
