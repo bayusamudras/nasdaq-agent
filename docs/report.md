@@ -1,5 +1,5 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-14T13:12:06+07:00 · sesi Senin 14 Des (pra-buka)_
+_Diperbarui 2026-12-14T13:13:06+07:00 · sesi Senin 14 Des (pra-buka)_
 
 Peluang indeks naik **46%**, turun **54%** (skor −2,0 dari ±10, keyakinan 61%, 47% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
@@ -17,11 +17,11 @@ Peluang indeks naik **46%**, turun **54%** (skor −2,0 dari ±10, keyakinan 61%
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −2,09 dari 25 kejadian bernilai; 10% bobot bullish | −1,74 | 30% | −2,61 |
 | Futures Nasdaq-100 | +0,28% dari penutupan sebelumnya (26.395,25) | +0,56 | 20% | +0,56 |
-| Futures S&P 500 | +0,51% dari penutupan sebelumnya (7.104,50) | +1,27 | 5% | +0,32 |
+| Futures S&P 500 | +0,50% dari penutupan sebelumnya (7.104,00) | +1,25 | 5% | +0,31 |
 | Semikonduktor (SOX) | +4,24% dari penutupan sebelumnya (9.167,84) | +2,00 | 10% | +1,00 |
 | Yield obligasi 10 tahun | 4,883% (−4,6 bp dari sesi sebelumnya) | +1,15 | 10% | +0,58 |
 | VIX (volatilitas) | 23,25 (−11,4% dari sesi sebelumnya); VXN (Nasdaq-100) 31,02 | −0,70 | 10% | −0,35 |
-| Minyak Brent | $83,71 (−1,25% dari sesi sebelumnya) | +0,62 | 5% | +0,15 |
+| Minyak Brent | $83,70 (−1,26% dari sesi sebelumnya) | +0,63 | 5% | +0,16 |
 | Indeks dolar | +0,02% dari penutupan sebelumnya (105,53) | +0,05 | 5% | +0,01 |
 | Tren Nasdaq 5 sesi | −2,48% dalam 5 sesi; 14,9% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
 
@@ -42,7 +42,7 @@ Rentang wajar 1σ (VXN): 23.127 sampai 24.049.
 - **−1,2** AI Crash Risk Gets Xi’s Attention as China Faces Off With US (Bloomberg.com). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,2** China could retaliate against US chip ban ahead of Trump-Xi summit, Burns says (www.tokenpost.com). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,1** Fed's Hawkish Hike and AI Setbacks Push S&P 500 Toward Correction Territory; Oracle and Micron Earnings Loom as Key Test (BigGo Finance). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
-- **−1,1** Taiwan expects no major changes to US tariff deal under new Congress (Taiwan News). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
+- **−1,0** Taiwan expects no major changes to US tariff deal under new Congress (Taiwan News). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 
 ## Kalender risiko
 - 2026-12-15: PPI (sedang)
