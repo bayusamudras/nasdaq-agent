@@ -1,9 +1,9 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-15T05:02:43+07:00 · sesi Selasa 15 Des (pra-buka)_
+_Diperbarui 2026-12-15T05:03:43+07:00 · sesi Selasa 15 Des (pra-buka)_
 
-Peluang indeks naik **46%**, turun **54%** (skor −2,0 dari ±10, keyakinan 61%, 58% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **46%**, turun **54%** (skor −2,0 dari ±10, keyakinan 70%, 79% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
-**Catatan:** Volatilitas tinggi membuat arah lebih mudah berbalik; Bias bearish kuat, tetapi struktur harga NQ berbalik: Liquidity sweep di bawah 26,237 lalu ditolak (1 jam lalu). Skor dipangkas dari -6.9 menjadi -2.0.
+**Catatan:** Volatilitas tinggi membuat arah lebih mudah berbalik; Bias bearish kuat, tetapi struktur harga NQ berbalik: Liquidity sweep di bawah 26,237 lalu ditolak (1 jam lalu). Skor dipangkas dari -7.0 menjadi -2.0.
 
 ## Alasan utama
 - **Berita berbobot** (−1,54): Skor rata-rata −1,23 dari 30 kejadian bernilai; 25% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
@@ -16,24 +16,24 @@ Peluang indeks naik **46%**, turun **54%** (skor −2,0 dari ±10, keyakinan 61%
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −1,23 dari 30 kejadian bernilai; 25% bobot bullish | −1,03 | 30% | −1,54 |
-| Futures Nasdaq-100 | +0,14% dari penutupan sebelumnya (26.358,75) | +0,28 | 20% | +0,28 |
-| Futures S&P 500 | +0,10% dari penutupan sebelumnya (7.076,00) | +0,25 | 5% | +0,06 |
+| Futures Nasdaq-100 | +0,10% dari penutupan sebelumnya (26.350,00) | +0,20 | 20% | +0,20 |
+| Futures S&P 500 | +0,09% dari penutupan sebelumnya (7.075,00) | +0,22 | 5% | +0,06 |
 | Semikonduktor (SOX) | −3,07% dari penutupan sebelumnya (8.886,08) | −2,00 | 10% | −1,00 |
 | Yield obligasi 10 tahun | 4,859% (−2,4 bp dari sesi sebelumnya) | +0,60 | 10% | +0,30 |
 | VIX (volatilitas) | 24,61 (+5,8% dari sesi sebelumnya); VXN (Nasdaq-100) 31,72 | −1,20 | 10% | −0,60 |
-| Minyak Brent | $84,60 (−0,20% dari sesi sebelumnya) | +0,10 | 5% | +0,03 |
-| Indeks dolar | +0,39% dari penutupan sebelumnya (105,93) | +0,97 | 5% | +0,24 |
+| Minyak Brent | $84,59 (−0,21% dari sesi sebelumnya) | +0,10 | 5% | +0,03 |
+| Indeks dolar | +0,39% dari penutupan sebelumnya (105,92) | +0,97 | 5% | +0,24 |
 | Tren Nasdaq 5 sesi | −2,17% dalam 5 sesi; 15,9% di bawah puncak 52 minggu | −1,95 | 5% | −0,49 |
 
 ## Level hari ini
 Pivot 23.509; resistensi 23.713 / 24.118; support 23.105 / 22.901.
-Perkiraan pembukaan dari futures: 23.341 (+0,14%).
+Perkiraan pembukaan dari futures: 23.332 (+0,10%).
 Rentang wajar 1σ (VXN): 22.843 sampai 23.774.
 
 ## Berita paling berdampak
 - **+1,7** Oracle’s Cloud Beat Comes With Backlog and Cash Flow Misses; But Says It’s Funded Through Fiscal 2030 (RealMoney Pro). Laba dan panduan di atas perkiraan menaikkan estimasi laba dan sering memicu pembelian institusi. Dampak ke indeks besar bila emitennya mega-cap.
 - **+1,7** Cloudflare climbs after landing $8.6B CPU computing deal; raises guidance (Seeking Alpha). Laba dan panduan di atas perkiraan menaikkan estimasi laba dan sering memicu pembelian institusi. Dampak ke indeks besar bila emitennya mega-cap.
-- **−1,7** Xi, Trump split on tariffs ahead of trade talks at G20 summit (Reuters). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
+- **−1,6** Xi, Trump split on tariffs ahead of trade talks at G20 summit (Reuters). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,5** Unpacking Broadcom Earnings, Export Control Whack-a-Mole, and TSMC's November Softness｜The Circuit (finance.biggo.com). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,3** Oracle Faces a Brutal Year as Shares Tumble 49%, Dan Ives Sounds the Alarm (24/7 Wall St.). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,2** Trump Touts Tariff Boom as Xi Calls for Freer Trade at G20 (Seoul Economic Daily). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
