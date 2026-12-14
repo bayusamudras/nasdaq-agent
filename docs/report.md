@@ -1,34 +1,34 @@
-# Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-15T02:37:43+07:00 · sesi Senin 14 Des (berjalan)_
+# Bias Nasdaq: BEARISH
+_Diperbarui 2026-12-15T02:38:44+07:00 · sesi Senin 14 Des (berjalan)_
 
-Peluang indeks naik **46%**, turun **54%** (skor −2,0 dari ±10, keyakinan 61%, 58% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **30%**, turun **70%** (skor −6,3 dari ±10, keyakinan 71%, 58% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
-**Catatan:** Volatilitas tinggi membuat arah lebih mudah berbalik; Bias bearish kuat, tetapi struktur harga NQ berbalik: Liquidity sweep di atas 26,717 lalu ditolak (4 jam lalu). Harga tertahan di bullish FVG 26,416–26,504. Skor dipangkas dari -6.1 menjadi -2.0.
+**Catatan:** Volatilitas tinggi membuat arah lebih mudah berbalik
 
 ## Alasan utama
 - **Berita berbobot** (−1,56): Skor rata-rata −1,25 dari 35 kejadian bernilai; 31% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Futures Nasdaq-100** (+1,04): +0,52% dari penutupan sebelumnya (26.460,50). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
-- **VIX (volatilitas)** (−0,60): 23,77 (+2,2% dari sesi sebelumnya); VXN (Nasdaq-100) 31,13. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
-- **Semikonduktor (SOX)** (−0,51): −1,01% dari penutupan sebelumnya (9.074,82). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
-- **Yield obligasi 10 tahun** (+0,38): 4,853% (−3,0 bp dari sesi sebelumnya). Yield turun, sehingga tekanan diskonto pada saham growth berkurang.
+- **Futures Nasdaq-100** (+0,90): +0,45% dari penutupan sebelumnya (26.441,50). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **VIX (volatilitas)** (−0,60): 23,73 (+2,1% dari sesi sebelumnya); VXN (Nasdaq-100) 31,10. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
+- **Semikonduktor (SOX)** (−0,48): −0,97% dari penutupan sebelumnya (9.078,88). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
+- **Yield obligasi 10 tahun** (+0,35): 4,855% (−2,8 bp dari sesi sebelumnya). Yield turun, sehingga tekanan diskonto pada saham growth berkurang.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −1,25 dari 35 kejadian bernilai; 31% bobot bullish | −1,04 | 30% | −1,56 |
-| Futures Nasdaq-100 | +0,52% dari penutupan sebelumnya (26.460,50) | +1,04 | 20% | +1,04 |
-| Futures S&P 500 | +0,38% dari penutupan sebelumnya (7.095,75) | +0,95 | 5% | +0,24 |
-| Semikonduktor (SOX) | −1,01% dari penutupan sebelumnya (9.074,82) | −1,01 | 10% | −0,51 |
-| Yield obligasi 10 tahun | 4,853% (−3,0 bp dari sesi sebelumnya) | +0,75 | 10% | +0,38 |
-| VIX (volatilitas) | 23,77 (+2,2% dari sesi sebelumnya); VXN (Nasdaq-100) 31,13 | −1,20 | 10% | −0,60 |
-| Minyak Brent | $84,92 (+0,18% dari sesi sebelumnya) | −0,09 | 5% | −0,02 |
+| Futures Nasdaq-100 | +0,45% dari penutupan sebelumnya (26.441,50) | +0,90 | 20% | +0,90 |
+| Futures S&P 500 | +0,33% dari penutupan sebelumnya (7.092,25) | +0,82 | 5% | +0,20 |
+| Semikonduktor (SOX) | −0,97% dari penutupan sebelumnya (9.078,88) | −0,97 | 10% | −0,48 |
+| Yield obligasi 10 tahun | 4,855% (−2,8 bp dari sesi sebelumnya) | +0,70 | 10% | +0,35 |
+| VIX (volatilitas) | 23,73 (+2,1% dari sesi sebelumnya); VXN (Nasdaq-100) 31,10 | −1,20 | 10% | −0,60 |
+| Minyak Brent | $84,77 (0,00% dari sesi sebelumnya) | 0,00 | 5% | 0,00 |
 | Indeks dolar | +0,39% dari penutupan sebelumnya (105,92) | +0,97 | 5% | +0,24 |
 | Tren Nasdaq 5 sesi | −1,32% dalam 5 sesi; 15,2% di bawah puncak 52 minggu | −1,38 | 5% | −0,34 |
 
 ## Level hari ini
 Pivot 23.528; resistensi 23.778 / 23.967; support 23.338 / 23.088.
-Perkiraan pembukaan dari futures: 23.711 (+0,52%).
-Rentang wajar 1σ (VXN): 23.125 sampai 24.051.
+Perkiraan pembukaan dari futures: 23.694 (+0,45%).
+Rentang wajar 1σ (VXN): 23.126 sampai 24.050.
 
 ## Berita paling berdampak
 - **−1,7** Unpacking Broadcom Earnings, Export Control Whack-a-Mole, and TSMC's November Softness｜The Circuit (finance.biggo.com). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
