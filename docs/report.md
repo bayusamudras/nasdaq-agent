@@ -1,34 +1,34 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-14T22:14:47+07:00 · sesi Senin 14 Des (berjalan)_
+_Diperbarui 2026-12-14T22:15:47+07:00 · sesi Senin 14 Des (berjalan)_
 
-Peluang indeks naik **43%**, turun **57%** (skor −2,6 dari ±10, keyakinan 62%, 56% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **44%**, turun **56%** (skor −2,6 dari ±10, keyakinan 62%, 56% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 **Catatan:** Volatilitas tinggi membuat arah lebih mudah berbalik
 
 ## Alasan utama
 - **Berita berbobot** (−2,08): Skor rata-rata −1,67 dari 26 kejadian bernilai; 20% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Futures Nasdaq-100** (+2,00): +1,28% dari penutupan sebelumnya (26.658,50). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
-- **Semikonduktor (SOX)** (+0,70): +1,41% dari penutupan sebelumnya (9.296,73). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
-- **VIX (volatilitas)** (−0,60): 22,73 (−2,2% dari sesi sebelumnya); VXN (Nasdaq-100) 30,25. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
-- **Futures S&P 500** (+0,50): +1,60% dari penutupan sebelumnya (7.181,50). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
+- **Futures Nasdaq-100** (+2,00): +1,29% dari penutupan sebelumnya (26.663,00). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Semikonduktor (SOX)** (+0,71): +1,42% dari penutupan sebelumnya (9.298,24). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
+- **VIX (volatilitas)** (−0,60): 22,76 (−2,1% dari sesi sebelumnya); VXN (Nasdaq-100) 30,18. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
+- **Futures S&P 500** (+0,50): +1,61% dari penutupan sebelumnya (7.182,25). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −1,67 dari 26 kejadian bernilai; 20% bobot bullish | −1,39 | 30% | −2,08 |
-| Futures Nasdaq-100 | +1,28% dari penutupan sebelumnya (26.658,50) | +2,00 | 20% | +2,00 |
-| Futures S&P 500 | +1,60% dari penutupan sebelumnya (7.181,50) | +2,00 | 5% | +0,50 |
-| Semikonduktor (SOX) | +1,41% dari penutupan sebelumnya (9.296,73) | +1,41 | 10% | +0,70 |
-| Yield obligasi 10 tahun | 4,889% (+0,6 bp dari sesi sebelumnya) | −0,15 | 10% | −0,07 |
-| VIX (volatilitas) | 22,73 (−2,2% dari sesi sebelumnya); VXN (Nasdaq-100) 30,25 | −1,20 | 10% | −0,60 |
-| Minyak Brent | $85,50 (+0,86% dari sesi sebelumnya) | −0,43 | 5% | −0,11 |
-| Indeks dolar | +0,32% dari penutupan sebelumnya (105,84) | +0,80 | 5% | +0,20 |
-| Tren Nasdaq 5 sesi | −0,10% dalam 5 sesi; 14,1% di bawah puncak 52 minggu | −0,57 | 5% | −0,14 |
+| Futures Nasdaq-100 | +1,29% dari penutupan sebelumnya (26.663,00) | +2,00 | 20% | +2,00 |
+| Futures S&P 500 | +1,61% dari penutupan sebelumnya (7.182,25) | +2,00 | 5% | +0,50 |
+| Semikonduktor (SOX) | +1,42% dari penutupan sebelumnya (9.298,24) | +1,42 | 10% | +0,71 |
+| Yield obligasi 10 tahun | 4,887% (+0,4 bp dari sesi sebelumnya) | −0,10 | 10% | −0,05 |
+| VIX (volatilitas) | 22,76 (−2,1% dari sesi sebelumnya); VXN (Nasdaq-100) 30,18 | −1,20 | 10% | −0,60 |
+| Minyak Brent | $85,55 (+0,92% dari sesi sebelumnya) | −0,46 | 5% | −0,12 |
+| Indeks dolar | +0,30% dari penutupan sebelumnya (105,83) | +0,75 | 5% | +0,19 |
+| Tren Nasdaq 5 sesi | −0,12% dalam 5 sesi; 14,2% di bawah puncak 52 minggu | −0,58 | 5% | −0,14 |
 
 ## Level hari ini
 Pivot 23.528; resistensi 23.778 / 23.967; support 23.338 / 23.088.
-Perkiraan pembukaan dari futures: 23.890 (+1,28%).
-Rentang wajar 1σ (VXN): 23.138 sampai 24.037.
+Perkiraan pembukaan dari futures: 23.892 (+1,29%).
+Rentang wajar 1σ (VXN): 23.140 sampai 24.036.
 
 ## Berita paling berdampak
 - **−1,7** 'Estimate Cuts Are Why the Multiple Keeps Shrinking,' Says Jim Cramer. Nvidia Has Tumbled 26% in a Month. Here's What It Means for a 65-Year-Old With $150,000 in NVDA (24/7 Wall St.). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
