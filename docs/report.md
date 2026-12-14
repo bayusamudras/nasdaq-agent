@@ -1,34 +1,34 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-15T01:52:26+07:00 · sesi Senin 14 Des (berjalan)_
+_Diperbarui 2026-12-15T01:53:26+07:00 · sesi Senin 14 Des (berjalan)_
 
-Peluang indeks naik **44%**, turun **56%** (skor −2,4 dari ±10, keyakinan 63%, 60% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **45%**, turun **55%** (skor −2,4 dari ±10, keyakinan 63%, 60% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 **Catatan:** Volatilitas tinggi membuat arah lebih mudah berbalik
 
 ## Alasan utama
-- **Futures Nasdaq-100** (+1,70): +0,85% dari penutupan sebelumnya (26.546,50). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Futures Nasdaq-100** (+1,72): +0,86% dari penutupan sebelumnya (26.548,25). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
 - **Berita berbobot** (−1,44): Skor rata-rata −1,15 dari 31 kejadian bernilai; 36% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **VIX (volatilitas)** (−0,60): 23,55 (+1,3% dari sesi sebelumnya); VXN (Nasdaq-100) 31,13. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
-- **Futures S&P 500** (+0,38): +0,61% dari penutupan sebelumnya (7.112,00). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
+- **VIX (volatilitas)** (−0,60): 23,50 (+1,1% dari sesi sebelumnya); VXN (Nasdaq-100) 31,05. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
+- **Futures S&P 500** (+0,39): +0,62% dari penutupan sebelumnya (7.112,25). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
 - **Yield obligasi 10 tahun** (+0,38): 4,853% (−3,0 bp dari sesi sebelumnya). Yield turun, sehingga tekanan diskonto pada saham growth berkurang.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −1,15 dari 31 kejadian bernilai; 36% bobot bullish | −0,96 | 30% | −1,44 |
-| Futures Nasdaq-100 | +0,85% dari penutupan sebelumnya (26.546,50) | +1,70 | 20% | +1,70 |
-| Futures S&P 500 | +0,61% dari penutupan sebelumnya (7.112,00) | +1,52 | 5% | +0,38 |
-| Semikonduktor (SOX) | −0,61% dari penutupan sebelumnya (9.112,36) | −0,61 | 10% | −0,30 |
+| Futures Nasdaq-100 | +0,86% dari penutupan sebelumnya (26.548,25) | +1,72 | 20% | +1,72 |
+| Futures S&P 500 | +0,62% dari penutupan sebelumnya (7.112,25) | +1,55 | 5% | +0,39 |
+| Semikonduktor (SOX) | −0,54% dari penutupan sebelumnya (9.118,48) | −0,54 | 10% | −0,27 |
 | Yield obligasi 10 tahun | 4,853% (−3,0 bp dari sesi sebelumnya) | +0,75 | 10% | +0,38 |
-| VIX (volatilitas) | 23,55 (+1,3% dari sesi sebelumnya); VXN (Nasdaq-100) 31,13 | −1,20 | 10% | −0,60 |
-| Minyak Brent | $85,36 (+0,70% dari sesi sebelumnya) | −0,35 | 5% | −0,09 |
+| VIX (volatilitas) | 23,50 (+1,1% dari sesi sebelumnya); VXN (Nasdaq-100) 31,05 | −1,20 | 10% | −0,60 |
+| Minyak Brent | $85,45 (+0,80% dari sesi sebelumnya) | −0,40 | 5% | −0,10 |
 | Indeks dolar | +0,39% dari penutupan sebelumnya (105,92) | +0,97 | 5% | +0,24 |
-| Tren Nasdaq 5 sesi | −1,15% dalam 5 sesi; 15,0% di bawah puncak 52 minggu | −1,27 | 5% | −0,32 |
+| Tren Nasdaq 5 sesi | −1,12% dalam 5 sesi; 15,0% di bawah puncak 52 minggu | −1,25 | 5% | −0,31 |
 
 ## Level hari ini
 Pivot 23.528; resistensi 23.778 / 23.967; support 23.338 / 23.088.
-Perkiraan pembukaan dari futures: 23.788 (+0,85%).
-Rentang wajar 1σ (VXN): 23.125 sampai 24.051.
+Perkiraan pembukaan dari futures: 23.791 (+0,86%).
+Rentang wajar 1σ (VXN): 23.127 sampai 24.049.
 
 ## Berita paling berdampak
 - **−1,9** Nvidia: A Closer Look At 10-Q Disclosures, Export Controls, And Valuation (NASDAQ:NVDA) (Seeking Alpha). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
@@ -41,7 +41,7 @@ Rentang wajar 1σ (VXN): 23.125 sampai 24.051.
 - **−1,1** 2026: The Year Export Controls Became a Bargaining Chip (Corporate Compliance Insights). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,1** Nvidia should do the chip sector a favor and cut its guidance, analyst says as peers slash earnings estimates (CNBC). Panduan lemah memotong estimasi laba ke depan. Mega-cap berbobot besar di indeks, jadi satu saham yang jatuh dalam bisa menyeret Nasdaq dan sentimen sektornya.
 - **−1,0** If This Correction Turns Into a Stock Market Crash, Warren Buffett Said This Is the 1 Move Every Investor Should Make First (Nasdaq). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
-- **+1,0** Micron: The Buyback Party Has Started Ahead Of Q1 FY27 Earnings (NASDAQ:MU) (Seeking Alpha). Buyback mengurangi jumlah saham beredar dan menopang laba per saham. Stock split memperluas basis investor ritel.
+- **+0,9** Micron: The Buyback Party Has Started Ahead Of Q1 FY27 Earnings (NASDAQ:MU) (Seeking Alpha). Buyback mengurangi jumlah saham beredar dan menopang laba per saham. Stock split memperluas basis investor ritel.
 - **−0,9** Small Rate Hike, Mountain of Uncertainty (Palisadian-Post). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 
 ## Kalender risiko
