@@ -1,34 +1,34 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-14T23:13:20+07:00 · sesi Senin 14 Des (berjalan)_
+_Diperbarui 2026-12-14T23:14:20+07:00 · sesi Senin 14 Des (berjalan)_
 
-Peluang indeks naik **43%**, turun **57%** (skor −2,9 dari ±10, keyakinan 62%, 56% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **44%**, turun **56%** (skor −2,6 dari ±10, keyakinan 61%, 56% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 **Catatan:** Volatilitas tinggi membuat arah lebih mudah berbalik
 
 ## Alasan utama
-- **Berita berbobot** (−1,74): Skor rata-rata −1,39 dari 28 kejadian bernilai; 30% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Futures Nasdaq-100** (+1,44): +0,72% dari penutupan sebelumnya (26.511,25). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
-- **VIX (volatilitas)** (−0,60): 22,47 (−3,4% dari sesi sebelumnya); VXN (Nasdaq-100) 29,70. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
-- **Futures S&P 500** (+0,50): +1,22% dari penutupan sebelumnya (7.155,25). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
-- **Semikonduktor (SOX)** (+0,47): +0,95% dari penutupan sebelumnya (9.254,90). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
+- **Futures Nasdaq-100** (+1,62): +0,81% dari penutupan sebelumnya (26.535,50). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Berita berbobot** (−1,60): Skor rata-rata −1,28 dari 29 kejadian bernilai; 32% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **VIX (volatilitas)** (−0,60): 22,49 (−3,3% dari sesi sebelumnya); VXN (Nasdaq-100) 29,71. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
+- **Futures S&P 500** (+0,50): +1,30% dari penutupan sebelumnya (7.160,75). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
+- **Semikonduktor (SOX)** (+0,43): +0,86% dari penutupan sebelumnya (9.247,09). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −1,39 dari 28 kejadian bernilai; 30% bobot bullish | −1,16 | 30% | −1,74 |
-| Futures Nasdaq-100 | +0,72% dari penutupan sebelumnya (26.511,25) | +1,44 | 20% | +1,44 |
-| Futures S&P 500 | +1,22% dari penutupan sebelumnya (7.155,25) | +2,00 | 5% | +0,50 |
-| Semikonduktor (SOX) | +0,95% dari penutupan sebelumnya (9.254,90) | +0,95 | 10% | +0,47 |
+| Berita berbobot | skor rata-rata −1,28 dari 29 kejadian bernilai; 32% bobot bullish | −1,07 | 30% | −1,60 |
+| Futures Nasdaq-100 | +0,81% dari penutupan sebelumnya (26.535,50) | +1,62 | 20% | +1,62 |
+| Futures S&P 500 | +1,30% dari penutupan sebelumnya (7.160,75) | +2,00 | 5% | +0,50 |
+| Semikonduktor (SOX) | +0,86% dari penutupan sebelumnya (9.247,09) | +0,86 | 10% | +0,43 |
 | Yield obligasi 10 tahun | 4,887% (+0,4 bp dari sesi sebelumnya) | −0,10 | 10% | −0,05 |
-| VIX (volatilitas) | 22,47 (−3,4% dari sesi sebelumnya); VXN (Nasdaq-100) 29,70 | −1,20 | 10% | −0,60 |
-| Minyak Brent | $85,50 (+0,86% dari sesi sebelumnya) | −0,43 | 5% | −0,11 |
-| Indeks dolar | +0,41% dari penutupan sebelumnya (105,94) | +1,02 | 5% | +0,26 |
-| Tren Nasdaq 5 sesi | −0,33% dalam 5 sesi; 14,3% di bawah puncak 52 minggu | −0,72 | 5% | −0,18 |
+| VIX (volatilitas) | 22,49 (−3,3% dari sesi sebelumnya); VXN (Nasdaq-100) 29,71 | −1,20 | 10% | −0,60 |
+| Minyak Brent | $85,38 (+0,72% dari sesi sebelumnya) | −0,36 | 5% | −0,09 |
+| Indeks dolar | +0,39% dari penutupan sebelumnya (105,92) | +0,97 | 5% | +0,24 |
+| Tren Nasdaq 5 sesi | −0,32% dalam 5 sesi; 14,3% di bawah puncak 52 minggu | −0,71 | 5% | −0,18 |
 
 ## Level hari ini
 Pivot 23.528; resistensi 23.778 / 23.967; support 23.338 / 23.088.
-Perkiraan pembukaan dari futures: 23.758 (+0,72%).
-Rentang wajar 1σ (VXN): 23.147 sampai 24.029.
+Perkiraan pembukaan dari futures: 23.779 (+0,81%).
+Rentang wajar 1σ (VXN): 23.146 sampai 24.029.
 
 ## Berita paling berdampak
 - **−1,7** Dutch leader Jetten will lobby Trump to block chip export control bill (POLITICO.eu). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
