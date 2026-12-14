@@ -1,34 +1,34 @@
 # Bias Nasdaq: BEARISH
-_Diperbarui 2026-12-15T03:25:10+07:00 · sesi Senin 14 Des (berjalan)_
+_Diperbarui 2026-12-15T03:26:10+07:00 · sesi Senin 14 Des (berjalan)_
 
-Peluang indeks naik **28%**, turun **72%** (skor −7,0 dari ±10, keyakinan 71%, 58% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **28%**, turun **72%** (skor −6,8 dari ±10, keyakinan 71%, 58% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 **Catatan:** Volatilitas tinggi membuat arah lebih mudah berbalik
 
 ## Alasan utama
 - **Berita berbobot** (−1,71): Skor rata-rata −1,36 dari 32 kejadian bernilai; 28% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Semikonduktor (SOX)** (−0,78): −1,55% dari penutupan sebelumnya (9.025,88). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
-- **VIX (volatilitas)** (−0,60): 23,77 (+2,2% dari sesi sebelumnya); VXN (Nasdaq-100) 30,96. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
-- **Futures Nasdaq-100** (+0,58): +0,29% dari penutupan sebelumnya (26.399,25). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
-- **Tren Nasdaq 5 sesi** (−0,41): −1,71% dalam 5 sesi; 15,5% di bawah puncak 52 minggu. Indeks melemah selama lima sesi terakhir, dan momentum jual cenderung berlanjut.
+- **Semikonduktor (SOX)** (−0,72): −1,45% dari penutupan sebelumnya (9.034,58). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
+- **Futures Nasdaq-100** (+0,68): +0,34% dari penutupan sebelumnya (26.410,75). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **VIX (volatilitas)** (−0,60): 23,86 (+2,6% dari sesi sebelumnya); VXN (Nasdaq-100) 31,03. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
+- **Tren Nasdaq 5 sesi** (−0,41): −1,68% dalam 5 sesi; 15,5% di bawah puncak 52 minggu. Indeks melemah selama lima sesi terakhir, dan momentum jual cenderung berlanjut.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −1,36 dari 32 kejadian bernilai; 28% bobot bullish | −1,14 | 30% | −1,71 |
-| Futures Nasdaq-100 | +0,29% dari penutupan sebelumnya (26.399,25) | +0,58 | 20% | +0,58 |
-| Futures S&P 500 | +0,17% dari penutupan sebelumnya (7.080,75) | +0,42 | 5% | +0,11 |
-| Semikonduktor (SOX) | −1,55% dari penutupan sebelumnya (9.025,88) | −1,55 | 10% | −0,78 |
+| Futures Nasdaq-100 | +0,34% dari penutupan sebelumnya (26.410,75) | +0,68 | 20% | +0,68 |
+| Futures S&P 500 | +0,21% dari penutupan sebelumnya (7.083,50) | +0,52 | 5% | +0,13 |
+| Semikonduktor (SOX) | −1,45% dari penutupan sebelumnya (9.034,58) | −1,45 | 10% | −0,72 |
 | Yield obligasi 10 tahun | 4,859% (−2,4 bp dari sesi sebelumnya) | +0,60 | 10% | +0,30 |
-| VIX (volatilitas) | 23,77 (+2,2% dari sesi sebelumnya); VXN (Nasdaq-100) 30,96 | −1,20 | 10% | −0,60 |
+| VIX (volatilitas) | 23,86 (+2,6% dari sesi sebelumnya); VXN (Nasdaq-100) 31,03 | −1,20 | 10% | −0,60 |
 | Minyak Brent | $85,01 (+0,28% dari sesi sebelumnya) | −0,14 | 5% | −0,04 |
 | Indeks dolar | +0,38% dari penutupan sebelumnya (105,91) | +0,95 | 5% | +0,24 |
-| Tren Nasdaq 5 sesi | −1,71% dalam 5 sesi; 15,5% di bawah puncak 52 minggu | −1,64 | 5% | −0,41 |
+| Tren Nasdaq 5 sesi | −1,68% dalam 5 sesi; 15,5% di bawah puncak 52 minggu | −1,62 | 5% | −0,41 |
 
 ## Level hari ini
 Pivot 23.528; resistensi 23.778 / 23.967; support 23.338 / 23.088.
-Perkiraan pembukaan dari futures: 23.656 (+0,29%).
-Rentang wajar 1σ (VXN): 23.128 sampai 24.048.
+Perkiraan pembukaan dari futures: 23.668 (+0,34%).
+Rentang wajar 1σ (VXN): 23.127 sampai 24.049.
 
 ## Berita paling berdampak
 - **−1,7** Nvidia: A Closer Look At 10-Q Disclosures, Export Controls, And Valuation (NASDAQ:NVDA) (Seeking Alpha). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
@@ -36,7 +36,7 @@ Rentang wajar 1σ (VXN): 23.128 sampai 24.048.
 - **−1,4** Oracle Faces a Brutal Year as Shares Tumble 49%, Dan Ives Sounds the Alarm (24/7 Wall St.). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,4** Oracle Earnings, Nvidia Scrutiny Put AI Stocks to the Test After Market Selloff (Dawan Africa). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,3** Dutch leader Jetten will lobby Trump to block chip export control bill (POLITICO.eu). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
-- **−1,3** Xi and Trump Clash on Tariffs as G20 Trade Talks Loom (BigGo Finance). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
+- **−1,2** Xi and Trump Clash on Tariffs as G20 Trade Talks Loom (BigGo Finance). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,2** Anthropic's IPO banks are bullish despite a $60 billion cash burn forecast (Yahoo Finance). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
 - **−1,2** ‘Estimate Cuts Are Why the Multiple Keeps Shrinking,’ Says Jim Cramer. Nvidia Has Tumbled 26% in a Month. Here’s What It Means for a 65-Year-Old With $150,000 in NVDA (The Globe and Mail). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,2** Oil prices rise from four-month low over supply concerns amid escalating Hormuz attacks (The National). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
