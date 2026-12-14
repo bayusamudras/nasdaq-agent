@@ -1,34 +1,34 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-15T00:58:06+07:00 · sesi Senin 14 Des (berjalan)_
+_Diperbarui 2026-12-15T00:59:06+07:00 · sesi Senin 14 Des (berjalan)_
 
-Peluang indeks naik **38%**, turun **62%** (skor −4,2 dari ±10, keyakinan 67%, 60% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **37%**, turun **63%** (skor −4,3 dari ±10, keyakinan 67%, 58% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 **Catatan:** Volatilitas tinggi membuat arah lebih mudah berbalik
 
 ## Alasan utama
 - **Berita berbobot** (−1,62): Skor rata-rata −1,29 dari 32 kejadian bernilai; 31% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Futures Nasdaq-100** (+1,06): +0,53% dari penutupan sebelumnya (26.462,50). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
-- **Semikonduktor (SOX)** (−0,76): −1,51% dari penutupan sebelumnya (9.029,12). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
-- **VIX (volatilitas)** (−0,60): 24,02 (+3,3% dari sesi sebelumnya); VXN (Nasdaq-100) 31,58. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
-- **Tren Nasdaq 5 sesi** (−0,39): −1,61% dalam 5 sesi; 15,4% di bawah puncak 52 minggu. Indeks melemah selama lima sesi terakhir, dan momentum jual cenderung berlanjut.
+- **Futures Nasdaq-100** (+0,96): +0,48% dari penutupan sebelumnya (26.448,25). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Semikonduktor (SOX)** (−0,81): −1,63% dari penutupan sebelumnya (9.018,10). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
+- **VIX (volatilitas)** (−0,60): 24,03 (+3,4% dari sesi sebelumnya); VXN (Nasdaq-100) 31,40. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
+- **Tren Nasdaq 5 sesi** (−0,41): −1,69% dalam 5 sesi; 15,5% di bawah puncak 52 minggu. Indeks melemah selama lima sesi terakhir, dan momentum jual cenderung berlanjut.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −1,29 dari 32 kejadian bernilai; 31% bobot bullish | −1,08 | 30% | −1,62 |
-| Futures Nasdaq-100 | +0,53% dari penutupan sebelumnya (26.462,50) | +1,06 | 20% | +1,06 |
-| Futures S&P 500 | +0,28% dari penutupan sebelumnya (7.088,25) | +0,70 | 5% | +0,18 |
-| Semikonduktor (SOX) | −1,51% dari penutupan sebelumnya (9.029,12) | −1,51 | 10% | −0,76 |
+| Futures Nasdaq-100 | +0,48% dari penutupan sebelumnya (26.448,25) | +0,96 | 20% | +0,96 |
+| Futures S&P 500 | +0,25% dari penutupan sebelumnya (7.086,50) | +0,62 | 5% | +0,15 |
+| Semikonduktor (SOX) | −1,63% dari penutupan sebelumnya (9.018,10) | −1,63 | 10% | −0,81 |
 | Yield obligasi 10 tahun | 4,855% (−2,8 bp dari sesi sebelumnya) | +0,70 | 10% | +0,35 |
-| VIX (volatilitas) | 24,02 (+3,3% dari sesi sebelumnya); VXN (Nasdaq-100) 31,58 | −1,20 | 10% | −0,60 |
-| Minyak Brent | $85,20 (+0,51% dari sesi sebelumnya) | −0,26 | 5% | −0,07 |
+| VIX (volatilitas) | 24,03 (+3,4% dari sesi sebelumnya); VXN (Nasdaq-100) 31,40 | −1,20 | 10% | −0,60 |
+| Minyak Brent | $85,18 (+0,48% dari sesi sebelumnya) | −0,24 | 5% | −0,06 |
 | Indeks dolar | +0,37% dari penutupan sebelumnya (105,90) | +0,92 | 5% | +0,23 |
-| Tren Nasdaq 5 sesi | −1,61% dalam 5 sesi; 15,4% di bawah puncak 52 minggu | −1,57 | 5% | −0,39 |
+| Tren Nasdaq 5 sesi | −1,69% dalam 5 sesi; 15,5% di bawah puncak 52 minggu | −1,63 | 5% | −0,41 |
 
 ## Level hari ini
 Pivot 23.528; resistensi 23.778 / 23.967; support 23.338 / 23.088.
-Perkiraan pembukaan dari futures: 23.713 (+0,53%).
-Rentang wajar 1σ (VXN): 23.119 sampai 24.057.
+Perkiraan pembukaan dari futures: 23.701 (+0,48%).
+Rentang wajar 1σ (VXN): 23.121 sampai 24.055.
 
 ## Berita paling berdampak
 - **−1,6** Oracle Earnings, Nvidia Scrutiny Put AI Stocks to the Test After Market Selloff (Dawan Africa). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
