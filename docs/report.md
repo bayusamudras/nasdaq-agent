@@ -1,33 +1,33 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-15T02:23:35+07:00 · sesi Senin 14 Des (berjalan)_
+_Diperbarui 2026-12-15T02:24:35+07:00 · sesi Senin 14 Des (berjalan)_
 
 Peluang indeks naik **46%**, turun **54%** (skor −2,0 dari ±10, keyakinan 61%, 58% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
-**Catatan:** Volatilitas tinggi membuat arah lebih mudah berbalik; Bias bearish kuat, tetapi struktur harga NQ berbalik: Liquidity sweep di atas 26,717 lalu ditolak (4 jam lalu). Harga tertahan di bullish FVG 26,416–26,504. Skor dipangkas dari -5.8 menjadi -2.0.
+**Catatan:** Volatilitas tinggi membuat arah lebih mudah berbalik; Bias bearish kuat, tetapi struktur harga NQ berbalik: Liquidity sweep di atas 26,717 lalu ditolak (4 jam lalu). Harga tertahan di bullish FVG 26,416–26,504. Skor dipangkas dari -5.9 menjadi -2.0.
 
 ## Alasan utama
-- **Berita berbobot** (−1,47): Skor rata-rata −1,17 dari 32 kejadian bernilai; 33% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Futures Nasdaq-100** (+1,24): +0,62% dari penutupan sebelumnya (26.485,25). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
-- **VIX (volatilitas)** (−0,60): 23,67 (+1,8% dari sesi sebelumnya); VXN (Nasdaq-100) 31,04. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
-- **Semikonduktor (SOX)** (−0,47): −0,93% dari penutupan sebelumnya (9.082,53). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
+- **Berita berbobot** (−1,57): Skor rata-rata −1,26 dari 31 kejadian bernilai; 31% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Futures Nasdaq-100** (+1,28): +0,64% dari penutupan sebelumnya (26.492,25). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **VIX (volatilitas)** (−0,60): 23,65 (+1,7% dari sesi sebelumnya); VXN (Nasdaq-100) 31,02. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
+- **Semikonduktor (SOX)** (−0,51): −1,01% dari penutupan sebelumnya (9.075,30). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
 - **Yield obligasi 10 tahun** (+0,40): 4,851% (−3,2 bp dari sesi sebelumnya). Yield turun, sehingga tekanan diskonto pada saham growth berkurang.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −1,17 dari 32 kejadian bernilai; 33% bobot bullish | −0,98 | 30% | −1,47 |
-| Futures Nasdaq-100 | +0,62% dari penutupan sebelumnya (26.485,25) | +1,24 | 20% | +1,24 |
-| Futures S&P 500 | +0,44% dari penutupan sebelumnya (7.099,75) | +1,10 | 5% | +0,28 |
-| Semikonduktor (SOX) | −0,93% dari penutupan sebelumnya (9.082,53) | −0,93 | 10% | −0,47 |
+| Berita berbobot | skor rata-rata −1,26 dari 31 kejadian bernilai; 31% bobot bullish | −1,05 | 30% | −1,57 |
+| Futures Nasdaq-100 | +0,64% dari penutupan sebelumnya (26.492,25) | +1,28 | 20% | +1,28 |
+| Futures S&P 500 | +0,46% dari penutupan sebelumnya (7.101,25) | +1,15 | 5% | +0,29 |
+| Semikonduktor (SOX) | −1,01% dari penutupan sebelumnya (9.075,30) | −1,01 | 10% | −0,51 |
 | Yield obligasi 10 tahun | 4,851% (−3,2 bp dari sesi sebelumnya) | +0,80 | 10% | +0,40 |
-| VIX (volatilitas) | 23,67 (+1,8% dari sesi sebelumnya); VXN (Nasdaq-100) 31,04 | −1,20 | 10% | −0,60 |
-| Minyak Brent | $85,08 (+0,37% dari sesi sebelumnya) | −0,18 | 5% | −0,04 |
+| VIX (volatilitas) | 23,65 (+1,7% dari sesi sebelumnya); VXN (Nasdaq-100) 31,02 | −1,20 | 10% | −0,60 |
+| Minyak Brent | $85,07 (+0,35% dari sesi sebelumnya) | −0,17 | 5% | −0,04 |
 | Indeks dolar | +0,37% dari penutupan sebelumnya (105,90) | +0,92 | 5% | +0,23 |
 | Tren Nasdaq 5 sesi | −1,36% dalam 5 sesi; 15,2% di bawah puncak 52 minggu | −1,41 | 5% | −0,35 |
 
 ## Level hari ini
 Pivot 23.528; resistensi 23.778 / 23.967; support 23.338 / 23.088.
-Perkiraan pembukaan dari futures: 23.734 (+0,62%).
+Perkiraan pembukaan dari futures: 23.739 (+0,64%).
 Rentang wajar 1σ (VXN): 23.127 sampai 24.049.
 
 ## Berita paling berdampak
