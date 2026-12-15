@@ -1,42 +1,42 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-15T21:48:57+07:00 · sesi Selasa 15 Des (berjalan)_
+_Diperbarui 2026-12-15T21:49:57+07:00 · sesi Selasa 15 Des (berjalan)_
 
-Peluang indeks naik **42%**, turun **58%** (skor −3,0 dari ±10, keyakinan 55%, 38% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **41%**, turun **59%** (skor −3,3 dari ±10, keyakinan 64%, 58% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 **Catatan:** Volatilitas tinggi membuat arah lebih mudah berbalik
 
 ## Alasan utama
-- **Futures Nasdaq-100** (+2,00): +1,60% dari penutupan sebelumnya (26.402,00). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
-- **Semikonduktor (SOX)** (+0,73): +1,46% dari penutupan sebelumnya (9.016,12). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
-- **VIX (volatilitas)** (−0,60): 23,78 (−3,4% dari sesi sebelumnya); VXN (Nasdaq-100) 30,32. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
-- **Futures S&P 500** (+0,50): +1,17% dari penutupan sebelumnya (7.073,25). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
-- **Tren Nasdaq 5 sesi** (−0,50): −2,35% dalam 5 sesi; 15,4% di bawah puncak 52 minggu. Indeks melemah selama lima sesi terakhir, dan momentum jual cenderung berlanjut.
+- **Futures Nasdaq-100** (+2,00): +1,71% dari penutupan sebelumnya (26.432,00). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Semikonduktor (SOX)** (+0,60): +1,20% dari penutupan sebelumnya (8.992,70). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
+- **VIX (volatilitas)** (−0,60): 23,73 (−3,6% dari sesi sebelumnya); VXN (Nasdaq-100) 30,47. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
+- **Futures S&P 500** (+0,50): +1,16% dari penutupan sebelumnya (7.073,00). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
+- **Tren Nasdaq 5 sesi** (−0,50): −2,43% dalam 5 sesi; 15,4% di bawah puncak 52 minggu. Indeks melemah selama lima sesi terakhir, dan momentum jual cenderung berlanjut.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −0,29 dari 32 kejadian bernilai; 46% bobot bullish | −0,24 | 30% | −0,36 |
-| Futures Nasdaq-100 | +1,60% dari penutupan sebelumnya (26.402,00) | +2,00 | 20% | +2,00 |
-| Futures S&P 500 | +1,17% dari penutupan sebelumnya (7.073,25) | +2,00 | 5% | +0,50 |
-| Semikonduktor (SOX) | +1,46% dari penutupan sebelumnya (9.016,12) | +1,46 | 10% | +0,73 |
+| Berita berbobot | skor rata-rata −0,39 dari 31 kejadian bernilai; 45% bobot bullish | −0,32 | 30% | −0,48 |
+| Futures Nasdaq-100 | +1,71% dari penutupan sebelumnya (26.432,00) | +2,00 | 20% | +2,00 |
+| Futures S&P 500 | +1,16% dari penutupan sebelumnya (7.073,00) | +2,00 | 5% | +0,50 |
+| Semikonduktor (SOX) | +1,20% dari penutupan sebelumnya (8.992,70) | +1,20 | 10% | +0,60 |
 | Yield obligasi 10 tahun | 4,871% (+1,2 bp dari sesi sebelumnya) | −0,30 | 10% | −0,15 |
-| VIX (volatilitas) | 23,78 (−3,4% dari sesi sebelumnya); VXN (Nasdaq-100) 30,32 | −1,20 | 10% | −0,60 |
-| Minyak Brent | $82,29 (−2,94% dari sesi sebelumnya) | +1,47 | 5% | +0,37 |
-| Indeks dolar | −0,04% dari penutupan sebelumnya (105,87) | −0,10 | 5% | −0,03 |
-| Tren Nasdaq 5 sesi | −2,35% dalam 5 sesi; 15,4% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
+| VIX (volatilitas) | 23,73 (−3,6% dari sesi sebelumnya); VXN (Nasdaq-100) 30,47 | −1,20 | 10% | −0,60 |
+| Minyak Brent | $82,38 (−2,83% dari sesi sebelumnya) | +1,42 | 5% | +0,35 |
+| Indeks dolar | −0,02% dari penutupan sebelumnya (105,90) | −0,05 | 5% | −0,01 |
+| Tren Nasdaq 5 sesi | −2,43% dalam 5 sesi; 15,4% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
 
 ## Level hari ini
 Pivot 23.509; resistensi 23.713 / 24.118; support 23.105 / 22.901.
-Perkiraan pembukaan dari futures: 23.682 (+1,60%).
-Rentang wajar 1σ (VXN): 22.864 sampai 23.754.
+Perkiraan pembukaan dari futures: 23.707 (+1,71%).
+Rentang wajar 1σ (VXN): 22.861 sampai 23.756.
 
 ## Berita paling berdampak
 - **+2,4** US Futures Rise After Oracle Beat, Bitcoin Falls: Markets Wrap (Bloomberg). Laba dan panduan di atas perkiraan menaikkan estimasi laba dan sering memicu pembelian institusi. Dampak ke indeks besar bila emitennya mega-cap.
 - **−2,0** Micron's Stock May Be Heading For Another Post-Earnings Plunge (NASDAQ:MU) (Seeking Alpha). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **+2,0** Global Bond Yields Fall as Investors Await Europe’s Central-Bank Meetings (WSJ). Yield turun mengurangi tekanan diskonto pada saham growth. Jika turunnya karena lari ke aset aman saat saham jatuh, efek positifnya hanya sebagian.
-- **−1,9** Gold and bitcoin buckled in 2026 as bond yields rose. Here is how the ‘store of value’ debate is shifting. (MarketWatch). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
 - **+1,9** Oil prices fall on surplus concerns, even as Saudi Arabia cuts output (Reuters). Minyak lebih murah dan risiko Timur Tengah yang mereda meredakan inflasi, membuka ruang bagi Fed, dan menaikkan selera risiko.
-- **+1,4** Why US 10-year Treasury yields retreat after nearing 4.90% as global bond markets shift: What it means for (The Economic Times). Yield turun mengurangi tekanan diskonto pada saham growth. Jika turunnya karena lari ke aset aman saat saham jatuh, efek positifnya hanya sebagian.
+- **−1,6** CoreWeave's five-year CDS breaks above 1,400 bps on AI spending doubts, TrendForce says (Crypto Briefing). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
+- **−1,4** Buy Bitcoin After a Fed Rate Hike? History Says Look Beyond the Fed. (The Motley Fool). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−1,4** Pfizer forecasts 2027 profit below expectations (Yahoo Finance). Panduan lemah memotong estimasi laba ke depan. Mega-cap berbobot besar di indeks, jadi satu saham yang jatuh dalam bisa menyeret Nasdaq dan sentimen sektornya.
 - **−1,3** Fed Chair Warsh signals continued interest rate hikes to curb inflation (Crypto Briefing). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−1,2** Less AI Capex Means “Less Wholesale Loan Growth,” Says JPMorgan’s CFO. Jamie Dimon’s Bank Isn’t Insulated After All (TIKR.com). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
