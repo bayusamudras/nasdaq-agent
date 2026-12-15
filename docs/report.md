@@ -1,34 +1,34 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-16T00:37:03+07:00 · sesi Selasa 15 Des (berjalan)_
+_Diperbarui 2026-12-16T00:38:03+07:00 · sesi Selasa 15 Des (berjalan)_
 
-Peluang indeks naik **38%**, turun **62%** (skor −4,0 dari ±10, keyakinan 62%, 50% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **38%**, turun **62%** (skor −3,9 dari ±10, keyakinan 62%, 50% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 **Catatan:** Volatilitas tinggi membuat arah lebih mudah berbalik
 
 ## Alasan utama
-- **Futures Nasdaq-100** (+2,00): +1,12% dari penutupan sebelumnya (26.278,75). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Futures Nasdaq-100** (+2,00): +1,13% dari penutupan sebelumnya (26.282,00). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
 - **Berita berbobot** (−0,99): Skor rata-rata −0,80 dari 22 kejadian bernilai; 33% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **VIX (volatilitas)** (−0,60): 25,18 (+2,3% dari sesi sebelumnya); VXN (Nasdaq-100) 31,84. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
-- **Tren Nasdaq 5 sesi** (−0,50): −3,06% dalam 5 sesi; 16,0% di bawah puncak 52 minggu. Indeks melemah selama lima sesi terakhir, dan momentum jual cenderung berlanjut.
-- **Semikonduktor (SOX)** (+0,47): +0,95% dari penutupan sebelumnya (8.970,25). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
+- **VIX (volatilitas)** (−0,60): 25,25 (+2,6% dari sesi sebelumnya); VXN (Nasdaq-100) 31,87. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
+- **Tren Nasdaq 5 sesi** (−0,50): −3,08% dalam 5 sesi; 16,0% di bawah puncak 52 minggu. Indeks melemah selama lima sesi terakhir, dan momentum jual cenderung berlanjut.
+- **Semikonduktor (SOX)** (+0,48): +0,96% dari penutupan sebelumnya (8.971,19). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −0,80 dari 22 kejadian bernilai; 33% bobot bullish | −0,66 | 30% | −0,99 |
-| Futures Nasdaq-100 | +1,12% dari penutupan sebelumnya (26.278,75) | +2,00 | 20% | +2,00 |
-| Futures S&P 500 | +0,20% dari penutupan sebelumnya (7.005,50) | +0,50 | 5% | +0,12 |
-| Semikonduktor (SOX) | +0,95% dari penutupan sebelumnya (8.970,25) | +0,95 | 10% | +0,47 |
+| Futures Nasdaq-100 | +1,13% dari penutupan sebelumnya (26.282,00) | +2,00 | 20% | +2,00 |
+| Futures S&P 500 | +0,20% dari penutupan sebelumnya (7.006,00) | +0,50 | 5% | +0,12 |
+| Semikonduktor (SOX) | +0,96% dari penutupan sebelumnya (8.971,19) | +0,96 | 10% | +0,48 |
 | Yield obligasi 10 tahun | 4,839% (−2,0 bp dari sesi sebelumnya) | +0,50 | 10% | +0,25 |
-| VIX (volatilitas) | 25,18 (+2,3% dari sesi sebelumnya); VXN (Nasdaq-100) 31,84 | −1,20 | 10% | −0,60 |
-| Minyak Brent | $81,63 (−3,72% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
-| Indeks dolar | −0,14% dari penutupan sebelumnya (105,77) | −0,35 | 5% | −0,09 |
-| Tren Nasdaq 5 sesi | −3,06% dalam 5 sesi; 16,0% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
+| VIX (volatilitas) | 25,25 (+2,6% dari sesi sebelumnya); VXN (Nasdaq-100) 31,87 | −1,20 | 10% | −0,60 |
+| Minyak Brent | $81,65 (−3,69% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
+| Indeks dolar | −0,13% dari penutupan sebelumnya (105,78) | −0,33 | 5% | −0,08 |
+| Tren Nasdaq 5 sesi | −3,08% dalam 5 sesi; 16,0% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
 
 ## Level hari ini
 Pivot 23.509; resistensi 23.713 / 24.118; support 23.105 / 22.901.
-Perkiraan pembukaan dari futures: 23.570 (+1,12%).
-Rentang wajar 1σ (VXN): 22.841 sampai 23.776.
+Perkiraan pembukaan dari futures: 23.572 (+1,13%).
+Rentang wajar 1σ (VXN): 22.841 sampai 23.777.
 
 ## Berita paling berdampak
 - **+2,5** US Futures Rise After Oracle Beat, Bitcoin Falls: Markets Wrap (Bloomberg.com). Laba dan panduan di atas perkiraan menaikkan estimasi laba dan sering memicu pembelian institusi. Dampak ke indeks besar bila emitennya mega-cap.
