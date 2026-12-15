@@ -1,34 +1,34 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-15T22:39:21+07:00 · sesi Selasa 15 Des (berjalan)_
+_Diperbarui 2026-12-15T22:40:21+07:00 · sesi Selasa 15 Des (berjalan)_
 
-Peluang indeks naik **41%**, turun **59%** (skor −3,3 dari ±10, keyakinan 62%, 53% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **41%**, turun **59%** (skor −3,2 dari ±10, keyakinan 62%, 53% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 **Catatan:** Volatilitas tinggi membuat arah lebih mudah berbalik
 
 ## Alasan utama
-- **Futures Nasdaq-100** (+2,00): +1,14% dari penutupan sebelumnya (26.284,75). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Futures Nasdaq-100** (+2,00): +1,09% dari penutupan sebelumnya (26.270,00). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
 - **Berita berbobot** (−0,77): Skor rata-rata −0,61 dari 24 kejadian bernilai; 40% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **VIX (volatilitas)** (−0,60): 24,74 (+0,5% dari sesi sebelumnya); VXN (Nasdaq-100) 31,74. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
-- **Tren Nasdaq 5 sesi** (−0,50): −3,00% dalam 5 sesi; 15,9% di bawah puncak 52 minggu. Indeks melemah selama lima sesi terakhir, dan momentum jual cenderung berlanjut.
-- **Minyak Brent** (+0,35): $82,40 (−2,81% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
+- **VIX (volatilitas)** (−0,60): 24,78 (+0,7% dari sesi sebelumnya); VXN (Nasdaq-100) 31,89. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
+- **Tren Nasdaq 5 sesi** (−0,50): −2,93% dalam 5 sesi; 15,9% di bawah puncak 52 minggu. Indeks melemah selama lima sesi terakhir, dan momentum jual cenderung berlanjut.
+- **Minyak Brent** (+0,37): $82,29 (−2,94% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −0,61 dari 24 kejadian bernilai; 40% bobot bullish | −0,51 | 30% | −0,77 |
-| Futures Nasdaq-100 | +1,14% dari penutupan sebelumnya (26.284,75) | +2,00 | 20% | +2,00 |
-| Futures S&P 500 | +0,55% dari penutupan sebelumnya (7.030,25) | +1,38 | 5% | +0,34 |
-| Semikonduktor (SOX) | +0,45% dari penutupan sebelumnya (8.926,03) | +0,45 | 10% | +0,22 |
-| Yield obligasi 10 tahun | 4,865% (+0,6 bp dari sesi sebelumnya) | −0,15 | 10% | −0,07 |
-| VIX (volatilitas) | 24,74 (+0,5% dari sesi sebelumnya); VXN (Nasdaq-100) 31,74 | −1,20 | 10% | −0,60 |
-| Minyak Brent | $82,40 (−2,81% dari sesi sebelumnya) | +1,41 | 5% | +0,35 |
-| Indeks dolar | 0,00% dari penutupan sebelumnya (105,92) | 0,00 | 5% | 0,00 |
-| Tren Nasdaq 5 sesi | −3,00% dalam 5 sesi; 15,9% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
+| Futures Nasdaq-100 | +1,09% dari penutupan sebelumnya (26.270,00) | +2,00 | 20% | +2,00 |
+| Futures S&P 500 | +0,49% dari penutupan sebelumnya (7.025,75) | +1,22 | 5% | +0,30 |
+| Semikonduktor (SOX) | +0,54% dari penutupan sebelumnya (8.934,01) | +0,54 | 10% | +0,27 |
+| Yield obligasi 10 tahun | 4,863% (+0,4 bp dari sesi sebelumnya) | −0,10 | 10% | −0,05 |
+| VIX (volatilitas) | 24,78 (+0,7% dari sesi sebelumnya); VXN (Nasdaq-100) 31,89 | −1,20 | 10% | −0,60 |
+| Minyak Brent | $82,29 (−2,94% dari sesi sebelumnya) | +1,47 | 5% | +0,37 |
+| Indeks dolar | −0,01% dari penutupan sebelumnya (105,91) | −0,02 | 5% | −0,01 |
+| Tren Nasdaq 5 sesi | −2,93% dalam 5 sesi; 15,9% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
 
 ## Level hari ini
 Pivot 23.509; resistensi 23.713 / 24.118; support 23.105 / 22.901.
-Perkiraan pembukaan dari futures: 23.574 (+1,14%).
-Rentang wajar 1σ (VXN): 22.843 sampai 23.775.
+Perkiraan pembukaan dari futures: 23.563 (+1,09%).
+Rentang wajar 1σ (VXN): 22.840 sampai 23.777.
 
 ## Berita paling berdampak
 - **+2,4** US Futures Rise After Oracle Beat, Bitcoin Falls: Markets Wrap (Bloomberg). Laba dan panduan di atas perkiraan menaikkan estimasi laba dan sering memicu pembelian institusi. Dampak ke indeks besar bila emitennya mega-cap.
