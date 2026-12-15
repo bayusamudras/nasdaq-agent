@@ -1,34 +1,34 @@
 # Bias Nasdaq: BEARISH
-_Diperbarui 2026-12-16T01:51:34+07:00 · sesi Selasa 15 Des (berjalan)_
+_Diperbarui 2026-12-16T01:52:34+07:00 · sesi Selasa 15 Des (berjalan)_
 
-Peluang indeks naik **33%**, turun **67%** (skor −5,5 dari ±10, keyakinan 68%, 53% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **32%**, turun **68%** (skor −5,8 dari ±10, keyakinan 68%, 53% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 **Catatan:** Volatilitas tinggi membuat arah lebih mudah berbalik
 
 ## Alasan utama
 - **Berita berbobot** (−2,06): Skor rata-rata −1,65 dari 20 kejadian bernilai; 14% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Futures Nasdaq-100** (+1,56): +0,78% dari penutupan sebelumnya (26.191,00). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
-- **VIX (volatilitas)** (−0,60): 25,10 (+2,0% dari sesi sebelumnya); VXN (Nasdaq-100) 32,00. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
-- **Tren Nasdaq 5 sesi** (−0,50): −3,26% dalam 5 sesi; 16,2% di bawah puncak 52 minggu. Indeks melemah selama lima sesi terakhir, dan momentum jual cenderung berlanjut.
-- **Yield obligasi 10 tahun** (+0,43): 4,825% (−3,4 bp dari sesi sebelumnya). Yield turun, sehingga tekanan diskonto pada saham growth berkurang.
+- **Futures Nasdaq-100** (+1,36): +0,68% dari penutupan sebelumnya (26.163,25). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **VIX (volatilitas)** (−0,60): 25,06 (+1,8% dari sesi sebelumnya); VXN (Nasdaq-100) 31,99. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
+- **Tren Nasdaq 5 sesi** (−0,50): −3,27% dalam 5 sesi; 16,2% di bawah puncak 52 minggu. Indeks melemah selama lima sesi terakhir, dan momentum jual cenderung berlanjut.
+- **Yield obligasi 10 tahun** (+0,40): 4,827% (−3,2 bp dari sesi sebelumnya). Yield turun, sehingga tekanan diskonto pada saham growth berkurang.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −1,65 dari 20 kejadian bernilai; 14% bobot bullish | −1,37 | 30% | −2,06 |
-| Futures Nasdaq-100 | +0,78% dari penutupan sebelumnya (26.191,00) | +1,56 | 20% | +1,56 |
-| Futures S&P 500 | +0,02% dari penutupan sebelumnya (6.993,25) | +0,05 | 5% | +0,01 |
-| Semikonduktor (SOX) | +0,72% dari penutupan sebelumnya (8.949,91) | +0,72 | 10% | +0,36 |
-| Yield obligasi 10 tahun | 4,825% (−3,4 bp dari sesi sebelumnya) | +0,85 | 10% | +0,43 |
-| VIX (volatilitas) | 25,10 (+2,0% dari sesi sebelumnya); VXN (Nasdaq-100) 32,00 | −1,20 | 10% | −0,60 |
-| Minyak Brent | $81,52 (−3,85% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
-| Indeks dolar | −0,21% dari penutupan sebelumnya (105,69) | −0,52 | 5% | −0,13 |
-| Tren Nasdaq 5 sesi | −3,26% dalam 5 sesi; 16,2% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
+| Futures Nasdaq-100 | +0,68% dari penutupan sebelumnya (26.163,25) | +1,36 | 20% | +1,36 |
+| Futures S&P 500 | −0,04% dari penutupan sebelumnya (6.988,75) | −0,10 | 5% | −0,03 |
+| Semikonduktor (SOX) | +0,72% dari penutupan sebelumnya (8.949,76) | +0,72 | 10% | +0,36 |
+| Yield obligasi 10 tahun | 4,827% (−3,2 bp dari sesi sebelumnya) | +0,80 | 10% | +0,40 |
+| VIX (volatilitas) | 25,06 (+1,8% dari sesi sebelumnya); VXN (Nasdaq-100) 31,99 | −1,20 | 10% | −0,60 |
+| Minyak Brent | $81,43 (−3,95% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
+| Indeks dolar | −0,22% dari penutupan sebelumnya (105,69) | −0,55 | 5% | −0,14 |
+| Tren Nasdaq 5 sesi | −3,27% dalam 5 sesi; 16,2% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
 
 ## Level hari ini
 Pivot 23.509; resistensi 23.713 / 24.118; support 23.105 / 22.901.
-Perkiraan pembukaan dari futures: 23.491 (+0,78%).
-Rentang wajar 1σ (VXN): 22.839 sampai 23.779.
+Perkiraan pembukaan dari futures: 23.467 (+0,68%).
+Rentang wajar 1σ (VXN): 22.839 sampai 23.778.
 
 ## Berita paling berdampak
 - **−1,8** New Export Controls on Quantum and Semiconductor Technologies (Sandler, Travis & Rosenberg, P.A.). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
