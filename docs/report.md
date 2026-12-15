@@ -1,23 +1,23 @@
 # Bias Nasdaq: BEARISH
-_Diperbarui 2026-12-16T06:28:25+07:00 · sesi Rabu 16 Des (pra-buka)_
+_Diperbarui 2026-12-16T06:29:25+07:00 · sesi Rabu 16 Des (pra-buka)_
 
-Peluang indeks naik **27%**, turun **73%** (skor −7,1 dari ±10, keyakinan 74%, 65% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **27%**, turun **73%** (skor −7,3 dari ±10, keyakinan 74%, 65% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 **Catatan:** Volatilitas tinggi membuat arah lebih mudah berbalik
 
 ## Alasan utama
-- **Berita berbobot** (−1,64): Skor rata-rata −1,31 dari 23 kejadian bernilai; 24% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Berita berbobot** (−1,77): Skor rata-rata −1,42 dari 24 kejadian bernilai; 22% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
 - **VIX (volatilitas)** (−0,60): 25,40 (+3,2% dari sesi sebelumnya); VXN (Nasdaq-100) 32,04. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
-- **Futures Nasdaq-100** (+0,56): +0,28% dari penutupan sebelumnya (26.060,50). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
 - **Tren Nasdaq 5 sesi** (−0,50): −3,83% dalam 5 sesi; 16,7% di bawah puncak 52 minggu. Indeks melemah selama lima sesi terakhir, dan momentum jual cenderung berlanjut.
+- **Futures Nasdaq-100** (+0,48): +0,24% dari penutupan sebelumnya (26.050,50). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
 - **Minyak Brent** (+0,38): $81,92 (−3,37% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −1,31 dari 23 kejadian bernilai; 24% bobot bullish | −1,09 | 30% | −1,64 |
-| Futures Nasdaq-100 | +0,28% dari penutupan sebelumnya (26.060,50) | +0,56 | 20% | +0,56 |
-| Futures S&P 500 | −0,37% dari penutupan sebelumnya (6.965,75) | −0,92 | 5% | −0,23 |
+| Berita berbobot | skor rata-rata −1,42 dari 24 kejadian bernilai; 22% bobot bullish | −1,18 | 30% | −1,77 |
+| Futures Nasdaq-100 | +0,24% dari penutupan sebelumnya (26.050,50) | +0,48 | 20% | +0,48 |
+| Futures S&P 500 | −0,38% dari penutupan sebelumnya (6.965,25) | −0,95 | 5% | −0,24 |
 | Semikonduktor (SOX) | −0,52% dari penutupan sebelumnya (8.840,19) | −0,52 | 10% | −0,26 |
 | Yield obligasi 10 tahun | 4,839% (−2,0 bp dari sesi sebelumnya) | +0,50 | 10% | +0,25 |
 | VIX (volatilitas) | 25,40 (+3,2% dari sesi sebelumnya); VXN (Nasdaq-100) 32,04 | −1,20 | 10% | −0,60 |
@@ -27,14 +27,14 @@ Peluang indeks naik **27%**, turun **73%** (skor −7,1 dari ±10, keyakinan 74%
 
 ## Level hari ini
 Pivot 23.251; resistensi 23.399 / 23.691; support 22.959 / 22.812.
-Perkiraan pembukaan dari futures: 23.171 (+0,28%).
+Perkiraan pembukaan dari futures: 23.162 (+0,24%).
 Rentang wajar 1σ (VXN): 22.640 sampai 23.573.
 
 ## Berita paling berdampak
 - **−2,2** Stock Market Today, Dec. 15: Why Nvidia Stock Plunged Today as AMD and Broadcom Bucked the Semiconductor Sell-Off (Yahoo Finance). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,5** History Suggests This Is What Happens to Nvidia Stock After a 47% Plunge (The Globe and Mail). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,3** New Export Controls on Quantum and Semiconductor Technologies (Sandler, Travis & Rosenberg, P.A.). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
-- **−1,3** Stock Market Today, Dec. 15: Pfizer Falls After Issuing 2027 Guidance Below Wall Street Estimates (Nasdaq). Panduan lemah memotong estimasi laba ke depan. Mega-cap berbobot besar di indeks, jadi satu saham yang jatuh dalam bisa menyeret Nasdaq dan sentimen sektornya.
+- **−1,2** Stock Market Today, Dec. 15: Pfizer Falls After Issuing 2027 Guidance Below Wall Street Estimates (Nasdaq). Panduan lemah memotong estimasi laba ke depan. Mega-cap berbobot besar di indeks, jadi satu saham yang jatuh dalam bisa menyeret Nasdaq dan sentimen sektornya.
 - **−1,1** Fed's preferred gauge of inflation climbs ahead of possible rate hike (ABC News - Breaking News, Latest News and Videos). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **+1,1** Bond Traders Bet Big on December Rally Slashing 10-Year Yields (Bloomberg). Pemulihan harga menandakan pembeli masuk. Rebound setelah aksi jual besar sering tidak berlanjut tanpa katalis baru.
 - **−1,1** Fed Rate Hike to 4%-4.25%, Dot Plot Points to 2 More in 2027 (Gotrade). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
