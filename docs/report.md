@@ -1,34 +1,34 @@
 # Bias Nasdaq: BEARISH
-_Diperbarui 2026-12-16T01:56:34+07:00 · sesi Selasa 15 Des (berjalan)_
+_Diperbarui 2026-12-16T01:57:34+07:00 · sesi Selasa 15 Des (berjalan)_
 
-Peluang indeks naik **32%**, turun **68%** (skor −5,6 dari ±10, keyakinan 68%, 53% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **33%**, turun **67%** (skor −5,5 dari ±10, keyakinan 67%, 53% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 **Catatan:** Volatilitas tinggi membuat arah lebih mudah berbalik
 
 ## Alasan utama
 - **Berita berbobot** (−1,88): Skor rata-rata −1,50 dari 23 kejadian bernilai; 20% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Futures Nasdaq-100** (+1,46): +0,73% dari penutupan sebelumnya (26.176,50). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
-- **VIX (volatilitas)** (−0,60): 25,04 (+1,8% dari sesi sebelumnya); VXN (Nasdaq-100) 31,96. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
-- **Tren Nasdaq 5 sesi** (−0,50): −3,37% dalam 5 sesi; 16,3% di bawah puncak 52 minggu. Indeks melemah selama lima sesi terakhir, dan momentum jual cenderung berlanjut.
-- **Yield obligasi 10 tahun** (+0,40): 4,827% (−3,2 bp dari sesi sebelumnya). Yield turun, sehingga tekanan diskonto pada saham growth berkurang.
+- **Futures Nasdaq-100** (+1,50): +0,75% dari penutupan sebelumnya (26.181,75). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **VIX (volatilitas)** (−0,60): 25,25 (+2,6% dari sesi sebelumnya); VXN (Nasdaq-100) 32,18. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
+- **Tren Nasdaq 5 sesi** (−0,50): −3,36% dalam 5 sesi; 16,2% di bawah puncak 52 minggu. Indeks melemah selama lima sesi terakhir, dan momentum jual cenderung berlanjut.
+- **Yield obligasi 10 tahun** (+0,43): 4,825% (−3,4 bp dari sesi sebelumnya). Yield turun, sehingga tekanan diskonto pada saham growth berkurang.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −1,50 dari 23 kejadian bernilai; 20% bobot bullish | −1,25 | 30% | −1,88 |
-| Futures Nasdaq-100 | +0,73% dari penutupan sebelumnya (26.176,50) | +1,46 | 20% | +1,46 |
-| Futures S&P 500 | −0,04% dari penutupan sebelumnya (6.989,25) | −0,10 | 5% | −0,03 |
-| Semikonduktor (SOX) | +0,58% dari penutupan sebelumnya (8.937,21) | +0,58 | 10% | +0,29 |
-| Yield obligasi 10 tahun | 4,827% (−3,2 bp dari sesi sebelumnya) | +0,80 | 10% | +0,40 |
-| VIX (volatilitas) | 25,04 (+1,8% dari sesi sebelumnya); VXN (Nasdaq-100) 31,96 | −1,20 | 10% | −0,60 |
-| Minyak Brent | $81,45 (−3,93% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
+| Futures Nasdaq-100 | +0,75% dari penutupan sebelumnya (26.181,75) | +1,50 | 20% | +1,50 |
+| Futures S&P 500 | −0,02% dari penutupan sebelumnya (6.990,50) | −0,05 | 5% | −0,01 |
+| Semikonduktor (SOX) | +0,60% dari penutupan sebelumnya (8.939,80) | +0,60 | 10% | +0,30 |
+| Yield obligasi 10 tahun | 4,825% (−3,4 bp dari sesi sebelumnya) | +0,85 | 10% | +0,43 |
+| VIX (volatilitas) | 25,25 (+2,6% dari sesi sebelumnya); VXN (Nasdaq-100) 32,18 | −1,20 | 10% | −0,60 |
+| Minyak Brent | $81,48 (−3,89% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
 | Indeks dolar | −0,20% dari penutupan sebelumnya (105,70) | −0,50 | 5% | −0,12 |
-| Tren Nasdaq 5 sesi | −3,37% dalam 5 sesi; 16,3% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
+| Tren Nasdaq 5 sesi | −3,36% dalam 5 sesi; 16,2% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
 
 ## Level hari ini
 Pivot 23.509; resistensi 23.713 / 24.118; support 23.105 / 22.901.
-Perkiraan pembukaan dari futures: 23.479 (+0,73%).
-Rentang wajar 1σ (VXN): 22.839 sampai 23.778.
+Perkiraan pembukaan dari futures: 23.484 (+0,75%).
+Rentang wajar 1σ (VXN): 22.836 sampai 23.781.
 
 ## Berita paling berdampak
 - **−1,8** New Export Controls on Quantum and Semiconductor Technologies (Sandler, Travis & Rosenberg, P.A.). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
