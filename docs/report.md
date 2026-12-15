@@ -1,23 +1,23 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-15T12:05:23+07:00 · sesi Selasa 15 Des (pra-buka)_
+_Diperbarui 2026-12-15T12:06:23+07:00 · sesi Selasa 15 Des (pra-buka)_
 
-Peluang indeks naik **40%**, turun **60%** (skor −3,5 dari ±10, keyakinan 65%, 58% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **41%**, turun **59%** (skor −3,2 dari ±10, keyakinan 64%, 58% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 **Catatan:** Volatilitas tinggi membuat arah lebih mudah berbalik
 
 ## Alasan utama
-- **Berita berbobot** (−1,74): Skor rata-rata −1,39 dari 29 kejadian bernilai; 23% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Berita berbobot** (−1,60): Skor rata-rata −1,28 dari 30 kejadian bernilai; 24% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
 - **Semikonduktor (SOX)** (−1,00): −3,07% dari penutupan sebelumnya (8.886,08). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
 - **VIX (volatilitas)** (−0,60): 24,61 (+5,8% dari sesi sebelumnya); VXN (Nasdaq-100) 31,72. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
+- **Futures Nasdaq-100** (+0,50): +0,25% dari penutupan sebelumnya (26.388,00). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
 - **Tren Nasdaq 5 sesi** (−0,49): −2,17% dalam 5 sesi; 15,9% di bawah puncak 52 minggu. Indeks melemah selama lima sesi terakhir, dan momentum jual cenderung berlanjut.
-- **Futures Nasdaq-100** (+0,44): +0,22% dari penutupan sebelumnya (26.380,25). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −1,39 dari 29 kejadian bernilai; 23% bobot bullish | −1,16 | 30% | −1,74 |
-| Futures Nasdaq-100 | +0,22% dari penutupan sebelumnya (26.380,25) | +0,44 | 20% | +0,44 |
-| Futures S&P 500 | +0,48% dari penutupan sebelumnya (7.103,00) | +1,20 | 5% | +0,30 |
+| Berita berbobot | skor rata-rata −1,28 dari 30 kejadian bernilai; 24% bobot bullish | −1,07 | 30% | −1,60 |
+| Futures Nasdaq-100 | +0,25% dari penutupan sebelumnya (26.388,00) | +0,50 | 20% | +0,50 |
+| Futures S&P 500 | +0,50% dari penutupan sebelumnya (7.104,25) | +1,25 | 5% | +0,31 |
 | Semikonduktor (SOX) | −3,07% dari penutupan sebelumnya (8.886,08) | −2,00 | 10% | −1,00 |
 | Yield obligasi 10 tahun | 4,859% (−2,4 bp dari sesi sebelumnya) | +0,60 | 10% | +0,30 |
 | VIX (volatilitas) | 24,61 (+5,8% dari sesi sebelumnya); VXN (Nasdaq-100) 31,72 | −1,20 | 10% | −0,60 |
@@ -27,11 +27,10 @@ Peluang indeks naik **40%**, turun **60%** (skor −3,5 dari ±10, keyakinan 65%
 
 ## Level hari ini
 Pivot 23.509; resistensi 23.713 / 24.118; support 23.105 / 22.901.
-Perkiraan pembukaan dari futures: 23.360 (+0,22%).
+Perkiraan pembukaan dari futures: 23.367 (+0,25%).
 Rentang wajar 1σ (VXN): 22.843 sampai 23.774.
 
 ## Berita paling berdampak
-- **−2,3** Nvidia hits 19-month low as export control pressure wipes out early gains (헤럴드경제). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **+2,2** AI Stocks Under Pressure, Oil Prices Slide; US Treasury Yields Fall Across the Curve as Seven Wall Street Banks Bet on Flattening (BigGo Finance). Yield turun mengurangi tekanan diskonto pada saham growth. Jika turunnya karena lari ke aset aman saat saham jatuh, efek positifnya hanya sebagian.
 - **−1,7** Should Jensen Huang Cut Guidance? Institutional Investors Push Back: Only If NVIDIA Voluntarily Lowers Its 2027 Growth Outlook Can the Philadelphia Semiconductor Index Find a Bottom (BigGo Finance). Panduan lemah memotong estimasi laba ke depan. Mega-cap berbobot besar di indeks, jadi satu saham yang jatuh dalam bisa menyeret Nasdaq dan sentimen sektornya.
 - **−1,5** DeepSeek's Huawei Chips Challenge US AI Export Controls (Yahoo Finance). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
@@ -42,6 +41,7 @@ Rentang wajar 1σ (VXN): 22.843 sampai 23.774.
 - **−1,2** Gold price extends retreat on strong dollar, outlook for more Fed rate hikes (TradingView). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−1,2** Trump Touts Tariffs While Xi Champions Free Trade in G20 Summit (Vision Times). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,1** Nvidia Export-Control Controversy Sends New York Stocks Broadly Lower; Philadelphia Semiconductor Index Plunges 3% (BigGo Finance). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
+- **−1,1** Nvidia hits 19-month low amid U.S. political pressure over export controls (재경일보). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **+1,0** Cloudflare climbs after landing $8.6B CPU computing deal; raises guidance (Seeking Alpha). Laba dan panduan di atas perkiraan menaikkan estimasi laba dan sering memicu pembelian institusi. Dampak ke indeks besar bila emitennya mega-cap.
 
 ## Kalender risiko
