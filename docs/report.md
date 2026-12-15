@@ -1,23 +1,23 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-15T10:43:53+07:00 · sesi Selasa 15 Des (pra-buka)_
+_Diperbarui 2026-12-15T10:44:53+07:00 · sesi Selasa 15 Des (pra-buka)_
 
 Peluang indeks naik **47%**, turun **53%** (skor −1,7 dari ±10, keyakinan 62%, 61% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 **Catatan:** Volatilitas tinggi membuat arah lebih mudah berbalik
 
 ## Alasan utama
-- **Futures Nasdaq-100** (+2,00): +1,53% dari penutupan sebelumnya (26.384,50). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Futures Nasdaq-100** (+2,00): +1,51% dari penutupan sebelumnya (26.380,50). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
 - **Berita berbobot** (−1,51): Skor rata-rata −1,21 dari 25 kejadian bernilai; 26% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
 - **Semikonduktor (SOX)** (−1,00): −3,07% dari penutupan sebelumnya (8.886,08). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
 - **VIX (volatilitas)** (−0,60): 24,61 (+5,8% dari sesi sebelumnya); VXN (Nasdaq-100) 31,72. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
-- **Futures S&P 500** (+0,50): +1,50% dari penutupan sebelumnya (7.096,75). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
+- **Futures S&P 500** (+0,50): +1,51% dari penutupan sebelumnya (7.097,00). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −1,21 dari 25 kejadian bernilai; 26% bobot bullish | −1,01 | 30% | −1,51 |
-| Futures Nasdaq-100 | +1,53% dari penutupan sebelumnya (26.384,50) | +2,00 | 20% | +2,00 |
-| Futures S&P 500 | +1,50% dari penutupan sebelumnya (7.096,75) | +2,00 | 5% | +0,50 |
+| Futures Nasdaq-100 | +1,51% dari penutupan sebelumnya (26.380,50) | +2,00 | 20% | +2,00 |
+| Futures S&P 500 | +1,51% dari penutupan sebelumnya (7.097,00) | +2,00 | 5% | +0,50 |
 | Semikonduktor (SOX) | −3,07% dari penutupan sebelumnya (8.886,08) | −2,00 | 10% | −1,00 |
 | Yield obligasi 10 tahun | 4,859% (−2,4 bp dari sesi sebelumnya) | +0,60 | 10% | +0,30 |
 | VIX (volatilitas) | 24,61 (+5,8% dari sesi sebelumnya); VXN (Nasdaq-100) 31,72 | −1,20 | 10% | −0,60 |
@@ -27,13 +27,13 @@ Peluang indeks naik **47%**, turun **53%** (skor −1,7 dari ±10, keyakinan 62%
 
 ## Level hari ini
 Pivot 23.509; resistensi 23.713 / 24.118; support 23.105 / 22.901.
-Perkiraan pembukaan dari futures: 23.665 (+1,53%).
+Perkiraan pembukaan dari futures: 23.661 (+1,51%).
 Rentang wajar 1σ (VXN): 22.843 sampai 23.774.
 
 ## Berita paling berdampak
 - **+2,4** AI Stocks Under Pressure, Oil Prices Slide; US Treasury Yields Fall Across the Curve as Seven Wall Street Banks Bet on Flattening (BigGo Finance). Yield turun mengurangi tekanan diskonto pada saham growth. Jika turunnya karena lari ke aset aman saat saham jatuh, efek positifnya hanya sebagian.
 - **−1,7** Nvidia Falls Below Pre-Jensen Huang Return Price as South Korea's KOSPI Plunges More Than 3% in Early Trading, Losing 5,000 Level (BigGo Finance). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
-- **−1,7** DeepSeek's Huawei Chips Challenge US AI Export Controls (Yahoo Finance). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
+- **−1,6** DeepSeek's Huawei Chips Challenge US AI Export Controls (Yahoo Finance). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **+1,6** Credit strains and AI financing could tilt Warsh's Fed dovish, CITIC Securities says (investingLive). Peluang pelonggaran menurunkan biaya modal dan menopang valuasi saham growth.
 - **−1,5** US, China Split Over Tariffs Ahead of Trump-Xi Trade Talks at G20 (Tempo.co English). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,4** Gold price extends retreat on strong dollar, outlook for more Fed rate hikes (TradingView). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
