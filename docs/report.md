@@ -1,34 +1,34 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-15T22:17:12+07:00 · sesi Selasa 15 Des (berjalan)_
+_Diperbarui 2026-12-15T22:18:12+07:00 · sesi Selasa 15 Des (berjalan)_
 
-Peluang indeks naik **38%**, turun **62%** (skor −3,9 dari ±10, keyakinan 67%, 60% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **39%**, turun **61%** (skor −3,9 dari ±10, keyakinan 63%, 53% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 **Catatan:** Volatilitas tinggi membuat arah lebih mudah berbalik
 
 ## Alasan utama
-- **Futures Nasdaq-100** (+2,00): +1,35% dari penutupan sebelumnya (26.337,50). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Futures Nasdaq-100** (+2,00): +1,38% dari penutupan sebelumnya (26.346,50). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
 - **Berita berbobot** (−0,75): Skor rata-rata −0,60 dari 29 kejadian bernilai; 40% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **VIX (volatilitas)** (−0,60): 24,33 (−1,1% dari sesi sebelumnya); VXN (Nasdaq-100) 31,50. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
-- **Tren Nasdaq 5 sesi** (−0,50): −3,01% dalam 5 sesi; 15,9% di bawah puncak 52 minggu. Indeks melemah selama lima sesi terakhir, dan momentum jual cenderung berlanjut.
-- **Futures S&P 500** (+0,49): +0,78% dari penutupan sebelumnya (7.046,50). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
+- **VIX (volatilitas)** (−0,60): 24,30 (−1,3% dari sesi sebelumnya); VXN (Nasdaq-100) 31,47. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
+- **Futures S&P 500** (+0,50): +0,82% dari penutupan sebelumnya (7.049,00). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
+- **Tren Nasdaq 5 sesi** (−0,50): −2,89% dalam 5 sesi; 15,8% di bawah puncak 52 minggu. Indeks melemah selama lima sesi terakhir, dan momentum jual cenderung berlanjut.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −0,60 dari 29 kejadian bernilai; 40% bobot bullish | −0,50 | 30% | −0,75 |
-| Futures Nasdaq-100 | +1,35% dari penutupan sebelumnya (26.337,50) | +2,00 | 20% | +2,00 |
-| Futures S&P 500 | +0,78% dari penutupan sebelumnya (7.046,50) | +1,95 | 5% | +0,49 |
-| Semikonduktor (SOX) | +0,12% dari penutupan sebelumnya (8.896,50) | +0,12 | 10% | +0,06 |
-| Yield obligasi 10 tahun | 4,859% (0,0 bp dari sesi sebelumnya) | 0,00 | 10% | 0,00 |
-| VIX (volatilitas) | 24,33 (−1,1% dari sesi sebelumnya); VXN (Nasdaq-100) 31,50 | −1,20 | 10% | −0,60 |
-| Minyak Brent | $82,34 (−2,88% dari sesi sebelumnya) | +1,44 | 5% | +0,36 |
+| Futures Nasdaq-100 | +1,38% dari penutupan sebelumnya (26.346,50) | +2,00 | 20% | +2,00 |
+| Futures S&P 500 | +0,82% dari penutupan sebelumnya (7.049,00) | +2,00 | 5% | +0,50 |
+| Semikonduktor (SOX) | +0,38% dari penutupan sebelumnya (8.919,80) | +0,38 | 10% | +0,19 |
+| Yield obligasi 10 tahun | 4,863% (+0,4 bp dari sesi sebelumnya) | −0,10 | 10% | −0,05 |
+| VIX (volatilitas) | 24,30 (−1,3% dari sesi sebelumnya); VXN (Nasdaq-100) 31,47 | −1,20 | 10% | −0,60 |
+| Minyak Brent | $82,32 (−2,90% dari sesi sebelumnya) | +1,45 | 5% | +0,36 |
 | Indeks dolar | 0,00% dari penutupan sebelumnya (105,92) | 0,00 | 5% | 0,00 |
-| Tren Nasdaq 5 sesi | −3,01% dalam 5 sesi; 15,9% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
+| Tren Nasdaq 5 sesi | −2,89% dalam 5 sesi; 15,8% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
 
 ## Level hari ini
 Pivot 23.509; resistensi 23.713 / 24.118; support 23.105 / 22.901.
-Perkiraan pembukaan dari futures: 23.623 (+1,35%).
-Rentang wajar 1σ (VXN): 22.846 sampai 23.771.
+Perkiraan pembukaan dari futures: 23.630 (+1,38%).
+Rentang wajar 1σ (VXN): 22.847 sampai 23.771.
 
 ## Berita paling berdampak
 - **+2,5** US Futures Rise After Oracle Beat, Bitcoin Falls: Markets Wrap (Bloomberg). Laba dan panduan di atas perkiraan menaikkan estimasi laba dan sering memicu pembelian institusi. Dampak ke indeks besar bila emitennya mega-cap.
