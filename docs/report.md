@@ -1,34 +1,34 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-16T03:11:02+07:00 · sesi Selasa 15 Des (berjalan)_
+_Diperbarui 2026-12-16T03:12:02+07:00 · sesi Selasa 15 Des (berjalan)_
 
-Peluang indeks naik **36%**, turun **64%** (skor −4,5 dari ±10, keyakinan 64%, 50% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **37%**, turun **63%** (skor −4,4 dari ±10, keyakinan 63%, 50% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 **Catatan:** Volatilitas tinggi membuat arah lebih mudah berbalik
 
 ## Alasan utama
-- **Berita berbobot** (−2,23): Skor rata-rata −1,79 dari 21 kejadian bernilai; 12% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Futures Nasdaq-100** (+2,00): +1,04% dari penutupan sebelumnya (26.258,25). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
-- **VIX (volatilitas)** (−0,60): 24,51 (−0,4% dari sesi sebelumnya); VXN (Nasdaq-100) 31,64. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
-- **Semikonduktor (SOX)** (+0,54): +1,08% dari penutupan sebelumnya (8.981,91). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
-- **Tren Nasdaq 5 sesi** (−0,50): −2,95% dalam 5 sesi; 15,9% di bawah puncak 52 minggu. Indeks melemah selama lima sesi terakhir, dan momentum jual cenderung berlanjut.
+- **Futures Nasdaq-100** (+2,00): +1,07% dari penutupan sebelumnya (26.264,50). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Berita berbobot** (−1,98): Skor rata-rata −1,58 dari 22 kejadian bernilai; 16% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **VIX (volatilitas)** (−0,60): 24,50 (−0,5% dari sesi sebelumnya); VXN (Nasdaq-100) 31,67. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
+- **Tren Nasdaq 5 sesi** (−0,50): −3,06% dalam 5 sesi; 16,0% di bawah puncak 52 minggu. Indeks melemah selama lima sesi terakhir, dan momentum jual cenderung berlanjut.
+- **Semikonduktor (SOX)** (+0,45): +0,90% dari penutupan sebelumnya (8.965,92). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −1,79 dari 21 kejadian bernilai; 12% bobot bullish | −1,49 | 30% | −2,23 |
-| Futures Nasdaq-100 | +1,04% dari penutupan sebelumnya (26.258,25) | +2,00 | 20% | +2,00 |
-| Futures S&P 500 | +0,28% dari penutupan sebelumnya (7.011,25) | +0,70 | 5% | +0,18 |
-| Semikonduktor (SOX) | +1,08% dari penutupan sebelumnya (8.981,91) | +1,08 | 10% | +0,54 |
+| Berita berbobot | skor rata-rata −1,58 dari 22 kejadian bernilai; 16% bobot bullish | −1,32 | 30% | −1,98 |
+| Futures Nasdaq-100 | +1,07% dari penutupan sebelumnya (26.264,50) | +2,00 | 20% | +2,00 |
+| Futures S&P 500 | +0,30% dari penutupan sebelumnya (7.013,00) | +0,75 | 5% | +0,19 |
+| Semikonduktor (SOX) | +0,90% dari penutupan sebelumnya (8.965,92) | +0,90 | 10% | +0,45 |
 | Yield obligasi 10 tahun | 4,839% (−2,0 bp dari sesi sebelumnya) | +0,50 | 10% | +0,25 |
-| VIX (volatilitas) | 24,51 (−0,4% dari sesi sebelumnya); VXN (Nasdaq-100) 31,64 | −1,20 | 10% | −0,60 |
-| Minyak Brent | $81,81 (−3,50% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
-| Indeks dolar | −0,19% dari penutupan sebelumnya (105,72) | −0,47 | 5% | −0,12 |
-| Tren Nasdaq 5 sesi | −2,95% dalam 5 sesi; 15,9% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
+| VIX (volatilitas) | 24,50 (−0,5% dari sesi sebelumnya); VXN (Nasdaq-100) 31,67 | −1,20 | 10% | −0,60 |
+| Minyak Brent | $81,86 (−3,44% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
+| Indeks dolar | −0,18% dari penutupan sebelumnya (105,73) | −0,45 | 5% | −0,11 |
+| Tren Nasdaq 5 sesi | −3,06% dalam 5 sesi; 16,0% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
 
 ## Level hari ini
 Pivot 23.509; resistensi 23.713 / 24.118; support 23.105 / 22.901.
-Perkiraan pembukaan dari futures: 23.551 (+1,04%).
-Rentang wajar 1σ (VXN): 22.844 sampai 23.773.
+Perkiraan pembukaan dari futures: 23.558 (+1,07%).
+Rentang wajar 1σ (VXN): 22.844 sampai 23.774.
 
 ## Berita paling berdampak
 - **−1,6** New Export Controls on Quantum and Semiconductor Technologies (Sandler, Travis & Rosenberg, P.A.). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
@@ -41,8 +41,8 @@ Rentang wajar 1σ (VXN): 22.844 sampai 23.773.
 - **−1,1** Kevin Warsh’s Interest Rate Hikes Just Pushed Wall Street’s Most Famous Recession Indicator to a 2-Year Extreme (24/7 Wall St.). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−1,1** Is Oracle Stock a Hold as AI Infrastructure Capex Weighs on Cash Flow? (TradingView). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
 - **−1,0** Hormuz Shuttles Keep Oil Flowing, But at a High Cost: Bousso (EnergyNow.com). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
+- **+1,0** Why US 10-year Treasury yields retreat after nearing 4.90% as global bond markets shift: What it means for (The Economic Times). Yield turun mengurangi tekanan diskonto pada saham growth. Jika turunnya karena lari ke aset aman saat saham jatuh, efek positifnya hanya sebagian.
 - **−0,9** Fed Chair Warsh signals continued interest rate hikes to curb inflation (Crypto Briefing). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
-- **−0,9** Nvidia hits 19-month low as export control pressure wipes out early gains (헤럴드경제). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 
 ## Kalender risiko
 - 2026-12-15: PPI (sedang)
