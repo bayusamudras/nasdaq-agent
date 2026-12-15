@@ -1,34 +1,34 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-15T21:47:57+07:00 · sesi Selasa 15 Des (berjalan)_
+_Diperbarui 2026-12-15T21:48:57+07:00 · sesi Selasa 15 Des (berjalan)_
 
-Peluang indeks naik **42%**, turun **58%** (skor −2,9 dari ±10, keyakinan 50%, 27% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **42%**, turun **58%** (skor −3,0 dari ±10, keyakinan 55%, 38% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 **Catatan:** Volatilitas tinggi membuat arah lebih mudah berbalik
 
 ## Alasan utama
-- **Futures Nasdaq-100** (+2,00): +1,83% dari penutupan sebelumnya (26.462,25). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
-- **Semikonduktor (SOX)** (+0,80): +1,59% dari penutupan sebelumnya (9.027,13). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
-- **VIX (volatilitas)** (−0,60): 23,97 (−2,6% dari sesi sebelumnya); VXN (Nasdaq-100) 30,23. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
-- **Futures S&P 500** (+0,50): +1,29% dari penutupan sebelumnya (7.081,75). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
-- **Tren Nasdaq 5 sesi** (−0,50): −2,31% dalam 5 sesi; 15,3% di bawah puncak 52 minggu. Indeks melemah selama lima sesi terakhir, dan momentum jual cenderung berlanjut.
+- **Futures Nasdaq-100** (+2,00): +1,60% dari penutupan sebelumnya (26.402,00). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Semikonduktor (SOX)** (+0,73): +1,46% dari penutupan sebelumnya (9.016,12). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
+- **VIX (volatilitas)** (−0,60): 23,78 (−3,4% dari sesi sebelumnya); VXN (Nasdaq-100) 30,32. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
+- **Futures S&P 500** (+0,50): +1,17% dari penutupan sebelumnya (7.073,25). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
+- **Tren Nasdaq 5 sesi** (−0,50): −2,35% dalam 5 sesi; 15,4% di bawah puncak 52 minggu. Indeks melemah selama lima sesi terakhir, dan momentum jual cenderung berlanjut.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −0,29 dari 32 kejadian bernilai; 46% bobot bullish | −0,24 | 30% | −0,36 |
-| Futures Nasdaq-100 | +1,83% dari penutupan sebelumnya (26.462,25) | +2,00 | 20% | +2,00 |
-| Futures S&P 500 | +1,29% dari penutupan sebelumnya (7.081,75) | +2,00 | 5% | +0,50 |
-| Semikonduktor (SOX) | +1,59% dari penutupan sebelumnya (9.027,13) | +1,59 | 10% | +0,80 |
-| Yield obligasi 10 tahun | 4,867% (+0,8 bp dari sesi sebelumnya) | −0,20 | 10% | −0,10 |
-| VIX (volatilitas) | 23,97 (−2,6% dari sesi sebelumnya); VXN (Nasdaq-100) 30,23 | −1,20 | 10% | −0,60 |
-| Minyak Brent | $82,38 (−2,83% dari sesi sebelumnya) | +1,42 | 5% | +0,35 |
-| Indeks dolar | −0,04% dari penutupan sebelumnya (105,88) | −0,10 | 5% | −0,03 |
-| Tren Nasdaq 5 sesi | −2,31% dalam 5 sesi; 15,3% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
+| Futures Nasdaq-100 | +1,60% dari penutupan sebelumnya (26.402,00) | +2,00 | 20% | +2,00 |
+| Futures S&P 500 | +1,17% dari penutupan sebelumnya (7.073,25) | +2,00 | 5% | +0,50 |
+| Semikonduktor (SOX) | +1,46% dari penutupan sebelumnya (9.016,12) | +1,46 | 10% | +0,73 |
+| Yield obligasi 10 tahun | 4,871% (+1,2 bp dari sesi sebelumnya) | −0,30 | 10% | −0,15 |
+| VIX (volatilitas) | 23,78 (−3,4% dari sesi sebelumnya); VXN (Nasdaq-100) 30,32 | −1,20 | 10% | −0,60 |
+| Minyak Brent | $82,29 (−2,94% dari sesi sebelumnya) | +1,47 | 5% | +0,37 |
+| Indeks dolar | −0,04% dari penutupan sebelumnya (105,87) | −0,10 | 5% | −0,03 |
+| Tren Nasdaq 5 sesi | −2,35% dalam 5 sesi; 15,4% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
 
 ## Level hari ini
 Pivot 23.509; resistensi 23.713 / 24.118; support 23.105 / 22.901.
-Perkiraan pembukaan dari futures: 23.735 (+1,83%).
-Rentang wajar 1σ (VXN): 22.865 sampai 23.753.
+Perkiraan pembukaan dari futures: 23.682 (+1,60%).
+Rentang wajar 1σ (VXN): 22.864 sampai 23.754.
 
 ## Berita paling berdampak
 - **+2,4** US Futures Rise After Oracle Beat, Bitcoin Falls: Markets Wrap (Bloomberg). Laba dan panduan di atas perkiraan menaikkan estimasi laba dan sering memicu pembelian institusi. Dampak ke indeks besar bila emitennya mega-cap.
