@@ -1,33 +1,33 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-15T21:50:57+07:00 · sesi Selasa 15 Des (berjalan)_
+_Diperbarui 2026-12-15T21:51:57+07:00 · sesi Selasa 15 Des (berjalan)_
 
-Peluang indeks naik **41%**, turun **59%** (skor −3,3 dari ±10, keyakinan 62%, 53% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **42%**, turun **58%** (skor −3,1 dari ±10, keyakinan 64%, 58% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 **Catatan:** Volatilitas tinggi membuat arah lebih mudah berbalik
 
 ## Alasan utama
-- **Futures Nasdaq-100** (+2,00): +1,88% dari penutupan sebelumnya (26.476,50). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
-- **VIX (volatilitas)** (−0,60): 23,84 (−3,1% dari sesi sebelumnya); VXN (Nasdaq-100) 30,46. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
-- **Semikonduktor (SOX)** (+0,53): +1,06% dari penutupan sebelumnya (8.980,10). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
-- **Futures S&P 500** (+0,50): +1,26% dari penutupan sebelumnya (7.080,00). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
-- **Tren Nasdaq 5 sesi** (−0,50): −2,39% dalam 5 sesi; 15,4% di bawah puncak 52 minggu. Indeks melemah selama lima sesi terakhir, dan momentum jual cenderung berlanjut.
+- **Futures Nasdaq-100** (+2,00): +1,86% dari penutupan sebelumnya (26.469,50). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Semikonduktor (SOX)** (+0,72): +1,45% dari penutupan sebelumnya (9.015,18). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
+- **VIX (volatilitas)** (−0,60): 23,75 (−3,5% dari sesi sebelumnya); VXN (Nasdaq-100) 30,43. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
+- **Futures S&P 500** (+0,50): +1,22% dari penutupan sebelumnya (7.077,00). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
+- **Tren Nasdaq 5 sesi** (−0,50): −2,26% dalam 5 sesi; 15,3% di bawah puncak 52 minggu. Indeks melemah selama lima sesi terakhir, dan momentum jual cenderung berlanjut.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −0,39 dari 31 kejadian bernilai; 45% bobot bullish | −0,32 | 30% | −0,48 |
-| Futures Nasdaq-100 | +1,88% dari penutupan sebelumnya (26.476,50) | +2,00 | 20% | +2,00 |
-| Futures S&P 500 | +1,26% dari penutupan sebelumnya (7.080,00) | +2,00 | 5% | +0,50 |
-| Semikonduktor (SOX) | +1,06% dari penutupan sebelumnya (8.980,10) | +1,06 | 10% | +0,53 |
-| Yield obligasi 10 tahun | 4,867% (+0,8 bp dari sesi sebelumnya) | −0,20 | 10% | −0,10 |
-| VIX (volatilitas) | 23,84 (−3,1% dari sesi sebelumnya); VXN (Nasdaq-100) 30,46 | −1,20 | 10% | −0,60 |
-| Minyak Brent | $82,43 (−2,77% dari sesi sebelumnya) | +1,39 | 5% | +0,35 |
-| Indeks dolar | 0,00% dari penutupan sebelumnya (105,92) | 0,00 | 5% | 0,00 |
-| Tren Nasdaq 5 sesi | −2,39% dalam 5 sesi; 15,4% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
+| Futures Nasdaq-100 | +1,86% dari penutupan sebelumnya (26.469,50) | +2,00 | 20% | +2,00 |
+| Futures S&P 500 | +1,22% dari penutupan sebelumnya (7.077,00) | +2,00 | 5% | +0,50 |
+| Semikonduktor (SOX) | +1,45% dari penutupan sebelumnya (9.015,18) | +1,45 | 10% | +0,72 |
+| Yield obligasi 10 tahun | 4,869% (+1,0 bp dari sesi sebelumnya) | −0,25 | 10% | −0,12 |
+| VIX (volatilitas) | 23,75 (−3,5% dari sesi sebelumnya); VXN (Nasdaq-100) 30,43 | −1,20 | 10% | −0,60 |
+| Minyak Brent | $82,33 (−2,89% dari sesi sebelumnya) | +1,45 | 5% | +0,36 |
+| Indeks dolar | −0,01% dari penutupan sebelumnya (105,91) | −0,02 | 5% | −0,01 |
+| Tren Nasdaq 5 sesi | −2,26% dalam 5 sesi; 15,3% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
 
 ## Level hari ini
 Pivot 23.509; resistensi 23.713 / 24.118; support 23.105 / 22.901.
-Perkiraan pembukaan dari futures: 23.747 (+1,88%).
+Perkiraan pembukaan dari futures: 23.742 (+1,86%).
 Rentang wajar 1σ (VXN): 22.862 sampai 23.756.
 
 ## Berita paling berdampak
