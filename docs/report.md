@@ -1,34 +1,34 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-16T03:08:03+07:00 · sesi Selasa 15 Des (berjalan)_
+_Diperbarui 2026-12-16T03:09:02+07:00 · sesi Selasa 15 Des (berjalan)_
 
-Peluang indeks naik **37%**, turun **63%** (skor −4,4 dari ±10, keyakinan 64%, 50% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **37%**, turun **63%** (skor −4,3 dari ±10, keyakinan 63%, 50% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 **Catatan:** Volatilitas tinggi membuat arah lebih mudah berbalik
 
 ## Alasan utama
+- **Futures Nasdaq-100** (+1,84): +0,92% dari penutupan sebelumnya (26.227,25). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
 - **Berita berbobot** (−1,80): Skor rata-rata −1,44 dari 23 kejadian bernilai; 19% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Futures Nasdaq-100** (+1,72): +0,86% dari penutupan sebelumnya (26.212,00). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
-- **Semikonduktor (SOX)** (+0,65): +1,30% dari penutupan sebelumnya (9.001,27). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
-- **VIX (volatilitas)** (−0,60): 24,44 (−0,7% dari sesi sebelumnya); VXN (Nasdaq-100) 31,59. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
-- **Tren Nasdaq 5 sesi** (−0,50): −2,87% dalam 5 sesi; 15,8% di bawah puncak 52 minggu. Indeks melemah selama lima sesi terakhir, dan momentum jual cenderung berlanjut.
+- **Semikonduktor (SOX)** (+0,61): +1,22% dari penutupan sebelumnya (8.994,27). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
+- **VIX (volatilitas)** (−0,60): 24,47 (−0,6% dari sesi sebelumnya); VXN (Nasdaq-100) 31,58. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
+- **Tren Nasdaq 5 sesi** (−0,50): −2,90% dalam 5 sesi; 15,8% di bawah puncak 52 minggu. Indeks melemah selama lima sesi terakhir, dan momentum jual cenderung berlanjut.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −1,44 dari 23 kejadian bernilai; 19% bobot bullish | −1,20 | 30% | −1,80 |
-| Futures Nasdaq-100 | +0,86% dari penutupan sebelumnya (26.212,00) | +1,72 | 20% | +1,72 |
-| Futures S&P 500 | +0,15% dari penutupan sebelumnya (7.002,00) | +0,37 | 5% | +0,09 |
-| Semikonduktor (SOX) | +1,30% dari penutupan sebelumnya (9.001,27) | +1,30 | 10% | +0,65 |
+| Futures Nasdaq-100 | +0,92% dari penutupan sebelumnya (26.227,25) | +1,84 | 20% | +1,84 |
+| Futures S&P 500 | +0,18% dari penutupan sebelumnya (7.004,50) | +0,45 | 5% | +0,11 |
+| Semikonduktor (SOX) | +1,22% dari penutupan sebelumnya (8.994,27) | +1,22 | 10% | +0,61 |
 | Yield obligasi 10 tahun | 4,843% (−1,6 bp dari sesi sebelumnya) | +0,40 | 10% | +0,20 |
-| VIX (volatilitas) | 24,44 (−0,7% dari sesi sebelumnya); VXN (Nasdaq-100) 31,59 | −1,20 | 10% | −0,60 |
+| VIX (volatilitas) | 24,47 (−0,6% dari sesi sebelumnya); VXN (Nasdaq-100) 31,58 | −1,20 | 10% | −0,60 |
 | Minyak Brent | $81,78 (−3,54% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
-| Indeks dolar | −0,19% dari penutupan sebelumnya (105,72) | −0,47 | 5% | −0,12 |
-| Tren Nasdaq 5 sesi | −2,87% dalam 5 sesi; 15,8% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
+| Indeks dolar | −0,20% dari penutupan sebelumnya (105,71) | −0,50 | 5% | −0,12 |
+| Tren Nasdaq 5 sesi | −2,90% dalam 5 sesi; 15,8% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
 
 ## Level hari ini
 Pivot 23.509; resistensi 23.713 / 24.118; support 23.105 / 22.901.
-Perkiraan pembukaan dari futures: 23.509 (+0,86%).
-Rentang wajar 1σ (VXN): 22.845 sampai 23.773.
+Perkiraan pembukaan dari futures: 23.523 (+0,92%).
+Rentang wajar 1σ (VXN): 22.845 sampai 23.772.
 
 ## Berita paling berdampak
 - **−1,6** New Export Controls on Quantum and Semiconductor Technologies (Sandler, Travis & Rosenberg, P.A.). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
