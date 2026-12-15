@@ -1,27 +1,27 @@
-# Bias Nasdaq: NETRAL
-_Diperbarui 2026-12-15T10:35:43+07:00 · sesi Selasa 15 Des (pra-buka)_
+# Bias Nasdaq: BEARISH TIPIS
+_Diperbarui 2026-12-15T10:36:43+07:00 · sesi Selasa 15 Des (pra-buka)_
 
-Peluang indeks naik **48%**, turun **52%** (skor −1,4 dari ±10, keyakinan 61%, 61% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **47%**, turun **53%** (skor −1,6 dari ±10, keyakinan 62%, 61% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 **Catatan:** Volatilitas tinggi membuat arah lebih mudah berbalik
 
 ## Alasan utama
-- **Futures Nasdaq-100** (+2,00): +1,52% dari penutupan sebelumnya (26.381,50). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
-- **Berita berbobot** (−1,25): Skor rata-rata −0,99 dari 25 kejadian bernilai; 32% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Futures Nasdaq-100** (+2,00): +1,52% dari penutupan sebelumnya (26.382,25). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Berita berbobot** (−1,48): Skor rata-rata −1,19 dari 27 kejadian bernilai; 27% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
 - **Semikonduktor (SOX)** (−1,00): −3,07% dari penutupan sebelumnya (8.886,08). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
 - **VIX (volatilitas)** (−0,60): 24,61 (+5,8% dari sesi sebelumnya); VXN (Nasdaq-100) 31,72. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
-- **Futures S&P 500** (+0,50): +1,48% dari penutupan sebelumnya (7.095,50). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
+- **Futures S&P 500** (+0,50): +1,49% dari penutupan sebelumnya (7.095,75). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −0,99 dari 25 kejadian bernilai; 32% bobot bullish | −0,83 | 30% | −1,25 |
-| Futures Nasdaq-100 | +1,52% dari penutupan sebelumnya (26.381,50) | +2,00 | 20% | +2,00 |
-| Futures S&P 500 | +1,48% dari penutupan sebelumnya (7.095,50) | +2,00 | 5% | +0,50 |
+| Berita berbobot | skor rata-rata −1,19 dari 27 kejadian bernilai; 27% bobot bullish | −0,99 | 30% | −1,48 |
+| Futures Nasdaq-100 | +1,52% dari penutupan sebelumnya (26.382,25) | +2,00 | 20% | +2,00 |
+| Futures S&P 500 | +1,49% dari penutupan sebelumnya (7.095,75) | +2,00 | 5% | +0,50 |
 | Semikonduktor (SOX) | −3,07% dari penutupan sebelumnya (8.886,08) | −2,00 | 10% | −1,00 |
 | Yield obligasi 10 tahun | 4,859% (−2,4 bp dari sesi sebelumnya) | +0,60 | 10% | +0,30 |
 | VIX (volatilitas) | 24,61 (+5,8% dari sesi sebelumnya); VXN (Nasdaq-100) 31,72 | −1,20 | 10% | −0,60 |
-| Minyak Brent | $84,55 (−0,27% dari sesi sebelumnya) | +0,14 | 5% | +0,04 |
+| Minyak Brent | $84,51 (−0,32% dari sesi sebelumnya) | +0,16 | 5% | +0,04 |
 | Indeks dolar | +0,01% dari penutupan sebelumnya (105,93) | +0,02 | 5% | +0,01 |
 | Tren Nasdaq 5 sesi | −2,17% dalam 5 sesi; 15,9% di bawah puncak 52 minggu | −1,95 | 5% | −0,49 |
 
@@ -37,12 +37,12 @@ Rentang wajar 1σ (VXN): 22.843 sampai 23.774.
 - **+1,6** Credit strains and AI financing could tilt Warsh's Fed dovish, CITIC Securities says (investingLive). Peluang pelonggaran menurunkan biaya modal dan menopang valuasi saham growth.
 - **−1,5** US, China Split Over Tariffs Ahead of Trump-Xi Trade Talks at G20 (Tempo.co English). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,4** Gold price extends retreat on strong dollar, outlook for more Fed rate hikes (TradingView). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
-- **−1,3** Stock Market Today, Dec. 14: S&P 500 Sinks 1% as Oracle Earnings Raise the Stakes for Micron and the AI Trade (Nasdaq). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
+- **−1,3** Nvidia hits 19-month low amid U.S. political pressure over export controls (재경일보). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
+- **−1,2** Stock Market Today, Dec. 14: S&P 500 Sinks 1% as Oracle Earnings Raise the Stakes for Micron and the AI Trade (Nasdaq). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **+1,1** Cloudflare climbs after landing $8.6B CPU computing deal; raises guidance (Seeking Alpha). Laba dan panduan di atas perkiraan menaikkan estimasi laba dan sering memicu pembelian institusi. Dampak ke indeks besar bila emitennya mega-cap.
 - **−1,0** Unpacking Broadcom Earnings, Export Control Whack-a-Mole, and TSMC's November Softness｜The Circuit (finance.biggo.com). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **+0,9** Why Is Gold Falling Right Now While Treasury Yields Fall? - TalkMarkets (Howl.Link). Yield turun mengurangi tekanan diskonto pada saham growth. Jika turunnya karena lari ke aset aman saat saham jatuh, efek positifnya hanya sebagian.
 - **−0,8** Trump Touts Tariff Boom as Xi Calls for Freer Trade at G20 (Seoul Economic Daily). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
-- **−0,8** Oracle Earnings, Nvidia Scrutiny Put AI Stocks to the Test After Market Selloff (Dawan Africa). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 
 ## Kalender risiko
 - 2026-12-15: PPI (sedang)
