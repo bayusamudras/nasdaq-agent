@@ -1,34 +1,34 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-15T22:12:12+07:00 · sesi Selasa 15 Des (berjalan)_
+_Diperbarui 2026-12-15T22:13:12+07:00 · sesi Selasa 15 Des (berjalan)_
 
-Peluang indeks naik **38%**, turun **62%** (skor −3,9 dari ±10, keyakinan 64%, 53% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **39%**, turun **61%** (skor −3,9 dari ±10, keyakinan 64%, 53% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 **Catatan:** Volatilitas tinggi membuat arah lebih mudah berbalik
 
 ## Alasan utama
-- **Futures Nasdaq-100** (+2,00): +1,44% dari penutupan sebelumnya (26.360,50). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Futures Nasdaq-100** (+2,00): +1,39% dari penutupan sebelumnya (26.347,25). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
 - **Berita berbobot** (−0,80): Skor rata-rata −0,63 dari 27 kejadian bernilai; 40% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **VIX (volatilitas)** (−0,60): 24,33 (−1,1% dari sesi sebelumnya); VXN (Nasdaq-100) 31,29. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
-- **Futures S&P 500** (+0,50): +0,95% dari penutupan sebelumnya (7.058,50). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
-- **Tren Nasdaq 5 sesi** (−0,50): −2,85% dalam 5 sesi; 15,8% di bawah puncak 52 minggu. Indeks melemah selama lima sesi terakhir, dan momentum jual cenderung berlanjut.
+- **VIX (volatilitas)** (−0,60): 24,38 (−0,9% dari sesi sebelumnya); VXN (Nasdaq-100) 31,40. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
+- **Futures S&P 500** (+0,50): +0,93% dari penutupan sebelumnya (7.056,75). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
+- **Tren Nasdaq 5 sesi** (−0,50): −2,86% dalam 5 sesi; 15,8% di bawah puncak 52 minggu. Indeks melemah selama lima sesi terakhir, dan momentum jual cenderung berlanjut.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −0,63 dari 27 kejadian bernilai; 40% bobot bullish | −0,53 | 30% | −0,80 |
-| Futures Nasdaq-100 | +1,44% dari penutupan sebelumnya (26.360,50) | +2,00 | 20% | +2,00 |
-| Futures S&P 500 | +0,95% dari penutupan sebelumnya (7.058,50) | +2,00 | 5% | +0,50 |
-| Semikonduktor (SOX) | +0,45% dari penutupan sebelumnya (8.926,36) | +0,45 | 10% | +0,22 |
+| Futures Nasdaq-100 | +1,39% dari penutupan sebelumnya (26.347,25) | +2,00 | 20% | +2,00 |
+| Futures S&P 500 | +0,93% dari penutupan sebelumnya (7.056,75) | +2,00 | 5% | +0,50 |
+| Semikonduktor (SOX) | +0,45% dari penutupan sebelumnya (8.925,63) | +0,45 | 10% | +0,22 |
 | Yield obligasi 10 tahun | 4,863% (+0,4 bp dari sesi sebelumnya) | −0,10 | 10% | −0,05 |
-| VIX (volatilitas) | 24,33 (−1,1% dari sesi sebelumnya); VXN (Nasdaq-100) 31,29 | −1,20 | 10% | −0,60 |
-| Minyak Brent | $82,57 (−2,61% dari sesi sebelumnya) | +1,30 | 5% | +0,33 |
-| Indeks dolar | −0,03% dari penutupan sebelumnya (105,88) | −0,07 | 5% | −0,02 |
-| Tren Nasdaq 5 sesi | −2,85% dalam 5 sesi; 15,8% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
+| VIX (volatilitas) | 24,38 (−0,9% dari sesi sebelumnya); VXN (Nasdaq-100) 31,40 | −1,20 | 10% | −0,60 |
+| Minyak Brent | $82,50 (−2,69% dari sesi sebelumnya) | +1,34 | 5% | +0,34 |
+| Indeks dolar | −0,03% dari penutupan sebelumnya (105,89) | −0,07 | 5% | −0,02 |
+| Tren Nasdaq 5 sesi | −2,86% dalam 5 sesi; 15,8% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
 
 ## Level hari ini
 Pivot 23.509; resistensi 23.713 / 24.118; support 23.105 / 22.901.
-Perkiraan pembukaan dari futures: 23.644 (+1,44%).
-Rentang wajar 1σ (VXN): 22.849 sampai 23.768.
+Perkiraan pembukaan dari futures: 23.633 (+1,39%).
+Rentang wajar 1σ (VXN): 22.848 sampai 23.770.
 
 ## Berita paling berdampak
 - **+2,5** US Futures Rise After Oracle Beat, Bitcoin Falls: Markets Wrap (Bloomberg). Laba dan panduan di atas perkiraan menaikkan estimasi laba dan sering memicu pembelian institusi. Dampak ke indeks besar bila emitennya mega-cap.
@@ -42,7 +42,7 @@ Rentang wajar 1σ (VXN): 22.849 sampai 23.768.
 - **+1,2** IUS Beat The S&P 500 In 2026, But Its 3 Winning Bets Are Running Out Of Fuel (NASDAQ:IUS) (Seeking Alpha). Laba dan panduan di atas perkiraan menaikkan estimasi laba dan sering memicu pembelian institusi. Dampak ke indeks besar bila emitennya mega-cap.
 - **−1,2** 56% of fund managers expect a big AI spender to cut capex, BofA says (MLQ.ai). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
 - **−1,1** Nvidia hits 19-month low as export control pressure wipes out early gains (헤럴드경제). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
-- **−1,1** British Pound: BoE Rate Hike Still a Risk – Nomura (www.tmgm.com). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
+- **−1,0** British Pound: BoE Rate Hike Still a Risk – Nomura (www.tmgm.com). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 
 ## Kalender risiko
 - 2026-12-15: PPI (sedang)
