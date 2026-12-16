@@ -1,34 +1,34 @@
 # Bias Nasdaq: BULLISH TIPIS
-_Diperbarui 2026-12-16T23:49:35+07:00 · sesi Rabu 16 Des (berjalan)_
+_Diperbarui 2026-12-16T23:50:35+07:00 · sesi Rabu 16 Des (berjalan)_
 
 Peluang indeks naik **62%**, turun **38%** (skor +2,0 dari ±10, keyakinan 53%, 40% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 **Catatan:** Volatilitas tinggi membuat arah lebih mudah berbalik; Anomali berbahaya: NQ naik bersamaan dengan dolar dan yield. Korelasi normalnya terbalik, hindari memaksakan bias bullish.
 
 ## Alasan utama
-- **Futures Nasdaq-100** (+2,00): +1,57% dari penutupan sebelumnya (26.153,00). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
-- **Semikonduktor (SOX)** (+1,00): +4,06% dari penutupan sebelumnya (9.199,10). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
-- **VIX (volatilitas)** (−0,60): 25,07 (−1,3% dari sesi sebelumnya); VXN (Nasdaq-100) 32,37. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
-- **Futures S&P 500** (+0,50): +1,05% dari penutupan sebelumnya (6.971,25). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
-- **Indeks dolar** (+0,50): +0,81% dari penutupan sebelumnya (106,57). Dolar melemah, melonggarkan kondisi keuangan global.
+- **Futures Nasdaq-100** (+2,00): +1,72% dari penutupan sebelumnya (26.192,25). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Semikonduktor (SOX)** (+1,00): +4,02% dari penutupan sebelumnya (9.195,15). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
+- **VIX (volatilitas)** (−0,60): 25,08 (−1,3% dari sesi sebelumnya); VXN (Nasdaq-100) 32,35. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
+- **Futures S&P 500** (+0,50): +1,13% dari penutupan sebelumnya (6.977,00). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
+- **Indeks dolar** (+0,50): +0,80% dari penutupan sebelumnya (106,56). Dolar melemah, melonggarkan kondisi keuangan global.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −0,31 dari 27 kejadian bernilai; 45% bobot bullish | −0,26 | 30% | −0,39 |
-| Futures Nasdaq-100 | +1,57% dari penutupan sebelumnya (26.153,00) | +2,00 | 20% | +2,00 |
-| Futures S&P 500 | +1,05% dari penutupan sebelumnya (6.971,25) | +2,00 | 5% | +0,50 |
-| Semikonduktor (SOX) | +4,06% dari penutupan sebelumnya (9.199,10) | +2,00 | 10% | +1,00 |
+| Futures Nasdaq-100 | +1,72% dari penutupan sebelumnya (26.192,25) | +2,00 | 20% | +2,00 |
+| Futures S&P 500 | +1,13% dari penutupan sebelumnya (6.977,00) | +2,00 | 5% | +0,50 |
+| Semikonduktor (SOX) | +4,02% dari penutupan sebelumnya (9.195,15) | +2,00 | 10% | +1,00 |
 | Yield obligasi 10 tahun | 4,871% (+3,2 bp dari sesi sebelumnya) | −0,80 | 10% | −0,40 |
-| VIX (volatilitas) | 25,07 (−1,3% dari sesi sebelumnya); VXN (Nasdaq-100) 32,37 | −1,20 | 10% | −0,60 |
-| Minyak Brent | $84,04 (+1,05% dari sesi sebelumnya) | −0,53 | 5% | −0,13 |
-| Indeks dolar | +0,81% dari penutupan sebelumnya (106,57) | +2,00 | 5% | +0,50 |
-| Tren Nasdaq 5 sesi | −3,41% dalam 5 sesi; 16,2% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
+| VIX (volatilitas) | 25,08 (−1,3% dari sesi sebelumnya); VXN (Nasdaq-100) 32,35 | −1,20 | 10% | −0,60 |
+| Minyak Brent | $84,07 (+1,08% dari sesi sebelumnya) | −0,54 | 5% | −0,14 |
+| Indeks dolar | +0,80% dari penutupan sebelumnya (106,56) | +2,00 | 5% | +0,50 |
+| Tren Nasdaq 5 sesi | −3,42% dalam 5 sesi; 16,2% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
 
 ## Level hari ini
 Pivot 23.251; resistensi 23.399 / 23.691; support 22.959 / 22.812.
-Perkiraan pembukaan dari futures: 23.469 (+1,57%).
-Rentang wajar 1σ (VXN): 22.635 sampai 23.578.
+Perkiraan pembukaan dari futures: 23.504 (+1,72%).
+Rentang wajar 1σ (VXN): 22.636 sampai 23.577.
 
 ## Berita paling berdampak
 - **+3,0** COMMENTARY: Fed rate cuts in 2027 may be extremely under-priced (Reuters). Peluang pelonggaran menurunkan biaya modal dan menopang valuasi saham growth.
