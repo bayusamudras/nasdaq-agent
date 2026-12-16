@@ -1,34 +1,34 @@
 # Bias Nasdaq: BULLISH TIPIS
-_Diperbarui 2026-12-17T00:13:35+07:00 · sesi Rabu 16 Des (berjalan)_
+_Diperbarui 2026-12-17T00:14:35+07:00 · sesi Rabu 16 Des (berjalan)_
 
 Peluang indeks naik **62%**, turun **38%** (skor +2,0 dari ±10, keyakinan 61%, 57% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 **Catatan:** Volatilitas tinggi membuat arah lebih mudah berbalik; Anomali berbahaya: NQ naik bersamaan dengan dolar dan yield. Korelasi normalnya terbalik, hindari memaksakan bias bullish.
 
 ## Alasan utama
-- **Futures Nasdaq-100** (+2,00): +2,08% dari penutupan sebelumnya (26.283,50). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
-- **Semikonduktor (SOX)** (+1,00): +3,94% dari penutupan sebelumnya (9.188,86). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
-- **VIX (volatilitas)** (−0,60): 24,57 (−3,3% dari sesi sebelumnya); VXN (Nasdaq-100) 31,95. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
-- **Yield obligasi 10 tahun** (−0,53): 4,881% (+4,2 bp dari sesi sebelumnya). Yield naik atau berada di level tinggi, sehingga nilai kini laba teknologi tertekan.
-- **Futures S&P 500** (+0,50): +1,40% dari penutupan sebelumnya (6.995,75). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
+- **Futures Nasdaq-100** (+2,00): +2,23% dari penutupan sebelumnya (26.322,00). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Semikonduktor (SOX)** (+1,00): +4,03% dari penutupan sebelumnya (9.196,81). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
+- **VIX (volatilitas)** (−0,60): 24,52 (−3,5% dari sesi sebelumnya); VXN (Nasdaq-100) 31,93. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
+- **Yield obligasi 10 tahun** (−0,55): 4,883% (+4,4 bp dari sesi sebelumnya). Yield naik atau berada di level tinggi, sehingga nilai kini laba teknologi tertekan.
+- **Futures S&P 500** (+0,50): +1,52% dari penutupan sebelumnya (7.003,75). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −0,20 dari 30 kejadian bernilai; 48% bobot bullish | −0,17 | 30% | −0,26 |
-| Futures Nasdaq-100 | +2,08% dari penutupan sebelumnya (26.283,50) | +2,00 | 20% | +2,00 |
-| Futures S&P 500 | +1,40% dari penutupan sebelumnya (6.995,75) | +2,00 | 5% | +0,50 |
-| Semikonduktor (SOX) | +3,94% dari penutupan sebelumnya (9.188,86) | +2,00 | 10% | +1,00 |
-| Yield obligasi 10 tahun | 4,881% (+4,2 bp dari sesi sebelumnya) | −1,05 | 10% | −0,53 |
-| VIX (volatilitas) | 24,57 (−3,3% dari sesi sebelumnya); VXN (Nasdaq-100) 31,95 | −1,20 | 10% | −0,60 |
+| Futures Nasdaq-100 | +2,23% dari penutupan sebelumnya (26.322,00) | +2,00 | 20% | +2,00 |
+| Futures S&P 500 | +1,52% dari penutupan sebelumnya (7.003,75) | +2,00 | 5% | +0,50 |
+| Semikonduktor (SOX) | +4,03% dari penutupan sebelumnya (9.196,81) | +2,00 | 10% | +1,00 |
+| Yield obligasi 10 tahun | 4,883% (+4,4 bp dari sesi sebelumnya) | −1,10 | 10% | −0,55 |
+| VIX (volatilitas) | 24,52 (−3,5% dari sesi sebelumnya); VXN (Nasdaq-100) 31,93 | −1,20 | 10% | −0,60 |
 | Minyak Brent | $84,28 (+1,33% dari sesi sebelumnya) | −0,67 | 5% | −0,17 |
-| Indeks dolar | +0,79% dari penutupan sebelumnya (106,56) | +1,98 | 5% | +0,49 |
-| Tren Nasdaq 5 sesi | −3,39% dalam 5 sesi; 16,1% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
+| Indeks dolar | +0,79% dari penutupan sebelumnya (106,55) | +1,98 | 5% | +0,49 |
+| Tren Nasdaq 5 sesi | −3,37% dalam 5 sesi; 16,1% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
 
 ## Level hari ini
 Pivot 23.251; resistensi 23.399 / 23.691; support 22.959 / 22.812.
-Perkiraan pembukaan dari futures: 23.587 (+2,08%).
-Rentang wajar 1σ (VXN): 22.641 sampai 23.571.
+Perkiraan pembukaan dari futures: 23.622 (+2,23%).
+Rentang wajar 1σ (VXN): 22.642 sampai 23.571.
 
 ## Berita paling berdampak
 - **+2,9** COMMENTARY: Fed rate cuts in 2027 may be extremely under-priced (Reuters). Peluang pelonggaran menurunkan biaya modal dan menopang valuasi saham growth.
