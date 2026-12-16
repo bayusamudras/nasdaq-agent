@@ -1,34 +1,34 @@
 # Bias Nasdaq: NETRAL
-_Diperbarui 2026-12-17T00:01:35+07:00 · sesi Rabu 16 Des (berjalan)_
+_Diperbarui 2026-12-17T00:02:35+07:00 · sesi Rabu 16 Des (berjalan)_
 
 Peluang indeks naik **60%**, turun **40%** (skor +1,4 dari ±10, keyakinan 59%, 57% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 **Catatan:** Volatilitas tinggi membuat arah lebih mudah berbalik
 
 ## Alasan utama
-- **Futures Nasdaq-100** (+2,00): +2,04% dari penutupan sebelumnya (26.274,50). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
-- **Semikonduktor (SOX)** (+1,00): +3,93% dari penutupan sebelumnya (9.188,00). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
-- **VIX (volatilitas)** (−0,60): 24,56 (−3,3% dari sesi sebelumnya); VXN (Nasdaq-100) 31,96. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
-- **Yield obligasi 10 tahun** (−0,53): 4,881% (+4,2 bp dari sesi sebelumnya). Yield naik atau berada di level tinggi, sehingga nilai kini laba teknologi tertekan.
-- **Futures S&P 500** (+0,50): +1,34% dari penutupan sebelumnya (6.991,25). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
+- **Futures Nasdaq-100** (+2,00): +1,99% dari penutupan sebelumnya (26.261,00). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Semikonduktor (SOX)** (+1,00): +3,87% dari penutupan sebelumnya (9.182,60). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
+- **VIX (volatilitas)** (−0,60): 24,45 (−3,7% dari sesi sebelumnya); VXN (Nasdaq-100) 31,85. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
+- **Yield obligasi 10 tahun** (−0,55): 4,883% (+4,4 bp dari sesi sebelumnya). Yield naik atau berada di level tinggi, sehingga nilai kini laba teknologi tertekan.
+- **Futures S&P 500** (+0,50): +1,33% dari penutupan sebelumnya (6.990,75). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −0,13 dari 28 kejadian bernilai; 48% bobot bullish | −0,11 | 30% | −0,17 |
-| Futures Nasdaq-100 | +2,04% dari penutupan sebelumnya (26.274,50) | +2,00 | 20% | +2,00 |
-| Futures S&P 500 | +1,34% dari penutupan sebelumnya (6.991,25) | +2,00 | 5% | +0,50 |
-| Semikonduktor (SOX) | +3,93% dari penutupan sebelumnya (9.188,00) | +2,00 | 10% | +1,00 |
-| Yield obligasi 10 tahun | 4,881% (+4,2 bp dari sesi sebelumnya) | −1,05 | 10% | −0,53 |
-| VIX (volatilitas) | 24,56 (−3,3% dari sesi sebelumnya); VXN (Nasdaq-100) 31,96 | −1,20 | 10% | −0,60 |
-| Minyak Brent | $84,15 (+1,18% dari sesi sebelumnya) | −0,59 | 5% | −0,15 |
-| Indeks dolar | +0,77% dari penutupan sebelumnya (106,54) | +1,93 | 5% | +0,48 |
-| Tren Nasdaq 5 sesi | −3,43% dalam 5 sesi; 16,2% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
+| Berita berbobot | skor rata-rata −0,15 dari 28 kejadian bernilai; 49% bobot bullish | −0,12 | 30% | −0,18 |
+| Futures Nasdaq-100 | +1,99% dari penutupan sebelumnya (26.261,00) | +2,00 | 20% | +2,00 |
+| Futures S&P 500 | +1,33% dari penutupan sebelumnya (6.990,75) | +2,00 | 5% | +0,50 |
+| Semikonduktor (SOX) | +3,87% dari penutupan sebelumnya (9.182,60) | +2,00 | 10% | +1,00 |
+| Yield obligasi 10 tahun | 4,883% (+4,4 bp dari sesi sebelumnya) | −1,10 | 10% | −0,55 |
+| VIX (volatilitas) | 24,45 (−3,7% dari sesi sebelumnya); VXN (Nasdaq-100) 31,85 | −1,20 | 10% | −0,60 |
+| Minyak Brent | $84,13 (+1,15% dari sesi sebelumnya) | −0,57 | 5% | −0,14 |
+| Indeks dolar | +0,78% dari penutupan sebelumnya (106,54) | +1,95 | 5% | +0,49 |
+| Tren Nasdaq 5 sesi | −3,44% dalam 5 sesi; 16,2% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
 
 ## Level hari ini
 Pivot 23.251; resistensi 23.399 / 23.691; support 22.959 / 22.812.
-Perkiraan pembukaan dari futures: 23.578 (+2,04%).
-Rentang wajar 1σ (VXN): 22.641 sampai 23.572.
+Perkiraan pembukaan dari futures: 23.566 (+1,99%).
+Rentang wajar 1σ (VXN): 22.643 sampai 23.570.
 
 ## Berita paling berdampak
 - **+3,0** COMMENTARY: Fed rate cuts in 2027 may be extremely under-priced (Reuters). Peluang pelonggaran menurunkan biaya modal dan menopang valuasi saham growth.
