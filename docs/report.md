@@ -1,26 +1,26 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-16T17:55:58+07:00 · sesi Rabu 16 Des (pra-buka)_
+_Diperbarui 2026-12-16T17:56:59+07:00 · sesi Rabu 16 Des (pra-buka)_
 
 Peluang indeks naik **40%**, turun **60%** (skor −3,4 dari ±10, keyakinan 63%, 55% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 **Catatan:** Volatilitas tinggi membuat arah lebih mudah berbalik
 
 ## Alasan utama
-- **Futures Nasdaq-100** (+2,00): +1,85% dari penutupan sebelumnya (26.224,25). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Futures Nasdaq-100** (+2,00): +1,85% dari penutupan sebelumnya (26.225,75). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
 - **Berita berbobot** (−1,53): Skor rata-rata −1,22 dari 28 kejadian bernilai; 26% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
 - **Semikonduktor (SOX)** (−1,00): −3,57% dari penutupan sebelumnya (8.840,19). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
-- **VIX (volatilitas)** (−0,60): 24,61 (0,0% dari sesi sebelumnya); VXN (Nasdaq-100) 32,04. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
+- **VIX (volatilitas)** (−0,60): 24,64 (+0,1% dari sesi sebelumnya); VXN (Nasdaq-100) 32,04. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
 - **Yield obligasi 10 tahun** (+0,55): 4,839% (−4,4 bp dari sesi sebelumnya). Yield turun, sehingga tekanan diskonto pada saham growth berkurang.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −1,22 dari 28 kejadian bernilai; 26% bobot bullish | −1,02 | 30% | −1,53 |
-| Futures Nasdaq-100 | +1,85% dari penutupan sebelumnya (26.224,25) | +2,00 | 20% | +2,00 |
-| Futures S&P 500 | +1,32% dari penutupan sebelumnya (6.990,00) | +2,00 | 5% | +0,50 |
+| Futures Nasdaq-100 | +1,85% dari penutupan sebelumnya (26.225,75) | +2,00 | 20% | +2,00 |
+| Futures S&P 500 | +1,33% dari penutupan sebelumnya (6.990,50) | +2,00 | 5% | +0,50 |
 | Semikonduktor (SOX) | −3,57% dari penutupan sebelumnya (8.840,19) | −2,00 | 10% | −1,00 |
 | Yield obligasi 10 tahun | 4,839% (−4,4 bp dari sesi sebelumnya) | +1,10 | 10% | +0,55 |
-| VIX (volatilitas) | 24,61 (0,0% dari sesi sebelumnya); VXN (Nasdaq-100) 32,04 | −1,20 | 10% | −0,60 |
+| VIX (volatilitas) | 24,64 (+0,1% dari sesi sebelumnya); VXN (Nasdaq-100) 32,04 | −1,20 | 10% | −0,60 |
 | Minyak Brent | $82,54 (−0,76% dari sesi sebelumnya) | +0,38 | 5% | +0,10 |
 | Indeks dolar | +0,36% dari penutupan sebelumnya (106,30) | +0,90 | 5% | +0,22 |
 | Tren Nasdaq 5 sesi | −2,17% dalam 5 sesi; 15,9% di bawah puncak 52 minggu | −1,95 | 5% | −0,49 |
@@ -40,7 +40,7 @@ Rentang wajar 1σ (VXN): 22.838 sampai 23.779.
 - **−1,0** Stock Market Today, Dec. 15: Why Nvidia Stock Plunged Today as AMD and Broadcom Bucked the Semiconductor Sell-Off (Yahoo Finance). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **+0,9** U.S. Treasury Yields Decline Following Mixed Wholesale Price Data (WSJ). Yield turun mengurangi tekanan diskonto pada saham growth. Jika turunnya karena lari ke aset aman saat saham jatuh, efek positifnya hanya sebagian.
 - **−0,9** Core PPI Tops Forecasts as Rate-Hike Signals Mount; Dow Plunges 786 Points, Nvidia Hits New Yearly Low (BigGo Finance). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
-- **+0,9** British Pound slips as weak jobs data weighs; traders await UK CPI inflation release (www.tmgm.com). Data kerja yang lebih lemah mengurangi peluang kenaikan suku bunga sehingga baik bagi valuasi. Efeknya terbatas jika terlalu lemah dan memicu kekhawatiran resesi. Penyesuaian rezim: rezim sensitif suku bunga, sehingga bobot dan arahnya disesuaikan.
+- **+0,8** British Pound slips as weak jobs data weighs; traders await UK CPI inflation release (www.tmgm.com). Data kerja yang lebih lemah mengurangi peluang kenaikan suku bunga sehingga baik bagi valuasi. Efeknya terbatas jika terlalu lemah dan memicu kekhawatiran resesi. Penyesuaian rezim: rezim sensitif suku bunga, sehingga bobot dan arahnya disesuaikan.
 - **−0,7** History Suggests This Is What Happens to Nvidia Stock After a 47% Plunge (Nasdaq). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−0,7** Opinion | Trump tariffs merely rerouted US dependence on China (South China Morning Post). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 
