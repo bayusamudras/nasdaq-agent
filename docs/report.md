@@ -1,9 +1,9 @@
 # Bias Nasdaq: BULLISH TIPIS
-_Diperbarui 2026-12-17T05:36:00+07:00 · sesi Kamis 17 Des (pra-buka)_
+_Diperbarui 2026-12-17T05:37:00+07:00 · sesi Kamis 17 Des (pra-buka)_
 
 Peluang indeks naik **62%**, turun **38%** (skor +2,0 dari ±10, keyakinan 61%, 57% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
-**Catatan:** Volatilitas tinggi membuat arah lebih mudah berbalik; Anomali fundamental: berita positif, tetapi yield obligasi naik. NQ berisiko tertekan.
+**Catatan:** Volatilitas tinggi membuat arah lebih mudah berbalik; Anomali berbahaya: NQ naik bersamaan dengan dolar dan yield. Korelasi normalnya terbalik, hindari memaksakan bias bullish.
 
 ## Alasan utama
 - **Futures Nasdaq-100** (+2,00): +3,17% dari penutupan sebelumnya (26.564,00). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
@@ -15,7 +15,7 @@ Peluang indeks naik **62%**, turun **38%** (skor +2,0 dari ±10, keyakinan 61%, 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −0,18 dari 34 kejadian bernilai; 52% bobot bullish | −0,15 | 30% | −0,22 |
+| Berita berbobot | skor rata-rata −0,24 dari 34 kejadian bernilai; 51% bobot bullish | −0,20 | 30% | −0,30 |
 | Futures Nasdaq-100 | +3,17% dari penutupan sebelumnya (26.564,00) | +2,00 | 20% | +2,00 |
 | Futures S&P 500 | +2,06% dari penutupan sebelumnya (7.041,00) | +2,00 | 5% | +0,50 |
 | Semikonduktor (SOX) | +5,99% dari penutupan sebelumnya (9.369,93) | +2,00 | 10% | +1,00 |
@@ -42,7 +42,7 @@ Rentang wajar 1σ (VXN): 22.998 sampai 23.899.
 - **−1,1** 10-year Treasury yield rises to 4.899% as retail sales come in flat (PrimeXBT). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
 - **+0,9** US stocks rally, powered by tech shares (Reuters). Pemulihan harga menandakan pembeli masuk. Rebound setelah aksi jual besar sering tidak berlanjut tanpa katalis baru.
 - **+0,9** Stock Market Today, Dec. 16: Stocks Rebound as Chipmakers Rally on U.S.-China Trade Hopes (The Motley Fool). Pemulihan harga menandakan pembeli masuk. Rebound setelah aksi jual besar sering tidak berlanjut tanpa katalis baru.
-- **+0,9** US Market Wrap: Tech rebounds ahead of Micron earnings (Newsquawk). Pemulihan harga menandakan pembeli masuk. Rebound setelah aksi jual besar sering tidak berlanjut tanpa katalis baru.
+- **+0,8** US Market Wrap: Tech rebounds ahead of Micron earnings (Newsquawk). Pemulihan harga menandakan pembeli masuk. Rebound setelah aksi jual besar sering tidak berlanjut tanpa katalis baru.
 
 ## Kalender risiko
 - 2026-12-16: Penjualan ritel (sedang)
