@@ -1,37 +1,38 @@
 # Bias Nasdaq: BULLISH TIPIS
-_Diperbarui 2026-12-16T21:35:44+07:00 · sesi Rabu 16 Des (berjalan)_
+_Diperbarui 2026-12-16T21:36:44+07:00 · sesi Rabu 16 Des (berjalan)_
 
 Peluang indeks naik **62%**, turun **38%** (skor +2,0 dari ±10, keyakinan 53%, 40% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 **Catatan:** Volatilitas tinggi membuat arah lebih mudah berbalik; Anomali berbahaya: NQ naik bersamaan dengan dolar dan yield. Korelasi normalnya terbalik, hindari memaksakan bias bullish.
 
 ## Alasan utama
-- **Futures Nasdaq-100** (+2,00): +2,40% dari penutupan sebelumnya (26.365,50). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
-- **Semikonduktor (SOX)** (+1,00): +5,25% dari penutupan sebelumnya (9.303,89). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
-- **Berita berbobot** (−0,70): Skor rata-rata −0,57 dari 29 kejadian bernilai; 38% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **VIX (volatilitas)** (−0,60): 24,52 (−3,5% dari sesi sebelumnya); VXN (Nasdaq-100) 32,04. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
-- **Futures S&P 500** (+0,50): +1,39% dari penutupan sebelumnya (6.995,00). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
+- **Futures Nasdaq-100** (+2,00): +2,41% dari penutupan sebelumnya (26.368,25). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Semikonduktor (SOX)** (+1,00): +5,35% dari penutupan sebelumnya (9.313,04). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
+- **Berita berbobot** (−0,84): Skor rata-rata −0,67 dari 29 kejadian bernilai; 36% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **VIX (volatilitas)** (−0,60): 24,49 (−3,6% dari sesi sebelumnya); VXN (Nasdaq-100) 32,04. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
+- **Futures S&P 500** (+0,50): +1,42% dari penutupan sebelumnya (6.996,75). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −0,57 dari 29 kejadian bernilai; 38% bobot bullish | −0,47 | 30% | −0,70 |
-| Futures Nasdaq-100 | +2,40% dari penutupan sebelumnya (26.365,50) | +2,00 | 20% | +2,00 |
-| Futures S&P 500 | +1,39% dari penutupan sebelumnya (6.995,00) | +2,00 | 5% | +0,50 |
-| Semikonduktor (SOX) | +5,25% dari penutupan sebelumnya (9.303,89) | +2,00 | 10% | +1,00 |
+| Berita berbobot | skor rata-rata −0,67 dari 29 kejadian bernilai; 36% bobot bullish | −0,56 | 30% | −0,84 |
+| Futures Nasdaq-100 | +2,41% dari penutupan sebelumnya (26.368,25) | +2,00 | 20% | +2,00 |
+| Futures S&P 500 | +1,42% dari penutupan sebelumnya (6.996,75) | +2,00 | 5% | +0,50 |
+| Semikonduktor (SOX) | +5,35% dari penutupan sebelumnya (9.313,04) | +2,00 | 10% | +1,00 |
 | Yield obligasi 10 tahun | 4,871% (+3,2 bp dari sesi sebelumnya) | −0,80 | 10% | −0,40 |
-| VIX (volatilitas) | 24,52 (−3,5% dari sesi sebelumnya); VXN (Nasdaq-100) 32,04 | −1,20 | 10% | −0,60 |
-| Minyak Brent | $83,90 (+0,88% dari sesi sebelumnya) | −0,44 | 5% | −0,11 |
+| VIX (volatilitas) | 24,49 (−3,6% dari sesi sebelumnya); VXN (Nasdaq-100) 32,04 | −1,20 | 10% | −0,60 |
+| Minyak Brent | $83,89 (+0,87% dari sesi sebelumnya) | −0,43 | 5% | −0,11 |
 | Indeks dolar | +0,55% dari penutupan sebelumnya (106,30) | +1,38 | 5% | +0,34 |
-| Tren Nasdaq 5 sesi | −3,06% dalam 5 sesi; 15,9% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
+| Tren Nasdaq 5 sesi | −3,16% dalam 5 sesi; 15,9% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
 
 ## Level hari ini
 Pivot 23.251; resistensi 23.399 / 23.691; support 22.959 / 22.812.
-Perkiraan pembukaan dari futures: 23.661 (+2,40%).
+Perkiraan pembukaan dari futures: 23.663 (+2,41%).
 Rentang wajar 1σ (VXN): 22.640 sampai 23.573.
 
 ## Berita paling berdampak
 - **+2,9** COMMENTARY: Fed rate cuts in 2027 may be extremely under-priced (Reuters). Peluang pelonggaran menurunkan biaya modal dan menopang valuasi saham growth.
+- **−1,7** Pfizer's $5 Billion Patent Cliff Bites As 2027 Guidance Disappoints (NYSE:PFE) (Seeking Alpha). Panduan lemah memotong estimasi laba ke depan. Mega-cap berbobot besar di indeks, jadi satu saham yang jatuh dalam bisa menyeret Nasdaq dan sentimen sektornya.
 - **+1,5** U.S. Treasury Yields Steady, Eurozone Yields Fall After Soft PMI Data (WSJ). Yield turun mengurangi tekanan diskonto pada saham growth. Jika turunnya karena lari ke aset aman saat saham jatuh, efek positifnya hanya sebagian.
 - **−1,2** 10-year Treasury yield rises as investors weigh retail sales data, stock market moves (CNBC). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
 - **+1,2** US Stock Market Today: S&P 500 Futures Rebound On Fed Tightening And Retail Test (Yahoo Finance). Pemulihan harga menandakan pembeli masuk. Rebound setelah aksi jual besar sering tidak berlanjut tanpa katalis baru.
@@ -42,7 +43,6 @@ Rentang wajar 1σ (VXN): 22.640 sampai 23.573.
 - **−1,0** US 10-year Treasury yield holds at 4.84% as investors seek safety amid stock market sell-off | Hindustan Times (Hindustan Times). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−0,8** Chip Stocks Lead Rebound Bid as $4 Trillion December Rout Tests AI Trade (BigGo Finance). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−0,8** Trump and Xi meet for 2½ hours before Jan 10 tariff deadline (Nation Thailand). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
-- **+0,8** $100 Billion for Buybacks Would Be “a Big Deal,” per Jim Lebenthal. At 4x Earnings, Micron’s Share Count Could Melt (TIKR.com). Buyback mengurangi jumlah saham beredar dan menopang laba per saham. Stock split memperluas basis investor ritel.
 
 ## Kalender risiko
 - 2026-12-16: Penjualan ritel (sedang)
