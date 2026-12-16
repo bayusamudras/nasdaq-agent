@@ -1,33 +1,33 @@
 # Bias Nasdaq: BULLISH TIPIS
-_Diperbarui 2026-12-17T00:11:35+07:00 · sesi Rabu 16 Des (berjalan)_
+_Diperbarui 2026-12-17T00:12:35+07:00 · sesi Rabu 16 Des (berjalan)_
 
 Peluang indeks naik **62%**, turun **38%** (skor +2,0 dari ±10, keyakinan 61%, 57% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 **Catatan:** Volatilitas tinggi membuat arah lebih mudah berbalik; Anomali berbahaya: NQ naik bersamaan dengan dolar dan yield. Korelasi normalnya terbalik, hindari memaksakan bias bullish.
 
 ## Alasan utama
-- **Futures Nasdaq-100** (+2,00): +2,08% dari penutupan sebelumnya (26.284,25). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
-- **Semikonduktor (SOX)** (+1,00): +4,07% dari penutupan sebelumnya (9.199,87). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
-- **VIX (volatilitas)** (−0,60): 24,55 (−3,4% dari sesi sebelumnya); VXN (Nasdaq-100) 31,90. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
-- **Yield obligasi 10 tahun** (−0,53): 4,881% (+4,2 bp dari sesi sebelumnya). Yield naik atau berada di level tinggi, sehingga nilai kini laba teknologi tertekan.
-- **Futures S&P 500** (+0,50): +1,40% dari penutupan sebelumnya (6.995,25). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
+- **Futures Nasdaq-100** (+2,00): +2,06% dari penutupan sebelumnya (26.279,25). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Semikonduktor (SOX)** (+1,00): +3,95% dari penutupan sebelumnya (9.189,72). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
+- **VIX (volatilitas)** (−0,60): 24,54 (−3,4% dari sesi sebelumnya); VXN (Nasdaq-100) 31,92. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
+- **Yield obligasi 10 tahun** (−0,55): 4,883% (+4,4 bp dari sesi sebelumnya). Yield naik atau berada di level tinggi, sehingga nilai kini laba teknologi tertekan.
+- **Futures S&P 500** (+0,50): +1,39% dari penutupan sebelumnya (6.995,00). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −0,27 dari 31 kejadian bernilai; 46% bobot bullish | −0,22 | 30% | −0,33 |
-| Futures Nasdaq-100 | +2,08% dari penutupan sebelumnya (26.284,25) | +2,00 | 20% | +2,00 |
-| Futures S&P 500 | +1,40% dari penutupan sebelumnya (6.995,25) | +2,00 | 5% | +0,50 |
-| Semikonduktor (SOX) | +4,07% dari penutupan sebelumnya (9.199,87) | +2,00 | 10% | +1,00 |
-| Yield obligasi 10 tahun | 4,881% (+4,2 bp dari sesi sebelumnya) | −1,05 | 10% | −0,53 |
-| VIX (volatilitas) | 24,55 (−3,4% dari sesi sebelumnya); VXN (Nasdaq-100) 31,90 | −1,20 | 10% | −0,60 |
-| Minyak Brent | $84,27 (+1,32% dari sesi sebelumnya) | −0,66 | 5% | −0,17 |
-| Indeks dolar | +0,80% dari penutupan sebelumnya (106,56) | +2,00 | 5% | +0,50 |
-| Tren Nasdaq 5 sesi | −3,39% dalam 5 sesi; 16,1% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
+| Berita berbobot | skor rata-rata −0,20 dari 30 kejadian bernilai; 48% bobot bullish | −0,17 | 30% | −0,26 |
+| Futures Nasdaq-100 | +2,06% dari penutupan sebelumnya (26.279,25) | +2,00 | 20% | +2,00 |
+| Futures S&P 500 | +1,39% dari penutupan sebelumnya (6.995,00) | +2,00 | 5% | +0,50 |
+| Semikonduktor (SOX) | +3,95% dari penutupan sebelumnya (9.189,72) | +2,00 | 10% | +1,00 |
+| Yield obligasi 10 tahun | 4,883% (+4,4 bp dari sesi sebelumnya) | −1,10 | 10% | −0,55 |
+| VIX (volatilitas) | 24,54 (−3,4% dari sesi sebelumnya); VXN (Nasdaq-100) 31,92 | −1,20 | 10% | −0,60 |
+| Minyak Brent | $84,28 (+1,33% dari sesi sebelumnya) | −0,67 | 5% | −0,17 |
+| Indeks dolar | +0,79% dari penutupan sebelumnya (106,56) | +1,98 | 5% | +0,49 |
+| Tren Nasdaq 5 sesi | −3,38% dalam 5 sesi; 16,1% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
 
 ## Level hari ini
 Pivot 23.251; resistensi 23.399 / 23.691; support 22.959 / 22.812.
-Perkiraan pembukaan dari futures: 23.587 (+2,08%).
+Perkiraan pembukaan dari futures: 23.582 (+2,06%).
 Rentang wajar 1σ (VXN): 22.642 sampai 23.571.
 
 ## Berita paling berdampak
@@ -39,10 +39,10 @@ Rentang wajar 1σ (VXN): 22.642 sampai 23.571.
 - **−1,5** Why are investors rushing to US Treasury bonds amid stock market sell-off? 10-year yield holds near 4.84% (The Economic Times). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,2** Oil rises on Iran blockade challenge, tanker attacks off Iraq and Saudi Arabia (Al-Monitor). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
 - **+1,2** [Nordson Q4 2026 Earnings Call] Nordson Posts Record Q4 Sales of $848 Million, EPS of $3.52; Backlog Jumps 36% to $815 Million as Fiscal 2027 Guidance Tops Estimates (BigGo Finance). Laba dan panduan di atas perkiraan menaikkan estimasi laba dan sering memicu pembelian institusi. Dampak ke indeks besar bila emitennya mega-cap.
-- **−1,1** Stock market wipes out 2026 gains. Trump says this is to blame (PennLive.com). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,1** Treasury Yields Rose As Stocks And Oil Found Their Footing (Finimize). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
 - **−1,0** 10-year Treasury yield rises as investors weigh retail sales data, stock market moves (CNBC). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
 - **+1,0** China, US agree to cooperate in semiconductor sector, Xinhua reports; chip stocks rally (NVDA) (Seeking Alpha). Pemulihan harga menandakan pembeli masuk. Rebound setelah aksi jual besar sering tidak berlanjut tanpa katalis baru.
+- **−0,9** “The Bid That Carried This Stock for Six Weeks Is Gone”: Tesla Sinks 11% in a Month as SpaceX Talks End (TIKR.com). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 
 ## Kalender risiko
 - 2026-12-16: Penjualan ritel (sedang)
