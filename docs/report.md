@@ -1,9 +1,9 @@
 # Bias Nasdaq: BULLISH TIPIS
-_Diperbarui 2026-12-17T05:40:00+07:00 · sesi Kamis 17 Des (pra-buka)_
+_Diperbarui 2026-12-17T05:41:00+07:00 · sesi Kamis 17 Des (pra-buka)_
 
 Peluang indeks naik **62%**, turun **38%** (skor +2,0 dari ±10, keyakinan 61%, 57% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
-**Catatan:** Volatilitas tinggi membuat arah lebih mudah berbalik; Anomali fundamental: berita positif, tetapi yield obligasi naik. NQ berisiko tertekan.
+**Catatan:** Volatilitas tinggi membuat arah lebih mudah berbalik; Anomali berbahaya: NQ naik bersamaan dengan dolar dan yield. Korelasi normalnya terbalik, hindari memaksakan bias bullish.
 
 ## Alasan utama
 - **Futures Nasdaq-100** (+2,00): +3,17% dari penutupan sebelumnya (26.564,00). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
@@ -22,7 +22,7 @@ Peluang indeks naik **62%**, turun **38%** (skor +2,0 dari ±10, keyakinan 61%, 
 | Yield obligasi 10 tahun | 4,895% (+5,6 bp dari sesi sebelumnya) | −1,40 | 10% | −0,70 |
 | VIX (volatilitas) | 23,77 (−6,4% dari sesi sebelumnya); VXN (Nasdaq-100) 30,50 | −1,20 | 10% | −0,60 |
 | Minyak Brent | $84,89 (+2,07% dari sesi sebelumnya) | −1,03 | 5% | −0,26 |
-| Indeks dolar | +0,79% dari penutupan sebelumnya (106,55) | +1,98 | 5% | +0,49 |
+| Indeks dolar | +0,79% dari penutupan sebelumnya (106,56) | +1,98 | 5% | +0,49 |
 | Tren Nasdaq 5 sesi | −2,56% dalam 5 sesi; 15,4% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
 
 ## Level hari ini
