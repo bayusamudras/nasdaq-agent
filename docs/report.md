@@ -1,23 +1,23 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-16T09:28:41+07:00 · sesi Rabu 16 Des (pra-buka)_
+_Diperbarui 2026-12-16T09:29:41+07:00 · sesi Rabu 16 Des (pra-buka)_
 
-Peluang indeks naik **46%**, turun **54%** (skor −2,0 dari ±10, keyakinan 73%, 84% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **46%**, turun **54%** (skor −2,0 dari ±10, keyakinan 71%, 80% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 **Catatan:** Volatilitas tinggi membuat arah lebih mudah berbalik; Bias bearish kuat, tetapi struktur harga NQ berbalik: Harga tertolak di bearish FVG 26,084–26,162. Liquidity sweep di bawah 25,854 lalu ditolak (2 jam lalu). Skor dipangkas dari -7.8 menjadi -2.0.
 
 ## Alasan utama
-- **Berita berbobot** (−1,29): Skor rata-rata −1,03 dari 22 kejadian bernilai; 31% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Berita berbobot** (−1,40): Skor rata-rata −1,12 dari 21 kejadian bernilai; 28% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
 - **VIX (volatilitas)** (−0,60): 25,40 (+3,2% dari sesi sebelumnya); VXN (Nasdaq-100) 32,04. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
 - **Tren Nasdaq 5 sesi** (−0,50): −3,83% dalam 5 sesi; 16,7% di bawah puncak 52 minggu. Indeks melemah selama lima sesi terakhir, dan momentum jual cenderung berlanjut.
-- **Futures S&P 500** (−0,47): −0,75% dari penutupan sebelumnya (6.939,25). S&P 500 ikut melemah, jadi tekanan meluas melampaui teknologi.
+- **Futures S&P 500** (−0,44): −0,70% dari penutupan sebelumnya (6.942,50). S&P 500 ikut melemah, jadi tekanan meluas melampaui teknologi.
 - **Minyak Brent** (+0,38): $82,19 (−3,05% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −1,03 dari 22 kejadian bernilai; 31% bobot bullish | −0,86 | 30% | −1,29 |
-| Futures Nasdaq-100 | −0,13% dari penutupan sebelumnya (25.954,75) | −0,26 | 20% | −0,26 |
-| Futures S&P 500 | −0,75% dari penutupan sebelumnya (6.939,25) | −1,88 | 5% | −0,47 |
+| Berita berbobot | skor rata-rata −1,12 dari 21 kejadian bernilai; 28% bobot bullish | −0,93 | 30% | −1,40 |
+| Futures Nasdaq-100 | −0,09% dari penutupan sebelumnya (25.963,00) | −0,18 | 20% | −0,18 |
+| Futures S&P 500 | −0,70% dari penutupan sebelumnya (6.942,50) | −1,75 | 5% | −0,44 |
 | Semikonduktor (SOX) | −0,52% dari penutupan sebelumnya (8.840,19) | −0,52 | 10% | −0,26 |
 | Yield obligasi 10 tahun | 4,839% (−2,0 bp dari sesi sebelumnya) | +0,50 | 10% | +0,25 |
 | VIX (volatilitas) | 25,40 (+3,2% dari sesi sebelumnya); VXN (Nasdaq-100) 32,04 | −1,20 | 10% | −0,60 |
@@ -27,7 +27,7 @@ Peluang indeks naik **46%**, turun **54%** (skor −2,0 dari ±10, keyakinan 73%
 
 ## Level hari ini
 Pivot 23.251; resistensi 23.399 / 23.691; support 22.959 / 22.812.
-Perkiraan pembukaan dari futures: 23.076 (−0,13%).
+Perkiraan pembukaan dari futures: 23.086 (−0,09%).
 Rentang wajar 1σ (VXN): 22.640 sampai 23.573.
 
 ## Berita paling berdampak
@@ -40,9 +40,9 @@ Rentang wajar 1σ (VXN): 22.640 sampai 23.573.
 - **−0,9** Fed's preferred gauge of inflation climbs ahead of possible rate hike (ABC News - Breaking News, Latest News and Videos). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **+0,9** Bond Traders Bet Big on December Rally Slashing 10-Year Yields (Bloomberg). Pemulihan harga menandakan pembeli masuk. Rebound setelah aksi jual besar sering tidak berlanjut tanpa katalis baru.
 - **−0,9** Fed Rate Hike to 4%-4.25%, Dot Plot Points to 2 More in 2027 (Gotrade). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
-- **−0,8** Fed's Unanimous Rate Hike And Kevin Warsh's Hawkish Pivot Put Premium Stock Valuations At Risk (Foreign Policy Journal). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−0,8** Cathie Wood Makes Bold Nvidia Stock Move After 48% Plunge (TradingView). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−0,8** Carlyle Flags AI Capex Risk as Eight Tech Giants Set to Outspend the Entire U.S. Economy (BigGo Finance). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
+- **−0,7** Kevin Warsh’s Interest Rate Hikes Just Pushed Wall Street’s Most Famous Recession Indicator to a 2-Year Extreme (24/7 Wall St.). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 
 ## Kalender risiko
 - 2026-12-15: PPI (sedang)
