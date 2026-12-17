@@ -1,35 +1,35 @@
 # Bias Nasdaq: BULLISH TIPIS
-_Diperbarui 2026-12-17T21:54:32+07:00 · sesi Kamis 17 Des (berjalan)_
+_Diperbarui 2026-12-17T21:55:33+07:00 · sesi Kamis 17 Des (berjalan)_
 
 Peluang indeks naik **60%**, turun **40%** (skor +1,6 dari ±10, keyakinan 57%, 40% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
-- **Futures Nasdaq-100** (+2,00): +3,54% dari penutupan sebelumnya (27.177,25). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
-- **Semikonduktor (SOX)** (+1,00): +5,27% dari penutupan sebelumnya (9.864,09). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
-- **Yield obligasi 10 tahun** (−0,85): 4,963% (+6,8 bp dari sesi sebelumnya). Yield naik atau berada di level tinggi, sehingga nilai kini laba teknologi tertekan.
+- **Futures Nasdaq-100** (+2,00): +3,59% dari penutupan sebelumnya (27.190,25). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Semikonduktor (SOX)** (+1,00): +5,38% dari penutupan sebelumnya (9.874,48). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
+- **Yield obligasi 10 tahun** (−0,90): 4,967% (+7,2 bp dari sesi sebelumnya). Yield naik atau berada di level tinggi, sehingga nilai kini laba teknologi tertekan.
 - **Berita berbobot** (−0,78): Skor rata-rata −0,62 dari 32 kejadian bernilai; 44% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Futures S&P 500** (+0,50): +2,64% dari penutupan sebelumnya (7.156,25). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
+- **Futures S&P 500** (+0,50): +2,65% dari penutupan sebelumnya (7.156,75). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −0,62 dari 32 kejadian bernilai; 44% bobot bullish | −0,52 | 30% | −0,78 |
-| Futures Nasdaq-100 | +3,54% dari penutupan sebelumnya (27.177,25) | +2,00 | 20% | +2,00 |
-| Futures S&P 500 | +2,64% dari penutupan sebelumnya (7.156,25) | +2,00 | 5% | +0,50 |
-| Semikonduktor (SOX) | +5,27% dari penutupan sebelumnya (9.864,09) | +2,00 | 10% | +1,00 |
-| Yield obligasi 10 tahun | 4,963% (+6,8 bp dari sesi sebelumnya) | −1,70 | 10% | −0,85 |
-| VIX (volatilitas) | 21,67 (−8,8% dari sesi sebelumnya); VXN (Nasdaq-100) 28,66 | −0,50 | 10% | −0,25 |
-| Minyak Brent | $87,01 (+0,96% dari sesi sebelumnya) | −0,48 | 5% | −0,12 |
-| Indeks dolar | −0,25% dari penutupan sebelumnya (106,35) | −0,62 | 5% | −0,15 |
-| Tren Nasdaq 5 sesi | +3,24% dalam 5 sesi; 13,1% di bawah puncak 52 minggu | +1,00 | 5% | +0,25 |
+| Futures Nasdaq-100 | +3,59% dari penutupan sebelumnya (27.190,25) | +2,00 | 20% | +2,00 |
+| Futures S&P 500 | +2,65% dari penutupan sebelumnya (7.156,75) | +2,00 | 5% | +0,50 |
+| Semikonduktor (SOX) | +5,38% dari penutupan sebelumnya (9.874,48) | +2,00 | 10% | +1,00 |
+| Yield obligasi 10 tahun | 4,967% (+7,2 bp dari sesi sebelumnya) | −1,80 | 10% | −0,90 |
+| VIX (volatilitas) | 21,69 (−8,8% dari sesi sebelumnya); VXN (Nasdaq-100) 28,67 | −0,50 | 10% | −0,25 |
+| Minyak Brent | $87,02 (+0,97% dari sesi sebelumnya) | −0,48 | 5% | −0,12 |
+| Indeks dolar | −0,23% dari penutupan sebelumnya (106,38) | −0,57 | 5% | −0,14 |
+| Tren Nasdaq 5 sesi | +3,26% dalam 5 sesi; 13,1% di bawah puncak 52 minggu | +1,00 | 5% | +0,25 |
 
 ## Level hari ini
 Pivot 23.346; resistensi 23.646 / 23.844; support 23.148 / 22.847.
-Perkiraan pembukaan dari futures: 24.279 (+3,54%).
+Perkiraan pembukaan dari futures: 24.290 (+3,59%).
 Rentang wajar 1σ (VXN): 23.025 sampai 23.872.
 
 ## Berita paling berdampak
-- **−2,9** Treasury yields rise for a second day as stocks recover and oil climbs (CNBC). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
+- **−2,8** Treasury yields rise for a second day as stocks recover and oil climbs (CNBC). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
 - **−2,5** Treasury Yields Rise, European Bond Yields Extend Gains After BOE, ECB Rate Decisions (WSJ). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
 - **−1,6** Cummins (CMI) Slipped on Earnings Miss Despite Raised Full-Year Guidance (Yahoo Finance). Panduan lemah memotong estimasi laba ke depan. Mega-cap berbobot besar di indeks, jadi satu saham yang jatuh dalam bisa menyeret Nasdaq dan sentimen sektornya.
 - **+1,6** Does Earnings Beat Change The Bull Case For Oracle Stock (ORCL)? (Simply Wall St). Laba dan panduan di atas perkiraan menaikkan estimasi laba dan sering memicu pembelian institusi. Dampak ke indeks besar bila emitennya mega-cap.
