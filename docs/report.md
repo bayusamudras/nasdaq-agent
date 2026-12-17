@@ -1,5 +1,5 @@
 # Bias Nasdaq: NETRAL
-_Diperbarui 2026-12-17T18:04:31+07:00 · sesi Kamis 17 Des (pra-buka)_
+_Diperbarui 2026-12-17T18:05:31+07:00 · sesi Kamis 17 Des (pra-buka)_
 
 Peluang indeks naik **57%**, turun **43%** (skor +0,9 dari ±10, keyakinan 54%, 37% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
@@ -8,19 +8,19 @@ Peluang indeks naik **57%**, turun **43%** (skor +0,9 dari ±10, keyakinan 54%, 
 - **Berita berbobot** (−1,05): Skor rata-rata −0,84 dari 32 kejadian bernilai; 42% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
 - **Semikonduktor (SOX)** (+1,00): +5,99% dari penutupan sebelumnya (9.369,93). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
 - **Yield obligasi 10 tahun** (−0,70): 4,895% (+5,6 bp dari sesi sebelumnya). Yield naik atau berada di level tinggi, sehingga nilai kini laba teknologi tertekan.
-- **Futures S&P 500** (+0,50): +2,16% dari penutupan sebelumnya (7.122,75). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
+- **Futures S&P 500** (+0,50): +2,15% dari penutupan sebelumnya (7.122,25). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −0,84 dari 32 kejadian bernilai; 42% bobot bullish | −0,70 | 30% | −1,05 |
 | Futures Nasdaq-100 | +2,98% dari penutupan sebelumnya (27.031,00) | +2,00 | 20% | +2,00 |
-| Futures S&P 500 | +2,16% dari penutupan sebelumnya (7.122,75) | +2,00 | 5% | +0,50 |
+| Futures S&P 500 | +2,15% dari penutupan sebelumnya (7.122,25) | +2,00 | 5% | +0,50 |
 | Semikonduktor (SOX) | +5,99% dari penutupan sebelumnya (9.369,93) | +2,00 | 10% | +1,00 |
 | Yield obligasi 10 tahun | 4,895% (+5,6 bp dari sesi sebelumnya) | −1,40 | 10% | −0,70 |
-| VIX (volatilitas) | 21,93 (−7,7% dari sesi sebelumnya); VXN (Nasdaq-100) 30,50 | −0,50 | 10% | −0,25 |
+| VIX (volatilitas) | 21,92 (−7,8% dari sesi sebelumnya); VXN (Nasdaq-100) 30,50 | −0,50 | 10% | −0,25 |
 | Minyak Brent | $85,87 (−0,36% dari sesi sebelumnya) | +0,18 | 5% | +0,04 |
-| Indeks dolar | −0,35% dari penutupan sebelumnya (106,25) | −0,87 | 5% | −0,22 |
+| Indeks dolar | −0,34% dari penutupan sebelumnya (106,26) | −0,85 | 5% | −0,21 |
 | Tren Nasdaq 5 sesi | −2,56% dalam 5 sesi; 15,4% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
 
 ## Level hari ini
@@ -31,7 +31,7 @@ Rentang wajar 1σ (VXN): 22.998 sampai 23.899.
 ## Berita paling berdampak
 - **−3,7** Treasury yields rise as stocks recover and oil climbs (CNBC). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
 - **−2,4** Treasury, European Bond Yields Rise Ahead of BOE, ECB Rate Decisions (WSJ). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
-- **−2,1** AMZN, GOOGL, NVDA, MU In Focus: AI Capex Growth To Slow Substantially Next Year, Morningstar Says (Yahoo Finance). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
+- **−2,0** AMZN, GOOGL, NVDA, MU In Focus: AI Capex Growth To Slow Substantially Next Year, Morningstar Says (Yahoo Finance). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
 - **−1,6** Morningstar Warns AI Capex Growth to Decelerate Sharply in 2027, Nvidia and Micron in the Crosshairs (BigGo Finance). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
 - **+1,3** If Micron Technology Posts Strong Results, Will Samsung Electronics and SK hynix Rise Too? A Look at Past Performance (매일경제). Laba dan panduan di atas perkiraan menaikkan estimasi laba dan sering memicu pembelian institusi. Dampak ke indeks besar bila emitennya mega-cap.
 - **−1,3** Oil prices rise as Middle East tanker attacks revive supply concerns (CNBC). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
