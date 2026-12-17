@@ -1,32 +1,32 @@
 # Bias Nasdaq: BULLISH TIPIS
-_Diperbarui 2026-12-17T23:30:12+07:00 · sesi Kamis 17 Des (berjalan)_
+_Diperbarui 2026-12-17T23:31:11+07:00 · sesi Kamis 17 Des (berjalan)_
 
-Peluang indeks naik **62%**, turun **38%** (skor +2,1 dari ±10, keyakinan 70%, 67% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **62%**, turun **38%** (skor +2,0 dari ±10, keyakinan 60%, 44% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
-- **Futures Nasdaq-100** (+2,00): +4,53% dari penutupan sebelumnya (27.437,25). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
-- **Semikonduktor (SOX)** (+1,00): +6,93% dari penutupan sebelumnya (10.019,55). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
+- **Futures Nasdaq-100** (+2,00): +4,55% dari penutupan sebelumnya (27.444,25). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Semikonduktor (SOX)** (+1,00): +6,81% dari penutupan sebelumnya (10.007,96). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
 - **Yield obligasi 10 tahun** (−0,95): 4,971% (+7,6 bp dari sesi sebelumnya). Yield naik atau berada di level tinggi, sehingga nilai kini laba teknologi tertekan.
-- **Futures S&P 500** (+0,50): +3,46% dari penutupan sebelumnya (7.213,50). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
-- **Berita berbobot** (−0,35): Skor rata-rata −0,28 dari 34 kejadian bernilai; 55% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Futures S&P 500** (+0,50): +3,47% dari penutupan sebelumnya (7.214,50). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
+- **Berita berbobot** (−0,39): Skor rata-rata −0,31 dari 33 kejadian bernilai; 54% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −0,28 dari 34 kejadian bernilai; 55% bobot bullish | −0,23 | 30% | −0,35 |
-| Futures Nasdaq-100 | +4,53% dari penutupan sebelumnya (27.437,25) | +2,00 | 20% | +2,00 |
-| Futures S&P 500 | +3,46% dari penutupan sebelumnya (7.213,50) | +2,00 | 5% | +0,50 |
-| Semikonduktor (SOX) | +6,93% dari penutupan sebelumnya (10.019,55) | +2,00 | 10% | +1,00 |
+| Berita berbobot | skor rata-rata −0,31 dari 33 kejadian bernilai; 54% bobot bullish | −0,26 | 30% | −0,39 |
+| Futures Nasdaq-100 | +4,55% dari penutupan sebelumnya (27.444,25) | +2,00 | 20% | +2,00 |
+| Futures S&P 500 | +3,47% dari penutupan sebelumnya (7.214,50) | +2,00 | 5% | +0,50 |
+| Semikonduktor (SOX) | +6,81% dari penutupan sebelumnya (10.007,96) | +2,00 | 10% | +1,00 |
 | Yield obligasi 10 tahun | 4,971% (+7,6 bp dari sesi sebelumnya) | −1,90 | 10% | −0,95 |
-| VIX (volatilitas) | 20,98 (−11,7% dari sesi sebelumnya); VXN (Nasdaq-100) 27,88 | 0,00 | 10% | 0,00 |
-| Minyak Brent | $87,06 (+1,02% dari sesi sebelumnya) | −0,51 | 5% | −0,13 |
-| Indeks dolar | −0,42% dari penutupan sebelumnya (106,17) | −1,05 | 5% | −0,26 |
-| Tren Nasdaq 5 sesi | +3,98% dalam 5 sesi; 12,5% di bawah puncak 52 minggu | +1,00 | 5% | +0,25 |
+| VIX (volatilitas) | 20,98 (−11,7% dari sesi sebelumnya); VXN (Nasdaq-100) 27,10 | 0,00 | 10% | 0,00 |
+| Minyak Brent | $87,16 (+1,14% dari sesi sebelumnya) | −0,57 | 5% | −0,14 |
+| Indeks dolar | −0,41% dari penutupan sebelumnya (106,19) | −1,02 | 5% | −0,26 |
+| Tren Nasdaq 5 sesi | +4,00% dalam 5 sesi; 12,5% di bawah puncak 52 minggu | +1,00 | 5% | +0,25 |
 
 ## Level hari ini
 Pivot 23.346; resistensi 23.646 / 23.844; support 23.148 / 22.847.
-Perkiraan pembukaan dari futures: 24.511 (+4,53%).
-Rentang wajar 1σ (VXN): 23.037 sampai 23.860.
+Perkiraan pembukaan dari futures: 24.515 (+4,55%).
+Rentang wajar 1σ (VXN): 23.048 sampai 23.849.
 
 ## Berita paling berdampak
 - **−2,6** Lutnick denies delaying China chips export control rule for financial gain (Reuters). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
