@@ -1,31 +1,31 @@
 # Bias Nasdaq: NETRAL
-_Diperbarui 2026-12-17T19:31:23+07:00 · sesi Kamis 17 Des (pra-buka)_
+_Diperbarui 2026-12-17T19:32:23+07:00 · sesi Kamis 17 Des (pra-buka)_
 
 Peluang indeks naik **60%**, turun **40%** (skor +1,5 dari ±10, keyakinan 61%, 50% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
-- **Futures Nasdaq-100** (+2,00): +3,06% dari penutupan sebelumnya (27.052,25). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Futures Nasdaq-100** (+2,00): +3,04% dari penutupan sebelumnya (27.047,00). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
 - **Semikonduktor (SOX)** (+1,00): +5,99% dari penutupan sebelumnya (9.369,93). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
 - **Yield obligasi 10 tahun** (−0,70): 4,895% (+5,6 bp dari sesi sebelumnya). Yield naik atau berada di level tinggi, sehingga nilai kini laba teknologi tertekan.
-- **Futures S&P 500** (+0,50): +2,21% dari penutupan sebelumnya (7.126,50). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
+- **Futures S&P 500** (+0,50): +2,20% dari penutupan sebelumnya (7.125,75). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
 - **Tren Nasdaq 5 sesi** (−0,50): −2,56% dalam 5 sesi; 15,4% di bawah puncak 52 minggu. Indeks melemah selama lima sesi terakhir, dan momentum jual cenderung berlanjut.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −0,29 dari 29 kejadian bernilai; 56% bobot bullish | −0,24 | 30% | −0,36 |
-| Futures Nasdaq-100 | +3,06% dari penutupan sebelumnya (27.052,25) | +2,00 | 20% | +2,00 |
-| Futures S&P 500 | +2,21% dari penutupan sebelumnya (7.126,50) | +2,00 | 5% | +0,50 |
+| Futures Nasdaq-100 | +3,04% dari penutupan sebelumnya (27.047,00) | +2,00 | 20% | +2,00 |
+| Futures S&P 500 | +2,20% dari penutupan sebelumnya (7.125,75) | +2,00 | 5% | +0,50 |
 | Semikonduktor (SOX) | +5,99% dari penutupan sebelumnya (9.369,93) | +2,00 | 10% | +1,00 |
 | Yield obligasi 10 tahun | 4,895% (+5,6 bp dari sesi sebelumnya) | −1,40 | 10% | −0,70 |
-| VIX (volatilitas) | 21,95 (−7,7% dari sesi sebelumnya); VXN (Nasdaq-100) 30,50 | −0,50 | 10% | −0,25 |
+| VIX (volatilitas) | 21,94 (−7,7% dari sesi sebelumnya); VXN (Nasdaq-100) 30,50 | −0,50 | 10% | −0,25 |
 | Minyak Brent | $86,62 (+0,51% dari sesi sebelumnya) | −0,26 | 5% | −0,07 |
-| Indeks dolar | −0,28% dari penutupan sebelumnya (106,32) | −0,70 | 5% | −0,18 |
+| Indeks dolar | −0,30% dari penutupan sebelumnya (106,30) | −0,75 | 5% | −0,19 |
 | Tren Nasdaq 5 sesi | −2,56% dalam 5 sesi; 15,4% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
 
 ## Level hari ini
 Pivot 23.346; resistensi 23.646 / 23.844; support 23.148 / 22.847.
-Perkiraan pembukaan dari futures: 24.166 (+3,06%).
+Perkiraan pembukaan dari futures: 24.161 (+3,04%).
 Rentang wajar 1σ (VXN): 22.998 sampai 23.899.
 
 ## Berita paling berdampak
@@ -40,7 +40,7 @@ Rentang wajar 1σ (VXN): 22.998 sampai 23.899.
 - **+0,8** A controversial recession indicator is flashing (Axios). Pemutusan kerja dan perlambatan menurunkan estimasi laba dan menambah risiko resesi. Penyesuaian rezim: rezim sensitif suku bunga, sehingga bobot dan arahnya disesuaikan.
 - **+0,7** COMMENTARY: Fed rate cuts in 2027 may be extremely under-priced (Reuters). Peluang pelonggaran menurunkan biaya modal dan menopang valuasi saham growth.
 - **+0,7** Ahead of Micron's Earnings, the 'Memory Peak' Debate Rages… Stock Rebounds 35% in a Month (BigGo Finance). Pemulihan harga menandakan pembeli masuk. Rebound setelah aksi jual besar sering tidak berlanjut tanpa katalis baru.
-- **−0,7** Fed rate hikes may not quickly bring down inflation — and could damage the economy instead (MarketWatch). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
+- **−0,6** Fed rate hikes may not quickly bring down inflation — and could damage the economy instead (MarketWatch). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 
 ## Kalender risiko
 - 2026-12-23: PCE (pendapatan dan pengeluaran pribadi) (tinggi)
