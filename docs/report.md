@@ -1,38 +1,38 @@
 # Bias Nasdaq: NETRAL
-_Diperbarui 2026-12-18T02:36:23+07:00 · sesi Kamis 17 Des (berjalan)_
+_Diperbarui 2026-12-18T02:37:23+07:00 · sesi Kamis 17 Des (berjalan)_
 
 Peluang indeks naik **53%**, turun **47%** (skor −0,2 dari ±10, keyakinan 60%, 56% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
-- **Futures Nasdaq-100** (+2,00): +5,00% dari penutupan sebelumnya (27.562,75). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
-- **Semikonduktor (SOX)** (+1,00): +7,36% dari penutupan sebelumnya (10.059,29). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
+- **Futures Nasdaq-100** (+2,00): +4,91% dari penutupan sebelumnya (27.537,00). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Semikonduktor (SOX)** (+1,00): +7,47% dari penutupan sebelumnya (10.070,31). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
 - **Yield obligasi 10 tahun** (−1,00): 4,977% (+8,2 bp dari sesi sebelumnya). Yield naik atau berada di level tinggi, sehingga nilai kini laba teknologi tertekan.
 - **Berita berbobot** (−0,63): Skor rata-rata −0,51 dari 44 kejadian bernilai; 49% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Futures S&P 500** (+0,50): +3,88% dari penutupan sebelumnya (7.243,00). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
+- **Futures S&P 500** (+0,50): +3,82% dari penutupan sebelumnya (7.238,50). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −0,51 dari 44 kejadian bernilai; 49% bobot bullish | −0,42 | 30% | −0,63 |
-| Futures Nasdaq-100 | +5,00% dari penutupan sebelumnya (27.562,75) | +2,00 | 20% | +2,00 |
-| Futures S&P 500 | +3,88% dari penutupan sebelumnya (7.243,00) | +2,00 | 5% | +0,50 |
-| Semikonduktor (SOX) | +7,36% dari penutupan sebelumnya (10.059,29) | +2,00 | 10% | +1,00 |
+| Futures Nasdaq-100 | +4,91% dari penutupan sebelumnya (27.537,00) | +2,00 | 20% | +2,00 |
+| Futures S&P 500 | +3,82% dari penutupan sebelumnya (7.238,50) | +2,00 | 5% | +0,50 |
+| Semikonduktor (SOX) | +7,47% dari penutupan sebelumnya (10.070,31) | +2,00 | 10% | +1,00 |
 | Yield obligasi 10 tahun | 4,977% (+8,2 bp dari sesi sebelumnya) | −2,00 | 10% | −1,00 |
-| VIX (volatilitas) | 20,42 (−14,1% dari sesi sebelumnya); VXN (Nasdaq-100) 27,60 | 0,00 | 10% | 0,00 |
-| Minyak Brent | $87,58 (+1,62% dari sesi sebelumnya) | −0,81 | 5% | −0,20 |
-| Indeks dolar | −0,47% dari penutupan sebelumnya (106,12) | −1,17 | 5% | −0,29 |
-| Tren Nasdaq 5 sesi | +4,30% dalam 5 sesi; 12,2% di bawah puncak 52 minggu | +1,00 | 5% | +0,25 |
+| VIX (volatilitas) | 20,42 (−14,1% dari sesi sebelumnya); VXN (Nasdaq-100) 27,57 | 0,00 | 10% | 0,00 |
+| Minyak Brent | $87,63 (+1,68% dari sesi sebelumnya) | −0,84 | 5% | −0,21 |
+| Indeks dolar | −0,46% dari penutupan sebelumnya (106,13) | −1,15 | 5% | −0,29 |
+| Tren Nasdaq 5 sesi | +4,36% dalam 5 sesi; 12,2% di bawah puncak 52 minggu | +1,00 | 5% | +0,25 |
 
 ## Level hari ini
 Pivot 23.346; resistensi 23.646 / 23.844; support 23.148 / 22.847.
-Perkiraan pembukaan dari futures: 24.621 (+5,00%).
+Perkiraan pembukaan dari futures: 24.600 (+4,91%).
 Rentang wajar 1σ (VXN): 23.041 sampai 23.856.
 
 ## Berita paling berdampak
 - **−3,1** Oil prices surge nearly 4% as Iran escalates attacks on Middle East tankers (CNBC). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
 - **−2,4** Commerce Sec. Lutnick on chip export restrictions: We took actions Jensen Huang did not want (CNBC). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−2,1** Lutnick denies delaying China chips export control rule for financial gain (Reuters). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
-- **−2,1** Treasury yields rise for a second day as stocks recover and oil climbs (CNBC). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
+- **−2,0** Treasury yields rise for a second day as stocks recover and oil climbs (CNBC). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
 - **−1,8** Treasury Yields Rise, European Bond Yields Extend Gains After BOE, ECB Rate Decisions (WSJ). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
 - **−1,6** Natural Gas, WTI Oil, Brent Oil Forecasts – Oil Soars As Iran Attacks Another Vessel In Hormuz (FXEmpire). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
 - **+1,3** Alphabet stock rebounds as Gemini launch offsets concerns over AI spending slowdown (Invezz). Pemulihan harga menandakan pembeli masuk. Rebound setelah aksi jual besar sering tidak berlanjut tanpa katalis baru.
