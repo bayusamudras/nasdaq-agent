@@ -1,10 +1,10 @@
 # Bias Nasdaq: NETRAL
-_Diperbarui 2026-12-17T18:17:31+07:00 · sesi Kamis 17 Des (pra-buka)_
+_Diperbarui 2026-12-17T18:18:31+07:00 · sesi Kamis 17 Des (pra-buka)_
 
 Peluang indeks naik **57%**, turun **43%** (skor +0,8 dari ±10, keyakinan 54%, 37% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
-- **Futures Nasdaq-100** (+2,00): +2,98% dari penutupan sebelumnya (27.031,25). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Futures Nasdaq-100** (+2,00): +2,98% dari penutupan sebelumnya (27.030,00). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
 - **Berita berbobot** (−1,06): Skor rata-rata −0,85 dari 30 kejadian bernilai; 42% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
 - **Semikonduktor (SOX)** (+1,00): +5,99% dari penutupan sebelumnya (9.369,93). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
 - **Yield obligasi 10 tahun** (−0,70): 4,895% (+5,6 bp dari sesi sebelumnya). Yield naik atau berada di level tinggi, sehingga nilai kini laba teknologi tertekan.
@@ -14,12 +14,12 @@ Peluang indeks naik **57%**, turun **43%** (skor +0,8 dari ±10, keyakinan 54%, 
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −0,85 dari 30 kejadian bernilai; 42% bobot bullish | −0,71 | 30% | −1,06 |
-| Futures Nasdaq-100 | +2,98% dari penutupan sebelumnya (27.031,25) | +2,00 | 20% | +2,00 |
+| Futures Nasdaq-100 | +2,98% dari penutupan sebelumnya (27.030,00) | +2,00 | 20% | +2,00 |
 | Futures S&P 500 | +2,16% dari penutupan sebelumnya (7.122,75) | +2,00 | 5% | +0,50 |
 | Semikonduktor (SOX) | +5,99% dari penutupan sebelumnya (9.369,93) | +2,00 | 10% | +1,00 |
 | Yield obligasi 10 tahun | 4,895% (+5,6 bp dari sesi sebelumnya) | −1,40 | 10% | −0,70 |
-| VIX (volatilitas) | 21,95 (−7,7% dari sesi sebelumnya); VXN (Nasdaq-100) 30,50 | −0,50 | 10% | −0,25 |
-| Minyak Brent | $86,05 (−0,15% dari sesi sebelumnya) | +0,07 | 5% | +0,02 |
+| VIX (volatilitas) | 21,97 (−7,6% dari sesi sebelumnya); VXN (Nasdaq-100) 30,50 | −0,50 | 10% | −0,25 |
+| Minyak Brent | $86,08 (−0,12% dari sesi sebelumnya) | +0,06 | 5% | +0,01 |
 | Indeks dolar | −0,32% dari penutupan sebelumnya (106,28) | −0,80 | 5% | −0,20 |
 | Tren Nasdaq 5 sesi | −2,56% dalam 5 sesi; 15,4% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
 
@@ -29,7 +29,7 @@ Perkiraan pembukaan dari futures: 24.147 (+2,98%).
 Rentang wajar 1σ (VXN): 22.998 sampai 23.899.
 
 ## Berita paling berdampak
-- **−3,7** Treasury yields rise as stocks recover and oil climbs (CNBC). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
+- **−3,6** Treasury yields rise as stocks recover and oil climbs (CNBC). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
 - **−2,3** Treasury, European Bond Yields Rise Ahead of BOE, ECB Rate Decisions (WSJ). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
 - **−2,0** AMZN, GOOGL, NVDA, MU In Focus: AI Capex Growth To Slow Substantially Next Year, Morningstar Says (Yahoo Finance). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
 - **−1,6** Morningstar Warns AI Capex Growth to Decelerate Sharply in 2027, Nvidia and Micron in the Crosshairs (BigGo Finance). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
