@@ -1,12 +1,12 @@
 # Bias Nasdaq: BULLISH TIPIS
-_Diperbarui 2026-12-17T10:03:05+07:00 · sesi Kamis 17 Des (pra-buka)_
+_Diperbarui 2026-12-17T10:04:05+07:00 · sesi Kamis 17 Des (pra-buka)_
 
-Peluang indeks naik **61%**, turun **39%** (skor +1,8 dari ±10, keyakinan 59%, 54% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **62%**, turun **38%** (skor +2,0 dari ±10, keyakinan 59%, 54% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 **Catatan:** Volatilitas tinggi membuat arah lebih mudah berbalik
 
 ## Alasan utama
-- **Futures Nasdaq-100** (+2,00): +2,00% dari penutupan sebelumnya (26.774,75). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Futures Nasdaq-100** (+2,00): +2,00% dari penutupan sebelumnya (26.773,25). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
 - **Semikonduktor (SOX)** (+1,00): +5,99% dari penutupan sebelumnya (9.369,93). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
 - **Yield obligasi 10 tahun** (−0,70): 4,895% (+5,6 bp dari sesi sebelumnya). Yield naik atau berada di level tinggi, sehingga nilai kini laba teknologi tertekan.
 - **VIX (volatilitas)** (−0,60): 23,77 (−6,4% dari sesi sebelumnya); VXN (Nasdaq-100) 30,50. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
@@ -15,8 +15,8 @@ Peluang indeks naik **61%**, turun **39%** (skor +1,8 dari ±10, keyakinan 59%, 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −0,21 dari 31 kejadian bernilai; 52% bobot bullish | −0,18 | 30% | −0,27 |
-| Futures Nasdaq-100 | +2,00% dari penutupan sebelumnya (26.774,75) | +2,00 | 20% | +2,00 |
+| Berita berbobot | skor rata-rata −0,07 dari 32 kejadian bernilai; 57% bobot bullish | −0,05 | 30% | −0,07 |
+| Futures Nasdaq-100 | +2,00% dari penutupan sebelumnya (26.773,25) | +2,00 | 20% | +2,00 |
 | Futures S&P 500 | +1,41% dari penutupan sebelumnya (7.070,75) | +2,00 | 5% | +0,50 |
 | Semikonduktor (SOX) | +5,99% dari penutupan sebelumnya (9.369,93) | +2,00 | 10% | +1,00 |
 | Yield obligasi 10 tahun | 4,895% (+5,6 bp dari sesi sebelumnya) | −1,40 | 10% | −0,70 |
@@ -38,8 +38,8 @@ Rentang wajar 1σ (VXN): 22.998 sampai 23.899.
 - **−1,4** U.S. Treasury Yields Rise Following Flurry of Economic Data; Eurozone Yields Mixed (WSJ). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
 - **−1,2** Fed rate hikes may not quickly bring down inflation — and could damage the economy instead (MarketWatch). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−1,2** Lennar stock tumbles as soft housing market leads to weak Q4 earnings and guidance (LEN) (Seeking Alpha). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
+- **−1,1** Neocloud Capex Forecast Cut “From $1.2 Trillion Down to $700 Billion,” per George Noble. CoreWeave’s Landlords Feel It First (TIKR.com). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
 - **+1,1** Oracle Rallies 10% on Q2 Beat, Bullish AI Plans (Briefs Finance). Laba dan panduan di atas perkiraan menaikkan estimasi laba dan sering memicu pembelian institusi. Dampak ke indeks besar bila emitennya mega-cap.
-- **−1,0** Why Axsome Therapeutics Slumped by 9% Today (Nasdaq). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **+1,0** Earnings Beat Might Change The Case For Investing In Fortinet Stock (FTNT) (Yahoo Finance). Laba dan panduan di atas perkiraan menaikkan estimasi laba dan sering memicu pembelian institusi. Dampak ke indeks besar bila emitennya mega-cap.
 - **+0,9** Oil Edges Higher as Iran Tempers Hopes of Swift Hormuz Reopening (EnergyNow). Minyak lebih murah dan risiko Timur Tengah yang mereda meredakan inflasi, membuka ruang bagi Fed, dan menaikkan selera risiko.
 - **−0,9** Trump Plans Export Curbs on Quantum Tech. IonQ’s CEO Already Calls Its R&D “a National Asset” (TIKR.com). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
