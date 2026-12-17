@@ -1,33 +1,33 @@
 # Bias Nasdaq: NETRAL
-_Diperbarui 2026-12-17T20:42:57+07:00 · sesi Kamis 17 Des (pra-buka)_
+_Diperbarui 2026-12-17T20:43:57+07:00 · sesi Kamis 17 Des (pra-buka)_
 
-Peluang indeks naik **57%**, turun **43%** (skor +0,8 dari ±10, keyakinan 48%, 35% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **57%**, turun **42%** (skor +0,9 dari ±10, keyakinan 48%, 35% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 **Catatan:** Volatilitas tinggi membuat arah lebih mudah berbalik
 
 ## Alasan utama
-- **Futures Nasdaq-100** (+2,00): +2,60% dari penutupan sebelumnya (26.931,25). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Futures Nasdaq-100** (+2,00): +2,62% dari penutupan sebelumnya (26.937,75). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
 - **Semikonduktor (SOX)** (+1,00): +5,99% dari penutupan sebelumnya (9.369,93). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
-- **Yield obligasi 10 tahun** (−0,62): 4,945% (+5,0 bp dari sesi sebelumnya). Yield naik atau berada di level tinggi, sehingga nilai kini laba teknologi tertekan.
+- **Yield obligasi 10 tahun** (−0,65): 4,947% (+5,2 bp dari sesi sebelumnya). Yield naik atau berada di level tinggi, sehingga nilai kini laba teknologi tertekan.
 - **VIX (volatilitas)** (−0,60): 22,05 (−7,2% dari sesi sebelumnya); VXN (Nasdaq-100) 30,50. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
-- **Berita berbobot** (−0,59): Skor rata-rata −0,47 dari 32 kejadian bernilai; 52% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Futures S&P 500** (+0,50): +1,96% dari penutupan sebelumnya (7.109,00). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −0,47 dari 32 kejadian bernilai; 52% bobot bullish | −0,39 | 30% | −0,59 |
-| Futures Nasdaq-100 | +2,60% dari penutupan sebelumnya (26.931,25) | +2,00 | 20% | +2,00 |
+| Berita berbobot | skor rata-rata −0,38 dari 32 kejadian bernilai; 55% bobot bullish | −0,31 | 30% | −0,47 |
+| Futures Nasdaq-100 | +2,62% dari penutupan sebelumnya (26.937,75) | +2,00 | 20% | +2,00 |
 | Futures S&P 500 | +1,96% dari penutupan sebelumnya (7.109,00) | +2,00 | 5% | +0,50 |
 | Semikonduktor (SOX) | +5,99% dari penutupan sebelumnya (9.369,93) | +2,00 | 10% | +1,00 |
-| Yield obligasi 10 tahun | 4,945% (+5,0 bp dari sesi sebelumnya) | −1,25 | 10% | −0,62 |
+| Yield obligasi 10 tahun | 4,947% (+5,2 bp dari sesi sebelumnya) | −1,30 | 10% | −0,65 |
 | VIX (volatilitas) | 22,05 (−7,2% dari sesi sebelumnya); VXN (Nasdaq-100) 30,50 | −1,20 | 10% | −0,60 |
-| Minyak Brent | $87,02 (+0,97% dari sesi sebelumnya) | −0,48 | 5% | −0,12 |
-| Indeks dolar | −0,44% dari penutupan sebelumnya (106,15) | −1,10 | 5% | −0,28 |
+| Minyak Brent | $87,03 (+0,99% dari sesi sebelumnya) | −0,49 | 5% | −0,12 |
+| Indeks dolar | −0,46% dari penutupan sebelumnya (106,13) | −1,15 | 5% | −0,29 |
 | Tren Nasdaq 5 sesi | −2,56% dalam 5 sesi; 15,4% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
 
 ## Level hari ini
 Pivot 23.346; resistensi 23.646 / 23.844; support 23.148 / 22.847.
-Perkiraan pembukaan dari futures: 24.058 (+2,60%).
+Perkiraan pembukaan dari futures: 24.063 (+2,62%).
 Rentang wajar 1σ (VXN): 22.998 sampai 23.899.
 
 ## Berita paling berdampak
@@ -40,9 +40,9 @@ Rentang wajar 1σ (VXN): 22.998 sampai 23.899.
 - **−1,2** US Treasury yields rise as 10-year rate nears 4.95% amid oil price gains and inflation concerns | Hindustan Times (Hindustan Times). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
 - **+1,1** If Micron Technology Posts Strong Results, Will Samsung Electronics and SK hynix Rise Too? A Look at Past Performance (매일경제). Laba dan panduan di atas perkiraan menaikkan estimasi laba dan sering memicu pembelian institusi. Dampak ke indeks besar bila emitennya mega-cap.
 - **+1,0** Chip Stocks SanDisk, Micron, Nvidia, and AMD Extend Rally in Premarket on December 17. Here’s Why. (TipRanks). Pemulihan harga menandakan pembeli masuk. Rebound setelah aksi jual besar sering tidak berlanjut tanpa katalis baru.
+- **+0,8** US stocks to watch today, December 17: Nvidia jumps over 5% as Dow, S&P 500 and Nasdaq futures rally, Nasd (The Economic Times). Pemulihan harga menandakan pembeli masuk. Rebound setelah aksi jual besar sering tidak berlanjut tanpa katalis baru.
 - **+0,8** A controversial recession indicator is flashing (Axios). Pemutusan kerja dan perlambatan menurunkan estimasi laba dan menambah risiko resesi. Penyesuaian rezim: rezim sensitif suku bunga, sehingga bobot dan arahnya disesuaikan.
 - **−0,7** Iran widens attacks on shipping as regional oil exports prove resilient (Iran International). Eskalasi militer mendorong harga minyak dan memicu lari ke aset aman, sehingga saham bervaluasi tinggi tertekan.
-- **+0,6** COMMENTARY: Fed rate cuts in 2027 may be extremely under-priced (Reuters). Peluang pelonggaran menurunkan biaya modal dan menopang valuasi saham growth.
 
 ## Kalender risiko
 - 2026-12-23: PCE (pendapatan dan pengeluaran pribadi) (tinggi)
