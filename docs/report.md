@@ -1,25 +1,25 @@
 # Bias Nasdaq: NETRAL
-_Diperbarui 2026-12-18T02:27:14+07:00 · sesi Kamis 17 Des (berjalan)_
+_Diperbarui 2026-12-18T02:28:14+07:00 · sesi Kamis 17 Des (berjalan)_
 
-Peluang indeks naik **54%**, turun **46%** (skor −0,1 dari ±10, keyakinan 60%, 56% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **54%**, turun **46%** (skor +0,1 dari ±10, keyakinan 55%, 44% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
-- **Futures Nasdaq-100** (+2,00): +5,01% dari penutupan sebelumnya (27.564,75). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
-- **Semikonduktor (SOX)** (+1,00): +7,29% dari penutupan sebelumnya (10.052,98). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
-- **Yield obligasi 10 tahun** (−1,00): 4,975% (+8,0 bp dari sesi sebelumnya). Yield naik atau berada di level tinggi, sehingga nilai kini laba teknologi tertekan.
-- **Berita berbobot** (−0,51): Skor rata-rata −0,41 dari 45 kejadian bernilai; 51% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Futures S&P 500** (+0,50): +3,87% dari penutupan sebelumnya (7.242,00). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
+- **Futures Nasdaq-100** (+2,00): +5,01% dari penutupan sebelumnya (27.563,25). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Semikonduktor (SOX)** (+1,00): +7,31% dari penutupan sebelumnya (10.054,90). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
+- **Yield obligasi 10 tahun** (−1,00): 4,977% (+8,2 bp dari sesi sebelumnya). Yield naik atau berada di level tinggi, sehingga nilai kini laba teknologi tertekan.
+- **Futures S&P 500** (+0,50): +3,86% dari penutupan sebelumnya (7.241,50). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
+- **Berita berbobot** (−0,38): Skor rata-rata −0,30 dari 45 kejadian bernilai; 54% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −0,41 dari 45 kejadian bernilai; 51% bobot bullish | −0,34 | 30% | −0,51 |
-| Futures Nasdaq-100 | +5,01% dari penutupan sebelumnya (27.564,75) | +2,00 | 20% | +2,00 |
-| Futures S&P 500 | +3,87% dari penutupan sebelumnya (7.242,00) | +2,00 | 5% | +0,50 |
-| Semikonduktor (SOX) | +7,29% dari penutupan sebelumnya (10.052,98) | +2,00 | 10% | +1,00 |
-| Yield obligasi 10 tahun | 4,975% (+8,0 bp dari sesi sebelumnya) | −2,00 | 10% | −1,00 |
-| VIX (volatilitas) | 20,47 (−13,9% dari sesi sebelumnya); VXN (Nasdaq-100) 27,65 | 0,00 | 10% | 0,00 |
-| Minyak Brent | $87,41 (+1,43% dari sesi sebelumnya) | −0,71 | 5% | −0,18 |
+| Berita berbobot | skor rata-rata −0,30 dari 45 kejadian bernilai; 54% bobot bullish | −0,25 | 30% | −0,38 |
+| Futures Nasdaq-100 | +5,01% dari penutupan sebelumnya (27.563,25) | +2,00 | 20% | +2,00 |
+| Futures S&P 500 | +3,86% dari penutupan sebelumnya (7.241,50) | +2,00 | 5% | +0,50 |
+| Semikonduktor (SOX) | +7,31% dari penutupan sebelumnya (10.054,90) | +2,00 | 10% | +1,00 |
+| Yield obligasi 10 tahun | 4,977% (+8,2 bp dari sesi sebelumnya) | −2,00 | 10% | −1,00 |
+| VIX (volatilitas) | 20,48 (−13,8% dari sesi sebelumnya); VXN (Nasdaq-100) 27,64 | 0,00 | 10% | 0,00 |
+| Minyak Brent | $87,40 (+1,42% dari sesi sebelumnya) | −0,71 | 5% | −0,18 |
 | Indeks dolar | −0,48% dari penutupan sebelumnya (106,11) | −1,20 | 5% | −0,30 |
 | Tren Nasdaq 5 sesi | +4,28% dalam 5 sesi; 12,2% di bawah puncak 52 minggu | +1,00 | 5% | +0,25 |
 
@@ -29,7 +29,7 @@ Perkiraan pembukaan dari futures: 24.623 (+5,01%).
 Rentang wajar 1σ (VXN): 23.040 sampai 23.857.
 
 ## Berita paling berdampak
-- **−3,2** Oil prices surge 3% as Iran escalates attacks on Middle East tankers (CNBC). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
+- **−3,2** Oil prices surge nearly 4% as Iran escalates attacks on Middle East tankers (CNBC). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
 - **−2,4** Commerce Sec. Lutnick on chip export restrictions: We took actions Jensen Huang did not want (CNBC). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−2,2** Lutnick denies delaying China chips export control rule for financial gain (Reuters). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−2,1** Treasury yields rise for a second day as stocks recover and oil climbs (CNBC). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
@@ -37,7 +37,7 @@ Rentang wajar 1σ (VXN): 23.040 sampai 23.857.
 - **−1,6** Natural Gas, WTI Oil, Brent Oil Forecasts – Oil Soars As Iran Attacks Another Vessel In Hormuz (FXEmpire). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
 - **+1,3** Alphabet stock rebounds as Gemini launch offsets concerns over AI spending slowdown (Invezz). Pemulihan harga menandakan pembeli masuk. Rebound setelah aksi jual besar sering tidak berlanjut tanpa katalis baru.
 - **−1,3** Lennar Stock Falls 7% After Hours on a Big Earnings Miss. Is It Time to Buy the Dip? (24/7 Wall St.). Panduan lemah memotong estimasi laba ke depan. Mega-cap berbobot besar di indeks, jadi satu saham yang jatuh dalam bisa menyeret Nasdaq dan sentimen sektornya.
-- **−1,2** [Lennar Q4 2026 Earnings Call] Lennar Posts $0.06 GAAP EPS as Orders Plunge 20% and Impairments Hit $163 Million (BigGo Finance). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
+- **+1,2** Cintas Lifts Fiscal 2027 Earnings and Revenue Outlook After Q2 Beat (finance.biggo.com). Laba dan panduan di atas perkiraan menaikkan estimasi laba dan sering memicu pembelian institusi. Dampak ke indeks besar bila emitennya mega-cap.
 - **−1,2** Nasdaq vaults over 3% as Nvidia leads chip rebound; Lutnick defends export curbs (Reuters). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,2** Cummins (CMI) Slipped on Earnings Miss Despite Raised Full-Year Guidance (Yahoo Finance). Panduan lemah memotong estimasi laba ke depan. Mega-cap berbobot besar di indeks, jadi satu saham yang jatuh dalam bisa menyeret Nasdaq dan sentimen sektornya.
 - **−1,2** Export Restrictions Further Eased for Syria (Sandler, Travis & Rosenberg, P.A.). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
