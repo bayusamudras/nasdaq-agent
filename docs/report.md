@@ -1,32 +1,32 @@
 # Bias Nasdaq: BULLISH TIPIS
-_Diperbarui 2026-12-17T22:36:54+07:00 · sesi Kamis 17 Des (berjalan)_
+_Diperbarui 2026-12-17T22:37:54+07:00 · sesi Kamis 17 Des (berjalan)_
 
 Peluang indeks naik **63%**, turun **37%** (skor +2,2 dari ±10, keyakinan 71%, 67% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
-- **Futures Nasdaq-100** (+2,00): +4,24% dari penutupan sebelumnya (27.363,25). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
-- **Semikonduktor (SOX)** (+1,00): +5,70% dari penutupan sebelumnya (9.904,23). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
+- **Futures Nasdaq-100** (+2,00): +4,18% dari penutupan sebelumnya (27.347,00). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Semikonduktor (SOX)** (+1,00): +5,60% dari penutupan sebelumnya (9.894,38). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
 - **Yield obligasi 10 tahun** (−0,90): 4,967% (+7,2 bp dari sesi sebelumnya). Yield naik atau berada di level tinggi, sehingga nilai kini laba teknologi tertekan.
-- **Futures S&P 500** (+0,50): +3,22% dari penutupan sebelumnya (7.196,75). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
-- **Berita berbobot** (−0,33): Skor rata-rata −0,26 dari 33 kejadian bernilai; 55% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Futures S&P 500** (+0,50): +3,18% dari penutupan sebelumnya (7.194,25). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
+- **Berita berbobot** (−0,32): Skor rata-rata −0,26 dari 33 kejadian bernilai; 55% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −0,26 dari 33 kejadian bernilai; 55% bobot bullish | −0,22 | 30% | −0,33 |
-| Futures Nasdaq-100 | +4,24% dari penutupan sebelumnya (27.363,25) | +2,00 | 20% | +2,00 |
-| Futures S&P 500 | +3,22% dari penutupan sebelumnya (7.196,75) | +2,00 | 5% | +0,50 |
-| Semikonduktor (SOX) | +5,70% dari penutupan sebelumnya (9.904,23) | +2,00 | 10% | +1,00 |
+| Berita berbobot | skor rata-rata −0,26 dari 33 kejadian bernilai; 55% bobot bullish | −0,21 | 30% | −0,32 |
+| Futures Nasdaq-100 | +4,18% dari penutupan sebelumnya (27.347,00) | +2,00 | 20% | +2,00 |
+| Futures S&P 500 | +3,18% dari penutupan sebelumnya (7.194,25) | +2,00 | 5% | +0,50 |
+| Semikonduktor (SOX) | +5,60% dari penutupan sebelumnya (9.894,38) | +2,00 | 10% | +1,00 |
 | Yield obligasi 10 tahun | 4,967% (+7,2 bp dari sesi sebelumnya) | −1,80 | 10% | −0,90 |
-| VIX (volatilitas) | 21,29 (−10,4% dari sesi sebelumnya); VXN (Nasdaq-100) 28,34 | 0,00 | 10% | 0,00 |
-| Minyak Brent | $86,79 (+0,71% dari sesi sebelumnya) | −0,35 | 5% | −0,09 |
-| Indeks dolar | −0,30% dari penutupan sebelumnya (106,30) | −0,75 | 5% | −0,19 |
-| Tren Nasdaq 5 sesi | +3,31% dalam 5 sesi; 13,0% di bawah puncak 52 minggu | +1,00 | 5% | +0,25 |
+| VIX (volatilitas) | 21,24 (−10,6% dari sesi sebelumnya); VXN (Nasdaq-100) 28,52 | 0,00 | 10% | 0,00 |
+| Minyak Brent | $86,84 (+0,77% dari sesi sebelumnya) | −0,39 | 5% | −0,10 |
+| Indeks dolar | −0,31% dari penutupan sebelumnya (106,29) | −0,77 | 5% | −0,19 |
+| Tren Nasdaq 5 sesi | +3,24% dalam 5 sesi; 13,1% di bawah puncak 52 minggu | +1,00 | 5% | +0,25 |
 
 ## Level hari ini
 Pivot 23.346; resistensi 23.646 / 23.844; support 23.148 / 22.847.
-Perkiraan pembukaan dari futures: 24.443 (+4,24%).
-Rentang wajar 1σ (VXN): 23.030 sampai 23.867.
+Perkiraan pembukaan dari futures: 24.429 (+4,18%).
+Rentang wajar 1σ (VXN): 23.027 sampai 23.870.
 
 ## Berita paling berdampak
 - **−2,7** Treasury yields rise for a second day as stocks recover and oil climbs (CNBC). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
@@ -35,7 +35,7 @@ Rentang wajar 1σ (VXN): 23.030 sampai 23.867.
 - **+1,5** Does Earnings Beat Change The Bull Case For Oracle Stock (ORCL)? (Simply Wall St). Laba dan panduan di atas perkiraan menaikkan estimasi laba dan sering memicu pembelian institusi. Dampak ke indeks besar bila emitennya mega-cap.
 - **−1,4** Lutnick to tout 'augmented and enhanced' export controls in opening remarks to the Senate (Yahoo Finance). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **+1,3** Worthington Enterprises Beats Earnings Forecasts, But I Am Lowering To Hold (WOR) (Seeking Alpha). Laba dan panduan di atas perkiraan menaikkan estimasi laba dan sering memicu pembelian institusi. Dampak ke indeks besar bila emitennya mega-cap.
-- **−1,2** Tech Buoys US Stocks While Oil Rally Hits Bonds: Markets Wrap (Bloomberg.com). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
+- **−1,2** Tech Buoys US Stocks While Oil Rally Hits Bonds: Markets Wrap (Bloomberg). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
 - **−1,2** Nvidia and Micron Lead Wall Street Recovery After December Selloff (Peradaban.id). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,2** Morningstar Warns AI Capex Growth to Decelerate Sharply in 2027, Nvidia and Micron in the Crosshairs (BigGo Finance). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
 - **−1,1** AMZN, GOOGL, NVDA, MU In Focus: AI Capex Growth To Slow Substantially Next Year, Morningstar Says (Stocktwits). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
