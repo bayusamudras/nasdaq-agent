@@ -1,37 +1,37 @@
 # Bias Nasdaq: BULLISH TIPIS
-_Diperbarui 2026-12-18T03:53:43+07:00 · sesi Kamis 17 Des (berjalan)_
+_Diperbarui 2026-12-18T03:54:43+07:00 · sesi Kamis 17 Des (berjalan)_
 
 Peluang indeks naik **70%**, turun **30%** (skor +4,2 dari ±10, keyakinan 65%, 44% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
 - **Futures Nasdaq-100** (+2,00): +5,22% dari penutupan sebelumnya (27.618,00). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
-- **Semikonduktor (SOX)** (+1,00): +7,52% dari penutupan sebelumnya (10.074,82). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
+- **Semikonduktor (SOX)** (+1,00): +7,78% dari penutupan sebelumnya (10.099,04). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
 - **Yield obligasi 10 tahun** (−0,95): 4,971% (+7,6 bp dari sesi sebelumnya). Yield naik atau berada di level tinggi, sehingga nilai kini laba teknologi tertekan.
 - **Berita berbobot** (−0,61): Skor rata-rata −0,49 dari 41 kejadian bernilai; 50% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Futures S&P 500** (+0,50): +4,00% dari penutupan sebelumnya (7.251,25). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
+- **Futures S&P 500** (+0,50): +3,99% dari penutupan sebelumnya (7.250,75). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −0,49 dari 41 kejadian bernilai; 50% bobot bullish | −0,41 | 30% | −0,61 |
 | Futures Nasdaq-100 | +5,22% dari penutupan sebelumnya (27.618,00) | +2,00 | 20% | +2,00 |
-| Futures S&P 500 | +4,00% dari penutupan sebelumnya (7.251,25) | +2,00 | 5% | +0,50 |
-| Semikonduktor (SOX) | +7,52% dari penutupan sebelumnya (10.074,82) | +2,00 | 10% | +1,00 |
+| Futures S&P 500 | +3,99% dari penutupan sebelumnya (7.250,75) | +2,00 | 5% | +0,50 |
+| Semikonduktor (SOX) | +7,78% dari penutupan sebelumnya (10.099,04) | +2,00 | 10% | +1,00 |
 | Yield obligasi 10 tahun | 4,971% (+7,6 bp dari sesi sebelumnya) | −1,90 | 10% | −0,95 |
-| VIX (volatilitas) | 20,23 (−14,9% dari sesi sebelumnya); VXN (Nasdaq-100) 27,30 | 0,00 | 10% | 0,00 |
+| VIX (volatilitas) | 20,24 (−14,8% dari sesi sebelumnya); VXN (Nasdaq-100) 27,25 | 0,00 | 10% | 0,00 |
 | Minyak Brent | $87,42 (+1,44% dari sesi sebelumnya) | −0,72 | 5% | −0,18 |
 | Indeks dolar | −0,55% dari penutupan sebelumnya (106,03) | −1,38 | 5% | −0,34 |
-| Tren Nasdaq 5 sesi | +4,40% dalam 5 sesi; 12,1% di bawah puncak 52 minggu | +1,00 | 5% | +0,25 |
+| Tren Nasdaq 5 sesi | +4,47% dalam 5 sesi; 12,1% di bawah puncak 52 minggu | +1,00 | 5% | +0,25 |
 
 ## Level hari ini
 Pivot 23.346; resistensi 23.646 / 23.844; support 23.148 / 22.847.
 Perkiraan pembukaan dari futures: 24.673 (+5,22%).
-Rentang wajar 1σ (VXN): 23.045 sampai 23.852.
+Rentang wajar 1σ (VXN): 23.046 sampai 23.851.
 
 ## Berita paling berdampak
 - **+2,9** Trump 'disappointed so far' with Fed's Warsh, says rate cuts could help pay down debt (Reuters). Peluang pelonggaran menurunkan biaya modal dan menopang valuasi saham growth.
 - **−2,9** Oil prices surge 4% as Iran escalates attacks on Middle East tankers (CNBC). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
-- **−2,0** Lutnick denies delaying China chips export control rule for financial gain (Reuters). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
+- **−1,9** Lutnick denies delaying China chips export control rule for financial gain (Reuters). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,9** Treasury yields rise for a second day as stocks recover and oil climbs (CNBC). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
 - **−1,7** Treasury Yields Rise, European Bond Yields Extend Gains After BOE, ECB Rate Decisions (WSJ). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
 - **−1,6** The Semiconductor Sell-Off Is a Buying Opportunity. Here Are My Top 3 Picks. (The Globe and Mail). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
