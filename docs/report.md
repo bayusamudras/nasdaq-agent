@@ -1,32 +1,32 @@
 # Bias Nasdaq: BULLISH TIPIS
-_Diperbarui 2026-12-17T23:47:11+07:00 · sesi Kamis 17 Des (berjalan)_
+_Diperbarui 2026-12-17T23:48:11+07:00 · sesi Kamis 17 Des (berjalan)_
 
-Peluang indeks naik **61%**, turun **39%** (skor +1,8 dari ±10, keyakinan 60%, 44% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **61%**, turun **39%** (skor +1,9 dari ±10, keyakinan 60%, 44% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
-- **Futures Nasdaq-100** (+2,00): +4,68% dari penutupan sebelumnya (27.478,75). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
-- **Semikonduktor (SOX)** (+1,00): +6,90% dari penutupan sebelumnya (10.016,67). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
+- **Futures Nasdaq-100** (+2,00): +4,73% dari penutupan sebelumnya (27.490,00). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Semikonduktor (SOX)** (+1,00): +7,08% dari penutupan sebelumnya (10.033,25). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
 - **Yield obligasi 10 tahun** (−1,00): 4,979% (+8,4 bp dari sesi sebelumnya). Yield naik atau berada di level tinggi, sehingga nilai kini laba teknologi tertekan.
-- **Futures S&P 500** (+0,50): +3,55% dari penutupan sebelumnya (7.220,00). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
-- **Berita berbobot** (−0,48): Skor rata-rata −0,39 dari 34 kejadian bernilai; 51% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Futures S&P 500** (+0,50): +3,58% dari penutupan sebelumnya (7.222,00). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
+- **Berita berbobot** (−0,43): Skor rata-rata −0,35 dari 33 kejadian bernilai; 52% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −0,39 dari 34 kejadian bernilai; 51% bobot bullish | −0,32 | 30% | −0,48 |
-| Futures Nasdaq-100 | +4,68% dari penutupan sebelumnya (27.478,75) | +2,00 | 20% | +2,00 |
-| Futures S&P 500 | +3,55% dari penutupan sebelumnya (7.220,00) | +2,00 | 5% | +0,50 |
-| Semikonduktor (SOX) | +6,90% dari penutupan sebelumnya (10.016,67) | +2,00 | 10% | +1,00 |
+| Berita berbobot | skor rata-rata −0,35 dari 33 kejadian bernilai; 52% bobot bullish | −0,29 | 30% | −0,43 |
+| Futures Nasdaq-100 | +4,73% dari penutupan sebelumnya (27.490,00) | +2,00 | 20% | +2,00 |
+| Futures S&P 500 | +3,58% dari penutupan sebelumnya (7.222,00) | +2,00 | 5% | +0,50 |
+| Semikonduktor (SOX) | +7,08% dari penutupan sebelumnya (10.033,25) | +2,00 | 10% | +1,00 |
 | Yield obligasi 10 tahun | 4,979% (+8,4 bp dari sesi sebelumnya) | −2,00 | 10% | −1,00 |
-| VIX (volatilitas) | 20,89 (−12,1% dari sesi sebelumnya); VXN (Nasdaq-100) 27,96 | 0,00 | 10% | 0,00 |
-| Minyak Brent | $87,56 (+1,60% dari sesi sebelumnya) | −0,80 | 5% | −0,20 |
-| Indeks dolar | −0,40% dari penutupan sebelumnya (106,19) | −1,00 | 5% | −0,25 |
-| Tren Nasdaq 5 sesi | +4,10% dalam 5 sesi; 12,4% di bawah puncak 52 minggu | +1,00 | 5% | +0,25 |
+| VIX (volatilitas) | 20,90 (−12,1% dari sesi sebelumnya); VXN (Nasdaq-100) 27,94 | 0,00 | 10% | 0,00 |
+| Minyak Brent | $87,67 (+1,73% dari sesi sebelumnya) | −0,86 | 5% | −0,21 |
+| Indeks dolar | −0,40% dari penutupan sebelumnya (106,20) | −1,00 | 5% | −0,25 |
+| Tren Nasdaq 5 sesi | +4,17% dalam 5 sesi; 12,3% di bawah puncak 52 minggu | +1,00 | 5% | +0,25 |
 
 ## Level hari ini
 Pivot 23.346; resistensi 23.646 / 23.844; support 23.148 / 22.847.
-Perkiraan pembukaan dari futures: 24.546 (+4,68%).
-Rentang wajar 1σ (VXN): 23.036 sampai 23.862.
+Perkiraan pembukaan dari futures: 24.558 (+4,73%).
+Rentang wajar 1σ (VXN): 23.036 sampai 23.861.
 
 ## Berita paling berdampak
 - **−2,6** Lutnick denies delaying China chips export control rule for financial gain (Reuters). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
@@ -37,10 +37,10 @@ Rentang wajar 1σ (VXN): 23.036 sampai 23.862.
 - **+1,3** General Mills Beats On A Tax-Aided Quarter As Margin Pressure Pushes Guidance Toward The Low End (Finviz). Laba dan panduan di atas perkiraan menaikkan estimasi laba dan sering memicu pembelian institusi. Dampak ke indeks besar bila emitennya mega-cap.
 - **−1,3** Lutnick to tout 'augmented and enhanced' export controls in opening remarks to the Senate (Yahoo Finance). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,2** Tech Buoys US Stocks While Oil Rally Hits Bonds: Markets Wrap (Bloomberg). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
-- **−1,1** Nvidia and Micron Lead Wall Street Recovery After December Selloff (Peradaban.id). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,1** Morningstar Warns AI Capex Growth to Decelerate Sharply in 2027, Nvidia and Micron in the Crosshairs (BigGo Finance). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
 - **−1,1** Tech Sell-Off: 2 "Magnificent Seven" Stocks to Buy Heading Into 2027 (The Globe and Mail). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
-- **−1,1** AMZN, GOOGL, NVDA, MU In Focus: AI Capex Growth To Slow Substantially Next Year, Morningstar Says (Stocktwits). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
+- **−1,1** AMZN, GOOGL, NVDA, MU In Focus: AI Capex Growth To Slow Substantially Next Year, Morningstar Says (TradingView). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
+- **−1,0** Oil prices head higher on signs recent selloff was overdone (Transport Topics). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 
 ## Kalender risiko
 - 2026-12-23: PCE (pendapatan dan pengeluaran pribadi) (tinggi)
