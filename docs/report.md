@@ -1,43 +1,43 @@
-# Bias Nasdaq: NETRAL
-_Diperbarui 2026-12-17T10:10:05+07:00 · sesi Kamis 17 Des (pra-buka)_
+# Bias Nasdaq: BULLISH TIPIS
+_Diperbarui 2026-12-17T10:11:05+07:00 · sesi Kamis 17 Des (pra-buka)_
 
-Peluang indeks naik **60%**, turun **40%** (skor +1,5 dari ±10, keyakinan 58%, 54% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **62%**, turun **38%** (skor +2,0 dari ±10, keyakinan 59%, 54% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 **Catatan:** Volatilitas tinggi membuat arah lebih mudah berbalik
 
 ## Alasan utama
-- **Futures Nasdaq-100** (+2,00): +2,06% dari penutupan sebelumnya (26.790,50). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Futures Nasdaq-100** (+2,00): +2,07% dari penutupan sebelumnya (26.791,75). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
 - **Semikonduktor (SOX)** (+1,00): +5,99% dari penutupan sebelumnya (9.369,93). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
 - **Yield obligasi 10 tahun** (−0,70): 4,895% (+5,6 bp dari sesi sebelumnya). Yield naik atau berada di level tinggi, sehingga nilai kini laba teknologi tertekan.
 - **VIX (volatilitas)** (−0,60): 23,77 (−6,4% dari sesi sebelumnya); VXN (Nasdaq-100) 30,50. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
-- **Futures S&P 500** (+0,50): +1,47% dari penutupan sebelumnya (7.075,00). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
+- **Futures S&P 500** (+0,50): +1,48% dari penutupan sebelumnya (7.075,50). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −0,19 dari 32 kejadian bernilai; 54% bobot bullish | −0,16 | 30% | −0,24 |
-| Futures Nasdaq-100 | +2,06% dari penutupan sebelumnya (26.790,50) | +2,00 | 20% | +2,00 |
-| Futures S&P 500 | +1,47% dari penutupan sebelumnya (7.075,00) | +2,00 | 5% | +0,50 |
+| Berita berbobot | skor rata-rata −0,03 dari 29 kejadian bernilai; 58% bobot bullish | −0,02 | 30% | −0,03 |
+| Futures Nasdaq-100 | +2,07% dari penutupan sebelumnya (26.791,75) | +2,00 | 20% | +2,00 |
+| Futures S&P 500 | +1,48% dari penutupan sebelumnya (7.075,50) | +2,00 | 5% | +0,50 |
 | Semikonduktor (SOX) | +5,99% dari penutupan sebelumnya (9.369,93) | +2,00 | 10% | +1,00 |
 | Yield obligasi 10 tahun | 4,895% (+5,6 bp dari sesi sebelumnya) | −1,40 | 10% | −0,70 |
 | VIX (volatilitas) | 23,77 (−6,4% dari sesi sebelumnya); VXN (Nasdaq-100) 30,50 | −1,20 | 10% | −0,60 |
-| Minyak Brent | $85,99 (−0,22% dari sesi sebelumnya) | +0,11 | 5% | +0,03 |
+| Minyak Brent | $86,06 (−0,14% dari sesi sebelumnya) | +0,07 | 5% | +0,02 |
 | Indeks dolar | −0,12% dari penutupan sebelumnya (106,49) | −0,30 | 5% | −0,07 |
 | Tren Nasdaq 5 sesi | −2,56% dalam 5 sesi; 15,4% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
 
 ## Level hari ini
 Pivot 23.346; resistensi 23.646 / 23.844; support 23.148 / 22.847.
-Perkiraan pembukaan dari futures: 23.932 (+2,06%).
+Perkiraan pembukaan dari futures: 23.934 (+2,07%).
 Rentang wajar 1σ (VXN): 22.998 sampai 23.899.
 
 ## Berita paling berdampak
 - **−1,9** WTI crude jumps 3.50% as dollar index rises to 106.57 and Treasury yields climb (CEO Economy). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
 - **−1,8** Oil prices rise as Middle East tanker attacks revive supply concerns (Reuters). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
+- **+1,5** 'Buy' Google, Its TPU And Search Business May Beat Expectations (Seeking Alpha). Laba dan panduan di atas perkiraan menaikkan estimasi laba dan sering memicu pembelian institusi. Dampak ke indeks besar bila emitennya mega-cap.
+- **+1,5** COMMENTARY: Fed rate cuts in 2027 may be extremely under-priced (Reuters). Peluang pelonggaran menurunkan biaya modal dan menopang valuasi saham growth.
 - **−1,3** U.S. Treasury Yields Rise Following Flurry of Economic Data; Eurozone Yields Mixed (WSJ). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
-- **+1,3** COMMENTARY: Fed rate cuts in 2027 may be extremely under-priced (Reuters). Peluang pelonggaran menurunkan biaya modal dan menopang valuasi saham growth.
 - **−1,2** Fed rate hikes may not quickly bring down inflation — and could damage the economy instead (MarketWatch). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−1,2** Lennar stock tumbles as soft housing market leads to weak Q4 earnings and guidance (LEN) (Seeking Alpha). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
-- **+1,1** Oracle Rallies 10% on Q2 Beat, Bullish AI Plans (Briefs Finance). Laba dan panduan di atas perkiraan menaikkan estimasi laba dan sering memicu pembelian institusi. Dampak ke indeks besar bila emitennya mega-cap.
 - **+1,0** Earnings Beat Might Change The Case For Investing In Fortinet Stock (FTNT) (Yahoo Finance). Laba dan panduan di atas perkiraan menaikkan estimasi laba dan sering memicu pembelian institusi. Dampak ke indeks besar bila emitennya mega-cap.
 - **+0,9** Oil Edges Higher as Iran Tempers Hopes of Swift Hormuz Reopening (EnergyNow). Minyak lebih murah dan risiko Timur Tengah yang mereda meredakan inflasi, membuka ruang bagi Fed, dan menaikkan selera risiko.
 - **−0,9** Trump Plans Export Curbs on Quantum Tech. IonQ’s CEO Already Calls Its R&D “a National Asset” (TIKR.com). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
