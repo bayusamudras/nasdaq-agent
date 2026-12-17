@@ -1,27 +1,27 @@
 # Bias Nasdaq: NETRAL
-_Diperbarui 2026-12-17T15:49:35+07:00 · sesi Kamis 17 Des (pra-buka)_
+_Diperbarui 2026-12-17T15:50:35+07:00 · sesi Kamis 17 Des (pra-buka)_
 
 Peluang indeks naik **58%**, turun **42%** (skor +1,1 dari ±10, keyakinan 49%, 37% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 **Catatan:** Volatilitas tinggi membuat arah lebih mudah berbalik
 
 ## Alasan utama
-- **Futures Nasdaq-100** (+2,00): +2,44% dari penutupan sebelumnya (26.889,25). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Futures Nasdaq-100** (+2,00): +2,44% dari penutupan sebelumnya (26.888,75). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
 - **Semikonduktor (SOX)** (+1,00): +5,99% dari penutupan sebelumnya (9.369,93). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
 - **Yield obligasi 10 tahun** (−0,70): 4,895% (+5,6 bp dari sesi sebelumnya). Yield naik atau berada di level tinggi, sehingga nilai kini laba teknologi tertekan.
-- **VIX (volatilitas)** (−0,60): 22,52 (−5,3% dari sesi sebelumnya); VXN (Nasdaq-100) 30,50. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
-- **Futures S&P 500** (+0,50): +1,76% dari penutupan sebelumnya (7.095,00). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
+- **VIX (volatilitas)** (−0,60): 22,53 (−5,2% dari sesi sebelumnya); VXN (Nasdaq-100) 30,50. Volatilitas tinggi atau naik, tanda investor membeli perlindungan.
+- **Futures S&P 500** (+0,50): +1,75% dari penutupan sebelumnya (7.094,50). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −0,38 dari 30 kejadian bernilai; 51% bobot bullish | −0,32 | 30% | −0,48 |
-| Futures Nasdaq-100 | +2,44% dari penutupan sebelumnya (26.889,25) | +2,00 | 20% | +2,00 |
-| Futures S&P 500 | +1,76% dari penutupan sebelumnya (7.095,00) | +2,00 | 5% | +0,50 |
+| Futures Nasdaq-100 | +2,44% dari penutupan sebelumnya (26.888,75) | +2,00 | 20% | +2,00 |
+| Futures S&P 500 | +1,75% dari penutupan sebelumnya (7.094,50) | +2,00 | 5% | +0,50 |
 | Semikonduktor (SOX) | +5,99% dari penutupan sebelumnya (9.369,93) | +2,00 | 10% | +1,00 |
 | Yield obligasi 10 tahun | 4,895% (+5,6 bp dari sesi sebelumnya) | −1,40 | 10% | −0,70 |
-| VIX (volatilitas) | 22,52 (−5,3% dari sesi sebelumnya); VXN (Nasdaq-100) 30,50 | −1,20 | 10% | −0,60 |
-| Minyak Brent | $86,13 (−0,06% dari sesi sebelumnya) | +0,03 | 5% | +0,01 |
+| VIX (volatilitas) | 22,53 (−5,2% dari sesi sebelumnya); VXN (Nasdaq-100) 30,50 | −1,20 | 10% | −0,60 |
+| Minyak Brent | $86,08 (−0,12% dari sesi sebelumnya) | +0,06 | 5% | +0,01 |
 | Indeks dolar | −0,27% dari penutupan sebelumnya (106,33) | −0,68 | 5% | −0,17 |
 | Tren Nasdaq 5 sesi | −2,56% dalam 5 sesi; 15,4% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
 
@@ -32,7 +32,7 @@ Rentang wajar 1σ (VXN): 22.998 sampai 23.899.
 
 ## Berita paling berdampak
 - **−1,8** U.S. Treasury Yields Rise; Europe Focuses on German Funding Plans, BOE and ECB Meetings (WSJ). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
-- **+1,6** If Micron Technology Posts Strong Results, Will Samsung Electronics and SK hynix Rise Too? A Look at Past Performance (매일경제). Laba dan panduan di atas perkiraan menaikkan estimasi laba dan sering memicu pembelian institusi. Dampak ke indeks besar bila emitennya mega-cap.
+- **+1,5** If Micron Technology Posts Strong Results, Will Samsung Electronics and SK hynix Rise Too? A Look at Past Performance (매일경제). Laba dan panduan di atas perkiraan menaikkan estimasi laba dan sering memicu pembelian institusi. Dampak ke indeks besar bila emitennya mega-cap.
 - **−1,5** Oil prices rise as Middle East tanker attacks revive supply concerns (CNBC). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
 - **−1,3** WTI crude jumps 3.50% as dollar index rises to 106.57 and Treasury yields climb (CEO Economy). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
 - **−1,0** Oil prices climb for a second day as tanker attacks spread across the Gulf (The National). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
