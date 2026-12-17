@@ -1,31 +1,31 @@
 # Bias Nasdaq: NETRAL
-_Diperbarui 2026-12-18T02:44:24+07:00 · sesi Kamis 17 Des (berjalan)_
+_Diperbarui 2026-12-18T02:45:23+07:00 · sesi Kamis 17 Des (berjalan)_
 
-Peluang indeks naik **53%**, turun **47%** (skor −0,2 dari ±10, keyakinan 60%, 56% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **53%**, turun **47%** (skor −0,3 dari ±10, keyakinan 61%, 56% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
-- **Futures Nasdaq-100** (+2,00): +4,92% dari penutupan sebelumnya (27.540,00). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
-- **Semikonduktor (SOX)** (+1,00): +7,66% dari penutupan sebelumnya (10.087,52). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
+- **Futures Nasdaq-100** (+2,00): +4,95% dari penutupan sebelumnya (27.548,25). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Semikonduktor (SOX)** (+1,00): +7,66% dari penutupan sebelumnya (10.087,74). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
 - **Yield obligasi 10 tahun** (−1,00): 4,979% (+8,4 bp dari sesi sebelumnya). Yield naik atau berada di level tinggi, sehingga nilai kini laba teknologi tertekan.
-- **Berita berbobot** (−0,70): Skor rata-rata −0,56 dari 45 kejadian bernilai; 47% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Futures S&P 500** (+0,50): +3,77% dari penutupan sebelumnya (7.235,00). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
+- **Berita berbobot** (−0,84): Skor rata-rata −0,67 dari 44 kejadian bernilai; 44% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Futures S&P 500** (+0,50): +3,79% dari penutupan sebelumnya (7.236,25). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −0,56 dari 45 kejadian bernilai; 47% bobot bullish | −0,47 | 30% | −0,70 |
-| Futures Nasdaq-100 | +4,92% dari penutupan sebelumnya (27.540,00) | +2,00 | 20% | +2,00 |
-| Futures S&P 500 | +3,77% dari penutupan sebelumnya (7.235,00) | +2,00 | 5% | +0,50 |
-| Semikonduktor (SOX) | +7,66% dari penutupan sebelumnya (10.087,52) | +2,00 | 10% | +1,00 |
+| Berita berbobot | skor rata-rata −0,67 dari 44 kejadian bernilai; 44% bobot bullish | −0,56 | 30% | −0,84 |
+| Futures Nasdaq-100 | +4,95% dari penutupan sebelumnya (27.548,25) | +2,00 | 20% | +2,00 |
+| Futures S&P 500 | +3,79% dari penutupan sebelumnya (7.236,25) | +2,00 | 5% | +0,50 |
+| Semikonduktor (SOX) | +7,66% dari penutupan sebelumnya (10.087,74) | +2,00 | 10% | +1,00 |
 | Yield obligasi 10 tahun | 4,979% (+8,4 bp dari sesi sebelumnya) | −2,00 | 10% | −1,00 |
 | VIX (volatilitas) | 20,42 (−14,1% dari sesi sebelumnya); VXN (Nasdaq-100) 27,32 | 0,00 | 10% | 0,00 |
-| Minyak Brent | $87,43 (+1,45% dari sesi sebelumnya) | −0,72 | 5% | −0,18 |
-| Indeks dolar | −0,47% dari penutupan sebelumnya (106,11) | −1,17 | 5% | −0,29 |
-| Tren Nasdaq 5 sesi | +4,49% dalam 5 sesi; 12,1% di bawah puncak 52 minggu | +1,00 | 5% | +0,25 |
+| Minyak Brent | $87,44 (+1,46% dari sesi sebelumnya) | −0,73 | 5% | −0,18 |
+| Indeks dolar | −0,48% dari penutupan sebelumnya (106,11) | −1,20 | 5% | −0,30 |
+| Tren Nasdaq 5 sesi | +4,50% dalam 5 sesi; 12,0% di bawah puncak 52 minggu | +1,00 | 5% | +0,25 |
 
 ## Level hari ini
 Pivot 23.346; resistensi 23.646 / 23.844; support 23.148 / 22.847.
-Perkiraan pembukaan dari futures: 24.602 (+4,92%).
+Perkiraan pembukaan dari futures: 24.609 (+4,95%).
 Rentang wajar 1σ (VXN): 23.045 sampai 23.852.
 
 ## Berita paling berdampak
@@ -38,9 +38,9 @@ Rentang wajar 1σ (VXN): 23.045 sampai 23.852.
 - **−1,6** Natural Gas, WTI Oil, Brent Oil Forecasts – Oil Soars As Iran Attacks Another Vessel In Hormuz (FXEmpire). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
 - **+1,3** Alphabet stock rebounds as Gemini launch offsets concerns over AI spending slowdown (Invezz). Pemulihan harga menandakan pembeli masuk. Rebound setelah aksi jual besar sering tidak berlanjut tanpa katalis baru.
 - **−1,2** Lennar Stock Falls 7% After Hours on a Big Earnings Miss. Is It Time to Buy the Dip? (24/7 Wall St.). Panduan lemah memotong estimasi laba ke depan. Mega-cap berbobot besar di indeks, jadi satu saham yang jatuh dalam bisa menyeret Nasdaq dan sentimen sektornya.
+- **−1,2** [Lennar Q4 2026 Earnings Call] Lennar Posts $0.06 GAAP EPS as Orders Plunge 20% and Impairments Hit $163 Million (BigGo Finance). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,2** Nasdaq vaults over 3% as Nvidia leads chip rebound; Lutnick defends export curbs (Reuters). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,2** Cummins (CMI) Slipped on Earnings Miss Despite Raised Full-Year Guidance (Yahoo Finance). Panduan lemah memotong estimasi laba ke depan. Mega-cap berbobot besar di indeks, jadi satu saham yang jatuh dalam bisa menyeret Nasdaq dan sentimen sektornya.
-- **−1,2** Export Restrictions Further Eased for Syria (Sandler, Travis & Rosenberg, P.A.). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 
 ## Kalender risiko
 - 2026-12-23: PCE (pendapatan dan pengeluaran pribadi) (tinggi)
