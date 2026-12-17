@@ -1,37 +1,36 @@
 # Bias Nasdaq: BULLISH TIPIS
-_Diperbarui 2026-12-18T04:14:52+07:00 · sesi Jumat 18 Des (pra-buka)_
+_Diperbarui 2026-12-18T04:15:52+07:00 · sesi Jumat 18 Des (pra-buka)_
 
-Peluang indeks naik **69%**, turun **31%** (skor +4,0 dari ±10, keyakinan 65%, 44% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **69%**, turun **31%** (skor +4,1 dari ±10, keyakinan 65%, 44% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
-- **Futures Nasdaq-100** (+2,00): +5,19% dari penutupan sebelumnya (27.612,25). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Futures Nasdaq-100** (+2,00): +5,28% dari penutupan sebelumnya (27.635,75). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
 - **Semikonduktor (SOX)** (+1,00): +8,65% dari penutupan sebelumnya (10.180,03). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
 - **Yield obligasi 10 tahun** (−0,95): 4,971% (+7,6 bp dari sesi sebelumnya). Yield naik atau berada di level tinggi, sehingga nilai kini laba teknologi tertekan.
-- **Berita berbobot** (−0,77): Skor rata-rata −0,62 dari 44 kejadian bernilai; 47% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Futures S&P 500** (+0,50): +4,11% dari penutupan sebelumnya (7.258,50). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
+- **Berita berbobot** (−0,66): Skor rata-rata −0,53 dari 43 kejadian bernilai; 49% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Futures S&P 500** (+0,50): +4,17% dari penutupan sebelumnya (7.263,25). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −0,62 dari 44 kejadian bernilai; 47% bobot bullish | −0,51 | 30% | −0,77 |
-| Futures Nasdaq-100 | +5,19% dari penutupan sebelumnya (27.612,25) | +2,00 | 20% | +2,00 |
-| Futures S&P 500 | +4,11% dari penutupan sebelumnya (7.258,50) | +2,00 | 5% | +0,50 |
+| Berita berbobot | skor rata-rata −0,53 dari 43 kejadian bernilai; 49% bobot bullish | −0,44 | 30% | −0,66 |
+| Futures Nasdaq-100 | +5,28% dari penutupan sebelumnya (27.635,75) | +2,00 | 20% | +2,00 |
+| Futures S&P 500 | +4,17% dari penutupan sebelumnya (7.263,25) | +2,00 | 5% | +0,50 |
 | Semikonduktor (SOX) | +8,65% dari penutupan sebelumnya (10.180,03) | +2,00 | 10% | +1,00 |
 | Yield obligasi 10 tahun | 4,971% (+7,6 bp dari sesi sebelumnya) | −1,90 | 10% | −0,95 |
-| VIX (volatilitas) | 20,24 (−14,8% dari sesi sebelumnya); VXN (Nasdaq-100) 27,21 | 0,00 | 10% | 0,00 |
-| Minyak Brent | $87,44 (+1,46% dari sesi sebelumnya) | −0,73 | 5% | −0,18 |
-| Indeks dolar | −0,53% dari penutupan sebelumnya (106,05) | −1,32 | 5% | −0,33 |
+| VIX (volatilitas) | 20,05 (−15,7% dari sesi sebelumnya); VXN (Nasdaq-100) 27,18 | 0,00 | 10% | 0,00 |
+| Minyak Brent | $87,55 (+1,59% dari sesi sebelumnya) | −0,80 | 5% | −0,20 |
+| Indeks dolar | −0,54% dari penutupan sebelumnya (106,05) | −1,35 | 5% | −0,34 |
 | Tren Nasdaq 5 sesi | +4,65% dalam 5 sesi; 11,9% di bawah puncak 52 minggu | +1,00 | 5% | +0,25 |
 
 ## Level hari ini
 Pivot 24.235; resistensi 24.610 / 24.799; support 24.046 / 23.671.
-Perkiraan pembukaan dari futures: 25.688 (+5,19%).
-Rentang wajar 1σ (VXN): 24.002 sampai 24.839.
+Perkiraan pembukaan dari futures: 25.710 (+5,28%).
+Rentang wajar 1σ (VXN): 24.002 sampai 24.838.
 
 ## Berita paling berdampak
 - **+2,8** Trump 'disappointed so far' with Fed's Warsh, says rate cuts could help pay down debt (Reuters). Peluang pelonggaran menurunkan biaya modal dan menopang valuasi saham growth.
 - **−2,8** Oil prices surge 4% as Iran escalates attacks on Middle East tankers (CNBC). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
-- **−2,1** Commerce Sec. Lutnick on chip export restrictions: We took actions Jensen Huang did not want (CNBC). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,9** Lutnick denies delaying China chips export control rule for financial gain (Reuters). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,8** Treasury yields rise for a second day as stocks recover and oil climbs (CNBC). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
 - **−1,8** Market Outlook: Oil prices rise as Strait of Hormuz attacks fuel supply fears (BNN Bloomberg). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
@@ -41,6 +40,7 @@ Rentang wajar 1σ (VXN): 24.002 sampai 24.839.
 - **+1,2** Nvidia stock jumps nearly 12% on cloud business model report as AI trade rally reignites (Yahoo Finance). Pemulihan harga menandakan pembeli masuk. Rebound setelah aksi jual besar sering tidak berlanjut tanpa katalis baru.
 - **+1,1** Alphabet stock rebounds as Gemini launch offsets concerns over AI spending slowdown (Invezz). Pemulihan harga menandakan pembeli masuk. Rebound setelah aksi jual besar sering tidak berlanjut tanpa katalis baru.
 - **−1,1** Lennar Stock Falls 7% After Hours on a Big Earnings Miss. Is It Time to Buy the Dip? (24/7 Wall St.). Panduan lemah memotong estimasi laba ke depan. Mega-cap berbobot besar di indeks, jadi satu saham yang jatuh dalam bisa menyeret Nasdaq dan sentimen sektornya.
+- **−1,1** Ken Tropin: AI Capex Is on Shaky Financing at 4.5% Rates, and Bonds No Longer Hedge Equities (BigGo Finance). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
 
 ## Kalender risiko
 - 2026-12-23: PCE (pendapatan dan pengeluaran pribadi) (tinggi)
