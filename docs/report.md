@@ -1,31 +1,31 @@
 # Bias Nasdaq: BULLISH TIPIS
-_Diperbarui 2026-12-17T22:20:42+07:00 · sesi Kamis 17 Des (berjalan)_
+_Diperbarui 2026-12-17T22:21:41+07:00 · sesi Kamis 17 Des (berjalan)_
 
 Peluang indeks naik **63%**, turun **37%** (skor +2,2 dari ±10, keyakinan 71%, 67% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
-- **Futures Nasdaq-100** (+2,00): +4,20% dari penutupan sebelumnya (27.351,25). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
-- **Semikonduktor (SOX)** (+1,00): +6,15% dari penutupan sebelumnya (9.946,07). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
-- **Yield obligasi 10 tahun** (−1,00): 4,977% (+8,2 bp dari sesi sebelumnya). Yield naik atau berada di level tinggi, sehingga nilai kini laba teknologi tertekan.
-- **Futures S&P 500** (+0,50): +3,19% dari penutupan sebelumnya (7.194,75). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
+- **Futures Nasdaq-100** (+2,00): +4,22% dari penutupan sebelumnya (27.356,25). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Semikonduktor (SOX)** (+1,00): +6,08% dari penutupan sebelumnya (9.939,29). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
+- **Yield obligasi 10 tahun** (−1,00): 4,979% (+8,4 bp dari sesi sebelumnya). Yield naik atau berada di level tinggi, sehingga nilai kini laba teknologi tertekan.
+- **Futures S&P 500** (+0,50): +3,20% dari penutupan sebelumnya (7.195,50). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −0,20 dari 35 kejadian bernilai; 56% bobot bullish | −0,17 | 30% | −0,26 |
-| Futures Nasdaq-100 | +4,20% dari penutupan sebelumnya (27.351,25) | +2,00 | 20% | +2,00 |
-| Futures S&P 500 | +3,19% dari penutupan sebelumnya (7.194,75) | +2,00 | 5% | +0,50 |
-| Semikonduktor (SOX) | +6,15% dari penutupan sebelumnya (9.946,07) | +2,00 | 10% | +1,00 |
-| Yield obligasi 10 tahun | 4,977% (+8,2 bp dari sesi sebelumnya) | −2,00 | 10% | −1,00 |
-| VIX (volatilitas) | 21,37 (−10,1% dari sesi sebelumnya); VXN (Nasdaq-100) 28,45 | 0,00 | 10% | 0,00 |
-| Minyak Brent | $86,81 (+0,73% dari sesi sebelumnya) | −0,36 | 5% | −0,09 |
-| Indeks dolar | −0,26% dari penutupan sebelumnya (106,35) | −0,65 | 5% | −0,16 |
-| Tren Nasdaq 5 sesi | +3,38% dalam 5 sesi; 13,0% di bawah puncak 52 minggu | +1,00 | 5% | +0,25 |
+| Berita berbobot | skor rata-rata −0,21 dari 34 kejadian bernilai; 56% bobot bullish | −0,18 | 30% | −0,27 |
+| Futures Nasdaq-100 | +4,22% dari penutupan sebelumnya (27.356,25) | +2,00 | 20% | +2,00 |
+| Futures S&P 500 | +3,20% dari penutupan sebelumnya (7.195,50) | +2,00 | 5% | +0,50 |
+| Semikonduktor (SOX) | +6,08% dari penutupan sebelumnya (9.939,29) | +2,00 | 10% | +1,00 |
+| Yield obligasi 10 tahun | 4,979% (+8,4 bp dari sesi sebelumnya) | −2,00 | 10% | −1,00 |
+| VIX (volatilitas) | 21,32 (−10,3% dari sesi sebelumnya); VXN (Nasdaq-100) 28,58 | 0,00 | 10% | 0,00 |
+| Minyak Brent | $86,78 (+0,70% dari sesi sebelumnya) | −0,35 | 5% | −0,09 |
+| Indeks dolar | −0,28% dari penutupan sebelumnya (106,32) | −0,70 | 5% | −0,18 |
+| Tren Nasdaq 5 sesi | +3,41% dalam 5 sesi; 13,0% di bawah puncak 52 minggu | +1,00 | 5% | +0,25 |
 
 ## Level hari ini
 Pivot 23.346; resistensi 23.646 / 23.844; support 23.148 / 22.847.
-Perkiraan pembukaan dari futures: 24.433 (+4,20%).
-Rentang wajar 1σ (VXN): 23.028 sampai 23.869.
+Perkiraan pembukaan dari futures: 24.438 (+4,22%).
+Rentang wajar 1σ (VXN): 23.026 sampai 23.871.
 
 ## Berita paling berdampak
 - **−2,8** Treasury yields rise for a second day as stocks recover and oil climbs (CNBC). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
@@ -37,8 +37,8 @@ Rentang wajar 1σ (VXN): 23.028 sampai 23.869.
 - **−1,2** Tech Buoys US Stocks While Oil Rally Hits Bonds: Markets Wrap (Bloomberg.com). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
 - **−1,2** Nvidia and Micron Lead Wall Street Recovery After December Selloff (Peradaban.id). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,2** Morningstar Warns AI Capex Growth to Decelerate Sharply in 2027, Nvidia and Micron in the Crosshairs (BigGo Finance). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
+- **−1,2** AMZN, GOOGL, NVDA, MU In Focus: AI Capex Growth To Slow Substantially Next Year, Morningstar Says (Stocktwits). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
 - **−1,2** Tech Sell-Off: 2 "Magnificent Seven" Stocks to Buy Heading Into 2027 (The Globe and Mail). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
-- **−1,2** AMZN, GOOGL, NVDA, MU In Focus: AI Capex Growth To Slow Substantially Next Year, Morningstar Says (TradingView). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
 - **−1,1** US Treasury yields rise as 10-year rate nears 4.95% amid oil price gains and inflation concerns | Hindustan Times (Hindustan Times). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
 
 ## Kalender risiko
