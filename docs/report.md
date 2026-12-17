@@ -1,10 +1,10 @@
 # Bias Nasdaq: BULLISH TIPIS
-_Diperbarui 2026-12-18T04:27:07+07:00 · sesi Jumat 18 Des (pra-buka)_
+_Diperbarui 2026-12-18T04:28:07+07:00 · sesi Jumat 18 Des (pra-buka)_
 
 Peluang indeks naik **69%**, turun **31%** (skor +4,1 dari ±10, keyakinan 65%, 44% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
-- **Futures Nasdaq-100** (+2,00): +5,12% dari penutupan sebelumnya (27.593,75). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Futures Nasdaq-100** (+2,00): +5,09% dari penutupan sebelumnya (27.584,75). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
 - **Semikonduktor (SOX)** (+1,00): +8,65% dari penutupan sebelumnya (10.180,03). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
 - **Yield obligasi 10 tahun** (−0,95): 4,971% (+7,6 bp dari sesi sebelumnya). Yield naik atau berada di level tinggi, sehingga nilai kini laba teknologi tertekan.
 - **Berita berbobot** (−0,63): Skor rata-rata −0,51 dari 42 kejadian bernilai; 49% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
@@ -14,18 +14,18 @@ Peluang indeks naik **69%**, turun **31%** (skor +4,1 dari ±10, keyakinan 65%, 
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −0,51 dari 42 kejadian bernilai; 49% bobot bullish | −0,42 | 30% | −0,63 |
-| Futures Nasdaq-100 | +5,12% dari penutupan sebelumnya (27.593,75) | +2,00 | 20% | +2,00 |
+| Futures Nasdaq-100 | +5,09% dari penutupan sebelumnya (27.584,75) | +2,00 | 20% | +2,00 |
 | Futures S&P 500 | +4,11% dari penutupan sebelumnya (7.258,50) | +2,00 | 5% | +0,50 |
 | Semikonduktor (SOX) | +8,65% dari penutupan sebelumnya (10.180,03) | +2,00 | 10% | +1,00 |
 | Yield obligasi 10 tahun | 4,971% (+7,6 bp dari sesi sebelumnya) | −1,90 | 10% | −0,95 |
-| VIX (volatilitas) | 20,41 (−14,1% dari sesi sebelumnya); VXN (Nasdaq-100) 27,14 | 0,00 | 10% | 0,00 |
+| VIX (volatilitas) | 20,39 (−14,2% dari sesi sebelumnya); VXN (Nasdaq-100) 27,14 | 0,00 | 10% | 0,00 |
 | Minyak Brent | $87,46 (+1,49% dari sesi sebelumnya) | −0,74 | 5% | −0,19 |
-| Indeks dolar | −0,54% dari penutupan sebelumnya (106,04) | −1,35 | 5% | −0,34 |
+| Indeks dolar | −0,54% dari penutupan sebelumnya (106,05) | −1,35 | 5% | −0,34 |
 | Tren Nasdaq 5 sesi | +4,65% dalam 5 sesi; 11,9% di bawah puncak 52 minggu | +1,00 | 5% | +0,25 |
 
 ## Level hari ini
 Pivot 24.235; resistensi 24.610 / 24.799; support 24.046 / 23.671.
-Perkiraan pembukaan dari futures: 25.670 (+5,12%).
+Perkiraan pembukaan dari futures: 25.663 (+5,09%).
 Rentang wajar 1σ (VXN): 24.003 sampai 24.838.
 
 ## Berita paling berdampak
@@ -34,7 +34,7 @@ Rentang wajar 1σ (VXN): 24.003 sampai 24.838.
 - **−1,9** Lutnick denies delaying China chips export control rule for financial gain (Reuters). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,8** Treasury yields rise for a second day as stocks recover and oil climbs (CNBC). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
 - **−1,6** Treasury Yields Rise, European Bond Yields Extend Gains After BOE, ECB Rate Decisions (WSJ). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
-- **−1,6** The Semiconductor Sell-Off Is a Buying Opportunity. Here Are My Top 3 Picks. (The Globe and Mail). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
+- **−1,5** The Semiconductor Sell-Off Is a Buying Opportunity. Here Are My Top 3 Picks. (The Globe and Mail). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,5** Natural Gas, WTI Oil, Brent Oil Forecasts – Oil Soars As Iran Attacks Another Vessel In Hormuz (FXEmpire). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
 - **+1,2** Nvidia stock jumps nearly 12% on cloud business model report as AI trade rally reignites (Yahoo Finance). Pemulihan harga menandakan pembeli masuk. Rebound setelah aksi jual besar sering tidak berlanjut tanpa katalis baru.
 - **+1,1** Alphabet stock rebounds as Gemini launch offsets concerns over AI spending slowdown (Invezz). Pemulihan harga menandakan pembeli masuk. Rebound setelah aksi jual besar sering tidak berlanjut tanpa katalis baru.
