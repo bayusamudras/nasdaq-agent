@@ -1,5 +1,5 @@
 # Bias Nasdaq: BULLISH TIPIS
-_Diperbarui 2026-12-18T05:23:46+07:00 · sesi Jumat 18 Des (pra-buka)_
+_Diperbarui 2026-12-18T05:24:46+07:00 · sesi Jumat 18 Des (pra-buka)_
 
 Peluang indeks naik **70%**, turun **30%** (skor +4,2 dari ±10, keyakinan 66%, 44% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
