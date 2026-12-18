@@ -1,33 +1,33 @@
 # Bias Nasdaq: NETRAL
-_Diperbarui 2026-12-19T01:46:24+07:00 · sesi Jumat 18 Des (berjalan)_
+_Diperbarui 2026-12-19T01:47:24+07:00 · sesi Jumat 18 Des (berjalan)_
 
 Peluang indeks naik **50%**, turun **50%** (skor −0,9 dari ±10, keyakinan 60%, 50% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
-- **Futures Nasdaq-100** (+2,00): +2,41% dari penutupan sebelumnya (28.044,75). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
-- **Futures S&P 500** (+0,50): +2,28% dari penutupan sebelumnya (7.360,25). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
+- **Futures Nasdaq-100** (+2,00): +2,44% dari penutupan sebelumnya (28.053,00). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Futures S&P 500** (+0,50): +2,30% dari penutupan sebelumnya (7.361,50). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
 - **Berita berbobot** (−0,45): Skor rata-rata −0,36 dari 37 kejadian bernilai; 54% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −0,36 dari 37 kejadian bernilai; 54% bobot bullish | −0,30 | 30% | −0,45 |
-| Futures Nasdaq-100 | +2,41% dari penutupan sebelumnya (28.044,75) | +2,00 | 20% | +2,00 |
-| Futures S&P 500 | +2,28% dari penutupan sebelumnya (7.360,25) | +2,00 | 5% | +0,50 |
-| Semikonduktor (SOX) | −0,04% dari penutupan sebelumnya (10.175,64) | −0,04 | 10% | −0,02 |
+| Futures Nasdaq-100 | +2,44% dari penutupan sebelumnya (28.053,00) | +2,00 | 20% | +2,00 |
+| Futures S&P 500 | +2,30% dari penutupan sebelumnya (7.361,50) | +2,00 | 5% | +0,50 |
+| Semikonduktor (SOX) | 0,00% dari penutupan sebelumnya (10.179,79) | 0,00 | 10% | 0,00 |
 | Yield obligasi 10 tahun | 4,983% (+1,2 bp dari sesi sebelumnya) | −0,30 | 10% | −0,15 |
-| VIX (volatilitas) | 18,08 (−11,3% dari sesi sebelumnya); VXN (Nasdaq-100) 24,05 | 0,00 | 10% | 0,00 |
-| Minyak Brent | $88,16 (−1,67% dari sesi sebelumnya) | +0,83 | 5% | +0,21 |
+| VIX (volatilitas) | 18,08 (−11,3% dari sesi sebelumnya); VXN (Nasdaq-100) 24,04 | 0,00 | 10% | 0,00 |
+| Minyak Brent | $88,18 (−1,65% dari sesi sebelumnya) | +0,82 | 5% | +0,20 |
 | Indeks dolar | +0,21% dari penutupan sebelumnya (106,27) | +0,52 | 5% | +0,13 |
-| Tren Nasdaq 5 sesi | +5,07% dalam 5 sesi; 10,6% di bawah puncak 52 minggu | +1,00 | 5% | +0,25 |
+| Tren Nasdaq 5 sesi | +5,08% dalam 5 sesi; 10,6% di bawah puncak 52 minggu | +1,00 | 5% | +0,25 |
 
 ## Level hari ini
 Pivot 24.235; resistensi 24.610 / 24.799; support 24.046 / 23.671.
-Perkiraan pembukaan dari futures: 25.009 (+2,41%).
+Perkiraan pembukaan dari futures: 25.016 (+2,44%).
 Rentang wajar 1σ (VXN): 24.050 sampai 24.790.
 
 ## Berita paling berdampak
-- **−2,0** Nvidia asks AI cloud providers to report suspected export control breaches amid China chip scandal | Hindustan Times (Hindustan Times). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
+- **−1,9** Nvidia asks AI cloud providers to report suspected export control breaches amid China chip scandal | Hindustan Times (Hindustan Times). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,8** The Fed’s Hammack Sees “a Few More” Rate Hikes in 2027 (24/7 Wall St.). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−1,7** Nasdaq Opens Down 0.38% as Memory Chip Stocks Lead Losses; Micron Plunges 8% (BigGo Finance). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,6** The Fed Just Defied President Trump With Its 2nd Rate Hike of 2026. History Says This Is What Comes Next for Stocks. (The Motley Fool). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
