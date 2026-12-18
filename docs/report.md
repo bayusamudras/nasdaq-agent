@@ -1,29 +1,29 @@
 # Bias Nasdaq: BULLISH TIPIS
-_Diperbarui 2026-12-19T02:57:50+07:00 · sesi Jumat 18 Des (berjalan)_
+_Diperbarui 2026-12-19T02:58:50+07:00 · sesi Jumat 18 Des (berjalan)_
 
-Peluang indeks naik **62%**, turun **38%** (skor +2,2 dari ±10, keyakinan 80%, 100% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **63%**, turun **37%** (skor +2,3 dari ±10, keyakinan 80%, 100% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
-- **Futures Nasdaq-100** (+2,00): +2,51% dari penutupan sebelumnya (28.072,75). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
-- **Futures S&P 500** (+0,50): +2,37% dari penutupan sebelumnya (7.366,75). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
-- **VIX (volatilitas)** (+0,50): 17,65 (−13,4% dari sesi sebelumnya); VXN (Nasdaq-100) 23,50. Volatilitas rendah atau turun, tanda investor tenang dan berani mengambil risiko.
+- **Futures Nasdaq-100** (+2,00): +2,52% dari penutupan sebelumnya (28.077,00). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Futures S&P 500** (+0,50): +2,38% dari penutupan sebelumnya (7.367,50). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
+- **VIX (volatilitas)** (+0,50): 17,61 (−13,6% dari sesi sebelumnya); VXN (Nasdaq-100) 23,49. Volatilitas rendah atau turun, tanda investor tenang dan berani mengambil risiko.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −0,05 dari 37 kejadian bernilai; 61% bobot bullish | −0,04 | 30% | −0,06 |
-| Futures Nasdaq-100 | +2,51% dari penutupan sebelumnya (28.072,75) | +2,00 | 20% | +2,00 |
-| Futures S&P 500 | +2,37% dari penutupan sebelumnya (7.366,75) | +2,00 | 5% | +0,50 |
-| Semikonduktor (SOX) | −0,04% dari penutupan sebelumnya (10.175,58) | −0,04 | 10% | −0,02 |
+| Berita berbobot | skor rata-rata +0,06 dari 36 kejadian bernilai; 64% bobot bullish | +0,05 | 30% | +0,07 |
+| Futures Nasdaq-100 | +2,52% dari penutupan sebelumnya (28.077,00) | +2,00 | 20% | +2,00 |
+| Futures S&P 500 | +2,38% dari penutupan sebelumnya (7.367,50) | +2,00 | 5% | +0,50 |
+| Semikonduktor (SOX) | +0,01% dari penutupan sebelumnya (10.180,62) | +0,01 | 10% | +0,01 |
 | Yield obligasi 10 tahun | 4,979% (+0,8 bp dari sesi sebelumnya) | −0,20 | 10% | −0,10 |
-| VIX (volatilitas) | 17,65 (−13,4% dari sesi sebelumnya); VXN (Nasdaq-100) 23,50 | +1,00 | 10% | +0,50 |
-| Minyak Brent | $87,90 (−1,96% dari sesi sebelumnya) | +0,98 | 5% | +0,24 |
-| Indeks dolar | +0,24% dari penutupan sebelumnya (106,30) | +0,60 | 5% | +0,15 |
-| Tren Nasdaq 5 sesi | +5,22% dalam 5 sesi; 10,5% di bawah puncak 52 minggu | +1,00 | 5% | +0,25 |
+| VIX (volatilitas) | 17,61 (−13,6% dari sesi sebelumnya); VXN (Nasdaq-100) 23,49 | +1,00 | 10% | +0,50 |
+| Minyak Brent | $87,91 (−1,95% dari sesi sebelumnya) | +0,97 | 5% | +0,24 |
+| Indeks dolar | +0,23% dari penutupan sebelumnya (106,30) | +0,57 | 5% | +0,14 |
+| Tren Nasdaq 5 sesi | +5,23% dalam 5 sesi; 10,5% di bawah puncak 52 minggu | +1,00 | 5% | +0,25 |
 
 ## Level hari ini
 Pivot 24.235; resistensi 24.610 / 24.799; support 24.046 / 23.671.
-Perkiraan pembukaan dari futures: 25.033 (+2,51%).
+Perkiraan pembukaan dari futures: 25.036 (+2,52%).
 Rentang wajar 1σ (VXN): 24.059 sampai 24.782.
 
 ## Berita paling berdampak
@@ -33,12 +33,12 @@ Rentang wajar 1σ (VXN): 24.059 sampai 24.782.
 - **−1,5** Nasdaq Opens Down 0.38% as Memory Chip Stocks Lead Losses; Micron Plunges 8% (BigGo Finance). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,5** Trump Handpicked Kevin Warsh to Run the Fed. 2 Interest Rate Hikes Later, He’s Already Having Second Thoughts. (24/7 Wall St.). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−1,5** Stocks Mixed on Disappointing Micron Earnings (Nasdaq). Panduan lemah memotong estimasi laba ke depan. Mega-cap berbobot besar di indeks, jadi satu saham yang jatuh dalam bisa menyeret Nasdaq dan sentimen sektornya.
-- **−1,4** Micron vs. Dell: Big Tech’s $700B Capex Bill Just Picked a Clear 181% Winner (Yahoo Finance). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
 - **+1,3** U.S. Treasury Yields Little Changed, European Bond Yields Fall (WSJ). Yield turun mengurangi tekanan diskonto pada saham growth. Jika turunnya karena lari ke aset aman saat saham jatuh, efek positifnya hanya sebagian.
 - **+1,1** Micron's sales jumped 366% and beat forecasts, yet the stock fell about 6%. What 'Sell the News' means for (The Economic Times). Laba dan panduan di atas perkiraan menaikkan estimasi laba dan sering memicu pembelian institusi. Dampak ke indeks besar bila emitennya mega-cap.
 - **+1,0** Micron Stock Falls. Even Big Buybacks Aren’t Reassuring Wall Street. (Barron's). Buyback mengurangi jumlah saham beredar dan menopang laba per saham. Stock split memperluas basis investor ritel.
 - **+1,0** Trump expresses "ongoing disappointment" with Warsh, reiterates call for rate cuts to help service massive national debt (富途牛牛). Peluang pelonggaran menurunkan biaya modal dan menopang valuasi saham growth.
 - **−1,0** Oil Prices Surge Above $80 as Iran Strikes Eight Tankers (CryptoRank). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
+- **+0,9** Trump 'disappointed so far' with Fed's Warsh, says rate cuts could help pay down debt (The Lufkin Daily News). Peluang pelonggaran menurunkan biaya modal dan menopang valuasi saham growth.
 
 ## Kalender risiko
 - 2026-12-23: PCE (pendapatan dan pengeluaran pribadi) (tinggi)
