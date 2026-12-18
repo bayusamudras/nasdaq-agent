@@ -1,33 +1,33 @@
 # Bias Nasdaq: BULLISH TIPIS
-_Diperbarui 2026-12-18T07:57:01+07:00 · sesi Jumat 18 Des (pra-buka)_
+_Diperbarui 2026-12-18T07:58:01+07:00 · sesi Jumat 18 Des (pra-buka)_
 
 Peluang indeks naik **62%**, turun **38%** (skor +2,0 dari ±10, keyakinan 60%, 44% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 **Catatan:** Anomali fundamental: berita positif, tetapi yield obligasi naik. NQ berisiko tertekan.
 
 ## Alasan utama
-- **Futures Nasdaq-100** (+2,00): +4,76% dari penutupan sebelumnya (27.497,50). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Futures Nasdaq-100** (+2,00): +4,77% dari penutupan sebelumnya (27.502,25). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
 - **Semikonduktor (SOX)** (+1,00): +8,65% dari penutupan sebelumnya (10.180,03). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
 - **Yield obligasi 10 tahun** (−0,95): 4,971% (+7,6 bp dari sesi sebelumnya). Yield naik atau berada di level tinggi, sehingga nilai kini laba teknologi tertekan.
-- **Berita berbobot** (−0,57): Skor rata-rata −0,46 dari 42 kejadian bernilai; 47% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Futures S&P 500** (+0,50): +3,83% dari penutupan sebelumnya (7.239,50). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
+- **Futures S&P 500** (+0,50): +3,85% dari penutupan sebelumnya (7.240,50). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
+- **Berita berbobot** (−0,48): Skor rata-rata −0,39 dari 40 kejadian bernilai; 50% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −0,46 dari 42 kejadian bernilai; 47% bobot bullish | −0,38 | 30% | −0,57 |
-| Futures Nasdaq-100 | +4,76% dari penutupan sebelumnya (27.497,50) | +2,00 | 20% | +2,00 |
-| Futures S&P 500 | +3,83% dari penutupan sebelumnya (7.239,50) | +2,00 | 5% | +0,50 |
+| Berita berbobot | skor rata-rata −0,39 dari 40 kejadian bernilai; 50% bobot bullish | −0,32 | 30% | −0,48 |
+| Futures Nasdaq-100 | +4,77% dari penutupan sebelumnya (27.502,25) | +2,00 | 20% | +2,00 |
+| Futures S&P 500 | +3,85% dari penutupan sebelumnya (7.240,50) | +2,00 | 5% | +0,50 |
 | Semikonduktor (SOX) | +8,65% dari penutupan sebelumnya (10.180,03) | +2,00 | 10% | +1,00 |
 | Yield obligasi 10 tahun | 4,971% (+7,6 bp dari sesi sebelumnya) | −1,90 | 10% | −0,95 |
 | VIX (volatilitas) | 20,38 (−14,3% dari sesi sebelumnya); VXN (Nasdaq-100) 27,11 | 0,00 | 10% | 0,00 |
-| Minyak Brent | $87,35 (+1,36% dari sesi sebelumnya) | −0,68 | 5% | −0,17 |
-| Indeks dolar | −0,54% dari penutupan sebelumnya (106,04) | −1,35 | 5% | −0,34 |
+| Minyak Brent | $87,36 (+1,37% dari sesi sebelumnya) | −0,69 | 5% | −0,17 |
+| Indeks dolar | −0,54% dari penutupan sebelumnya (106,05) | −1,35 | 5% | −0,34 |
 | Tren Nasdaq 5 sesi | +4,65% dalam 5 sesi; 11,9% di bawah puncak 52 minggu | +1,00 | 5% | +0,25 |
 
 ## Level hari ini
 Pivot 24.235; resistensi 24.610 / 24.799; support 24.046 / 23.671.
-Perkiraan pembukaan dari futures: 25.583 (+4,76%).
+Perkiraan pembukaan dari futures: 25.585 (+4,77%).
 Rentang wajar 1σ (VXN): 24.003 sampai 24.837.
 
 ## Berita paling berdampak
@@ -41,8 +41,8 @@ Rentang wajar 1σ (VXN): 24.003 sampai 24.837.
 - **−1,4** Treasury yields rise for a second day as stocks recover and oil climbs (CNBC). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
 - **+1,2** Even Big Buybacks Can’t Convince Investors Micron’s Stock Hasn’t Peaked (Barron's). Buyback mengurangi jumlah saham beredar dan menopang laba per saham. Stock split memperluas basis investor ritel.
 - **−1,2** Crude Oil Prices Rise in Middle East, 17 Dec 2026 (CMB News). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
-- **−1,1** Oil Prices Rise After Ship Attacks, US-Iran Talks Deadlock (EnergyNow). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
 - **+1,1** Micron: Monster Quarter And A Massive New Buyback (NASDAQ:MU) (Seeking Alpha). Buyback mengurangi jumlah saham beredar dan menopang laba per saham. Stock split memperluas basis investor ritel.
+- **−1,0** Trade truce: What threatens an extension of the tariff pause (Table.Briefings). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 
 ## Kalender risiko
 - 2026-12-23: PCE (pendapatan dan pengeluaran pribadi) (tinggi)
