@@ -1,30 +1,30 @@
-# Bias Nasdaq: BULLISH TIPIS
-_Diperbarui 2026-12-19T03:53:42+07:00 · sesi Jumat 18 Des (berjalan)_
+# Bias Nasdaq: NETRAL
+_Diperbarui 2026-12-19T03:54:42+07:00 · sesi Jumat 18 Des (berjalan)_
 
-Peluang indeks naik **64%**, turun **36%** (skor +2,7 dari ±10, keyakinan 80%, 100% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **59%**, turun **41%** (skor +1,2 dari ±10, keyakinan 80%, 100% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
-- **Futures Nasdaq-100** (+2,00): +2,52% dari penutupan sebelumnya (28.075,25). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Futures Nasdaq-100** (+2,00): +2,51% dari penutupan sebelumnya (28.073,25). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Berita berbobot** (+0,51): Skor rata-rata +0,41 dari 34 kejadian bernilai; 73% bobot bullish. Arus berita lebih banyak membawa dampak positif ke valuasi dan laba.
 - **Futures S&P 500** (+0,50): +2,39% dari penutupan sebelumnya (7.368,50). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
-- **VIX (volatilitas)** (+0,50): 17,50 (−14,1% dari sesi sebelumnya); VXN (Nasdaq-100) 23,61. Volatilitas rendah atau turun, tanda investor tenang dan berani mengambil risiko.
-- **Berita berbobot** (+0,48): Skor rata-rata +0,39 dari 32 kejadian bernilai; 72% bobot bullish. Arus berita lebih banyak membawa dampak positif ke valuasi dan laba.
+- **VIX (volatilitas)** (+0,50): 17,49 (−14,2% dari sesi sebelumnya); VXN (Nasdaq-100) 23,61. Volatilitas rendah atau turun, tanda investor tenang dan berani mengambil risiko.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata +0,39 dari 32 kejadian bernilai; 72% bobot bullish | +0,32 | 30% | +0,48 |
-| Futures Nasdaq-100 | +2,52% dari penutupan sebelumnya (28.075,25) | +2,00 | 20% | +2,00 |
+| Berita berbobot | skor rata-rata +0,41 dari 34 kejadian bernilai; 73% bobot bullish | +0,34 | 30% | +0,51 |
+| Futures Nasdaq-100 | +2,51% dari penutupan sebelumnya (28.073,25) | +2,00 | 20% | +2,00 |
 | Futures S&P 500 | +2,39% dari penutupan sebelumnya (7.368,50) | +2,00 | 5% | +0,50 |
-| Semikonduktor (SOX) | −0,13% dari penutupan sebelumnya (10.166,75) | −0,13 | 10% | −0,07 |
+| Semikonduktor (SOX) | −0,17% dari penutupan sebelumnya (10.162,69) | −0,17 | 10% | −0,09 |
 | Yield obligasi 10 tahun | 4,979% (+0,8 bp dari sesi sebelumnya) | −0,20 | 10% | −0,10 |
-| VIX (volatilitas) | 17,50 (−14,1% dari sesi sebelumnya); VXN (Nasdaq-100) 23,61 | +1,00 | 10% | +0,50 |
+| VIX (volatilitas) | 17,49 (−14,2% dari sesi sebelumnya); VXN (Nasdaq-100) 23,61 | +1,00 | 10% | +0,50 |
 | Minyak Brent | $88,07 (−1,77% dari sesi sebelumnya) | +0,89 | 5% | +0,22 |
-| Indeks dolar | +0,28% dari penutupan sebelumnya (106,35) | +0,70 | 5% | +0,18 |
-| Tren Nasdaq 5 sesi | +5,32% dalam 5 sesi; 10,4% di bawah puncak 52 minggu | +1,00 | 5% | +0,25 |
+| Indeks dolar | +0,29% dari penutupan sebelumnya (106,36) | +0,72 | 5% | +0,18 |
+| Tren Nasdaq 5 sesi | +5,37% dalam 5 sesi; 10,3% di bawah puncak 52 minggu | +1,00 | 5% | +0,25 |
 
 ## Level hari ini
 Pivot 24.235; resistensi 24.610 / 24.799; support 24.046 / 23.671.
-Perkiraan pembukaan dari futures: 25.036 (+2,52%).
+Perkiraan pembukaan dari futures: 25.033 (+2,51%).
 Rentang wajar 1σ (VXN): 24.057 sampai 24.783.
 
 ## Berita paling berdampak
@@ -35,11 +35,11 @@ Rentang wajar 1σ (VXN): 24.057 sampai 24.783.
 - **+1,2** U.S. Treasury Yields Little Changed, European Bond Yields Fall (WSJ). Yield turun mengurangi tekanan diskonto pada saham growth. Jika turunnya karena lari ke aset aman saat saham jatuh, efek positifnya hanya sebagian.
 - **+1,1** Fuel Prices Could Keep Rising for Months After Hormuz Reopens, US EIA Says (EnergyNow.com). Minyak lebih murah dan risiko Timur Tengah yang mereda meredakan inflasi, membuka ruang bagi Fed, dan menaikkan selera risiko.
 - **+0,9** Micron Stock Falls. Even Big Buybacks Aren’t Reassuring Wall Street. (Barron's). Buyback mengurangi jumlah saham beredar dan menopang laba per saham. Stock split memperluas basis investor ritel.
-- **+0,9** Trump expresses "ongoing disappointment" with Warsh, reiterates call for rate cuts to help service massive national debt (富途牛牛). Peluang pelonggaran menurunkan biaya modal dan menopang valuasi saham growth.
 - **−0,9** Oil Prices Surge Above $80 as Iran Strikes Eight Tankers (CryptoRank). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
 - **+0,8** Trump 'disappointed so far' with Fed's Warsh, says rate cuts could help pay down debt (The Lufkin Daily News). Peluang pelonggaran menurunkan biaya modal dan menopang valuasi saham growth.
-- **+0,8** Santa Claus Rally 2026: 3 AI Infrastructure Stocks to Buy Before Year-End (Yahoo Finance). Pemulihan harga menandakan pembeli masuk. Rebound setelah aksi jual besar sering tidak berlanjut tanpa katalis baru.
+- **+0,7** Santa Claus Rally 2026: 3 AI Infrastructure Stocks to Buy Before Year-End (Yahoo Finance). Pemulihan harga menandakan pembeli masuk. Rebound setelah aksi jual besar sering tidak berlanjut tanpa katalis baru.
 - **−0,7** CoreWeave CDS spread plunges 105 bps as AI debt concerns ease; Oracle, Nvidia spreads decline (Moneycontrol.com). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
+- **−0,7** 'It Needed to Do a Much Bigger Number and Give You a Much Bigger Buyback,' Says Jim Cramer. Micron Just Tumbled 9% Despite a Record Quarter (24/7 Wall St.). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 
 ## Kalender risiko
 - 2026-12-23: PCE (pendapatan dan pengeluaran pribadi) (tinggi)
