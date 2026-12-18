@@ -1,5 +1,5 @@
 # Bias Nasdaq: BULLISH TIPIS
-_Diperbarui 2026-12-18T14:25:39+07:00 · sesi Jumat 18 Des (pra-buka)_
+_Diperbarui 2026-12-18T14:26:39+07:00 · sesi Jumat 18 Des (pra-buka)_
 
 Peluang indeks naik **62%**, turun **38%** (skor +2,1 dari ±10, keyakinan 64%, 53% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
@@ -7,31 +7,31 @@ Peluang indeks naik **62%**, turun **38%** (skor +2,1 dari ±10, keyakinan 64%, 
 - **Semikonduktor (SOX)** (+1,00): +8,65% dari penutupan sebelumnya (10.180,03). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
 - **Yield obligasi 10 tahun** (−0,95): 4,971% (+7,6 bp dari sesi sebelumnya). Yield naik atau berada di level tinggi, sehingga nilai kini laba teknologi tertekan.
 - **Berita berbobot** (−0,85): Skor rata-rata −0,68 dari 46 kejadian bernilai; 42% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Futures Nasdaq-100** (+0,52): +0,26% dari penutupan sebelumnya (27.456,00). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
-- **Futures S&P 500** (+0,34): +0,55% dari penutupan sebelumnya (7.235,75). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
+- **Futures Nasdaq-100** (+0,50): +0,25% dari penutupan sebelumnya (27.454,25). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Futures S&P 500** (+0,34): +0,55% dari penutupan sebelumnya (7.235,50). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −0,68 dari 46 kejadian bernilai; 42% bobot bullish | −0,57 | 30% | −0,85 |
-| Futures Nasdaq-100 | +0,26% dari penutupan sebelumnya (27.456,00) | +0,52 | 20% | +0,52 |
-| Futures S&P 500 | +0,55% dari penutupan sebelumnya (7.235,75) | +1,38 | 5% | +0,34 |
+| Futures Nasdaq-100 | +0,25% dari penutupan sebelumnya (27.454,25) | +0,50 | 20% | +0,50 |
+| Futures S&P 500 | +0,55% dari penutupan sebelumnya (7.235,50) | +1,38 | 5% | +0,34 |
 | Semikonduktor (SOX) | +8,65% dari penutupan sebelumnya (10.180,03) | +2,00 | 10% | +1,00 |
 | Yield obligasi 10 tahun | 4,971% (+7,6 bp dari sesi sebelumnya) | −1,90 | 10% | −0,95 |
 | VIX (volatilitas) | 20,38 (−14,3% dari sesi sebelumnya); VXN (Nasdaq-100) 27,11 | 0,00 | 10% | 0,00 |
-| Minyak Brent | $87,46 (−2,45% dari sesi sebelumnya) | +1,23 | 5% | +0,31 |
-| Indeks dolar | −0,09% dari penutupan sebelumnya (105,95) | −0,22 | 5% | −0,06 |
+| Minyak Brent | $87,48 (−2,43% dari sesi sebelumnya) | +1,22 | 5% | +0,30 |
+| Indeks dolar | −0,08% dari penutupan sebelumnya (105,96) | −0,20 | 5% | −0,05 |
 | Tren Nasdaq 5 sesi | +4,65% dalam 5 sesi; 11,9% di bawah puncak 52 minggu | +1,00 | 5% | +0,25 |
 
 ## Level hari ini
 Pivot 24.235; resistensi 24.610 / 24.799; support 24.046 / 23.671.
-Perkiraan pembukaan dari futures: 24.484 (+0,26%).
+Perkiraan pembukaan dari futures: 24.481 (+0,25%).
 Rentang wajar 1σ (VXN): 24.003 sampai 24.837.
 
 ## Berita paling berdampak
 - **−1,8** CoreWeave CDS spread plunges 105 bps as AI debt concerns ease; Oracle, Nvidia spreads decline (Moneycontrol.com). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,5** Oil Prices Set for 5% Weekly Gain as Iran Escalates Tanker Attacks (Yahoo Finance). Eskalasi militer mendorong harga minyak dan memicu lari ke aset aman, sehingga saham bervaluasi tinggi tertekan.
-- **+1,5** Micron Earnings: Nice Beat, But Mind The Next Cyclical Downturn (NASDAQ:MU) (Seeking Alpha). Laba dan panduan di atas perkiraan menaikkan estimasi laba dan sering memicu pembelian institusi. Dampak ke indeks besar bila emitennya mega-cap.
+- **+1,4** Micron Earnings: Nice Beat, But Mind The Next Cyclical Downturn (NASDAQ:MU) (Seeking Alpha). Laba dan panduan di atas perkiraan menaikkan estimasi laba dan sering memicu pembelian institusi. Dampak ke indeks besar bila emitennya mega-cap.
 - **−1,4** Oil prices surge 4% as Iran escalates attacks on Middle East tankers (CNBC). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
 - **−1,3** SCHG: Irrational AI Sell-Off Creates Unique Opportunity (Seeking Alpha). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,3** Treasury Yields Rise, European Bond Yields Extend Gains After BOE, ECB Rate Decisions (WSJ). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
