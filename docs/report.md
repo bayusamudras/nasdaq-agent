@@ -1,7 +1,7 @@
 # Bias Nasdaq: BULLISH TIPIS
-_Diperbarui 2026-12-18T09:45:46+07:00 · sesi Jumat 18 Des (pra-buka)_
+_Diperbarui 2026-12-18T09:46:46+07:00 · sesi Jumat 18 Des (pra-buka)_
 
-Peluang indeks naik **65%**, turun **35%** (skor +3,0 dari ±10, keyakinan 59%, 36% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **65%**, turun **35%** (skor +2,9 dari ±10, keyakinan 60%, 38% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
 - **Semikonduktor (SOX)** (+1,00): +8,65% dari penutupan sebelumnya (10.180,03). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
@@ -13,18 +13,18 @@ Peluang indeks naik **65%**, turun **35%** (skor +3,0 dari ±10, keyakinan 59%, 
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −0,47 dari 44 kejadian bernilai; 48% bobot bullish | −0,40 | 30% | −0,60 |
-| Futures Nasdaq-100 | +0,04% dari penutupan sebelumnya (27.397,00) | +0,08 | 20% | +0,08 |
-| Futures S&P 500 | +0,36% dari penutupan sebelumnya (7.222,00) | +0,90 | 5% | +0,22 |
+| Futures Nasdaq-100 | +0,01% dari penutupan sebelumnya (27.388,00) | +0,02 | 20% | +0,02 |
+| Futures S&P 500 | +0,34% dari penutupan sebelumnya (7.220,50) | +0,85 | 5% | +0,21 |
 | Semikonduktor (SOX) | +8,65% dari penutupan sebelumnya (10.180,03) | +2,00 | 10% | +1,00 |
 | Yield obligasi 10 tahun | 4,971% (+7,6 bp dari sesi sebelumnya) | −1,90 | 10% | −0,95 |
 | VIX (volatilitas) | 20,38 (−14,3% dari sesi sebelumnya); VXN (Nasdaq-100) 27,11 | 0,00 | 10% | 0,00 |
 | Minyak Brent | $87,47 (−2,44% dari sesi sebelumnya) | +1,22 | 5% | +0,30 |
-| Indeks dolar | −0,10% dari penutupan sebelumnya (105,95) | −0,25 | 5% | −0,06 |
+| Indeks dolar | −0,09% dari penutupan sebelumnya (105,95) | −0,22 | 5% | −0,06 |
 | Tren Nasdaq 5 sesi | +4,65% dalam 5 sesi; 11,9% di bawah puncak 52 minggu | +1,00 | 5% | +0,25 |
 
 ## Level hari ini
 Pivot 24.235; resistensi 24.610 / 24.799; support 24.046 / 23.671.
-Perkiraan pembukaan dari futures: 24.430 (+0,04%).
+Perkiraan pembukaan dari futures: 24.423 (+0,01%).
 Rentang wajar 1σ (VXN): 24.003 sampai 24.837.
 
 ## Berita paling berdampak
@@ -37,7 +37,7 @@ Rentang wajar 1σ (VXN): 24.003 sampai 24.837.
 - **−1,4** Stock Market Today, Dec. 17: Stocks Surge as Nvidia Jumps Nearly 12%. Is Wall Street's AI Sell-Off Over? (Nasdaq). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,3** Lutnick denies delaying China chips export control rule for financial gain (Reuters). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,2** Treasury yields rise for a second day as stocks recover and oil climbs (CNBC). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
-- **+1,1** Even Big Buybacks Can’t Convince Investors Micron’s Stock Hasn’t Peaked (Barron's). Buyback mengurangi jumlah saham beredar dan menopang laba per saham. Stock split memperluas basis investor ritel.
+- **+1,0** Even Big Buybacks Can’t Convince Investors Micron’s Stock Hasn’t Peaked (Barron's). Buyback mengurangi jumlah saham beredar dan menopang laba per saham. Stock split memperluas basis investor ritel.
 - **−1,0** Crude Oil Prices Rise in Middle East, 17 Dec 2026 (CMB News). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
 - **−1,0** Oil Prices Rise After Ship Attacks, US-Iran Talks Deadlock (EnergyNow). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
 
