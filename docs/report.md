@@ -1,31 +1,29 @@
 # Bias Nasdaq: BULLISH TIPIS
-_Diperbarui 2026-12-18T22:18:41+07:00 · sesi Jumat 18 Des (berjalan)_
+_Diperbarui 2026-12-18T22:19:40+07:00 · sesi Jumat 18 Des (berjalan)_
 
-Peluang indeks naik **62%**, turun **38%** (skor +2,0 dari ±10, keyakinan 66%, 57% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
-
-**Catatan:** Anomali berbahaya: NQ naik bersamaan dengan dolar dan yield. Korelasi normalnya terbalik, hindari memaksakan bias bullish.
+Peluang indeks naik **62%**, turun **38%** (skor +2,2 dari ±10, keyakinan 66%, 57% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
-- **Futures Nasdaq-100** (+1,90): +0,95% dari penutupan sebelumnya (27.644,75). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
-- **Semikonduktor (SOX)** (−1,00): −3,21% dari penutupan sebelumnya (9.853,68). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
-- **Futures S&P 500** (+0,50): +1,23% dari penutupan sebelumnya (7.285,00). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
+- **Futures Nasdaq-100** (+1,64): +0,82% dari penutupan sebelumnya (27.609,25). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Semikonduktor (SOX)** (−1,00): −3,11% dari penutupan sebelumnya (9.863,80). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
+- **Futures S&P 500** (+0,50): +1,18% dari penutupan sebelumnya (7.281,50). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −0,18 dari 35 kejadian bernilai; 60% bobot bullish | −0,15 | 30% | −0,22 |
-| Futures Nasdaq-100 | +0,95% dari penutupan sebelumnya (27.644,75) | +1,90 | 20% | +1,90 |
-| Futures S&P 500 | +1,23% dari penutupan sebelumnya (7.285,00) | +2,00 | 5% | +0,50 |
-| Semikonduktor (SOX) | −3,21% dari penutupan sebelumnya (9.853,68) | −2,00 | 10% | −1,00 |
-| Yield obligasi 10 tahun | 4,983% (+1,2 bp dari sesi sebelumnya) | −0,30 | 10% | −0,15 |
-| VIX (volatilitas) | 19,51 (−4,3% dari sesi sebelumnya); VXN (Nasdaq-100) 25,45 | −0,50 | 10% | −0,25 |
-| Minyak Brent | $88,20 (−1,63% dari sesi sebelumnya) | +0,81 | 5% | +0,20 |
-| Indeks dolar | +0,33% dari penutupan sebelumnya (106,40) | +0,82 | 5% | +0,20 |
-| Tren Nasdaq 5 sesi | +3,74% dalam 5 sesi; 11,7% di bawah puncak 52 minggu | +1,00 | 5% | +0,25 |
+| Berita berbobot | skor rata-rata −0,12 dari 35 kejadian bernilai; 61% bobot bullish | −0,10 | 30% | −0,15 |
+| Futures Nasdaq-100 | +0,82% dari penutupan sebelumnya (27.609,25) | +1,64 | 20% | +1,64 |
+| Futures S&P 500 | +1,18% dari penutupan sebelumnya (7.281,50) | +2,00 | 5% | +0,50 |
+| Semikonduktor (SOX) | −3,11% dari penutupan sebelumnya (9.863,80) | −2,00 | 10% | −1,00 |
+| Yield obligasi 10 tahun | 4,981% (+1,0 bp dari sesi sebelumnya) | −0,25 | 10% | −0,12 |
+| VIX (volatilitas) | 19,50 (−4,3% dari sesi sebelumnya); VXN (Nasdaq-100) 25,46 | −0,50 | 10% | −0,25 |
+| Minyak Brent | $88,22 (−1,61% dari sesi sebelumnya) | +0,81 | 5% | +0,20 |
+| Indeks dolar | +0,34% dari penutupan sebelumnya (106,41) | +0,85 | 5% | +0,21 |
+| Tren Nasdaq 5 sesi | +3,82% dalam 5 sesi; 11,7% di bawah puncak 52 minggu | +1,00 | 5% | +0,25 |
 
 ## Level hari ini
 Pivot 24.235; resistensi 24.610 / 24.799; support 24.046 / 23.671.
-Perkiraan pembukaan dari futures: 24.652 (+0,95%).
+Perkiraan pembukaan dari futures: 24.620 (+0,82%).
 Rentang wajar 1σ (VXN): 24.029 sampai 24.812.
 
 ## Berita paling berdampak
@@ -38,9 +36,9 @@ Rentang wajar 1σ (VXN): 24.029 sampai 24.812.
 - **+1,0** SocGen Warns Fed Could Derail AI Stock Rally in 2027 (Yahoo Finance). Pemulihan harga menandakan pembeli masuk. Rebound setelah aksi jual besar sering tidak berlanjut tanpa katalis baru.
 - **−0,9** Oil prices on pace for 5 per cent weekly gain as Iran escalates Hormuz attacks (The National). Eskalasi militer mendorong harga minyak dan memicu lari ke aset aman, sehingga saham bervaluasi tinggi tertekan.
 - **+0,9** Copper price forecast for 2027: Can the metals market's fading AI trade rally? (CNBC). Pemulihan harga menandakan pembeli masuk. Rebound setelah aksi jual besar sering tidak berlanjut tanpa katalis baru.
+- **+0,9** Nasdaq Jumps 1.9% Again as Nvidia, Tesla Lead Rebound (shattered.io). Pemulihan harga menandakan pembeli masuk. Rebound setelah aksi jual besar sering tidak berlanjut tanpa katalis baru.
 - **−0,8** Oil prices surge 4% as Iran escalates attacks on Middle East tankers (CNBC). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
 - **+0,8** Dow Jones Futures: Techs Fall On Micron Earnings After Nvidia-Led Rally; Palantir Among Five AI Buys (Investor's Business Daily). Pemulihan harga menandakan pembeli masuk. Rebound setelah aksi jual besar sering tidak berlanjut tanpa katalis baru.
-- **−0,8** SCHG: Irrational AI Sell-Off Creates Unique Opportunity (Seeking Alpha). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 
 ## Kalender risiko
 - 2026-12-23: PCE (pendapatan dan pengeluaran pribadi) (tinggi)
