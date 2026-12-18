@@ -1,32 +1,30 @@
 # Bias Nasdaq: BULLISH TIPIS
-_Diperbarui 2026-12-18T22:09:40+07:00 · sesi Jumat 18 Des (berjalan)_
+_Diperbarui 2026-12-18T22:10:40+07:00 · sesi Jumat 18 Des (berjalan)_
 
-Peluang indeks naik **62%**, turun **38%** (skor +2,0 dari ±10, keyakinan 66%, 57% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
-
-**Catatan:** Anomali berbahaya: NQ naik bersamaan dengan dolar dan yield. Korelasi normalnya terbalik, hindari memaksakan bias bullish.
+Peluang indeks naik **68%**, turun **32%** (skor +3,6 dari ±10, keyakinan 70%, 57% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
-- **Futures Nasdaq-100** (+1,78): +0,89% dari penutupan sebelumnya (27.629,00). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
-- **Semikonduktor (SOX)** (−1,00): −3,11% dari penutupan sebelumnya (9.863,47). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
-- **Futures S&P 500** (+0,50): +1,12% dari penutupan sebelumnya (7.276,50). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
+- **Futures Nasdaq-100** (+1,98): +0,99% dari penutupan sebelumnya (27.655,75). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Semikonduktor (SOX)** (−1,00): −3,13% dari penutupan sebelumnya (9.861,72). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
+- **Futures S&P 500** (+0,50): +1,17% dari penutupan sebelumnya (7.280,50). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −0,20 dari 37 kejadian bernilai; 59% bobot bullish | −0,17 | 30% | −0,26 |
-| Futures Nasdaq-100 | +0,89% dari penutupan sebelumnya (27.629,00) | +1,78 | 20% | +1,78 |
-| Futures S&P 500 | +1,12% dari penutupan sebelumnya (7.276,50) | +2,00 | 5% | +0,50 |
-| Semikonduktor (SOX) | −3,11% dari penutupan sebelumnya (9.863,47) | −2,00 | 10% | −1,00 |
-| Yield obligasi 10 tahun | 4,985% (+1,4 bp dari sesi sebelumnya) | −0,35 | 10% | −0,18 |
-| VIX (volatilitas) | 19,55 (−4,1% dari sesi sebelumnya); VXN (Nasdaq-100) 25,83 | −0,50 | 10% | −0,25 |
-| Minyak Brent | $88,14 (−1,70% dari sesi sebelumnya) | +0,85 | 5% | +0,21 |
-| Indeks dolar | +0,33% dari penutupan sebelumnya (106,40) | +0,82 | 5% | +0,20 |
-| Tren Nasdaq 5 sesi | +3,60% dalam 5 sesi; 11,9% di bawah puncak 52 minggu | +1,00 | 5% | +0,25 |
+| Berita berbobot | skor rata-rata −0,15 dari 35 kejadian bernilai; 60% bobot bullish | −0,12 | 30% | −0,18 |
+| Futures Nasdaq-100 | +0,99% dari penutupan sebelumnya (27.655,75) | +1,98 | 20% | +1,98 |
+| Futures S&P 500 | +1,17% dari penutupan sebelumnya (7.280,50) | +2,00 | 5% | +0,50 |
+| Semikonduktor (SOX) | −3,13% dari penutupan sebelumnya (9.861,72) | −2,00 | 10% | −1,00 |
+| Yield obligasi 10 tahun | 4,981% (+1,0 bp dari sesi sebelumnya) | −0,25 | 10% | −0,12 |
+| VIX (volatilitas) | 19,61 (−3,8% dari sesi sebelumnya); VXN (Nasdaq-100) 25,76 | −0,50 | 10% | −0,25 |
+| Minyak Brent | $88,13 (−1,71% dari sesi sebelumnya) | +0,85 | 5% | +0,21 |
+| Indeks dolar | +0,30% dari penutupan sebelumnya (106,37) | +0,75 | 5% | +0,19 |
+| Tren Nasdaq 5 sesi | +3,63% dalam 5 sesi; 11,8% di bawah puncak 52 minggu | +1,00 | 5% | +0,25 |
 
 ## Level hari ini
 Pivot 24.235; resistensi 24.610 / 24.799; support 24.046 / 23.671.
-Perkiraan pembukaan dari futures: 24.638 (+0,89%).
-Rentang wajar 1σ (VXN): 24.023 sampai 24.818.
+Perkiraan pembukaan dari futures: 24.662 (+0,99%).
+Rentang wajar 1σ (VXN): 24.024 sampai 24.816.
 
 ## Berita paling berdampak
 - **−2,5** Nvidia asks AI cloud providers to report suspected export control breaches amid China chip scandal | Hindustan Times (Hindustan Times). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
@@ -37,10 +35,10 @@ Rentang wajar 1σ (VXN): 24.023 sampai 24.818.
 - **−1,1** Micron's Guidance Falls Short of Most Optimistic Forecasts; Wall Street Slashes Price Targets as AI Memory Stocks Tumble (BigGo Finance). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,0** CoreWeave CDS spread plunges 105 bps as AI debt concerns ease; Oracle, Nvidia spreads decline (Moneycontrol.com). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **+1,0** SocGen Warns Fed Could Derail AI Stock Rally in 2027 (Yahoo Finance). Pemulihan harga menandakan pembeli masuk. Rebound setelah aksi jual besar sering tidak berlanjut tanpa katalis baru.
-- **−1,0** CoreWeave stock falls as Fed hikes rates and NVIDIA flags financing risks (scanx.trade). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
-- **−1,0** Oil prices on pace for 5 per cent weekly gain as Iran escalates Hormuz attacks (The National). Eskalasi militer mendorong harga minyak dan memicu lari ke aset aman, sehingga saham bervaluasi tinggi tertekan.
+- **−0,9** Oil prices on pace for 5 per cent weekly gain as Iran escalates Hormuz attacks (The National). Eskalasi militer mendorong harga minyak dan memicu lari ke aset aman, sehingga saham bervaluasi tinggi tertekan.
 - **+0,9** Copper price forecast for 2027: Can the metals market's fading AI trade rally? (CNBC). Pemulihan harga menandakan pembeli masuk. Rebound setelah aksi jual besar sering tidak berlanjut tanpa katalis baru.
 - **+0,9** Nasdaq Jumps 1.9% Again as Nvidia, Tesla Lead Rebound (shattered.io). Pemulihan harga menandakan pembeli masuk. Rebound setelah aksi jual besar sering tidak berlanjut tanpa katalis baru.
+- **−0,8** Oil prices surge 4% as Iran escalates attacks on Middle East tankers (CNBC). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
 
 ## Kalender risiko
 - 2026-12-23: PCE (pendapatan dan pengeluaran pribadi) (tinggi)
