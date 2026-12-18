@@ -1,5 +1,5 @@
 # Bias Nasdaq: NETRAL
-_Diperbarui 2026-12-19T05:26:50+07:00 · sesi Senin 21 Des (pra-buka)_
+_Diperbarui 2026-12-19T05:27:50+07:00 · sesi Senin 21 Des (pra-buka)_
 
 Peluang indeks naik **59%**, turun **41%** (skor +1,2 dari ±10, keyakinan 80%, 100% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
@@ -27,7 +27,7 @@ Perkiraan pembukaan dari futures: 25.560 (+2,70%).
 Rentang wajar 1σ (VXN): 24.519 sampai 25.257.
 
 ## Berita paling berdampak
-- **+2,5** U.S. Treasury Yields Little Changed, European Bond Yields Fall (WSJ). Yield turun mengurangi tekanan diskonto pada saham growth. Jika turunnya karena lari ke aset aman saat saham jatuh, efek positifnya hanya sebagian.
+- **+2,4** U.S. Treasury Yields Little Changed, European Bond Yields Fall (WSJ). Yield turun mengurangi tekanan diskonto pada saham growth. Jika turunnya karena lari ke aset aman saat saham jatuh, efek positifnya hanya sebagian.
 - **+1,8** Popular Treasuries Trade Targets 10-Year Yields Falling Below 4% (Bloomberg.com). Yield turun mengurangi tekanan diskonto pada saham growth. Jika turunnya karena lari ke aset aman saat saham jatuh, efek positifnya hanya sebagian.
 - **−1,8** Stock Market Today, Dec. 18: Micron Stock Finds Its Footing After Post-Earnings Plunge Despite Record Results (Nasdaq). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,7** “I’m Taking the Under” on $1.6 Trillion of AI Capex, Says Marathon’s CEO. Nvidia Has the Most to Lose (TIKR.com). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
