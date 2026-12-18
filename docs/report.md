@@ -1,32 +1,32 @@
 # Bias Nasdaq: BULLISH TIPIS
-_Diperbarui 2026-12-19T01:02:56+07:00 · sesi Jumat 18 Des (berjalan)_
+_Diperbarui 2026-12-19T01:03:56+07:00 · sesi Jumat 18 Des (berjalan)_
 
 Peluang indeks naik **66%**, turun **34%** (skor +3,2 dari ±10, keyakinan 73%, 67% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
-- **Futures Nasdaq-100** (+2,00): +2,14% dari penutupan sebelumnya (27.972,25). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
-- **Futures S&P 500** (+0,50): +2,16% dari penutupan sebelumnya (7.351,75). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
+- **Futures Nasdaq-100** (+2,00): +2,17% dari penutupan sebelumnya (27.980,50). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Futures S&P 500** (+0,50): +2,20% dari penutupan sebelumnya (7.354,50). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −0,13 dari 35 kejadian bernilai; 61% bobot bullish | −0,11 | 30% | −0,17 |
-| Futures Nasdaq-100 | +2,14% dari penutupan sebelumnya (27.972,25) | +2,00 | 20% | +2,00 |
-| Futures S&P 500 | +2,16% dari penutupan sebelumnya (7.351,75) | +2,00 | 5% | +0,50 |
-| Semikonduktor (SOX) | −0,41% dari penutupan sebelumnya (10.138,45) | −0,41 | 10% | −0,20 |
+| Futures Nasdaq-100 | +2,17% dari penutupan sebelumnya (27.980,50) | +2,00 | 20% | +2,00 |
+| Futures S&P 500 | +2,20% dari penutupan sebelumnya (7.354,50) | +2,00 | 5% | +0,50 |
+| Semikonduktor (SOX) | −0,39% dari penutupan sebelumnya (10.140,75) | −0,39 | 10% | −0,20 |
 | Yield obligasi 10 tahun | 4,981% (+1,0 bp dari sesi sebelumnya) | −0,25 | 10% | −0,12 |
-| VIX (volatilitas) | 18,15 (−10,9% dari sesi sebelumnya); VXN (Nasdaq-100) 24,12 | 0,00 | 10% | 0,00 |
-| Minyak Brent | $88,06 (−1,78% dari sesi sebelumnya) | +0,89 | 5% | +0,22 |
-| Indeks dolar | +0,23% dari penutupan sebelumnya (106,29) | +0,57 | 5% | +0,14 |
-| Tren Nasdaq 5 sesi | +4,97% dalam 5 sesi; 10,7% di bawah puncak 52 minggu | +1,00 | 5% | +0,25 |
+| VIX (volatilitas) | 18,16 (−10,9% dari sesi sebelumnya); VXN (Nasdaq-100) 24,11 | 0,00 | 10% | 0,00 |
+| Minyak Brent | $88,05 (−1,80% dari sesi sebelumnya) | +0,90 | 5% | +0,22 |
+| Indeks dolar | +0,23% dari penutupan sebelumnya (106,30) | +0,57 | 5% | +0,14 |
+| Tren Nasdaq 5 sesi | +4,98% dalam 5 sesi; 10,7% di bawah puncak 52 minggu | +1,00 | 5% | +0,25 |
 
 ## Level hari ini
 Pivot 24.235; resistensi 24.610 / 24.799; support 24.046 / 23.671.
-Perkiraan pembukaan dari futures: 24.943 (+2,14%).
+Perkiraan pembukaan dari futures: 24.950 (+2,17%).
 Rentang wajar 1σ (VXN): 24.049 sampai 24.791.
 
 ## Berita paling berdampak
-- **−2,1** Nvidia asks AI cloud providers to report suspected export control breaches amid China chip scandal | Hindustan Times (Hindustan Times). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
+- **−2,0** Nvidia asks AI cloud providers to report suspected export control breaches amid China chip scandal | Hindustan Times (Hindustan Times). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,7** Trump Handpicked Kevin Warsh to Run the Fed. 2 Interest Rate Hikes Later, He’s Already Having Second Thoughts. (24/7 Wall St.). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−1,7** Stocks Mixed on Disappointing Micron Earnings (Nasdaq). Panduan lemah memotong estimasi laba ke depan. Mega-cap berbobot besar di indeks, jadi satu saham yang jatuh dalam bisa menyeret Nasdaq dan sentimen sektornya.
 - **−1,6** Micron vs. Dell: Big Tech’s $700B Capex Bill Just Picked a Clear 181% Winner (Yahoo Finance). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
