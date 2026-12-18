@@ -1,31 +1,31 @@
 # Bias Nasdaq: BULLISH TIPIS
-_Diperbarui 2026-12-18T23:12:02+07:00 · sesi Jumat 18 Des (berjalan)_
+_Diperbarui 2026-12-18T23:13:02+07:00 · sesi Jumat 18 Des (berjalan)_
 
 Peluang indeks naik **62%**, turun **38%** (skor +2,0 dari ±10, keyakinan 66%, 57% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 **Catatan:** Anomali berbahaya: NQ naik bersamaan dengan dolar dan yield. Korelasi normalnya terbalik, hindari memaksakan bias bullish.
 
 ## Alasan utama
-- **Futures Nasdaq-100** (+2,00): +1,87% dari penutupan sebelumnya (27.897,25). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
-- **Semikonduktor (SOX)** (−0,68): −1,35% dari penutupan sebelumnya (10.042,61). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
-- **Futures S&P 500** (+0,50): +2,09% dari penutupan sebelumnya (7.346,75). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
+- **Futures Nasdaq-100** (+2,00): +1,93% dari penutupan sebelumnya (27.914,00). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Semikonduktor (SOX)** (−0,64): −1,27% dari penutupan sebelumnya (10.050,80). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
+- **Futures S&P 500** (+0,50): +2,13% dari penutupan sebelumnya (7.349,50). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata +0,06 dari 31 kejadian bernilai; 66% bobot bullish | +0,05 | 30% | +0,07 |
-| Futures Nasdaq-100 | +1,87% dari penutupan sebelumnya (27.897,25) | +2,00 | 20% | +2,00 |
-| Futures S&P 500 | +2,09% dari penutupan sebelumnya (7.346,75) | +2,00 | 5% | +0,50 |
-| Semikonduktor (SOX) | −1,35% dari penutupan sebelumnya (10.042,61) | −1,35 | 10% | −0,68 |
+| Berita berbobot | skor rata-rata +0,14 dari 33 kejadian bernilai; 68% bobot bullish | +0,11 | 30% | +0,17 |
+| Futures Nasdaq-100 | +1,93% dari penutupan sebelumnya (27.914,00) | +2,00 | 20% | +2,00 |
+| Futures S&P 500 | +2,13% dari penutupan sebelumnya (7.349,50) | +2,00 | 5% | +0,50 |
+| Semikonduktor (SOX) | −1,27% dari penutupan sebelumnya (10.050,80) | −1,27 | 10% | −0,64 |
 | Yield obligasi 10 tahun | 4,987% (+1,6 bp dari sesi sebelumnya) | −0,40 | 10% | −0,20 |
-| VIX (volatilitas) | 18,51 (−9,2% dari sesi sebelumnya); VXN (Nasdaq-100) 24,82 | −0,50 | 10% | −0,25 |
-| Minyak Brent | $88,16 (−1,67% dari sesi sebelumnya) | +0,83 | 5% | +0,21 |
-| Indeks dolar | +0,27% dari penutupan sebelumnya (106,34) | +0,68 | 5% | +0,17 |
-| Tren Nasdaq 5 sesi | +4,82% dalam 5 sesi; 10,8% di bawah puncak 52 minggu | +1,00 | 5% | +0,25 |
+| VIX (volatilitas) | 18,51 (−9,2% dari sesi sebelumnya); VXN (Nasdaq-100) 24,84 | −0,50 | 10% | −0,25 |
+| Minyak Brent | $88,18 (−1,65% dari sesi sebelumnya) | +0,82 | 5% | +0,20 |
+| Indeks dolar | +0,27% dari penutupan sebelumnya (106,33) | +0,68 | 5% | +0,17 |
+| Tren Nasdaq 5 sesi | +4,84% dalam 5 sesi; 10,8% di bawah puncak 52 minggu | +1,00 | 5% | +0,25 |
 
 ## Level hari ini
 Pivot 24.235; resistensi 24.610 / 24.799; support 24.046 / 23.671.
-Perkiraan pembukaan dari futures: 24.877 (+1,87%).
+Perkiraan pembukaan dari futures: 24.891 (+1,93%).
 Rentang wajar 1σ (VXN): 24.038 sampai 24.802.
 
 ## Berita paling berdampak
@@ -40,7 +40,7 @@ Rentang wajar 1σ (VXN): 24.038 sampai 24.802.
 - **−0,9** CoreWeave stock falls as Fed hikes rates and NVIDIA flags financing risks (scanx.trade). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
 - **+0,9** Copper price forecast for 2027: Can the metals market's fading AI trade rally? (CNBC). Pemulihan harga menandakan pembeli masuk. Rebound setelah aksi jual besar sering tidak berlanjut tanpa katalis baru.
 - **+0,8** Nasdaq Jumps 1.9% Again as Nvidia, Tesla Lead Rebound (shattered.io). Pemulihan harga menandakan pembeli masuk. Rebound setelah aksi jual besar sering tidak berlanjut tanpa katalis baru.
-- **−0,7** SCHG: Irrational AI Sell-Off Creates Unique Opportunity (Seeking Alpha). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
+- **+0,7** Dow Jones Futures: Techs Fall On Micron Earnings After Nvidia-Led Rally; Palantir Among Five AI Buys (Investor's Business Daily). Pemulihan harga menandakan pembeli masuk. Rebound setelah aksi jual besar sering tidak berlanjut tanpa katalis baru.
 
 ## Kalender risiko
 - 2026-12-23: PCE (pendapatan dan pengeluaran pribadi) (tinggi)
