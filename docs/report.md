@@ -1,35 +1,35 @@
 # Bias Nasdaq: BULLISH TIPIS
-_Diperbarui 2026-12-19T04:03:55+07:00 · sesi Senin 21 Des (pra-buka)_
+_Diperbarui 2026-12-19T04:04:55+07:00 · sesi Senin 21 Des (pra-buka)_
 
-Peluang indeks naik **65%**, turun **35%** (skor +3,0 dari ±10, keyakinan 80%, 100% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **65%**, turun **35%** (skor +2,9 dari ±10, keyakinan 80%, 100% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
-- **Futures Nasdaq-100** (+2,00): +2,52% dari penutupan sebelumnya (28.074,75). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
-- **Berita berbobot** (+0,60): Skor rata-rata +0,47 dari 32 kejadian bernilai; 75% bobot bullish. Arus berita lebih banyak membawa dampak positif ke valuasi dan laba.
-- **Futures S&P 500** (+0,50): +2,38% dari penutupan sebelumnya (7.367,50). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
+- **Futures Nasdaq-100** (+2,00): +2,59% dari penutupan sebelumnya (28.096,25). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Futures S&P 500** (+0,50): +2,44% dari penutupan sebelumnya (7.372,00). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
 - **VIX (volatilitas)** (+0,50): 17,55 (−13,9% dari sesi sebelumnya); VXN (Nasdaq-100) 23,69. Volatilitas rendah atau turun, tanda investor tenang dan berani mengambil risiko.
+- **Berita berbobot** (+0,48): Skor rata-rata +0,38 dari 32 kejadian bernilai; 72% bobot bullish. Arus berita lebih banyak membawa dampak positif ke valuasi dan laba.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata +0,47 dari 32 kejadian bernilai; 75% bobot bullish | +0,40 | 30% | +0,60 |
-| Futures Nasdaq-100 | +2,52% dari penutupan sebelumnya (28.074,75) | +2,00 | 20% | +2,00 |
-| Futures S&P 500 | +2,38% dari penutupan sebelumnya (7.367,50) | +2,00 | 5% | +0,50 |
-| Semikonduktor (SOX) | +0,14% dari penutupan sebelumnya (10.194,44) | +0,14 | 10% | +0,07 |
+| Berita berbobot | skor rata-rata +0,38 dari 32 kejadian bernilai; 72% bobot bullish | +0,32 | 30% | +0,48 |
+| Futures Nasdaq-100 | +2,59% dari penutupan sebelumnya (28.096,25) | +2,00 | 20% | +2,00 |
+| Futures S&P 500 | +2,44% dari penutupan sebelumnya (7.372,00) | +2,00 | 5% | +0,50 |
+| Semikonduktor (SOX) | +0,14% dari penutupan sebelumnya (10.194,41) | +0,14 | 10% | +0,07 |
 | Yield obligasi 10 tahun | 4,979% (+0,8 bp dari sesi sebelumnya) | −0,20 | 10% | −0,10 |
 | VIX (volatilitas) | 17,55 (−13,9% dari sesi sebelumnya); VXN (Nasdaq-100) 23,69 | +1,00 | 10% | +0,50 |
-| Minyak Brent | $88,11 (−1,73% dari sesi sebelumnya) | +0,86 | 5% | +0,21 |
-| Indeks dolar | +0,34% dari penutupan sebelumnya (106,41) | +0,85 | 5% | +0,21 |
+| Minyak Brent | $88,10 (−1,74% dari sesi sebelumnya) | +0,87 | 5% | +0,22 |
+| Indeks dolar | +0,35% dari penutupan sebelumnya (106,42) | +0,87 | 5% | +0,22 |
 | Tren Nasdaq 5 sesi | +5,51% dalam 5 sesi; 10,2% di bawah puncak 52 minggu | +1,00 | 5% | +0,25 |
 
 ## Level hari ini
 Pivot 24.699; resistensi 25.086 / 25.284; support 24.502 / 24.115.
-Perkiraan pembukaan dari futures: 25.515 (+2,52%).
+Perkiraan pembukaan dari futures: 25.533 (+2,59%).
 Rentang wajar 1σ (VXN): 24.517 sampai 25.260.
 
 ## Berita paling berdampak
 - **+1,7** Popular Treasuries Trade Targets 10-Year Yields Falling Below 4% (Bloomberg.com). Yield turun mengurangi tekanan diskonto pada saham growth. Jika turunnya karena lari ke aset aman saat saham jatuh, efek positifnya hanya sebagian.
-- **−1,6** The Fed’s Hammack Sees “a Few More” Rate Hikes in 2027 (24/7 Wall St.). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
+- **−1,5** The Fed’s Hammack Sees “a Few More” Rate Hikes in 2027 (24/7 Wall St.). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−1,4** Trump Handpicked Kevin Warsh to Run the Fed. 2 Interest Rate Hikes Later, He’s Already Having Second Thoughts. (24/7 Wall St.). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−1,4** Stocks Mixed on Disappointing Micron Earnings (Nasdaq). Panduan lemah memotong estimasi laba ke depan. Mega-cap berbobot besar di indeks, jadi satu saham yang jatuh dalam bisa menyeret Nasdaq dan sentimen sektornya.
 - **+1,2** U.S. Treasury Yields Little Changed, European Bond Yields Fall (WSJ). Yield turun mengurangi tekanan diskonto pada saham growth. Jika turunnya karena lari ke aset aman saat saham jatuh, efek positifnya hanya sebagian.
