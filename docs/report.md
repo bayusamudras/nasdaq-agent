@@ -1,42 +1,41 @@
 # Bias Nasdaq: NETRAL
-_Diperbarui 2026-12-19T02:36:37+07:00 · sesi Jumat 18 Des (berjalan)_
+_Diperbarui 2026-12-19T02:37:37+07:00 · sesi Jumat 18 Des (berjalan)_
 
-Peluang indeks naik **55%**, turun **45%** (skor +0,3 dari ±10, keyakinan 68%, 71% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **56%**, turun **44%** (skor +0,6 dari ±10, keyakinan 74%, 83% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
-- **Futures Nasdaq-100** (+2,00): +2,42% dari penutupan sebelumnya (28.048,50). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
-- **Futures S&P 500** (+0,50): +2,25% dari penutupan sebelumnya (7.358,50). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
-- **VIX (volatilitas)** (+0,50): 17,81 (−12,6% dari sesi sebelumnya); VXN (Nasdaq-100) 23,69. Volatilitas rendah atau turun, tanda investor tenang dan berani mengambil risiko.
-- **Berita berbobot** (−0,35): Skor rata-rata −0,28 dari 37 kejadian bernilai; 55% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Futures Nasdaq-100** (+2,00): +2,43% dari penutupan sebelumnya (28.050,50). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Futures S&P 500** (+0,50): +2,27% dari penutupan sebelumnya (7.359,50). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
+- **VIX (volatilitas)** (+0,50): 17,80 (−12,7% dari sesi sebelumnya); VXN (Nasdaq-100) 23,68. Volatilitas rendah atau turun, tanda investor tenang dan berani mengambil risiko.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −0,28 dari 37 kejadian bernilai; 55% bobot bullish | −0,23 | 30% | −0,35 |
-| Futures Nasdaq-100 | +2,42% dari penutupan sebelumnya (28.048,50) | +2,00 | 20% | +2,00 |
-| Futures S&P 500 | +2,25% dari penutupan sebelumnya (7.358,50) | +2,00 | 5% | +0,50 |
-| Semikonduktor (SOX) | −0,25% dari penutupan sebelumnya (10.154,96) | −0,25 | 10% | −0,12 |
-| Yield obligasi 10 tahun | 4,981% (+1,0 bp dari sesi sebelumnya) | −0,25 | 10% | −0,12 |
-| VIX (volatilitas) | 17,81 (−12,6% dari sesi sebelumnya); VXN (Nasdaq-100) 23,69 | +1,00 | 10% | +0,50 |
-| Minyak Brent | $87,75 (−2,13% dari sesi sebelumnya) | +1,06 | 5% | +0,27 |
+| Berita berbobot | skor rata-rata −0,04 dari 35 kejadian bernilai; 61% bobot bullish | −0,03 | 30% | −0,04 |
+| Futures Nasdaq-100 | +2,43% dari penutupan sebelumnya (28.050,50) | +2,00 | 20% | +2,00 |
+| Futures S&P 500 | +2,27% dari penutupan sebelumnya (7.359,50) | +2,00 | 5% | +0,50 |
+| Semikonduktor (SOX) | −0,22% dari penutupan sebelumnya (10.157,92) | −0,22 | 10% | −0,11 |
+| Yield obligasi 10 tahun | 4,983% (+1,2 bp dari sesi sebelumnya) | −0,30 | 10% | −0,15 |
+| VIX (volatilitas) | 17,80 (−12,7% dari sesi sebelumnya); VXN (Nasdaq-100) 23,68 | +1,00 | 10% | +0,50 |
+| Minyak Brent | $87,71 (−2,17% dari sesi sebelumnya) | +1,08 | 5% | +0,27 |
 | Indeks dolar | +0,25% dari penutupan sebelumnya (106,31) | +0,62 | 5% | +0,15 |
-| Tren Nasdaq 5 sesi | +5,07% dalam 5 sesi; 10,6% di bawah puncak 52 minggu | +1,00 | 5% | +0,25 |
+| Tren Nasdaq 5 sesi | +5,10% dalam 5 sesi; 10,6% di bawah puncak 52 minggu | +1,00 | 5% | +0,25 |
 
 ## Level hari ini
 Pivot 24.235; resistensi 24.610 / 24.799; support 24.046 / 23.671.
-Perkiraan pembukaan dari futures: 25.011 (+2,42%).
-Rentang wajar 1σ (VXN): 24.056 sampai 24.785.
+Perkiraan pembukaan dari futures: 25.014 (+2,43%).
+Rentang wajar 1σ (VXN): 24.056 sampai 24.784.
 
 ## Berita paling berdampak
 - **+1,9** Popular Treasuries Trade Targets 10-Year Yields Falling Below 4% (Bloomberg). Yield turun mengurangi tekanan diskonto pada saham growth. Jika turunnya karena lari ke aset aman saat saham jatuh, efek positifnya hanya sebagian.
-- **−1,9** Nvidia asks AI cloud providers to report suspected export control breaches amid China chip scandal | Hindustan Times (Hindustan Times). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
+- **−1,8** Nvidia asks AI cloud providers to report suspected export control breaches amid China chip scandal | Hindustan Times (Hindustan Times). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,7** The Fed’s Hammack Sees “a Few More” Rate Hikes in 2027 (24/7 Wall St.). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−1,6** Nasdaq Opens Down 0.38% as Memory Chip Stocks Lead Losses; Micron Plunges 8% (BigGo Finance). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,5** Trump Handpicked Kevin Warsh to Run the Fed. 2 Interest Rate Hikes Later, He’s Already Having Second Thoughts. (24/7 Wall St.). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−1,5** Stocks Mixed on Disappointing Micron Earnings (Nasdaq). Panduan lemah memotong estimasi laba ke depan. Mega-cap berbobot besar di indeks, jadi satu saham yang jatuh dalam bisa menyeret Nasdaq dan sentimen sektornya.
-- **−1,5** Micron vs. Dell: Big Tech’s $700B Capex Bill Just Picked a Clear 181% Winner (Yahoo Finance). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
 - **+1,3** U.S. Treasury Yields Little Changed, European Bond Yields Fall (WSJ). Yield turun mengurangi tekanan diskonto pada saham growth. Jika turunnya karena lari ke aset aman saat saham jatuh, efek positifnya hanya sebagian.
 - **−1,2** Norwegian Billionaire’s AI Bet Stumbles As Nscale Shelves IPO Plans (Forbes). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
+- **+1,1** Micron Q1 Earnings Beat Estimates on Higher Prices and AI Demand (TradingView). Laba dan panduan di atas perkiraan menaikkan estimasi laba dan sering memicu pembelian institusi. Dampak ke indeks besar bila emitennya mega-cap.
 - **+1,0** Micron Stock Falls. Even Big Buybacks Aren’t Reassuring Wall Street. (Barron's). Buyback mengurangi jumlah saham beredar dan menopang laba per saham. Stock split memperluas basis investor ritel.
 - **−1,0** Oil Prices Surge Above $80 as Iran Strikes Eight Tankers (CryptoRank). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
 - **+0,9** Trump 'disappointed so far' with Fed's Warsh, says rate cuts could help pay down debt (The Lufkin Daily News). Peluang pelonggaran menurunkan biaya modal dan menopang valuasi saham growth.
