@@ -1,31 +1,31 @@
 # Bias Nasdaq: BULLISH TIPIS
-_Diperbarui 2026-12-18T16:05:08+07:00 · sesi Jumat 18 Des (pra-buka)_
+_Diperbarui 2026-12-18T16:06:08+07:00 · sesi Jumat 18 Des (pra-buka)_
 
-Peluang indeks naik **70%**, turun **30%** (skor +4,3 dari ±10, keyakinan 67%, 47% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **69%**, turun **31%** (skor +4,1 dari ±10, keyakinan 67%, 47% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
 - **Semikonduktor (SOX)** (+1,00): +8,65% dari penutupan sebelumnya (10.180,03). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
-- **Futures Nasdaq-100** (+0,98): +0,49% dari penutupan sebelumnya (27.521,25). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Futures Nasdaq-100** (+0,96): +0,48% dari penutupan sebelumnya (27.516,00). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
 - **Yield obligasi 10 tahun** (−0,95): 4,971% (+7,6 bp dari sesi sebelumnya). Yield naik atau berada di level tinggi, sehingga nilai kini laba teknologi tertekan.
-- **Berita berbobot** (−0,69): Skor rata-rata −0,55 dari 44 kejadian bernilai; 47% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Futures S&P 500** (+0,38): +0,60% dari penutupan sebelumnya (7.239,25). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
+- **Berita berbobot** (−0,83): Skor rata-rata −0,66 dari 44 kejadian bernilai; 43% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Minyak Brent** (+0,38): $86,90 (−3,08% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −0,55 dari 44 kejadian bernilai; 47% bobot bullish | −0,46 | 30% | −0,69 |
-| Futures Nasdaq-100 | +0,49% dari penutupan sebelumnya (27.521,25) | +0,98 | 20% | +0,98 |
-| Futures S&P 500 | +0,60% dari penutupan sebelumnya (7.239,25) | +1,50 | 5% | +0,38 |
+| Berita berbobot | skor rata-rata −0,66 dari 44 kejadian bernilai; 43% bobot bullish | −0,55 | 30% | −0,83 |
+| Futures Nasdaq-100 | +0,48% dari penutupan sebelumnya (27.516,00) | +0,96 | 20% | +0,96 |
+| Futures S&P 500 | +0,59% dari penutupan sebelumnya (7.238,50) | +1,47 | 5% | +0,37 |
 | Semikonduktor (SOX) | +8,65% dari penutupan sebelumnya (10.180,03) | +2,00 | 10% | +1,00 |
 | Yield obligasi 10 tahun | 4,971% (+7,6 bp dari sesi sebelumnya) | −1,90 | 10% | −0,95 |
-| VIX (volatilitas) | 20,94 (+2,8% dari sesi sebelumnya); VXN (Nasdaq-100) 27,11 | −0,50 | 10% | −0,25 |
-| Minyak Brent | $86,87 (−3,11% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
+| VIX (volatilitas) | 20,90 (+2,5% dari sesi sebelumnya); VXN (Nasdaq-100) 27,11 | −0,50 | 10% | −0,25 |
+| Minyak Brent | $86,90 (−3,08% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
 | Indeks dolar | +0,04% dari penutupan sebelumnya (106,09) | +0,10 | 5% | +0,03 |
 | Tren Nasdaq 5 sesi | +4,65% dalam 5 sesi; 11,9% di bawah puncak 52 minggu | +1,00 | 5% | +0,25 |
 
 ## Level hari ini
 Pivot 24.235; resistensi 24.610 / 24.799; support 24.046 / 23.671.
-Perkiraan pembukaan dari futures: 24.540 (+0,49%).
+Perkiraan pembukaan dari futures: 24.537 (+0,48%).
 Rentang wajar 1σ (VXN): 24.003 sampai 24.837.
 
 ## Berita paling berdampak
@@ -39,8 +39,8 @@ Rentang wajar 1σ (VXN): 24.003 sampai 24.837.
 - **−1,1** Treasury Yields Rise, European Bond Yields Extend Gains After BOE, ECB Rate Decisions (WSJ). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
 - **−1,1** After Q3 GDP sprint, how will US tariffs and chip controls threaten Singapore growth? (The Malaysian Reserve). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−0,9** Stock Market Today, Dec. 17: Stocks Surge as Nvidia Jumps Nearly 12%. Is Wall Street's AI Sell-Off Over? (Nasdaq). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
+- **+0,8** Biggest Movers in US Stocks: Nvidia Leads AI Rally, Progress Nosedives, and More (TradingView). Pemulihan harga menandakan pembeli masuk. Rebound setelah aksi jual besar sering tidak berlanjut tanpa katalis baru.
 - **−0,8** Treasury yields rise for a second day as stocks recover and oil climbs (CNBC). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
-- **−0,7** Oil Prices Today: Brent Near $89 As Iranian Attacks On Tankers Raise Strait Of Hormuz Supply Fears (NDTV Profit). Eskalasi militer mendorong harga minyak dan memicu lari ke aset aman, sehingga saham bervaluasi tinggi tertekan.
 
 ## Kalender risiko
 - 2026-12-23: PCE (pendapatan dan pengeluaran pribadi) (tinggi)
