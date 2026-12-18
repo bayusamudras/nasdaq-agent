@@ -1,28 +1,29 @@
-# Bias Nasdaq: BULLISH TIPIS
-_Diperbarui 2026-12-19T01:30:12+07:00 · sesi Jumat 18 Des (berjalan)_
+# Bias Nasdaq: NETRAL
+_Diperbarui 2026-12-19T01:31:11+07:00 · sesi Jumat 18 Des (berjalan)_
 
-Peluang indeks naik **60%**, turun **40%** (skor +1,6 dari ±10, keyakinan 80%, 100% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **59%**, turun **41%** (skor +1,4 dari ±10, keyakinan 61%, 50% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
-- **Futures Nasdaq-100** (+2,00): +2,31% dari penutupan sebelumnya (28.019,50). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
-- **Futures S&P 500** (+0,50): +2,25% dari penutupan sebelumnya (7.358,25). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
+- **Futures Nasdaq-100** (+2,00): +2,35% dari penutupan sebelumnya (28.029,75). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Futures S&P 500** (+0,50): +2,28% dari penutupan sebelumnya (7.360,25). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
+- **Berita berbobot** (−0,49): Skor rata-rata −0,40 dari 34 kejadian bernilai; 54% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −0,21 dari 34 kejadian bernilai; 58% bobot bullish | −0,18 | 30% | −0,27 |
-| Futures Nasdaq-100 | +2,31% dari penutupan sebelumnya (28.019,50) | +2,00 | 20% | +2,00 |
-| Futures S&P 500 | +2,25% dari penutupan sebelumnya (7.358,25) | +2,00 | 5% | +0,50 |
-| Semikonduktor (SOX) | +0,01% dari penutupan sebelumnya (10.181,10) | +0,01 | 10% | +0,01 |
-| Yield obligasi 10 tahun | 4,979% (+0,8 bp dari sesi sebelumnya) | −0,20 | 10% | −0,10 |
-| VIX (volatilitas) | 18,15 (−10,9% dari sesi sebelumnya); VXN (Nasdaq-100) 24,08 | 0,00 | 10% | 0,00 |
-| Minyak Brent | $88,08 (−1,76% dari sesi sebelumnya) | +0,88 | 5% | +0,22 |
+| Berita berbobot | skor rata-rata −0,40 dari 34 kejadian bernilai; 54% bobot bullish | −0,33 | 30% | −0,49 |
+| Futures Nasdaq-100 | +2,35% dari penutupan sebelumnya (28.029,75) | +2,00 | 20% | +2,00 |
+| Futures S&P 500 | +2,28% dari penutupan sebelumnya (7.360,25) | +2,00 | 5% | +0,50 |
+| Semikonduktor (SOX) | +0,01% dari penutupan sebelumnya (10.180,81) | +0,01 | 10% | +0,01 |
+| Yield obligasi 10 tahun | 4,981% (+1,0 bp dari sesi sebelumnya) | −0,25 | 10% | −0,12 |
+| VIX (volatilitas) | 18,15 (−10,9% dari sesi sebelumnya); VXN (Nasdaq-100) 24,09 | 0,00 | 10% | 0,00 |
+| Minyak Brent | $88,06 (−1,78% dari sesi sebelumnya) | +0,89 | 5% | +0,22 |
 | Indeks dolar | +0,21% dari penutupan sebelumnya (106,28) | +0,52 | 5% | +0,13 |
 | Tren Nasdaq 5 sesi | +5,08% dalam 5 sesi; 10,6% di bawah puncak 52 minggu | +1,00 | 5% | +0,25 |
 
 ## Level hari ini
 Pivot 24.235; resistensi 24.610 / 24.799; support 24.046 / 23.671.
-Perkiraan pembukaan dari futures: 24.984 (+2,31%).
+Perkiraan pembukaan dari futures: 24.994 (+2,35%).
 Rentang wajar 1σ (VXN): 24.050 sampai 24.791.
 
 ## Berita paling berdampak
@@ -30,13 +31,13 @@ Rentang wajar 1σ (VXN): 24.050 sampai 24.791.
 - **−1,7** Trump Handpicked Kevin Warsh to Run the Fed. 2 Interest Rate Hikes Later, He’s Already Having Second Thoughts. (24/7 Wall St.). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−1,6** Stocks Mixed on Disappointing Micron Earnings (Nasdaq). Panduan lemah memotong estimasi laba ke depan. Mega-cap berbobot besar di indeks, jadi satu saham yang jatuh dalam bisa menyeret Nasdaq dan sentimen sektornya.
 - **−1,6** Micron vs. Dell: Big Tech’s $700B Capex Bill Just Picked a Clear 181% Winner (Yahoo Finance). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
-- **+1,4** U.S. Treasury Yields Little Changed, European Bond Yields Fall (WSJ). Yield turun mengurangi tekanan diskonto pada saham growth. Jika turunnya karena lari ke aset aman saat saham jatuh, efek positifnya hanya sebagian.
 - **−1,3** Norwegian Billionaire’s AI Bet Stumbles As Nscale Shelves IPO Plans (Forbes). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **+1,1** Micron Stock Falls. Even Big Buybacks Aren’t Reassuring Wall Street. (Barron's). Buyback mengurangi jumlah saham beredar dan menopang laba per saham. Stock split memperluas basis investor ritel.
 - **−1,1** Oil Prices Surge Above $80 as Iran Strikes Eight Tankers (CryptoRank). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
 - **+1,0** Trump 'disappointed so far' with Fed's Warsh, says rate cuts could help pay down debt (The Lufkin Daily News). Peluang pelonggaran menurunkan biaya modal dan menopang valuasi saham growth.
 - **−0,8** CoreWeave CDS spread plunges 105 bps as AI debt concerns ease; Oracle, Nvidia spreads decline (Moneycontrol.com). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−0,8** 'It Needed to Do a Much Bigger Number and Give You a Much Bigger Buyback,' Says Jim Cramer. Micron Just Tumbled 9% Despite a Record Quarter (24/7 Wall St.). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
+- **−0,8** Iran War Erodes Exxon, Chevron Profits Even as Oil Prices Soar (EnergyNow.com). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
 - **+0,8** SocGen Warns Fed Could Derail AI Stock Rally in 2027 (Yahoo Finance). Pemulihan harga menandakan pembeli masuk. Rebound setelah aksi jual besar sering tidak berlanjut tanpa katalis baru.
 
 ## Kalender risiko
