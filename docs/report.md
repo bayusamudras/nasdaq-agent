@@ -1,34 +1,34 @@
 # Bias Nasdaq: NETRAL
-_Diperbarui 2026-12-19T03:37:42+07:00 · sesi Jumat 18 Des (berjalan)_
+_Diperbarui 2026-12-19T03:38:43+07:00 · sesi Jumat 18 Des (berjalan)_
 
-Peluang indeks naik **58%**, turun **42%** (skor +1,0 dari ±10, keyakinan 80%, 100% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **57%**, turun **43%** (skor +0,8 dari ±10, keyakinan 80%, 100% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
-- **Futures Nasdaq-100** (+2,00): +2,50% dari penutupan sebelumnya (28.070,25). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
-- **Futures S&P 500** (+0,50): +2,36% dari penutupan sebelumnya (7.366,25). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
-- **VIX (volatilitas)** (+0,50): 17,52 (−14,0% dari sesi sebelumnya); VXN (Nasdaq-100) 23,47. Volatilitas rendah atau turun, tanda investor tenang dan berani mengambil risiko.
-- **Berita berbobot** (+0,35): Skor rata-rata +0,28 dari 34 kejadian bernilai; 70% bobot bullish. Arus berita lebih banyak membawa dampak positif ke valuasi dan laba.
+- **Futures Nasdaq-100** (+2,00): +2,53% dari penutupan sebelumnya (28.079,00). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Futures S&P 500** (+0,50): +2,39% dari penutupan sebelumnya (7.368,25). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
+- **VIX (volatilitas)** (+0,50): 17,61 (−13,6% dari sesi sebelumnya); VXN (Nasdaq-100) 23,50. Volatilitas rendah atau turun, tanda investor tenang dan berani mengambil risiko.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata +0,28 dari 34 kejadian bernilai; 70% bobot bullish | +0,23 | 30% | +0,35 |
-| Futures Nasdaq-100 | +2,50% dari penutupan sebelumnya (28.070,25) | +2,00 | 20% | +2,00 |
-| Futures S&P 500 | +2,36% dari penutupan sebelumnya (7.366,25) | +2,00 | 5% | +0,50 |
-| Semikonduktor (SOX) | −0,06% dari penutupan sebelumnya (10.173,45) | −0,06 | 10% | −0,03 |
+| Berita berbobot | skor rata-rata +0,14 dari 35 kejadian bernilai; 67% bobot bullish | +0,12 | 30% | +0,18 |
+| Futures Nasdaq-100 | +2,53% dari penutupan sebelumnya (28.079,00) | +2,00 | 20% | +2,00 |
+| Futures S&P 500 | +2,39% dari penutupan sebelumnya (7.368,25) | +2,00 | 5% | +0,50 |
+| Semikonduktor (SOX) | −0,07% dari penutupan sebelumnya (10.172,65) | −0,07 | 10% | −0,04 |
 | Yield obligasi 10 tahun | 4,979% (+0,8 bp dari sesi sebelumnya) | −0,20 | 10% | −0,10 |
-| VIX (volatilitas) | 17,52 (−14,0% dari sesi sebelumnya); VXN (Nasdaq-100) 23,47 | +1,00 | 10% | +0,50 |
-| Minyak Brent | $88,00 (−1,85% dari sesi sebelumnya) | +0,93 | 5% | +0,23 |
+| VIX (volatilitas) | 17,61 (−13,6% dari sesi sebelumnya); VXN (Nasdaq-100) 23,50 | +1,00 | 10% | +0,50 |
+| Minyak Brent | $88,09 (−1,75% dari sesi sebelumnya) | +0,88 | 5% | +0,22 |
 | Indeks dolar | +0,25% dari penutupan sebelumnya (106,31) | +0,62 | 5% | +0,15 |
-| Tren Nasdaq 5 sesi | +5,28% dalam 5 sesi; 10,4% di bawah puncak 52 minggu | +1,00 | 5% | +0,25 |
+| Tren Nasdaq 5 sesi | +5,27% dalam 5 sesi; 10,4% di bawah puncak 52 minggu | +1,00 | 5% | +0,25 |
 
 ## Level hari ini
 Pivot 24.235; resistensi 24.610 / 24.799; support 24.046 / 23.671.
-Perkiraan pembukaan dari futures: 25.031 (+2,50%).
-Rentang wajar 1σ (VXN): 24.059 sampai 24.781.
+Perkiraan pembukaan dari futures: 25.038 (+2,53%).
+Rentang wajar 1σ (VXN): 24.059 sampai 24.782.
 
 ## Berita paling berdampak
-- **+1,8** Popular Treasuries Trade Targets 10-Year Yields Falling Below 4% (Bloomberg). Yield turun mengurangi tekanan diskonto pada saham growth. Jika turunnya karena lari ke aset aman saat saham jatuh, efek positifnya hanya sebagian.
+- **+1,8** Popular Treasuries Trade Targets 10-Year Yields Falling Below 4% (Bloomberg.com). Yield turun mengurangi tekanan diskonto pada saham growth. Jika turunnya karena lari ke aset aman saat saham jatuh, efek positifnya hanya sebagian.
+- **−1,7** Nvidia asks AI cloud providers to report suspected export control breaches amid China chip scandal | Hindustan Times (Hindustan Times). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,6** The Fed’s Hammack Sees “a Few More” Rate Hikes in 2027 (24/7 Wall St.). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−1,5** Nasdaq Opens Down 0.38% as Memory Chip Stocks Lead Losses; Micron Plunges 8% (BigGo Finance). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,4** Trump Handpicked Kevin Warsh to Run the Fed. 2 Interest Rate Hikes Later, He’s Already Having Second Thoughts. (24/7 Wall St.). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
@@ -39,7 +39,6 @@ Rentang wajar 1σ (VXN): 24.059 sampai 24.781.
 - **−0,9** Oil Prices Surge Above $80 as Iran Strikes Eight Tankers (CryptoRank). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
 - **+0,8** Trump 'disappointed so far' with Fed's Warsh, says rate cuts could help pay down debt (The Lufkin Daily News). Peluang pelonggaran menurunkan biaya modal dan menopang valuasi saham growth.
 - **+0,8** Santa Claus Rally 2026: 3 AI Infrastructure Stocks to Buy Before Year-End (Yahoo Finance). Pemulihan harga menandakan pembeli masuk. Rebound setelah aksi jual besar sering tidak berlanjut tanpa katalis baru.
-- **−0,7** CoreWeave CDS spread plunges 105 bps as AI debt concerns ease; Oracle, Nvidia spreads decline (Moneycontrol.com). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 
 ## Kalender risiko
 - 2026-12-23: PCE (pendapatan dan pengeluaran pribadi) (tinggi)
