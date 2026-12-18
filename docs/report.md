@@ -1,5 +1,5 @@
 # Bias Nasdaq: BULLISH TIPIS
-_Diperbarui 2026-12-18T14:28:39+07:00 · sesi Jumat 18 Des (pra-buka)_
+_Diperbarui 2026-12-18T14:29:39+07:00 · sesi Jumat 18 Des (pra-buka)_
 
 Peluang indeks naik **63%**, turun **37%** (skor +2,2 dari ±10, keyakinan 64%, 53% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
@@ -20,7 +20,7 @@ Peluang indeks naik **63%**, turun **37%** (skor +2,2 dari ±10, keyakinan 64%, 
 | Yield obligasi 10 tahun | 4,971% (+7,6 bp dari sesi sebelumnya) | −1,90 | 10% | −0,95 |
 | VIX (volatilitas) | 20,38 (−14,3% dari sesi sebelumnya); VXN (Nasdaq-100) 27,11 | 0,00 | 10% | 0,00 |
 | Minyak Brent | $87,46 (−2,45% dari sesi sebelumnya) | +1,23 | 5% | +0,31 |
-| Indeks dolar | −0,07% dari penutupan sebelumnya (105,97) | −0,18 | 5% | −0,04 |
+| Indeks dolar | −0,06% dari penutupan sebelumnya (105,98) | −0,15 | 5% | −0,04 |
 | Tren Nasdaq 5 sesi | +4,65% dalam 5 sesi; 11,9% di bawah puncak 52 minggu | +1,00 | 5% | +0,25 |
 
 ## Level hari ini
