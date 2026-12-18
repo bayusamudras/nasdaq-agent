@@ -1,33 +1,37 @@
 # Bias Nasdaq: BULLISH TIPIS
-_Diperbarui 2026-12-18T20:40:27+07:00 · sesi Jumat 18 Des (pra-buka)_
+_Diperbarui 2026-12-18T20:41:27+07:00 · sesi Jumat 18 Des (pra-buka)_
 
-Peluang indeks naik **72%**, turun **28%** (skor +4,8 dari ±10, keyakinan 80%, 82% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **71%**, turun **29%** (skor +4,5 dari ±10, keyakinan 71%, 56% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
 - **Semikonduktor (SOX)** (+1,00): +8,65% dari penutupan sebelumnya (10.180,03). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
-- **Futures Nasdaq-100** (+0,86): +0,43% dari penutupan sebelumnya (27.503,50). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
-- **Futures S&P 500** (+0,38): +0,61% dari penutupan sebelumnya (7.240,25). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
+- **Futures Nasdaq-100** (+0,92): +0,46% dari penutupan sebelumnya (27.512,75). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Berita berbobot** (−0,41): Skor rata-rata −0,32 dari 44 kejadian bernilai; 52% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Futures S&P 500** (+0,40): +0,64% dari penutupan sebelumnya (7.242,25). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
+- **Minyak Brent** (+0,30): $87,53 (−2,38% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −0,06 dari 42 kejadian bernilai; 58% bobot bullish | −0,05 | 30% | −0,07 |
-| Futures Nasdaq-100 | +0,43% dari penutupan sebelumnya (27.503,50) | +0,86 | 20% | +0,86 |
-| Futures S&P 500 | +0,61% dari penutupan sebelumnya (7.240,25) | +1,52 | 5% | +0,38 |
+| Berita berbobot | skor rata-rata −0,32 dari 44 kejadian bernilai; 52% bobot bullish | −0,27 | 30% | −0,41 |
+| Futures Nasdaq-100 | +0,46% dari penutupan sebelumnya (27.512,75) | +0,92 | 20% | +0,92 |
+| Futures S&P 500 | +0,64% dari penutupan sebelumnya (7.242,25) | +1,60 | 5% | +0,40 |
 | Semikonduktor (SOX) | +8,65% dari penutupan sebelumnya (10.180,03) | +2,00 | 10% | +1,00 |
-| Yield obligasi 10 tahun | 4,975% (+0,4 bp dari sesi sebelumnya) | −0,10 | 10% | −0,05 |
+| Yield obligasi 10 tahun | 4,977% (+0,6 bp dari sesi sebelumnya) | −0,15 | 10% | −0,07 |
 | VIX (volatilitas) | 20,76 (+1,9% dari sesi sebelumnya); VXN (Nasdaq-100) 27,11 | −0,50 | 10% | −0,25 |
-| Minyak Brent | $87,55 (−2,35% dari sesi sebelumnya) | +1,18 | 5% | +0,29 |
-| Indeks dolar | +0,09% dari penutupan sebelumnya (106,15) | +0,22 | 5% | +0,06 |
+| Minyak Brent | $87,53 (−2,38% dari sesi sebelumnya) | +1,19 | 5% | +0,30 |
+| Indeks dolar | +0,10% dari penutupan sebelumnya (106,16) | +0,25 | 5% | +0,06 |
 | Tren Nasdaq 5 sesi | +4,65% dalam 5 sesi; 11,9% di bawah puncak 52 minggu | +1,00 | 5% | +0,25 |
 
 ## Level hari ini
 Pivot 24.235; resistensi 24.610 / 24.799; support 24.046 / 23.671.
-Perkiraan pembukaan dari futures: 24.525 (+0,43%).
+Perkiraan pembukaan dari futures: 24.533 (+0,46%).
 Rentang wajar 1σ (VXN): 24.003 sampai 24.837.
 
 ## Berita paling berdampak
+- **−2,2** Micron vs. Dell: Big Tech’s $700B Capex Bill Just Picked a Clear 181% Winner (Yahoo Finance). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
 - **+2,0** U.S. Treasury Yields Little Changed, European Bond Yields Fall (WSJ). Yield turun mengurangi tekanan diskonto pada saham growth. Jika turunnya karena lari ke aset aman saat saham jatuh, efek positifnya hanya sebagian.
+- **−1,6** Micron Shares Drop as Export Curbs and China Weakness Cloud Outlook (BigGo Finance). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **+1,4** Trump 'disappointed so far' with Fed's Warsh, says rate cuts could help pay down debt (The Lufkin Daily News). Peluang pelonggaran menurunkan biaya modal dan menopang valuasi saham growth.
 - **−1,2** Micron's Guidance Falls Short of Most Optimistic Forecasts; Wall Street Slashes Price Targets; AI Memory Stocks Plunge (BigGo Finance). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **+1,2** US Stock Rally Fades as Micron Tempers AI Optimism: Markets Wrap (Bloomberg). Pemulihan harga menandakan pembeli masuk. Rebound setelah aksi jual besar sering tidak berlanjut tanpa katalis baru.
@@ -37,8 +41,6 @@ Rentang wajar 1σ (VXN): 24.003 sampai 24.837.
 - **−1,1** CoreWeave stock falls as Fed hikes rates and NVIDIA flags financing risks (scanx.trade). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
 - **+0,9** Micron Earnings: Nice Beat, But Mind The Next Cyclical Downturn (NASDAQ:MU) (Seeking Alpha). Laba dan panduan di atas perkiraan menaikkan estimasi laba dan sering memicu pembelian institusi. Dampak ke indeks besar bila emitennya mega-cap.
 - **−0,9** Oil prices surge 4% as Iran escalates attacks on Middle East tankers (CNBC). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
-- **+0,9** Dow Jones Futures: Techs Fall On Micron Earnings After Nvidia-Led Rally; Palantir Among Five AI Buys (Investor's Business Daily). Pemulihan harga menandakan pembeli masuk. Rebound setelah aksi jual besar sering tidak berlanjut tanpa katalis baru.
-- **−0,9** SCHG: Irrational AI Sell-Off Creates Unique Opportunity (Seeking Alpha). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 
 ## Kalender risiko
 - 2026-12-23: PCE (pendapatan dan pengeluaran pribadi) (tinggi)
