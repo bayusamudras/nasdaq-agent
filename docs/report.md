@@ -1,5 +1,5 @@
 # Bias Nasdaq: BULLISH TIPIS
-_Diperbarui 2026-12-19T09:36:08+07:00 · sesi Senin 21 Des (pra-buka)_
+_Diperbarui 2026-12-19T09:41:08+07:00 · sesi Senin 21 Des (pra-buka)_
 
 Peluang indeks naik **69%**, turun **31%** (skor +4,1 dari ±10, keyakinan 80%, 100% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
@@ -11,7 +11,7 @@ Peluang indeks naik **69%**, turun **31%** (skor +4,1 dari ±10, keyakinan 80%, 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata +0,03 dari 33 kejadian bernilai; 63% bobot bullish | +0,02 | 30% | +0,03 |
+| Berita berbobot | skor rata-rata +0,06 dari 32 kejadian bernilai; 65% bobot bullish | +0,05 | 30% | +0,07 |
 | Futures Nasdaq-100 | +2,70% dari penutupan sebelumnya (28.126,00) | +2,00 | 20% | +2,00 |
 | Futures S&P 500 | +2,46% dari penutupan sebelumnya (7.373,00) | +2,00 | 5% | +0,50 |
 | Semikonduktor (SOX) | +0,14% dari penutupan sebelumnya (10.194,41) | +0,14 | 10% | +0,07 |
