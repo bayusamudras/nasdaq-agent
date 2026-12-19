@@ -1,5 +1,5 @@
 # Bias Nasdaq: NETRAL
-_Diperbarui 2026-12-20T03:00:06+07:00 · sesi Senin 21 Des (pra-buka)_
+_Diperbarui 2026-12-20T03:05:05+07:00 · sesi Senin 21 Des (pra-buka)_
 
 Peluang indeks naik **56%**, turun **44%** (skor +0,4 dari ±10, keyakinan 64%, 62% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
@@ -33,7 +33,7 @@ Rentang wajar 1σ (VXN): 24.519 sampai 25.257.
 - **−1,4** Apple AI Capex: $9.04B vs Microsoft $116B, Stock +24.6% (shattered.io). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
 - **−1,3** Taiwan to investigate U.S.-blacklisted firms over alleged AI chip smuggling (Yahoo Finance). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,1** AI Capex Is “About Half of S&P Earnings Growth in 2026,” per Goldman. Any Capex Cut Hits the Whole Index (TIKR.com). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
-- **−1,1** Iran’s missiles and drones, not mines, disrupt oil shipments through Hormuz (Iran International). Eskalasi militer mendorong harga minyak dan memicu lari ke aset aman, sehingga saham bervaluasi tinggi tertekan.
+- **−1,0** Iran’s missiles and drones, not mines, disrupt oil shipments through Hormuz (Iran International). Eskalasi militer mendorong harga minyak dan memicu lari ke aset aman, sehingga saham bervaluasi tinggi tertekan.
 - **−1,0** AI Is “Driving a Third of the Growth of the Economy,” per Rick Rieder. A Capex Pause Hits Everyone (TIKR.com). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
 - **+0,9** Bond Traders Loaded Up On A Big Bet For Lower Yields (Finimize). Yield turun mengurangi tekanan diskonto pada saham growth. Jika turunnya karena lari ke aset aman saat saham jatuh, efek positifnya hanya sebagian.
 - **−0,8** As tensions escalate in the Strait of Hormuz, US and Iran both fire at ships (ABC News - Breaking News, Latest News and Videos). Eskalasi militer mendorong harga minyak dan memicu lari ke aset aman, sehingga saham bervaluasi tinggi tertekan.
