@@ -1,7 +1,7 @@
 # Bias Nasdaq: BULLISH TIPIS
-_Diperbarui 2026-12-19T13:13:11+07:00 · sesi Senin 21 Des (pra-buka)_
+_Diperbarui 2026-12-19T13:18:45+07:00 · sesi Senin 21 Des (pra-buka)_
 
-Peluang indeks naik **69%**, turun **31%** (skor +4,0 dari ±10, keyakinan 80%, 100% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **66%**, turun **34%** (skor +3,2 dari ±10, keyakinan 80%, 100% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
 - **Futures Nasdaq-100** (+2,00): +2,67% dari penutupan sebelumnya (28.118,25). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
