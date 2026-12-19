@@ -1,5 +1,5 @@
 # Bias Nasdaq: BULLISH TIPIS
-_Diperbarui 2026-12-19T07:20:14+07:00 · sesi Senin 21 Des (pra-buka)_
+_Diperbarui 2026-12-19T07:25:14+07:00 · sesi Senin 21 Des (pra-buka)_
 
 Peluang indeks naik **64%**, turun **36%** (skor +2,5 dari ±10, keyakinan 80%, 100% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
@@ -38,7 +38,7 @@ Rentang wajar 1σ (VXN): 24.519 sampai 25.257.
 - **−1,2** The Fed’s Hammack Sees “a Few More” Rate Hikes in 2027 (24/7 Wall St.). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **+1,2** Tesla's Next Rally Is Taking Shape (Rating Upgrade) (NASDAQ:TSLA) (Seeking Alpha). Pemulihan harga menandakan pembeli masuk. Rebound setelah aksi jual besar sering tidak berlanjut tanpa katalis baru.
 - **+1,2** Record-breaking bullish trades emerge in the U.S. Treasury options market: Betting on the 10-year Treasury yield falling below 4% within over a month! (富途牛牛). Yield turun mengurangi tekanan diskonto pada saham growth. Jika turunnya karena lari ke aset aman saat saham jatuh, efek positifnya hanya sebagian.
-- **−1,2** Micron's disappointing guidance drags down Nvidia, Sandisk, and other chip stocks (Yahoo Finance). Panduan lemah memotong estimasi laba ke depan. Mega-cap berbobot besar di indeks, jadi satu saham yang jatuh dalam bisa menyeret Nasdaq dan sentimen sektornya.
+- **−1,1** Micron's disappointing guidance drags down Nvidia, Sandisk, and other chip stocks (Yahoo Finance). Panduan lemah memotong estimasi laba ke depan. Mega-cap berbobot besar di indeks, jadi satu saham yang jatuh dalam bisa menyeret Nasdaq dan sentimen sektornya.
 
 ## Kalender risiko
 - 2026-12-23: PCE (pendapatan dan pengeluaran pribadi) (tinggi)
