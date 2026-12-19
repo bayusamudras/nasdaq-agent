@@ -1,18 +1,18 @@
 # Bias Nasdaq: NETRAL
-_Diperbarui 2026-12-20T04:40:48+07:00 · sesi Senin 21 Des (pra-buka)_
+_Diperbarui 2026-12-20T04:45:48+07:00 · sesi Senin 21 Des (pra-buka)_
 
 Peluang indeks naik **53%**, turun **47%** (skor −0,3 dari ±10, keyakinan 53%, 38% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
 - **Futures Nasdaq-100** (+2,00): +2,67% dari penutupan sebelumnya (28.118,25). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
-- **Berita berbobot** (−1,68): Skor rata-rata −1,34 dari 30 kejadian bernilai; 22% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Berita berbobot** (−1,72): Skor rata-rata −1,39 dari 31 kejadian bernilai; 22% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
 - **Futures S&P 500** (+0,50): +2,44% dari penutupan sebelumnya (7.372,00). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
 - **VIX (volatilitas)** (+0,50): 17,39 (−14,7% dari sesi sebelumnya); VXN (Nasdaq-100) 23,53. Volatilitas rendah atau turun, tanda investor tenang dan berani mengambil risiko.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −1,34 dari 30 kejadian bernilai; 22% bobot bullish | −1,12 | 30% | −1,68 |
+| Berita berbobot | skor rata-rata −1,39 dari 31 kejadian bernilai; 22% bobot bullish | −1,15 | 30% | −1,72 |
 | Futures Nasdaq-100 | +2,67% dari penutupan sebelumnya (28.118,25) | +2,00 | 20% | +2,00 |
 | Futures S&P 500 | +2,44% dari penutupan sebelumnya (7.372,00) | +2,00 | 5% | +0,50 |
 | Semikonduktor (SOX) | +0,14% dari penutupan sebelumnya (10.194,41) | +0,14 | 10% | +0,07 |
