@@ -1,5 +1,5 @@
 # Bias Nasdaq: BULLISH TIPIS
-_Diperbarui 2026-12-19T08:20:42+07:00 · sesi Senin 21 Des (pra-buka)_
+_Diperbarui 2026-12-19T08:25:42+07:00 · sesi Senin 21 Des (pra-buka)_
 
 Peluang indeks naik **64%**, turun **36%** (skor +2,5 dari ±10, keyakinan 80%, 100% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
@@ -30,7 +30,7 @@ Rentang wajar 1σ (VXN): 24.519 sampai 25.257.
 - **+2,0** U.S. Treasury Yields Little Changed, European Bond Yields Fall (WSJ). Yield turun mengurangi tekanan diskonto pada saham growth. Jika turunnya karena lari ke aset aman saat saham jatuh, efek positifnya hanya sebagian.
 - **−1,5** Stocks Mixed on Disappointing Micron Earnings (Nasdaq). Panduan lemah memotong estimasi laba ke depan. Mega-cap berbobot besar di indeks, jadi satu saham yang jatuh dalam bisa menyeret Nasdaq dan sentimen sektornya.
 - **−1,5** Stock Market Today, Dec. 18: Broadcom Stock Shrugs Off Elon Musk's SpaceX Denial and Micron's Earnings Sell-Off (Nasdaq). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
-- **+1,5** Popular Treasuries Trade Targets 10-Year Yields Falling Below 4% (Bloomberg). Yield turun mengurangi tekanan diskonto pada saham growth. Jika turunnya karena lari ke aset aman saat saham jatuh, efek positifnya hanya sebagian.
+- **+1,4** Popular Treasuries Trade Targets 10-Year Yields Falling Below 4% (Bloomberg). Yield turun mengurangi tekanan diskonto pada saham growth. Jika turunnya karena lari ke aset aman saat saham jatuh, efek positifnya hanya sebagian.
 - **−1,4** Stock Market Today, Dec. 18: Micron Stock Finds Its Footing After Post-Earnings Plunge Despite Record Results (Nasdaq). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **+1,4** Bond Traders Loaded Up On A Big Bet For Lower Yields (Finimize). Yield turun mengurangi tekanan diskonto pada saham growth. Jika turunnya karena lari ke aset aman saat saham jatuh, efek positifnya hanya sebagian.
 - **−1,4** “I’m Taking the Under” on $1.6 Trillion of AI Capex, Says Marathon’s CEO. Nvidia Has the Most to Lose (TIKR.com). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
