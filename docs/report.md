@@ -1,18 +1,18 @@
 # Bias Nasdaq: NETRAL
-_Diperbarui 2026-12-19T23:48:19+07:00 · sesi Senin 21 Des (pra-buka)_
+_Diperbarui 2026-12-19T23:53:33+07:00 · sesi Senin 21 Des (pra-buka)_
 
 Peluang indeks naik **52%**, turun **48%** (skor −0,5 dari ±10, keyakinan 53%, 38% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
 - **Futures Nasdaq-100** (+2,00): +2,67% dari penutupan sebelumnya (28.118,25). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
-- **Berita berbobot** (−0,98): Skor rata-rata −0,78 dari 34 kejadian bernilai; 32% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Berita berbobot** (−1,03): Skor rata-rata −0,82 dari 33 kejadian bernilai; 30% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
 - **Futures S&P 500** (+0,50): +2,44% dari penutupan sebelumnya (7.372,00). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
 - **VIX (volatilitas)** (+0,50): 17,39 (−14,7% dari sesi sebelumnya); VXN (Nasdaq-100) 23,53. Volatilitas rendah atau turun, tanda investor tenang dan berani mengambil risiko.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −0,78 dari 34 kejadian bernilai; 32% bobot bullish | −0,65 | 30% | −0,98 |
+| Berita berbobot | skor rata-rata −0,82 dari 33 kejadian bernilai; 30% bobot bullish | −0,69 | 30% | −1,03 |
 | Futures Nasdaq-100 | +2,67% dari penutupan sebelumnya (28.118,25) | +2,00 | 20% | +2,00 |
 | Futures S&P 500 | +2,44% dari penutupan sebelumnya (7.372,00) | +2,00 | 5% | +0,50 |
 | Semikonduktor (SOX) | +0,14% dari penutupan sebelumnya (10.194,41) | +0,14 | 10% | +0,07 |
@@ -30,7 +30,7 @@ Rentang wajar 1σ (VXN): 24.519 sampai 25.257.
 ## Berita paling berdampak
 - **−1,6** Taiwan to investigate U.S.-blacklisted firms over alleged AI chip smuggling (Yahoo Finance). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,5** AI Is “Driving a Third of the Growth of the Economy,” per Rick Rieder. A Capex Pause Hits Everyone (Yahoo Finance). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
-- **−1,3** AI Capex Is “About Half of S&P Earnings Growth in 2026,” per Goldman. Any Capex Cut Hits the Whole Index (TIKR.com). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
+- **−1,2** AI Capex Is “About Half of S&P Earnings Growth in 2026,” per Goldman. Any Capex Cut Hits the Whole Index (TIKR.com). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
 - **+1,2** Bond Traders Loaded Up On A Big Bet For Lower Yields (Finimize). Yield turun mengurangi tekanan diskonto pada saham growth. Jika turunnya karena lari ke aset aman saat saham jatuh, efek positifnya hanya sebagian.
 - **−0,9** Oil Extends Rally as Iran Steps Up Attacks on Shipping (WSJ). Eskalasi militer mendorong harga minyak dan memicu lari ke aset aman, sehingga saham bervaluasi tinggi tertekan.
 - **−0,9** As tensions escalate in the Strait of Hormuz, US and Iran both fire at ships (ABC News - Breaking News, Latest News and Videos). Eskalasi militer mendorong harga minyak dan memicu lari ke aset aman, sehingga saham bervaluasi tinggi tertekan.
@@ -39,7 +39,7 @@ Rentang wajar 1σ (VXN): 24.519 sampai 25.257.
 - **+0,7** U.S. Treasury Yields Little Changed, European Bond Yields Fall (WSJ). Yield turun mengurangi tekanan diskonto pada saham growth. Jika turunnya karena lari ke aset aman saat saham jatuh, efek positifnya hanya sebagian.
 - **−0,7** Oil Prices Rise as Iran Targets Ship-to-Ship Transfer Operations in Hormuz (WANA News Agency). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
 - **−0,7** Neocloud stocks slump as AI spending doubts collide with analyst optimism (JournalArta). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
-- **+0,7** 10 Non-Tech Stocks That Beat Nvidia Over the Last 5 Years (Insider Monkey). Laba dan panduan di atas perkiraan menaikkan estimasi laba dan sering memicu pembelian institusi. Dampak ke indeks besar bila emitennya mega-cap.
+- **−0,7** Nvidia reportedly calls on customers to help comply with export controls (KMPH Fox 26). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 
 ## Kalender risiko
 - 2026-12-23: PCE (pendapatan dan pengeluaran pribadi) (tinggi)
