@@ -1,18 +1,18 @@
 # Bias Nasdaq: NETRAL
-_Diperbarui 2026-12-20T07:37:29+07:00 · sesi Senin 21 Des (pra-buka)_
+_Diperbarui 2026-12-20T07:42:29+07:00 · sesi Senin 21 Des (pra-buka)_
 
-Peluang indeks naik **55%**, turun **45%** (skor +0,3 dari ±10, keyakinan 64%, 62% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **56%**, turun **44%** (skor +0,6 dari ±10, keyakinan 65%, 62% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
-- **Berita berbobot** (−2,10): Skor rata-rata −1,68 dari 28 kejadian bernilai; 13% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
 - **Futures Nasdaq-100** (+2,00): +2,67% dari penutupan sebelumnya (28.118,25). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Berita berbobot** (−1,81): Skor rata-rata −1,45 dari 28 kejadian bernilai; 18% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
 - **Futures S&P 500** (+0,50): +2,44% dari penutupan sebelumnya (7.372,00). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
 - **VIX (volatilitas)** (+0,50): 17,39 (−14,7% dari sesi sebelumnya); VXN (Nasdaq-100) 23,53. Volatilitas rendah atau turun, tanda investor tenang dan berani mengambil risiko.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −1,68 dari 28 kejadian bernilai; 13% bobot bullish | −1,40 | 30% | −2,10 |
+| Berita berbobot | skor rata-rata −1,45 dari 28 kejadian bernilai; 18% bobot bullish | −1,21 | 30% | −1,81 |
 | Futures Nasdaq-100 | +2,67% dari penutupan sebelumnya (28.118,25) | +2,00 | 20% | +2,00 |
 | Futures S&P 500 | +2,44% dari penutupan sebelumnya (7.372,00) | +2,00 | 5% | +0,50 |
 | Semikonduktor (SOX) | +0,14% dari penutupan sebelumnya (10.194,41) | +0,14 | 10% | +0,07 |
@@ -31,15 +31,15 @@ Rentang wajar 1σ (VXN): 24.519 sampai 25.257.
 - **−1,3** Commerce adds 47 foreign entities to export blacklist amid chip smuggling concerns (KRXI). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,2** Treasury 1-Year Yield Hits 4.74%, Highest since 2024. Yield Curve Could Re-Invert as Short-Term Treasury Yields Surge (Wolf Street). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
 - **−1,2** The Fed Just Raised Rates During a December Sell-Off. History Says What Could Happen in 2027. (The Motley Fool). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
+- **+1,2** Dollar-Yen Weakens in Upper 161 Range as U.S. Stocks Fall and Yields Decline; EUR/JPY Buying Pauses (BigGo Finance). Yield turun mengurangi tekanan diskonto pada saham growth. Jika turunnya karena lari ke aset aman saat saham jatuh, efek positifnya hanya sebagian.
 - **−1,1** Iran War Day 295: Iran Announces Hormuz Closure Because of Severe Weather (The American Conservative). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
 - **−1,0** Apple AI Capex: $9.04B vs Microsoft $116B, Stock +24.6% (shattered.io). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
 - **−1,0** If the Stock Market Crashes in 2027, These Are the First 4 Stocks I'd Buy. (The Motley Fool). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
-- **−1,0** Taiwan to investigate U.S.-blacklisted firms over alleged AI chip smuggling (Yahoo Finance). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
+- **−0,9** Taiwan to investigate U.S.-blacklisted firms over alleged AI chip smuggling (Yahoo Finance). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
+- **−0,8** What's in the White House Vietnam trade deal, and will it keep prices down? Key tariff still missing (Nacionale). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−0,8** AI Capex Is “About Half of S&P Earnings Growth in 2026,” per Goldman. Any Capex Cut Hits the Whole Index (TIKR.com). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
 - **−0,8** AI Stock Selloff Erases $4.5 Trillion as Investors Question Returns (gadget.qoo10.co.id). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−0,8** Iran’s missiles and drones, not mines, disrupt oil shipments through Hormuz (Iran International). Eskalasi militer mendorong harga minyak dan memicu lari ke aset aman, sehingga saham bervaluasi tinggi tertekan.
-- **−0,7** Taiwan launches probe into local firms blacklisted by US over AI chip diversion (The News International). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
-- **−0,7** AI Is “Driving a Third of the Growth of the Economy,” per Rick Rieder. A Capex Pause Hits Everyone (TIKR.com). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
 
 ## Kalender risiko
 - 2026-12-23: PCE (pendapatan dan pengeluaran pribadi) (tinggi)
