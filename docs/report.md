@@ -1,18 +1,18 @@
 # Bias Nasdaq: BULLISH TIPIS
-_Diperbarui 2026-12-20T15:46:33+07:00 · sesi Senin 21 Des (pra-buka)_
+_Diperbarui 2026-12-20T15:51:33+07:00 · sesi Senin 21 Des (pra-buka)_
 
 Peluang indeks naik **61%**, turun **39%** (skor +1,8 dari ±10, keyakinan 68%, 62% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
 - **Futures Nasdaq-100** (+2,00): +2,67% dari penutupan sebelumnya (28.118,25). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
-- **Berita berbobot** (−1,89): Skor rata-rata −1,52 dari 30 kejadian bernilai; 16% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Berita berbobot** (−1,91): Skor rata-rata −1,52 dari 32 kejadian bernilai; 15% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
 - **Futures S&P 500** (+0,50): +2,44% dari penutupan sebelumnya (7.372,00). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
 - **VIX (volatilitas)** (+0,50): 17,39 (−14,7% dari sesi sebelumnya); VXN (Nasdaq-100) 23,53. Volatilitas rendah atau turun, tanda investor tenang dan berani mengambil risiko.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −1,52 dari 30 kejadian bernilai; 16% bobot bullish | −1,26 | 30% | −1,89 |
+| Berita berbobot | skor rata-rata −1,52 dari 32 kejadian bernilai; 15% bobot bullish | −1,27 | 30% | −1,91 |
 | Futures Nasdaq-100 | +2,67% dari penutupan sebelumnya (28.118,25) | +2,00 | 20% | +2,00 |
 | Futures S&P 500 | +2,44% dari penutupan sebelumnya (7.372,00) | +2,00 | 5% | +0,50 |
 | Semikonduktor (SOX) | +0,14% dari penutupan sebelumnya (10.194,41) | +0,14 | 10% | +0,07 |
@@ -35,11 +35,11 @@ Rentang wajar 1σ (VXN): 24.519 sampai 25.257.
 - **−1,0** Oil Hits $90, Fresh Admission of Child Killings, Trump Seeks Authorization to Continue War (اسلام تايمز). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
 - **−0,9** S&P 500 Is Trading Below Its 10-Year Average Valuation After the AI Selloff (CryptoRank). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−0,9** U.S. adds three Japanese companies to export control list (The Japan Times). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
+- **−0,9** Nvidia Rallies, Micron Stumbles... Too Soon to Cheer or Be Disappointed [Jaewon Choi’s Market Watch] (매일경제). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−0,7** Commerce adds 47 foreign entities to export blacklist amid chip smuggling concerns (WXLV). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−0,7** The Fed Just Raised Rates During a December Sell-Off. History Says What Could Happen in 2027. (The Motley Fool). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **+0,7** Dollar-Yen Weakens in Upper 161 Range as U.S. Stocks Fall and Yields Decline; EUR/JPY Buying Pauses (BigGo Finance). Yield turun mengurangi tekanan diskonto pada saham growth. Jika turunnya karena lari ke aset aman saat saham jatuh, efek positifnya hanya sebagian.
 - **−0,6** TORM: Huge Yield, But Shares Fully Priced Amid A Strong Geopolitical Backdrop (Rating Downgrade) (Seeking Alpha). Penurunan peringkat menggerakkan arus dana institusi keluar dari saham itu. Dampak ke indeks kecil kecuali emitennya mega-cap.
-- **−0,6** Iran War Day 295: Iran Announces Hormuz Closure Because of Severe Weather (The American Conservative). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
 
 ## Kalender risiko
 - 2026-12-23: PCE (pendapatan dan pengeluaran pribadi) (tinggi)
