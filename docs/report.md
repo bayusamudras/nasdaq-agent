@@ -1,21 +1,21 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-22T06:17:05+07:00 · sesi Selasa 22 Des (pra-buka)_
+_Diperbarui 2026-12-22T06:18:05+07:00 · sesi Selasa 22 Des (pra-buka)_
 
 Peluang indeks naik **46%**, turun **54%** (skor −2,0 dari ±10, keyakinan 65%, 55% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
-- **Berita berbobot** (−2,10): Skor rata-rata −1,68 dari 38 kejadian bernilai; 16% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Futures Nasdaq-100** (+2,00): +3,09% dari penutupan sebelumnya (28.215,50). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Berita berbobot** (−2,06): Skor rata-rata −1,65 dari 38 kejadian bernilai; 17% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Futures Nasdaq-100** (+2,00): +3,21% dari penutupan sebelumnya (28.248,50). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
 - **Yield obligasi 10 tahun** (−0,64): 5,010% (+3,1 bp dari sesi sebelumnya). Yield naik atau berada di level tinggi, sehingga nilai kini laba teknologi tertekan.
-- **Futures S&P 500** (+0,50): +2,88% dari penutupan sebelumnya (7.423,00). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
+- **Futures S&P 500** (+0,50): +2,95% dari penutupan sebelumnya (7.427,75). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
 - **Tren Nasdaq 5 sesi** (+0,38): +7,33% dalam 5 sesi; 9,8% di bawah puncak 52 minggu. Indeks menguat selama lima sesi terakhir, dan momentum beli cenderung berlanjut.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −1,68 dari 38 kejadian bernilai; 16% bobot bullish | −1,40 | 30% | −2,10 |
-| Futures Nasdaq-100 | +3,09% dari penutupan sebelumnya (28.215,50) | +2,00 | 20% | +2,00 |
-| Futures S&P 500 | +2,88% dari penutupan sebelumnya (7.423,00) | +2,00 | 5% | +0,50 |
+| Berita berbobot | skor rata-rata −1,65 dari 38 kejadian bernilai; 17% bobot bullish | −1,37 | 30% | −2,06 |
+| Futures Nasdaq-100 | +3,21% dari penutupan sebelumnya (28.248,50) | +2,00 | 20% | +2,00 |
+| Futures S&P 500 | +2,95% dari penutupan sebelumnya (7.427,75) | +2,00 | 5% | +0,50 |
 | Semikonduktor (SOX) | −0,67% dari penutupan sebelumnya (10.125,62) | −0,67 | 10% | −0,34 |
 | Yield obligasi 10 tahun | 5,010% (+3,1 bp dari sesi sebelumnya) | −1,27 | 10% | −0,64 |
 | VIX (volatilitas) | 17,00 (−2,2% dari sesi sebelumnya); VXN (Nasdaq-100) 22,70 | +0,50 | 10% | +0,25 |
@@ -25,14 +25,14 @@ Peluang indeks naik **46%**, turun **54%** (skor −2,0 dari ±10, keyakinan 65%
 
 ## Level hari ini
 Pivot 25.024; resistensi 25.167 / 25.317; support 24.875 / 24.732.
-Perkiraan pembukaan dari futures: 25.790 (+3,09%).
+Perkiraan pembukaan dari futures: 25.820 (+3,21%).
 Rentang wajar 1σ (VXN): 24.660 sampai 25.375.
 
 ## Berita paling berdampak
 - **−2,5** House passes bill to tighten AI export controls in aftermath of Nvidia hearings (AP News). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−2,2** China accuses US of 'abusing export controls' in response to new chip restrictions (Yahoo Finance). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,8** US Export Controls Target AI Chip Exports (Briefs Finance). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
-- **−1,8** US Congress sends Trump sweeping chip export control bill targeting China (South China Morning Post). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
+- **−1,7** US Congress sends Trump sweeping chip export control bill targeting China (South China Morning Post). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,7** How could new US chip export restrictions reshape the global technology rivalry? (Latest news from Azerbaijan). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,7** Congress Should Focus on Enforcing Chip Export Controls, Not Burdening Legitimate Customers, Says ITIF (Information Technology and Innovation Foundation). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,6** Congress sends Trump China chip curbs in 331-0 vote as he sets 100% anthracite coal tariff (investingLive). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
