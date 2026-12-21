@@ -1,25 +1,25 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-22T04:58:16+07:00 · sesi Selasa 22 Des (pra-buka)_
+_Diperbarui 2026-12-22T04:59:16+07:00 · sesi Selasa 22 Des (pra-buka)_
 
 Peluang indeks naik **45%**, turun **55%** (skor −2,3 dari ±10, keyakinan 66%, 55% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
 - **Berita berbobot** (−2,15): Skor rata-rata −1,72 dari 34 kejadian bernilai; 12% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Futures Nasdaq-100** (+2,00): +2,93% dari penutupan sebelumnya (28.173,50). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Futures Nasdaq-100** (+2,00): +2,93% dari penutupan sebelumnya (28.172,00). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
 - **Yield obligasi 10 tahun** (−0,64): 5,010% (+3,1 bp dari sesi sebelumnya). Yield naik atau berada di level tinggi, sehingga nilai kini laba teknologi tertekan.
-- **Futures S&P 500** (+0,50): +2,80% dari penutupan sebelumnya (7.417,25). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
+- **Futures S&P 500** (+0,50): +2,80% dari penutupan sebelumnya (7.416,75). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
 - **Tren Nasdaq 5 sesi** (+0,38): +7,33% dalam 5 sesi; 9,8% di bawah puncak 52 minggu. Indeks menguat selama lima sesi terakhir, dan momentum beli cenderung berlanjut.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −1,72 dari 34 kejadian bernilai; 12% bobot bullish | −1,43 | 30% | −2,15 |
-| Futures Nasdaq-100 | +2,93% dari penutupan sebelumnya (28.173,50) | +2,00 | 20% | +2,00 |
-| Futures S&P 500 | +2,80% dari penutupan sebelumnya (7.417,25) | +2,00 | 5% | +0,50 |
+| Futures Nasdaq-100 | +2,93% dari penutupan sebelumnya (28.172,00) | +2,00 | 20% | +2,00 |
+| Futures S&P 500 | +2,80% dari penutupan sebelumnya (7.416,75) | +2,00 | 5% | +0,50 |
 | Semikonduktor (SOX) | −0,67% dari penutupan sebelumnya (10.125,62) | −0,67 | 10% | −0,34 |
 | Yield obligasi 10 tahun | 5,010% (+3,1 bp dari sesi sebelumnya) | −1,27 | 10% | −0,64 |
 | VIX (volatilitas) | 17,00 (−2,2% dari sesi sebelumnya); VXN (Nasdaq-100) 22,70 | +0,50 | 10% | +0,25 |
-| Minyak Brent | $88,76 (−1,40% dari sesi sebelumnya) | +0,70 | 5% | +0,18 |
+| Minyak Brent | $88,79 (−1,37% dari sesi sebelumnya) | +0,69 | 5% | +0,17 |
 | Indeks dolar | −0,10% dari penutupan sebelumnya (106,19) | −0,25 | 5% | −0,06 |
 | Tren Nasdaq 5 sesi | +7,33% dalam 5 sesi; 9,8% di bawah puncak 52 minggu | +1,50 | 5% | +0,38 |
 
@@ -39,7 +39,7 @@ Rentang wajar 1σ (VXN): 24.660 sampai 25.375.
 - **−1,1** Anthropic stock sinks 10% on its first day in the Nasdaq-100 (Yahoo Finance). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,1** Oil Jumps 10% on Iran Conflict and Could Spike to $100 a Barrel, Analysts Say (EnergyNow.com). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
 - **−1,1** Treasury Yields Hit 5% As AI Mood Swings Return (Finimize). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
-- **−1,1** Madison Air Solutions: ebm-papst And AI CapEx Are Focus Points (NYSE:MAIR) (Seeking Alpha). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
+- **−1,0** Madison Air Solutions: ebm-papst And AI CapEx Are Focus Points (NYSE:MAIR) (Seeking Alpha). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
 - **−1,0** China Threatens Retaliation Over US AI Chip Export Controls (cwibc.co.id). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 
 ## Kalender risiko
