@@ -1,20 +1,20 @@
 # Bias Nasdaq: NETRAL
-_Diperbarui 2026-12-21T12:34:51+07:00 · sesi Senin 21 Des (pra-buka)_
+_Diperbarui 2026-12-21T12:35:51+07:00 · sesi Senin 21 Des (pra-buka)_
 
-Peluang indeks naik **56%**, turun **44%** (skor +0,4 dari ±10, keyakinan 63%, 60% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **56%**, turun **44%** (skor +0,6 dari ±10, keyakinan 63%, 60% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
-- **Futures Nasdaq-100** (+2,00): +3,22% dari penutupan sebelumnya (28.252,25). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
-- **Berita berbobot** (−1,98): Skor rata-rata −1,58 dari 27 kejadian bernilai; 26% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Futures S&P 500** (+0,50): +2,38% dari penutupan sebelumnya (7.386,75). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
+- **Futures Nasdaq-100** (+2,00): +3,24% dari penutupan sebelumnya (28.257,25). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Berita berbobot** (−1,84): Skor rata-rata −1,47 dari 26 kejadian bernilai; 28% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Futures S&P 500** (+0,50): +2,39% dari penutupan sebelumnya (7.387,75). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
 - **VIX (volatilitas)** (+0,50): 17,39 (−14,7% dari sesi sebelumnya); VXN (Nasdaq-100) 23,53. Volatilitas rendah atau turun, tanda investor tenang dan berani mengambil risiko.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −1,58 dari 27 kejadian bernilai; 26% bobot bullish | −1,32 | 30% | −1,98 |
-| Futures Nasdaq-100 | +3,22% dari penutupan sebelumnya (28.252,25) | +2,00 | 20% | +2,00 |
-| Futures S&P 500 | +2,38% dari penutupan sebelumnya (7.386,75) | +2,00 | 5% | +0,50 |
+| Berita berbobot | skor rata-rata −1,47 dari 26 kejadian bernilai; 28% bobot bullish | −1,23 | 30% | −1,84 |
+| Futures Nasdaq-100 | +3,24% dari penutupan sebelumnya (28.257,25) | +2,00 | 20% | +2,00 |
+| Futures S&P 500 | +2,39% dari penutupan sebelumnya (7.387,75) | +2,00 | 5% | +0,50 |
 | Semikonduktor (SOX) | +0,14% dari penutupan sebelumnya (10.194,41) | +0,14 | 10% | +0,07 |
 | Yield obligasi 10 tahun | 4,979% (+0,8 bp dari sesi sebelumnya) | −0,20 | 10% | −0,10 |
 | VIX (volatilitas) | 17,39 (−14,7% dari sesi sebelumnya); VXN (Nasdaq-100) 23,53 | +1,00 | 10% | +0,50 |
@@ -24,7 +24,7 @@ Peluang indeks naik **56%**, turun **44%** (skor +0,4 dari ±10, keyakinan 63%, 
 
 ## Level hari ini
 Pivot 24.699; resistensi 25.086 / 25.284; support 24.502 / 24.115.
-Perkiraan pembukaan dari futures: 25.690 (+3,22%).
+Perkiraan pembukaan dari futures: 25.695 (+3,24%).
 Rentang wajar 1σ (VXN): 24.519 sampai 25.257.
 
 ## Berita paling berdampak
@@ -34,7 +34,7 @@ Rentang wajar 1σ (VXN): 24.519 sampai 25.257.
 - **−1,4** Congress rushes to tighten AI export controls in aftermath of Nvidia investigations (AP News). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,3** Senate Passes Cotton's Chip Export Curbs as House Readies 5 Bills | PolicyQuant (Howl.link). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,3** US Senate passes AI chip export controls amid Nvidia scrutiny, heads to House (The News International). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
-- **−1,3** CAPITAL IDEAS: How might the Federal Reserve’s latest rate hike affect you? (The Berkshire Edge). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
+- **−1,2** CAPITAL IDEAS: How might the Federal Reserve’s latest rate hike affect you? (The Berkshire Edge). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−1,2** AI Chip Export Controls Pass US Senate in Measure Aimed at China (Bloomberg Law News). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,2** US Senate passes chip export control package, putting Nvidia's foreign sales and allied toolmakers in the frame (digitimes). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **+1,1** Trump Claims Rate Cuts Could Generate 20 Trillion Dollars (BeritaJejaring.co.id). Peluang pelonggaran menurunkan biaya modal dan menopang valuasi saham growth.
