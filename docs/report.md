@@ -1,31 +1,31 @@
 # Bias Nasdaq: NETRAL
-_Diperbarui 2026-12-21T21:41:06+07:00 · sesi Senin 21 Des (berjalan)_
+_Diperbarui 2026-12-21T21:42:06+07:00 · sesi Senin 21 Des (berjalan)_
 
 Peluang indeks naik **56%**, turun **44%** (skor +0,4 dari ±10, keyakinan 56%, 45% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
-- **Futures Nasdaq-100** (+2,00): +3,34% dari penutupan sebelumnya (28.284,25). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
-- **Berita berbobot** (−1,40): Skor rata-rata −1,11 dari 39 kejadian bernilai; 28% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Yield obligasi 10 tahun** (−0,87): 5,028% (+4,9 bp dari sesi sebelumnya). Yield naik atau berada di level tinggi, sehingga nilai kini laba teknologi tertekan.
-- **Semikonduktor (SOX)** (−0,69): −1,37% dari penutupan sebelumnya (10.054,62). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
-- **Futures S&P 500** (+0,50): +2,98% dari penutupan sebelumnya (7.430,25). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
+- **Futures Nasdaq-100** (+2,00): +3,46% dari penutupan sebelumnya (28.317,75). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Berita berbobot** (−1,37): Skor rata-rata −1,10 dari 38 kejadian bernilai; 28% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Yield obligasi 10 tahun** (−0,84): 5,026% (+4,7 bp dari sesi sebelumnya). Yield naik atau berada di level tinggi, sehingga nilai kini laba teknologi tertekan.
+- **Semikonduktor (SOX)** (−0,78): −1,55% dari penutupan sebelumnya (10.036,47). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
+- **Futures S&P 500** (+0,50): +3,03% dari penutupan sebelumnya (7.434,00). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −1,11 dari 39 kejadian bernilai; 28% bobot bullish | −0,93 | 30% | −1,40 |
-| Futures Nasdaq-100 | +3,34% dari penutupan sebelumnya (28.284,25) | +2,00 | 20% | +2,00 |
-| Futures S&P 500 | +2,98% dari penutupan sebelumnya (7.430,25) | +2,00 | 5% | +0,50 |
-| Semikonduktor (SOX) | −1,37% dari penutupan sebelumnya (10.054,62) | −1,37 | 10% | −0,69 |
-| Yield obligasi 10 tahun | 5,028% (+4,9 bp dari sesi sebelumnya) | −1,73 | 10% | −0,87 |
+| Berita berbobot | skor rata-rata −1,10 dari 38 kejadian bernilai; 28% bobot bullish | −0,91 | 30% | −1,37 |
+| Futures Nasdaq-100 | +3,46% dari penutupan sebelumnya (28.317,75) | +2,00 | 20% | +2,00 |
+| Futures S&P 500 | +3,03% dari penutupan sebelumnya (7.434,00) | +2,00 | 5% | +0,50 |
+| Semikonduktor (SOX) | −1,55% dari penutupan sebelumnya (10.036,47) | −1,55 | 10% | −0,78 |
+| Yield obligasi 10 tahun | 5,026% (+4,7 bp dari sesi sebelumnya) | −1,68 | 10% | −0,84 |
 | VIX (volatilitas) | 17,33 (−0,3% dari sesi sebelumnya); VXN (Nasdaq-100) 23,53 | +0,50 | 10% | +0,25 |
-| Minyak Brent | $88,69 (−1,48% dari sesi sebelumnya) | +0,74 | 5% | +0,19 |
-| Indeks dolar | −0,14% dari penutupan sebelumnya (106,14) | −0,35 | 5% | −0,09 |
-| Tren Nasdaq 5 sesi | +7,40% dalam 5 sesi; 9,7% di bawah puncak 52 minggu | +1,50 | 5% | +0,38 |
+| Minyak Brent | $88,58 (−1,60% dari sesi sebelumnya) | +0,80 | 5% | +0,20 |
+| Indeks dolar | −0,13% dari penutupan sebelumnya (106,15) | −0,33 | 5% | −0,08 |
+| Tren Nasdaq 5 sesi | +7,29% dalam 5 sesi; 9,8% di bawah puncak 52 minggu | +1,50 | 5% | +0,38 |
 
 ## Level hari ini
 Pivot 24.699; resistensi 25.086 / 25.284; support 24.502 / 24.115.
-Perkiraan pembukaan dari futures: 25.719 (+3,34%).
+Perkiraan pembukaan dari futures: 25.749 (+3,46%).
 Rentang wajar 1σ (VXN): 24.519 sampai 25.257.
 
 ## Berita paling berdampak
@@ -38,7 +38,7 @@ Rentang wajar 1σ (VXN): 24.519 sampai 25.257.
 - **−1,4** Treasury yields rise as holiday-shortened week begins (CNBC). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
 - **−1,4** Fed Chair Warsh Signals Possible Rate Hikes as Nasdaq 100 Stays Below October High (www.tokenpost.com). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−1,3** Business - US Senate passes AI chip export control bill in wake of Nvidia scandal (France 24). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
-- **−1,3** Watch Stocks Rise on Year-End Rally Hopes; Senate Passes AI Chip Export Controls; Saudi Port Attacked (Bloomberg.com). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
+- **−1,2** Watch Stocks Rise on Year-End Rally Hopes; Senate Passes AI Chip Export Controls; Saudi Port Attacked (Bloomberg.com). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,2** The chief strategist at a $64 billion firm shares 4 trades to defend against looming rate hikes (Business Insider). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **+1,2** Treasury options see record surge as traders position for yield drop (US10Y) (Seeking Alpha). Yield turun mengurangi tekanan diskonto pada saham growth. Jika turunnya karena lari ke aset aman saat saham jatuh, efek positifnya hanya sebagian.
 
