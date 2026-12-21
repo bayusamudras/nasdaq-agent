@@ -1,5 +1,5 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-22T06:01:51+07:00 · sesi Selasa 22 Des (pra-buka)_
+_Diperbarui 2026-12-22T06:02:51+07:00 · sesi Selasa 22 Des (pra-buka)_
 
 Peluang indeks naik **44%**, turun **56%** (skor −2,4 dari ±10, keyakinan 66%, 55% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
@@ -33,7 +33,7 @@ Rentang wajar 1σ (VXN): 24.660 sampai 25.375.
 - **−2,2** China accuses US of 'abusing export controls' in response to new chip restrictions (Yahoo Finance). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,8** US Export Controls Target AI Chip Exports (Briefs Finance). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,8** US Congress sends Trump sweeping chip export control bill targeting China (South China Morning Post). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
-- **−1,8** How could new US chip export restrictions reshape the global technology rivalry? (Latest news from Azerbaijan). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
+- **−1,7** How could new US chip export restrictions reshape the global technology rivalry? (Latest news from Azerbaijan). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,7** Congress Should Focus on Enforcing Chip Export Controls, Not Burdening Legitimate Customers, Says ITIF (Information Technology and Innovation Foundation). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,7** Congress sends Trump China chip curbs in 331-0 vote as he sets 100% anthracite coal tariff (investingLive). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,6** Gold drops again as U.S. 10-year Treasury yield rises to near two-week high (GLD:NYSEARCA) (Seeking Alpha). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
