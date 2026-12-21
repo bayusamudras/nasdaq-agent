@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated_at": "2026-12-21T10:54:14+07:00",
+ "generated_at": "2026-12-21T10:55:14+07:00",
  "session": {
   "date": "2026-12-21",
   "phase": "pra-buka",
@@ -9,10 +9,10 @@
  },
  "verdict": {
   "bias": "BULLISH TIPIS",
-  "score10": 3.66,
-  "p_up": 0.678,
-  "p_down": 0.322,
-  "confidence_pct": 71,
+  "score10": 4.11,
+  "p_up": 0.694,
+  "p_down": 0.306,
+  "confidence_pct": 72,
   "agreement_pct": 60,
   "factors_available": 9,
   "factors_total": 9,
@@ -20,9 +20,9 @@
   "breaker": {
    "active": false
   },
-  "base_score": 1.84,
-  "fed_overlay": 1.82,
-  "pre_gate_score": 3.66,
+  "base_score": 1.91,
+  "fed_overlay": 2.2,
+  "pre_gate_score": 4.11,
   "gates": [
    {
     "key": "validator",
@@ -40,29 +40,29 @@
    }
   ],
   "calibrated": false,
-  "avg_score": -1.334,
-  "total": -15.47,
-  "scored_items": 28
+  "avg_score": -1.282,
+  "total": -14.77,
+  "scored_items": 29
  },
  "factors": [
   {
    "key": "news",
    "name": "Berita berbobot",
    "weight": 30,
-   "signal": -1.11,
-   "detail": "skor rata-rata −1,33 dari 28 kejadian bernilai; 29% bobot bullish",
+   "signal": -1.07,
+   "detail": "skor rata-rata −1,28 dari 29 kejadian bernilai; 30% bobot bullish",
    "what": "Skor rata-rata berita yang sudah digabung per kejadian, dibobot kredibilitas sumber dan kesegaran. Menangkap katalis yang belum tercermin penuh di harga.",
    "why_bear": "Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.",
    "why_bull": "Arus berita lebih banyak membawa dampak positif ke valuasi dan laba.",
    "note": null,
-   "contribution": -1.67
+   "contribution": -1.6
   },
   {
    "key": "nq_fut",
    "name": "Futures Nasdaq-100",
    "weight": 20,
    "signal": 2.0,
-   "detail": "+3,10% dari penutupan sebelumnya (28.218,75)",
+   "detail": "+3,10% dari penutupan sebelumnya (28.219,75)",
    "what": "Penanda terdekat arah pembukaan sesi AS. Diperdagangkan hampir 24 jam sehingga bereaksi lebih dulu pada berita.",
    "why_bear": "Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.",
    "why_bull": "Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.",
@@ -74,7 +74,7 @@
    "name": "Futures S&P 500",
    "weight": 5,
    "signal": 2.0,
-   "detail": "+2,23% dari penutupan sebelumnya (7.376,25)",
+   "detail": "+2,24% dari penutupan sebelumnya (7.376,50)",
    "what": "Pembanding luas. Jika S&P ikut turun, tekanan bukan hanya di teknologi.",
    "why_bear": "S&P 500 ikut melemah, jadi tekanan meluas melampaui teknologi.",
    "why_bull": "S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.",
@@ -158,19 +158,19 @@
   {
    "dir": "bullish",
    "title": "Futures Nasdaq-100",
-   "text": "+3,10% dari penutupan sebelumnya (28.218,75). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.",
+   "text": "+3,10% dari penutupan sebelumnya (28.219,75). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.",
    "contribution": 2.0
   },
   {
    "dir": "bearish",
    "title": "Berita berbobot",
-   "text": "Skor rata-rata −1,33 dari 28 kejadian bernilai; 29% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.",
-   "contribution": -1.67
+   "text": "Skor rata-rata −1,28 dari 29 kejadian bernilai; 30% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.",
+   "contribution": -1.6
   },
   {
    "dir": "bullish",
    "title": "Futures S&P 500",
-   "text": "+2,23% dari penutupan sebelumnya (7.376,25). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.",
+   "text": "+2,24% dari penutupan sebelumnya (7.376,50). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.",
    "contribution": 0.5
   },
   {
@@ -247,7 +247,7 @@
   "status": "kritis",
   "label": "Kondisi tidak ideal untuk entry sekarang",
   "n_kritis": 1,
-  "n_waspada": 5,
+  "n_waspada": 6,
   "n_next": 0,
   "items": [
    {
@@ -287,8 +287,16 @@
     "sev": "waspada",
     "cat": "Intermarket",
     "title": "NQ lebih kuat dari ES",
-    "text": "Selisih +0.87 poin persen: pergerakan didorong sektor teknologi saja.",
+    "text": "Selisih +0.86 poin persen: pergerakan didorong sektor teknologi saja.",
     "action": "Tunggu ES dan NQ kembali searah sebelum entry."
+   },
+   {
+    "when": "now",
+    "sev": "waspada",
+    "cat": "Fed",
+    "title": "Nada pejabat Fed dovish (overlay +2,2)",
+    "text": "Pernyataan Fed menggeser skor; pasar biasanya bereaksi cepat dan bisa berbalik.",
+    "action": null
    },
    {
     "when": "now",
@@ -365,7 +373,7 @@
     "key": "esnq",
     "tone": "warn",
     "label": "NQ lebih kuat dari ES",
-    "text": "Selisih +0.87 poin persen: pergerakan didorong sektor teknologi saja."
+    "text": "Selisih +0.86 poin persen: pergerakan didorong sektor teknologi saja."
    }
   ],
   "matrix": [
@@ -412,25 +420,25 @@
  "fed_radar": {
   "items": [
    {
-    "title": "Trump Claims Rate Cuts Could Generate 20 Trillion Dollars",
-    "source": "BeritaJejaring.co.id",
-    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBnVld3VXZRVXZBay1EZHFsVGlCV1VMZU1FMUE2RmhvMmpNdWVzb3VPV0t4THhZdXdCaVE1NmlQRkN2bGJGTWxsRmFIdkNyN0g4bFA5SmVKXzJFT0Z2QllzcEh3X1pFNF9fRTIyNmpFTQ?oc=5",
-    "age_h": 0.8,
+    "title": "Trump claims 3-point interest rate cut could generate $20T over a decade",
+    "source": "TradingView",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxON3g3RzhsWmczUF9iaXdMMXE1TXptSXhJdFg0UkFlSjhCaGhWb2Jkd0FOU3NLdUxKTmIwYVNnckg3dXBUM0ROZFNMVFJpcmJPSUhneEV2LTV5NjdvUWhUV0VPVGRDU05fbTRtMTk1MzhmV3J4TjM4RkExaTdHUkF4MjVLS2I2TGh0dW5vd250U0JsRmxiUmVYY3pRc240ZnliREU1d0J5LS1Ua2ljZzl2NDB5XzZBMW1LbnJKWDhUNkpEZlIxdXBxUFZ0N0lsSlU?oc=5",
+    "age_h": 5.7,
     "tone": 2,
     "label": "Dovish",
-    "weight": 0.62,
+    "weight": 0.44,
     "scored": true,
     "sources_count": 1
    },
    {
-    "title": "Fed Chair Warsh Reiterates Opposition to Forward Guidance As December Rate Hike Odds Remain as High as 83%",
-    "source": "TradingKey",
-    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQemk1TFhaY0MwR1Q4bWdDUTAxalo0UGhZUkRzNDBmaG91TFFwNFUxaThGeG90cm95SXBRM3l1NlZrZFVWNjZuX2JCcGhaOHhkZWZqLTNsX0hsT3dLYmNmVGp3UXphVkF6WnJMc3BEMGxRblo3aUVMU25BblhoallvUDB1aXBjNGwxVWlCVjZTalRFXzVieWx6Si1sc3YtR3cwbmNpbXhtLWJjRzNmclpjQ1pjMEpPZldKckp1ZXRPV1NQY2dJM3luZlFRY3Y0X3JvTWJr?oc=5",
-    "age_h": 13.6,
-    "tone": -2,
-    "label": "Hawkish",
-    "weight": 0.25,
-    "scored": true,
+    "title": "Gold Bulls Seize on Warsh Remarks as Dollar Dumps",
+    "source": "Forex.com",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMFRFUGpnenJIYThPQlgyYndUTlNyaGtTUW5JVmc1elFGVzZmQ3UwU2FONkVKZnJqSUNKOTNOc2YwUDY0OFVBTV9PenZRNFZpYlF4NEcwbmVYQXJWWEhqWVJhUm1WWERuNGZoOE8tU1V1a0lvTWxadm94Zm5TU0VQYlBDSWNQYTZUSzk2LXdWR3REYmhua3FfOTVjN3E?oc=5",
+    "age_h": 0.9,
+    "tone": 0,
+    "label": "Netral",
+    "weight": 0.61,
+    "scored": false,
     "sources_count": 1
    },
    {
@@ -441,6 +449,28 @@
     "tone": 0,
     "label": "Netral",
     "weight": 0.59,
+    "scored": false,
+    "sources_count": 1
+   },
+   {
+    "title": "Fed raises rates, predicts additional increases despite pressure to lower rates by Trump",
+    "source": "WLUK",
+    "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxQZXM2YkVJYkVMMXo2MVZjREFubjhwaDJtTENUNU1WNkxoUlRYUGlSbGR5dmRPR25EczJoX3pxUVc5X2ZNZG91bzRMQzdrb194M1hTLXgzV1RreGNzX1FCMFlwdHp5eVhuM0hKTFdaTUZObV8tS0xzVEVOOGFBMXhlaHQwZFhKVmlycnJwQWRWLXJtTGJnb2RrdHhQR2xwVW9IbXJpOTJrUFg4Q1pJN1lQUnNTd2pGUVZBNWlKQS1GSHRJQ2dNWlUyUm1ZYlFOXzVFamF0VWNQVWREcVk2M1Nhc3ZmQVlpNjRfdGt3NWNCb2FJMUwxVUpreVRDMHUwd2F4bGVBTHpxT2VIZjBfMWNsN0xkbndkNWxMM0I2MXc1QVF0WUw1ZU54aDJYbzJMV0JjdEhjemQwWjlFZHpoa1BHNXJWcHI1Zw?oc=5",
+    "age_h": 1.6,
+    "tone": 0,
+    "label": "Netral",
+    "weight": 0.58,
+    "scored": false,
+    "sources_count": 1
+   },
+   {
+    "title": "Trump Again Pressures Fed to Cut Rates by 3 Percentage Points, Claims $20 Trillion in Savings Over a Decade",
+    "source": "BigGo Finance",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9mcmxrVTN6VE9mcVFoMTlubGlReHQyRW10WktMNUp5VlZPb0VYUmhtMjVhYWw4SHd2TDdGMnhBZFJHQWlKS3QxdHZOek5oUDhHeW1udHRqSl96NXdRVE5iSDNmSzhZVWg3NV80VjhXbDBOejJ0d2c?oc=5",
+    "age_h": 2.8,
+    "tone": 0,
+    "label": "Netral",
+    "weight": 0.53,
     "scored": false,
     "sources_count": 1
    },
@@ -481,52 +511,30 @@
     "title": "Will U.S. 10-Year Treasury Yield Become Entrenched at 5%? AI-Driven Inflation Strengthens Case for Further Tightening",
     "source": "아시아경제",
     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9MZTlaM1dPLXdES2lGajRZSXBlNnlVMERMdHYtc0RCM3E3c1I2T1BpdG1SVmg5RTZCVDJWNWQydmI1YWlDTzJCeWVsSXhfeGNjckRUQmJvdmRCTi1HNVB6eUk2VF8?oc=5",
-    "age_h": 5.1,
+    "age_h": 5.2,
     "tone": 0,
     "label": "Netral",
-    "weight": 0.46,
+    "weight": 0.45,
     "scored": false,
     "sources_count": 1
    },
    {
-    "title": "US dollar forecast: Fed set to deliver a dovish rate hike?",
-    "source": "Forex.com",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQnJpd3RJTElDVFZoRm1VSTlPZWJ4TDV5MVpBNkpuRXdmMUU1NE9OTUdTQWowdkRZMTZ2U2g4SW1RYUNSSDFESDgxTl9JRWxRTkEyRWRPalo2YV83YUR4QnFYblcyVVV3aHNfaUxzVG13VTNGUTdFXzE4R2diZWZmVkVJdDJUenNOeGZPT1MzYjlsOWxzeTZpc1hhSXpRWi1mY0VNVUpB?oc=5",
-    "age_h": 11.6,
+    "title": "Federal Reserve lifts key interest rate, signals more hikes to come, despite Trump’s pressure",
+    "source": "Forex Factory",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZE5ycE10Q2xzbXM1ck1PLUZ3TVpVNm9nMHJyLVRCek5CaVVJdHdXNFUyZ09lbEN3UVItUzJBUEUwZTcwNGNUMHNnbWlBSExFZTMxZnlnNFNZMkNUdHlwVXlnNm9RU0E5YkxSNjZjX2pWLUlaRDV4RVBvd01FQ1lpQnNlX25iNWZ5TmZVNzk1c19yNlU4d2VaR25R0gGfAUFVX3lxTE9MUGk3Ul9Wbi16OW9BMHluY09hVi1kS2dKSnZmaURTTjJJNDU2ZFFYV1U1NmtuRTRRYXhhcWNocUw5QXJMM0YxMXktcEV1RmVlSWZiZE9BZmJIZ1BqWFNNU0dzY2x1MVpPckt4bTJjVXgtVHJPZmN3SUU2WmdLUGlZZGFoYjMwb2FOUWhnakxhUmtWdnJqYlJKeXk5cGdacw?oc=5",
+    "age_h": 5.8,
     "tone": 0,
     "label": "Netral",
-    "weight": 0.29,
-    "scored": false,
-    "sources_count": 1
-   },
-   {
-    "title": "President Trump Picked Kevin Warsh to Cut Interest Rates. Instead, the Fed Has Raised Them Twice -- and Sees 2 More Hikes Coming.",
-    "source": "Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZlpIMmNFQ0hDVWpyR1k0QXVOREgzbHdkU0d3Ny1ITlBYNm01TG9uNFhVaFZQVjNQR2I5ckQtMDBjaHNJU3BCeEdid2RKekZzVzBEeDd4RnZWRUJnczczMU5zcHowUF9OMzdXV2Q1RW1wakN3SWREX19CV00tU0gzSlowUml4b3lfb25mYnNIM0N3TzVPdlY5dk10RFBJa3g3?oc=5",
-    "age_h": 17.5,
-    "tone": 0,
-    "label": "Netral",
-    "weight": 0.25,
-    "scored": false,
-    "sources_count": 1
-   },
-   {
-    "title": "Fed Rate Decision 27 January 2027 Preview: Will the Fed Hike Again?",
-    "source": "Admirals",
-    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVm5KWmxMWVFNbHBSeGhEc2tMTHNhU3MwcEJzSzFrRW9PdzU2NXF1R1NRY19yZnJYYXZMLWN1bi1jZFZsUEpCa2ZKU3I2LVF0VlZmRFp0enhzTG4zYUljeW52amg5eURiR1lNTm5Cb2Y5T3dueU1fWFdNNnRFR0ZPZ2hfTklfcW00MkRaX3ZTMGtaZw?oc=5",
-    "age_h": 13.7,
-    "tone": 0,
-    "label": "Netral",
-    "weight": 0.25,
+    "weight": 0.43,
     "scored": false,
     "sources_count": 1
    }
   ],
-  "n_scored": 2,
-  "avg_tone": 0.83,
-  "strength": 0.87,
-  "overlay": 1.82,
-  "meter": 0.28,
+  "n_scored": 1,
+  "avg_tone": 2.0,
+  "strength": 0.44,
+  "overlay": 2.2,
+  "meter": 0.67,
   "earnings_week_halved": false
  },
  "cot": {
@@ -779,47 +787,47 @@
  "options": {
   "underlying": "QQQ",
   "spot": 677.9,
-  "nq_ratio": 41.627,
+  "nq_ratio": 41.628,
   "pcr_oi": 1.74,
   "pcr_vol": 0.89,
   "sentiment": "Takut berlebihan (sinyal kontrarian bullish)",
   "call_wall": 680.0,
   "put_wall": 720.0,
   "gamma_flip": 624.0,
-  "call_wall_nq": 28306.0,
-  "put_wall_nq": 29971.0,
-  "gamma_flip_nq": 25975.0,
+  "call_wall_nq": 28307.0,
+  "put_wall_nq": 29972.0,
+  "gamma_flip_nq": 25976.0,
   "net_gex_musd": 909.7,
   "regime": "gamma positif (meredam gerak)",
   "top": [
    {
     "strike": 670.0,
-    "nq": 27890.0,
+    "nq": 27891.0,
     "gex_musd": 89.9
    },
    {
     "strike": 675.0,
-    "nq": 28098.0,
+    "nq": 28099.0,
     "gex_musd": 118.9
    },
    {
     "strike": 676.0,
-    "nq": 28140.0,
+    "nq": 28141.0,
     "gex_musd": 40.1
    },
    {
     "strike": 677.0,
-    "nq": 28181.0,
+    "nq": 28182.0,
     "gex_musd": 65.2
    },
    {
     "strike": 678.0,
-    "nq": 28223.0,
-    "gex_musd": 35.2
+    "nq": 28224.0,
+    "gex_musd": 35.3
    },
    {
     "strike": 680.0,
-    "nq": 28306.0,
+    "nq": 28307.0,
     "gex_musd": 162.7
    }
   ],
@@ -828,7 +836,7 @@
  },
  "volume": {
   "z": -0.66,
-  "last_volume": 7509,
+  "last_volume": 7563,
   "avg_volume": 27465,
   "spike": false,
   "direction": "naik",
@@ -847,7 +855,7 @@
   "gaps": [
    {
     "kind": "bullish",
-    "top": 28217.5,
+    "top": 28218.2,
     "bottom": 28195.2,
     "bars_ago": 0
    },
@@ -881,7 +889,7 @@
   "equilibrium": 27488.1,
   "position_pct": 97,
   "zone": "premium",
-  "price": 28217.5
+  "price": 28218.2
  },
  "alerts": [
   {
@@ -1085,121 +1093,121 @@
    "sent": true
   }
  ],
- "fetched_at": "2026-12-21T10:54:14+07:00",
+ "fetched_at": "2026-12-21T10:55:14+07:00",
  "feeds": {
   "nasdaq": {
    "ok": true,
-   "at": "2026-12-21T10:54:16+07:00",
+   "at": "2026-12-21T10:55:16+07:00",
    "err": null
   },
   "nq_fut": {
    "ok": true,
-   "at": "2026-12-21T10:54:16+07:00",
+   "at": "2026-12-21T10:55:16+07:00",
    "err": null
   },
   "es_fut": {
    "ok": true,
-   "at": "2026-12-21T10:54:16+07:00",
+   "at": "2026-12-21T10:55:16+07:00",
    "err": null
   },
   "sox": {
    "ok": true,
-   "at": "2026-12-21T10:54:16+07:00",
+   "at": "2026-12-21T10:55:16+07:00",
    "err": null
   },
   "vix": {
    "ok": true,
-   "at": "2026-12-21T10:54:16+07:00",
+   "at": "2026-12-21T10:55:16+07:00",
    "err": null
   },
   "vxn": {
    "ok": true,
-   "at": "2026-12-21T10:54:17+07:00",
+   "at": "2026-12-21T10:55:16+07:00",
    "err": null
   },
   "yield10": {
    "ok": true,
-   "at": "2026-12-21T10:54:17+07:00",
+   "at": "2026-12-21T10:55:17+07:00",
    "err": null
   },
   "brent": {
    "ok": true,
-   "at": "2026-12-21T10:54:17+07:00",
+   "at": "2026-12-21T10:55:17+07:00",
    "err": null
   },
   "dxy": {
    "ok": true,
-   "at": "2026-12-21T10:54:17+07:00",
+   "at": "2026-12-21T10:55:17+07:00",
    "err": null
   },
   "nvda": {
    "ok": true,
-   "at": "2026-12-21T10:54:17+07:00",
+   "at": "2026-12-21T10:55:17+07:00",
    "err": null
   },
   "irx": {
    "ok": true,
-   "at": "2026-12-21T10:54:17+07:00",
+   "at": "2026-12-21T10:55:17+07:00",
    "err": null
   },
   "fvx": {
    "ok": true,
-   "at": "2026-12-21T10:54:18+07:00",
+   "at": "2026-12-21T10:55:17+07:00",
    "err": null
   },
   "vix3m": {
    "ok": true,
-   "at": "2026-12-21T10:54:18+07:00",
+   "at": "2026-12-21T10:55:18+07:00",
    "err": null
   },
   "vix9d": {
    "ok": true,
-   "at": "2026-12-21T10:54:18+07:00",
+   "at": "2026-12-21T10:55:18+07:00",
    "err": null
   },
   "skew": {
    "ok": true,
-   "at": "2026-12-21T10:54:18+07:00",
+   "at": "2026-12-21T10:55:18+07:00",
    "err": null
   },
   "qqqe": {
    "ok": true,
-   "at": "2026-12-21T10:54:18+07:00",
+   "at": "2026-12-21T10:55:18+07:00",
    "err": null
   },
   "soxx": {
    "ok": true,
-   "at": "2026-12-21T10:54:19+07:00",
+   "at": "2026-12-21T10:55:18+07:00",
    "err": null
   },
   "qqq_y": {
    "ok": true,
-   "at": "2026-12-21T10:54:19+07:00",
+   "at": "2026-12-21T10:55:18+07:00",
    "err": null
   },
   "nq_hourly": {
    "ok": true,
-   "at": "2026-12-21T10:54:19+07:00",
+   "at": "2026-12-21T10:55:19+07:00",
    "err": null
   },
   "alpaca": {
    "ok": true,
-   "at": "2026-12-21T10:54:20+07:00",
+   "at": "2026-12-21T10:55:20+07:00",
    "err": null
   },
   "fred": {
    "ok": true,
-   "at": "2026-12-21T10:54:22+07:00",
+   "at": "2026-12-21T10:55:22+07:00",
    "err": null
   },
   "mag7_earnings": {
    "ok": true,
-   "at": "2026-12-21T10:54:24+07:00",
+   "at": "2026-12-21T10:55:24+07:00",
    "err": null
   },
   "options": {
    "ok": true,
-   "at": "2026-12-21T10:54:25+07:00",
+   "at": "2026-12-21T10:55:25+07:00",
    "err": null
   }
  },
@@ -1222,66 +1230,66 @@
   "implied_open_pct": 3.1
  },
  "forecast": {
-  "ref": 28218.75,
+  "ref": 28219.75,
   "ref_name": "NQ=F (MNQH2027)",
   "sigma_pct": 1.48,
-  "p_up": 0.678,
-  "news_pts": -55.8,
-  "total_pts": 122.3,
+  "p_up": 0.694,
+  "news_pts": -53.5,
+  "total_pts": 137.3,
   "horizons": [
    {
     "label": "Sisa sesi / 1 hari",
-    "exp_pts": 122.3,
-    "exp_pct": 0.43,
-    "target": 28341.0,
-    "low": 27923.4,
-    "high": 28758.7,
+    "exp_pts": 137.3,
+    "exp_pct": 0.49,
+    "target": 28357.1,
+    "low": 27939.4,
+    "high": 28774.7,
     "sigma_pct": 1.48
    },
    {
     "label": "5 sesi ke depan",
-    "exp_pts": 244.6,
-    "exp_pct": 0.87,
-    "target": 28463.3,
-    "low": 27529.5,
-    "high": 29397.2,
+    "exp_pts": 274.6,
+    "exp_pct": 0.97,
+    "target": 28494.4,
+    "low": 27560.5,
+    "high": 29428.3,
     "sigma_pct": 3.31
    }
   ],
   "news_moves": [
    {
     "title": "Stocks in Asia May Slip on US Chip Export Curbs: Markets Wrap",
-    "pts": -9.1,
+    "pts": -9.4,
     "direction": "bearish",
     "horizon": "Hari ini sampai beberapa pekan"
    },
    {
     "title": "US markets today: Nvidia, AMD in focus as US Senate clears AI chip export control bills — What it means for AI stocks?",
-    "pts": -6.2,
+    "pts": -6.4,
     "direction": "bearish",
     "horizon": "Hari ini sampai beberapa pekan"
    },
    {
     "title": "Congress rushes to tighten AI export controls in aftermath of Nvidia investigations",
-    "pts": -5.9,
+    "pts": -6.1,
     "direction": "bearish",
     "horizon": "Hari ini sampai beberapa pekan"
    },
    {
     "title": "US Senate passes AI chip export controls amid Nvidia scrutiny, heads to House",
-    "pts": -5.4,
+    "pts": -5.6,
     "direction": "bearish",
     "horizon": "Hari ini sampai beberapa pekan"
    },
    {
     "title": "AI Chip Export Controls Pass US Senate in Measure Aimed at China",
-    "pts": -5.0,
+    "pts": -5.1,
     "direction": "bearish",
     "horizon": "Hari ini sampai beberapa pekan"
    },
    {
     "title": "US Senate passes chip export control package, putting Nvidia's foreign sales and allied toolmakers in the frame",
-    "pts": -4.9,
+    "pts": -5.1,
     "direction": "bearish",
     "horizon": "Hari ini sampai beberapa pekan"
    }
@@ -1482,7 +1490,7 @@
   "pending": {
    "date": "2026-12-21",
    "bias": "BULLISH TIPIS",
-   "p_up": 0.678
+   "p_up": 0.694
   },
   "metrics": {
    "n_trades": 31,
@@ -1827,7 +1835,7 @@
      "brier_naive": 0.25
     }
    ],
-   "updated_at": "2026-12-21T10:54+07:00"
+   "updated_at": "2026-12-21T10:55+07:00"
   }
  },
  "market": {
@@ -2081,7 +2089,7 @@
    ]
   },
   "nq_fut": {
-   "last": 28218.75,
+   "last": 28219.75,
    "prev": 27370.6797,
    "change_pct": 3.1,
    "change5_pct": 8.59,
@@ -2090,9 +2098,9 @@
    "expiry": "2027-03-19"
   },
   "es_fut": {
-   "last": 7376.25,
+   "last": 7376.5,
    "prev": 7215.0601,
-   "change_pct": 2.23,
+   "change_pct": 2.24,
    "change5_pct": 5.5
   },
   "sox": {
@@ -2128,7 +2136,7 @@
    "change5_pct": 3.93
   },
   "dxy": {
-   "last": 106.319,
+   "last": 106.324,
    "prev": 106.29,
    "change_pct": 0.03,
    "change5_pct": 0.38
@@ -2222,10 +2230,10 @@
   }
  },
  "news_stats": {
-  "avg": -1.334,
-  "n_scored": 28,
-  "n_total": 125,
-  "bull_share": 0.286
+  "avg": -1.282,
+  "n_scored": 29,
+  "n_total": 128,
+  "bull_share": 0.302
  },
  "items": [
   {
@@ -2233,7 +2241,7 @@
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPME9BaXJFUk9ISWRtWXQ4cTdIVllybTZDVk90S2t6eEEtOGU2bUFzRXB2T3ZCYWtvM3BoVzdnbDZ6UFZjeUJ2bTBKelNDWF9CUmVMUTg3R1RBblBYdEIwRjdkS1BTdUU4Snpsdld4bnNuZGJ6YzVndkdhQ0o4bFdzbTQyYV9lWGtPYTBnMjFkZVVwVWxu?oc=5",
    "source": "Bloomberg.com",
    "published": "2026-12-21T02:10+00:00",
-   "age_h": 1.7,
+   "age_h": 1.8,
    "score": -2.8,
    "weighted": -2.48,
    "direction": "bearish",
@@ -2277,7 +2285,7 @@
    "published": "2026-12-21T02:47+00:00",
    "age_h": 1.1,
    "score": -2.8,
-   "weighted": -1.69,
+   "weighted": -1.68,
    "direction": "bearish",
    "strength": "sedang",
    "theme": "Semikonduktor",
@@ -2319,7 +2327,7 @@
    "published": "2026-12-20T19:53+00:00",
    "age_h": 8.0,
    "score": -2.8,
-   "weighted": -1.61,
+   "weighted": -1.6,
    "direction": "bearish",
    "strength": "sedang",
    "theme": "Semikonduktor",
@@ -2405,7 +2413,7 @@
    "published": "2026-12-20T17:26+00:00",
    "age_h": 10.5,
    "score": -2.8,
-   "weighted": -1.36,
+   "weighted": -1.35,
    "direction": "bearish",
    "strength": "sedang",
    "theme": "Semikonduktor",
@@ -2445,7 +2453,7 @@
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOejhRelRDd2lQZ1A1VlkybUlRdUNGSUI0STZsaU1JWlYzV0Zjb2xfeklGbk1fZlVxVkVsNFVFcU5ZNDJueW9oTnNFMmdDUjFReDdydGlORFhYcFl4dW9CNnk3VkhWVzE1eWZxTHo4TnlRUkp1SXdWSExXM2NNYlpQbS13S1QyQQ?oc=5",
    "source": "digitimes",
    "published": "2026-12-20T23:33+00:00",
-   "age_h": 4.3,
+   "age_h": 4.4,
    "score": -2.8,
    "weighted": -1.35,
    "direction": "bearish",
@@ -2479,45 +2487,6 @@
    "why": "Risiko regulasi atau tarif",
    "tags": [
     "Risiko regulasi atau tarif"
-   ],
-   "theme_v1": null
-  },
-  {
-   "title": "Trump Claims Rate Cuts Could Generate 20 Trillion Dollars",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBnVld3VXZRVXZBay1EZHFsVGlCV1VMZU1FMUE2RmhvMmpNdWVzb3VPV0t4THhZdXdCaVE1NmlQRkN2bGJGTWxsRmFIdkNyN0g4bFA5SmVKXzJFT0Z2QllzcEh3X1pFNF9fRTIyNmpFTQ?oc=5",
-   "source": "BeritaJejaring.co.id",
-   "published": "2026-12-21T03:08+00:00",
-   "age_h": 0.8,
-   "score": 2.0,
-   "weighted": 1.23,
-   "direction": "bullish",
-   "strength": "sedang",
-   "theme": "Fed dan yield",
-   "fed_speak": true,
-   "sources_count": 1,
-   "sources": [
-    "BeritaJejaring.co.id"
-   ],
-   "labels": [
-    "Harapan pelonggaran"
-   ],
-   "impacts": [
-    {
-     "label": "Harapan pelonggaran",
-     "direction": "bullish",
-     "why": "Peluang pelonggaran menurunkan biaya modal dan menopang valuasi saham growth."
-    }
-   ],
-   "who": [
-    "QQQ",
-    "ARKK"
-   ],
-   "horizon": "Beberapa pekan",
-   "small": true,
-   "small_note": "Hanya satu sumber non-utama yang memuat pola berdampak kuat ini. Bisa jadi sinyal dini, tetapi belum terkonfirmasi, jadi bobotnya diturunkan.",
-   "why": "Harapan pelonggaran",
-   "tags": [
-    "Harapan pelonggaran"
    ],
    "theme_v1": null
   },
@@ -2567,7 +2536,7 @@
    "published": "2026-12-21T02:05+00:00",
    "age_h": 1.8,
    "score": -2.0,
-   "weighted": -1.15,
+   "weighted": -1.14,
    "direction": "bearish",
    "strength": "sedang",
    "theme": "Sentimen pasar",
@@ -2683,7 +2652,7 @@
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPanNGNXVrNnhwY3lzdWthZ19BbGtKRlJpYTZyd2lNWC1Yc3hvTENXTlVUVXZDWkUwcE5iUDBMMDAtTGcxZUlWSG5YNF9WdjluTmxUWXprTktQelpFM0JuYllqaV9VNHE2c1lLcndHR3RQN2NwX19PeWYyTGQwZ3dJRzlPSQ?oc=5",
    "source": "Finimize",
    "published": "2026-12-21T00:27+00:00",
-   "age_h": 3.4,
+   "age_h": 3.5,
    "score": -2.0,
    "weighted": -1.02,
    "direction": "bearish",
@@ -2724,7 +2693,7 @@
    "published": "2026-12-20T10:20+00:00",
    "age_h": 17.6,
    "score": -4.0,
-   "weighted": -1.01,
+   "weighted": -1.0,
    "direction": "bearish",
    "strength": "kuat",
    "theme": "Pendanaan AI",
@@ -2845,43 +2814,41 @@
    "theme_v1": null
   },
   {
-   "title": "Fed Chair Warsh Reiterates Opposition to Forward Guidance As December Rate Hike Odds Remain as High as 83%",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQemk1TFhaY0MwR1Q4bWdDUTAxalo0UGhZUkRzNDBmaG91TFFwNFUxaThGeG90cm95SXBRM3l1NlZrZFVWNjZuX2JCcGhaOHhkZWZqLTNsX0hsT3dLYmNmVGp3UXphVkF6WnJMc3BEMGxRblo3aUVMU25BblhoallvUDB1aXBjNGwxVWlCVjZTalRFXzVieWx6Si1sc3YtR3cwbmNpbXhtLWJjRzNmclpjQ1pjMEpPZldKckp1ZXRPV1NQY2dJM3luZlFRY3Y0X3JvTWJr?oc=5",
-   "source": "TradingKey",
-   "published": "2026-12-20T14:18+00:00",
-   "age_h": 13.6,
-   "score": -3.0,
-   "weighted": -0.76,
-   "direction": "bearish",
-   "strength": "kuat",
+   "title": "Trump claims 3-point interest rate cut could generate $20T over a decade",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxON3g3RzhsWmczUF9iaXdMMXE1TXptSXhJdFg0UkFlSjhCaGhWb2Jkd0FOU3NLdUxKTmIwYVNnckg3dXBUM0ROZFNMVFJpcmJPSUhneEV2LTV5NjdvUWhUV0VPVGRDU05fbTRtMTk1MzhmV3J4TjM4RkExaTdHUkF4MjVLS2I2TGh0dW5vd250U0JsRmxiUmVYY3pRc240ZnliREU1d0J5LS1Ua2ljZzl2NDB5XzZBMW1LbnJKWDhUNkpEZlIxdXBxUFZ0N0lsSlU?oc=5",
+   "source": "TradingView",
+   "published": "2026-12-20T22:15+00:00",
+   "age_h": 5.7,
+   "score": 2.0,
+   "weighted": 0.88,
+   "direction": "bullish",
+   "strength": "sedang",
    "theme": "Fed dan yield",
    "fed_speak": true,
    "sources_count": 1,
    "sources": [
-    "TradingKey"
+    "TradingView"
    ],
    "labels": [
-    "Risiko kenaikan suku bunga"
+    "Harapan pelonggaran"
    ],
    "impacts": [
     {
-     "label": "Risiko kenaikan suku bunga",
-     "direction": "bearish",
-     "why": "Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow."
+     "label": "Harapan pelonggaran",
+     "direction": "bullish",
+     "why": "Peluang pelonggaran menurunkan biaya modal dan menopang valuasi saham growth."
     }
    ],
    "who": [
     "QQQ",
-    "NVDA",
-    "MSFT",
-    "TSLA"
+    "ARKK"
    ],
-   "horizon": "Beberapa hari sampai rapat Fed berikutnya",
+   "horizon": "Beberapa pekan",
    "small": true,
    "small_note": "Hanya satu sumber non-utama yang memuat pola berdampak kuat ini. Bisa jadi sinyal dini, tetapi belum terkonfirmasi, jadi bobotnya diturunkan.",
-   "why": "Risiko kenaikan suku bunga",
+   "why": "Harapan pelonggaran",
    "tags": [
-    "Risiko kenaikan suku bunga"
+    "Harapan pelonggaran"
    ],
    "theme_v1": null
   },
@@ -3321,7 +3288,7 @@
    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNNlZNQXIwVC13eGl4b2F3c09LU3VJLXRIQVgtMkJIZVlKSXREN2Q0WFVVbjd1WlhFdWFXUktJWWhPNXNON3QxeWdLVVlvTFY4V0VfcWR3SEt5SWExV0Z1YTdVQU5xS2hWTEtvMFpxbFFldTdIdkFleXFXWVk4NXJNOTZ6SGVPMGV0dk5OZVBUTG54akNUUUJ2ajIzNEtHeVJyU1h0bEVTRlV2WlhkYzQ5TjBheFJzWjlucHFDVG80Y2xIZXd6bUxkVkFqMnlnX2RyVXNZTks5YndDdmp1bnAwQUY0dw?oc=5",
    "source": "Wolf Street",
    "published": "2026-12-20T07:39+00:00",
-   "age_h": 20.2,
+   "age_h": 20.3,
    "score": -2.0,
    "weighted": -0.32,
    "direction": "bearish",
@@ -3353,6 +3320,45 @@
    "why": "Imbal hasil naik",
    "tags": [
     "Imbal hasil naik"
+   ],
+   "theme_v1": null
+  },
+  {
+   "title": "How justified are US recession fears?",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBSVFMyMlo0M1BsUWt0WkMtd3NocmgyZk1oRFNYdVg5ZlczbnhlNDJ5Y3h0S2FDenZSSktNb0g2Y0liMGMzZXh0SG91czdzc1N3Qi1zZTAtMDN6QWE3aF9zQnBNSDBfbzZqTXFmQXY1dmxvQWM?oc=5",
+   "source": "Tomorrow's Affairs",
+   "published": "2026-12-20T15:19+00:00",
+   "age_h": 12.6,
+   "score": 1.0,
+   "weighted": 0.27,
+   "direction": "bullish",
+   "strength": "lemah",
+   "theme": "Sentimen pasar",
+   "fed_speak": false,
+   "sources_count": 1,
+   "sources": [
+    "Tomorrow's Affairs"
+   ],
+   "labels": [
+    "Kekhawatiran ekonomi"
+   ],
+   "impacts": [
+    {
+     "label": "Kekhawatiran ekonomi",
+     "direction": "bullish",
+     "why": "Pemutusan kerja dan perlambatan menurunkan estimasi laba dan menambah risiko resesi. Penyesuaian rezim: rezim sensitif suku bunga, sehingga bobot dan arahnya disesuaikan."
+    }
+   ],
+   "who": [
+    "QQQ",
+    "SPY"
+   ],
+   "horizon": "Beberapa pekan",
+   "small": false,
+   "small_note": null,
+   "why": "Kekhawatiran ekonomi",
+   "tags": [
+    "Kekhawatiran ekonomi"
    ],
    "theme_v1": null
   },
@@ -3499,7 +3505,7 @@
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5McHJWOEtzNGJDUnFpb3Q3ZVozNWp5UndXUkgtc2hPYXNpY1RRY1dPTno1bUNMd0g1V1BFaV9kUzJld0Rwbjc1RV9nMXVoMGF3MW95UEdkcmFyS24yVFlLdzlhVXZkZjVTT0pkbWFkVlRXZVdr?oc=5",
    "source": "Phemex",
    "published": "2026-12-21T03:51+00:00",
-   "age_h": 0.0,
+   "age_h": 0.1,
    "score": 0.0,
    "weighted": 0.0,
    "direction": "netral",
@@ -3809,21 +3815,6 @@
    "fed": false
   },
   {
-   "title": "Trump Claims Rate Cuts Could Generate 20 Trillion Dollars",
-   "source": "BeritaJejaring.co.id",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBnVld3VXZRVXZBay1EZHFsVGlCV1VMZU1FMUE2RmhvMmpNdWVzb3VPV0t4THhZdXdCaVE1NmlQRkN2bGJGTWxsRmFIdkNyN0g4bFA5SmVKXzJFT0Z2QllzcEh3X1pFNF9fRTIyNmpFTQ?oc=5",
-   "published": "2026-12-21T03:08+00:00",
-   "score": 2.0,
-   "direction": "bullish",
-   "sources": [
-    "BeritaJejaring.co.id"
-   ],
-   "theme": "Fed dan yield",
-   "label": "Harapan pelonggaran",
-   "why": "Peluang pelonggaran menurunkan biaya modal dan menopang valuasi saham growth.",
-   "fed": true
-  },
-  {
    "title": "2000s-Era Stock Market Guru Makes a Fierce Comeback: Top Investment Strategies & Market Impact",
    "source": "36Kr",
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1IZkY4ZWNQZExDMXVlV0FDUml4V1A0OFJNel9OaWFDb244RFljRmRCUDZQYl90YzgyOEtXY0NBZXdPckRmRHBSbDhUVzlsSWVVcEJJ?oc=5",
@@ -3867,6 +3858,21 @@
    "label": null,
    "why": null,
    "fed": false
+  },
+  {
+   "title": "Gold Bulls Seize on Warsh Remarks as Dollar Dumps",
+   "source": "Forex.com",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMFRFUGpnenJIYThPQlgyYndUTlNyaGtTUW5JVmc1elFGVzZmQ3UwU2FONkVKZnJqSUNKOTNOc2YwUDY0OFVBTV9PenZRNFZpYlF4NEcwbmVYQXJWWEhqWVJhUm1WWERuNGZoOE8tU1V1a0lvTWxadm94Zm5TU0VQYlBDSWNQYTZUSzk2LXdWR3REYmhua3FfOTVjN3E?oc=5",
+   "published": "2026-12-21T02:59+00:00",
+   "score": 0.0,
+   "direction": "netral",
+   "sources": [
+    "Forex.com"
+   ],
+   "theme": "Fed dan yield",
+   "label": null,
+   "why": null,
+   "fed": true
   },
   {
    "title": "US markets today: Nvidia, AMD in focus as US Senate clears AI chip export control bills — What it means for AI stocks?",
@@ -3972,6 +3978,21 @@
    "label": null,
    "why": null,
    "fed": false
+  },
+  {
+   "title": "Fed raises rates, predicts additional increases despite pressure to lower rates by Trump",
+   "source": "WLUK",
+   "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxQZXM2YkVJYkVMMXo2MVZjREFubjhwaDJtTENUNU1WNkxoUlRYUGlSbGR5dmRPR25EczJoX3pxUVc5X2ZNZG91bzRMQzdrb194M1hTLXgzV1RreGNzX1FCMFlwdHp5eVhuM0hKTFdaTUZObV8tS0xzVEVOOGFBMXhlaHQwZFhKVmlycnJwQWRWLXJtTGJnb2RrdHhQR2xwVW9IbXJpOTJrUFg4Q1pJN1lQUnNTd2pGUVZBNWlKQS1GSHRJQ2dNWlUyUm1ZYlFOXzVFamF0VWNQVWREcVk2M1Nhc3ZmQVlpNjRfdGt3NWNCb2FJMUwxVUpreVRDMHUwd2F4bGVBTHpxT2VIZjBfMWNsN0xkbndkNWxMM0I2MXc1QVF0WUw1ZU54aDJYbzJMV0JjdEhjemQwWjlFZHpoa1BHNXJWcHI1Zw?oc=5",
+   "published": "2026-12-21T02:17+00:00",
+   "score": 0.0,
+   "direction": "netral",
+   "sources": [
+    "WLUK"
+   ],
+   "theme": "Fed dan yield",
+   "label": null,
+   "why": null,
+   "fed": true
   },
   {
    "title": "Stocks in Asia May Slip on US Chip Export Curbs: Markets Wrap",
@@ -4122,6 +4143,21 @@
    "label": null,
    "why": null,
    "fed": false
+  },
+  {
+   "title": "Trump Again Pressures Fed to Cut Rates by 3 Percentage Points, Claims $20 Trillion in Savings Over a Decade",
+   "source": "BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9mcmxrVTN6VE9mcVFoMTlubGlReHQyRW10WktMNUp5VlZPb0VYUmhtMjVhYWw4SHd2TDdGMnhBZFJHQWlKS3QxdHZOek5oUDhHeW1udHRqSl96NXdRVE5iSDNmSzhZVWg3NV80VjhXbDBOejJ0d2c?oc=5",
+   "published": "2026-12-21T01:05+00:00",
+   "score": 0.0,
+   "direction": "netral",
+   "sources": [
+    "BigGo Finance"
+   ],
+   "theme": "Fed dan yield",
+   "label": null,
+   "why": null,
+   "fed": true
   },
   {
    "title": "South Korea's Early-December Exports Hit Record $78.9 Billion, With Semiconductors Making Up Nearly Half",
@@ -4364,6 +4400,21 @@
    "fed": false
   },
   {
+   "title": "Trump claims 3-point interest rate cut could generate $20T over a decade",
+   "source": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxON3g3RzhsWmczUF9iaXdMMXE1TXptSXhJdFg0UkFlSjhCaGhWb2Jkd0FOU3NLdUxKTmIwYVNnckg3dXBUM0ROZFNMVFJpcmJPSUhneEV2LTV5NjdvUWhUV0VPVGRDU05fbTRtMTk1MzhmV3J4TjM4RkExaTdHUkF4MjVLS2I2TGh0dW5vd250U0JsRmxiUmVYY3pRc240ZnliREU1d0J5LS1Ua2ljZzl2NDB5XzZBMW1LbnJKWDhUNkpEZlIxdXBxUFZ0N0lsSlU?oc=5",
+   "published": "2026-12-20T22:15+00:00",
+   "score": 2.0,
+   "direction": "bullish",
+   "sources": [
+    "TradingView"
+   ],
+   "theme": "Fed dan yield",
+   "label": "Harapan pelonggaran",
+   "why": "Peluang pelonggaran menurunkan biaya modal dan menopang valuasi saham growth.",
+   "fed": true
+  },
+  {
    "title": "Bloomberg: Wall Street wants OpenAI to keep the IPO party going",
    "source": "Digg",
    "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1HRURMSFFxbWZoNTNSckpTMjlmalFyb2xKVEJjU3h5WDN2dEdVQ2NNNVVPZ3lJc19oclFndWNzdUZwVGZz?oc=5",
@@ -4392,6 +4443,21 @@
    "label": "Aksi jual besar",
    "why": "Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.",
    "fed": false
+  },
+  {
+   "title": "Federal Reserve lifts key interest rate, signals more hikes to come, despite Trump’s pressure",
+   "source": "Forex Factory",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZE5ycE10Q2xzbXM1ck1PLUZ3TVpVNm9nMHJyLVRCek5CaVVJdHdXNFUyZ09lbEN3UVItUzJBUEUwZTcwNGNUMHNnbWlBSExFZTMxZnlnNFNZMkNUdHlwVXlnNm9RU0E5YkxSNjZjX2pWLUlaRDV4RVBvd01FQ1lpQnNlX25iNWZ5TmZVNzk1c19yNlU4d2VaR25R0gGfAUFVX3lxTE9MUGk3Ul9Wbi16OW9BMHluY09hVi1kS2dKSnZmaURTTjJJNDU2ZFFYV1U1NmtuRTRRYXhhcWNocUw5QXJMM0YxMXktcEV1RmVlSWZiZE9BZmJIZ1BqWFNNU0dzY2x1MVpPckt4bTJjVXgtVHJPZmN3SUU2WmdLUGlZZGFoYjMwb2FOUWhnakxhUmtWdnJqYlJKeXk5cGdacw?oc=5",
+   "published": "2026-12-20T22:06+00:00",
+   "score": 0.0,
+   "direction": "netral",
+   "sources": [
+    "Forex Factory"
+   ],
+   "theme": "Sentimen pasar",
+   "label": null,
+   "why": null,
+   "fed": true
   },
   {
    "title": "SA Asks: Who would be most impacted by Nvidia's new revenue-sharing model? (NVDA)",
@@ -4484,6 +4550,21 @@
    "label": null,
    "why": null,
    "fed": false
+  },
+  {
+   "title": "Fed prepares to raise rates as debate intensifies over how high they need to go",
+   "source": "WKEF",
+   "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOcEo0dnpxZU5DT1JzekpVc01Ic05vdGpBcm5aRFc5M2UxSW1peTZSOUlSOTlacEhFZFRPWVctV2hLQnhwUkVBWGZ1VzBCTHBhRWh2NV9xWlpqRmxPb1ZrNXFsRGpSSVRjamRFald4SUpVQXMtbUtsaDBXWWg5QjRQTnpBcnBYck1Va0dMcFVtYXNGV1kzMjYwRXVaZVQ0ZG54b1RET0MtWUJQWXVFdkdXaXhHMVlFVDZOSUFwUEpDeUV0WTk5M1NqdVdCLTdTX3lWc2M1MlJ1QWpObGZzWEFfd21OR3ZfNWkxVk5jczFfRXR6cFFHdnJZQjRycW5RREVYZVNZU2RyZHotaDZvQ1pn?oc=5",
+   "published": "2026-12-20T20:14+00:00",
+   "score": 0.0,
+   "direction": "netral",
+   "sources": [
+    "WKEF"
+   ],
+   "theme": "Fed dan yield",
+   "label": null,
+   "why": null,
+   "fed": true
   },
   {
    "title": "An analyst ranks Nvidia, Alphabet, Meta and Ama...",
@@ -4891,6 +4972,21 @@
    "fed": false
   },
   {
+   "title": "How justified are US recession fears?",
+   "source": "Tomorrow's Affairs",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBSVFMyMlo0M1BsUWt0WkMtd3NocmgyZk1oRFNYdVg5ZlczbnhlNDJ5Y3h0S2FDenZSSktNb0g2Y0liMGMzZXh0SG91czdzc1N3Qi1zZTAtMDN6QWE3aF9zQnBNSDBfbzZqTXFmQXY1dmxvQWM?oc=5",
+   "published": "2026-12-20T15:19+00:00",
+   "score": 1.0,
+   "direction": "bullish",
+   "sources": [
+    "Tomorrow's Affairs"
+   ],
+   "theme": "Sentimen pasar",
+   "label": "Kekhawatiran ekonomi",
+   "why": "Pemutusan kerja dan perlambatan menurunkan estimasi laba dan menambah risiko resesi. Penyesuaian rezim: rezim sensitif suku bunga, sehingga bobot dan arahnya disesuaikan.",
+   "fed": false
+  },
+  {
    "title": "3 'SWAN' REITs For 2027: Up To 7.8% Yields",
    "source": "Seeking Alpha",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcE5HOFFQc1E1RGd2WXJpdk5qOGNOYWxCSVdRT2FXSUhLU2tsdUZBOWtaNlVLUGltTXdGSDM4V2RVRXJrdkEwSFlKcVpFOUhlUUV1STFJLVJsSkpqQndBeUF5czA2enlOek1CQTNIXzhRdkRrVXhBRjJzOXJRRG95MW9mOFV6TG5NU1VKbmNyZkJidjljSmc?oc=5",
@@ -5024,21 +5120,6 @@
    "label": null,
    "why": null,
    "fed": false
-  },
-  {
-   "title": "Fed Chair Warsh Reiterates Opposition to Forward Guidance As December Rate Hike Odds Remain as High as 83%",
-   "source": "TradingKey",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQemk1TFhaY0MwR1Q4bWdDUTAxalo0UGhZUkRzNDBmaG91TFFwNFUxaThGeG90cm95SXBRM3l1NlZrZFVWNjZuX2JCcGhaOHhkZWZqLTNsX0hsT3dLYmNmVGp3UXphVkF6WnJMc3BEMGxRblo3aUVMU25BblhoallvUDB1aXBjNGwxVWlCVjZTalRFXzVieWx6Si1sc3YtR3cwbmNpbXhtLWJjRzNmclpjQ1pjMEpPZldKckp1ZXRPV1NQY2dJM3luZlFRY3Y0X3JvTWJr?oc=5",
-   "published": "2026-12-20T14:18+00:00",
-   "score": -3.0,
-   "direction": "bearish",
-   "sources": [
-    "TradingKey"
-   ],
-   "theme": "Fed dan yield",
-   "label": "Risiko kenaikan suku bunga",
-   "why": "Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.",
-   "fed": true
   },
   {
    "title": "SpaceX-Tesla Merger Has a “Strong Likelihood” of Returning in 2027, per Gary Black. SpaceX Holders Would Foot the Bill",
@@ -5356,38 +5437,6 @@
    "fed": false
   },
   {
-   "title": "Warsh Raises Fed Rates Despite Trump's Calls for Cuts",
-   "source": "Limapagi",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5KT0NvM2NYZEtsc25NOERVUTBzaERaNG52bjNWNTFleXNkRkRfdnNBWjNfanhHdmhwa09WU3pPYUFPN2FBNTdoRUNfRHNCX1BOaTVwdFRyTU9tcjhfR2h5enVQMA?oc=5",
-   "published": "2026-12-20T10:36+00:00",
-   "score": 0.0,
-   "direction": "netral",
-   "sources": [
-    "Limapagi",
-    "bsinews.id"
-   ],
-   "theme": "Fed dan yield",
-   "label": null,
-   "why": null,
-   "fed": true
-  },
-  {
-   "title": "Warsh Prioritizes Price Stability Over Wall Street Demands",
-   "source": "Peradaban.id",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBTYjc0VEl3ckJXWVZTenpDTmxfOGx0dUJiUGE2aUFwZHdSYWhzVWlIV1QzRURra2VPYlJJSVRMMTdONVZ0MjBxT1FKdFNZWXg1a2dhZm1JdVBGNVl1aVI3Q2EyNWt1ZXlq?oc=5",
-   "published": "2026-12-20T10:26+00:00",
-   "score": 0.0,
-   "direction": "netral",
-   "sources": [
-    "Demokratis.co.id",
-    "Peradaban.id"
-   ],
-   "theme": "Fed dan yield",
-   "label": null,
-   "why": null,
-   "fed": true
-  },
-  {
    "title": "President Trump Picked Kevin Warsh to Cut Interest Rates. Instead, the Fed Has Raised Them Twice -- and Sees 2 More Hikes Coming.",
    "source": "Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZlpIMmNFQ0hDVWpyR1k0QXVOREgzbHdkU0d3Ny1ITlBYNm01TG9uNFhVaFZQVjNQR2I5ckQtMDBjaHNJU3BCeEdid2RKekZzVzBEeDd4RnZWRUJnczczMU5zcHowUF9OMzdXV2Q1RW1wakN3SWREX19CV00tU0gzSlowUml4b3lfb25mYnNIM0N3TzVPdlY5dk10RFBJa3g3?oc=5",
@@ -5416,21 +5465,6 @@
    "label": "Tekanan pendanaan AI",
    "why": "Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.",
    "fed": false
-  },
-  {
-   "title": "Warsh Defies Trump as Fed Prioritizes Inflation Control",
-   "source": "cwibc.co.id",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5GZEhBVmtXX2dlTm9mNHg1bzFWOG9ZWndscHZOcEZuQWFXTXNUOHhhVlBaX3RVcFNMTGR5aFVQLUdMYThGeERkOVdNNkU1NXZMeUItaG9JM0JmUEwzdnc?oc=5",
-   "published": "2026-12-20T10:15+00:00",
-   "score": 0.0,
-   "direction": "netral",
-   "sources": [
-    "cwibc.co.id"
-   ],
-   "theme": "Fed dan yield",
-   "label": null,
-   "why": null,
-   "fed": true
   },
   {
    "title": "SpaceX Tried to Buy Tesla and Failed. Jeff Bezos Has a Better Idea for Amazon and Blue Origin.",
