@@ -1,5 +1,5 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-22T05:55:51+07:00 · sesi Selasa 22 Des (pra-buka)_
+_Diperbarui 2026-12-22T05:56:51+07:00 · sesi Selasa 22 Des (pra-buka)_
 
 Peluang indeks naik **44%**, turun **56%** (skor −2,4 dari ±10, keyakinan 66%, 55% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
@@ -39,7 +39,7 @@ Rentang wajar 1σ (VXN): 24.660 sampai 25.375.
 - **−1,6** Gold drops again as U.S. 10-year Treasury yield rises to near two-week high (GLD:NYSEARCA) (Seeking Alpha). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
 - **−1,5** Legislative Update: Tariffs, Exports, Imports, Semiconductors, Ex-Im Bank (Sandler, Travis & Rosenberg, P.A.). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,3** 10-Year Treasury Yield Tops 5% Ahead of PCE (Briefs Finance). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
-- **−1,3** Copper jumps 2.15% as Treasury yields climb across the curve on Dec. 21 (CEO Economy). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
+- **−1,2** Copper jumps 2.15% as Treasury yields climb across the curve on Dec. 21 (CEO Economy). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
 - **−1,1** Anthropic’s Nasdaq 100 Welcome Party Just Turned Into Its Worst Day Since Going Public (Benzinga). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 
 ## Kalender risiko
