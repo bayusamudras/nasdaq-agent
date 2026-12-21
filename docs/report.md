@@ -1,45 +1,45 @@
-# Bias Nasdaq: BULLISH TIPIS
-_Diperbarui 2026-12-21T09:06:19+07:00 · sesi Senin 21 Des (pra-buka)_
+# Bias Nasdaq: NETRAL
+_Diperbarui 2026-12-21T09:07:19+07:00 · sesi Senin 21 Des (pra-buka)_
 
-Peluang indeks naik **62%**, turun **38%** (skor +1,9 dari ±10, keyakinan 67%, 60% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **56%**, turun **44%** (skor +0,4 dari ±10, keyakinan 63%, 60% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
-- **Futures Nasdaq-100** (+2,00): +2,54% dari penutupan sebelumnya (28.066,75). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
-- **Berita berbobot** (−1,48): Skor rata-rata −1,19 dari 28 kejadian bernilai; 32% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Futures S&P 500** (+0,50): +2,04% dari penutupan sebelumnya (7.362,50). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
+- **Futures Nasdaq-100** (+2,00): +2,51% dari penutupan sebelumnya (28.056,75). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Berita berbobot** (−1,57): Skor rata-rata −1,26 dari 28 kejadian bernilai; 31% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Futures S&P 500** (+0,50): +2,04% dari penutupan sebelumnya (7.362,00). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
 - **VIX (volatilitas)** (+0,50): 17,39 (−14,7% dari sesi sebelumnya); VXN (Nasdaq-100) 23,53. Volatilitas rendah atau turun, tanda investor tenang dan berani mengambil risiko.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −1,19 dari 28 kejadian bernilai; 32% bobot bullish | −0,99 | 30% | −1,48 |
-| Futures Nasdaq-100 | +2,54% dari penutupan sebelumnya (28.066,75) | +2,00 | 20% | +2,00 |
-| Futures S&P 500 | +2,04% dari penutupan sebelumnya (7.362,50) | +2,00 | 5% | +0,50 |
+| Berita berbobot | skor rata-rata −1,26 dari 28 kejadian bernilai; 31% bobot bullish | −1,05 | 30% | −1,57 |
+| Futures Nasdaq-100 | +2,51% dari penutupan sebelumnya (28.056,75) | +2,00 | 20% | +2,00 |
+| Futures S&P 500 | +2,04% dari penutupan sebelumnya (7.362,00) | +2,00 | 5% | +0,50 |
 | Semikonduktor (SOX) | +0,14% dari penutupan sebelumnya (10.194,41) | +0,14 | 10% | +0,07 |
 | Yield obligasi 10 tahun | 4,979% (+0,8 bp dari sesi sebelumnya) | −0,20 | 10% | −0,10 |
 | VIX (volatilitas) | 17,39 (−14,7% dari sesi sebelumnya); VXN (Nasdaq-100) 23,53 | +1,00 | 10% | +0,50 |
 | Minyak Brent | $88,33 (−1,88% dari sesi sebelumnya) | +0,94 | 5% | +0,23 |
-| Indeks dolar | −0,04% dari penutupan sebelumnya (106,24) | −0,10 | 5% | −0,03 |
+| Indeks dolar | −0,05% dari penutupan sebelumnya (106,23) | −0,12 | 5% | −0,03 |
 | Tren Nasdaq 5 sesi | +5,51% dalam 5 sesi; 10,2% di bawah puncak 52 minggu | +1,00 | 5% | +0,25 |
 
 ## Level hari ini
 Pivot 24.699; resistensi 25.086 / 25.284; support 24.502 / 24.115.
-Perkiraan pembukaan dari futures: 25.520 (+2,54%).
+Perkiraan pembukaan dari futures: 25.513 (+2,51%).
 Rentang wajar 1σ (VXN): 24.519 sampai 25.257.
 
 ## Berita paling berdampak
 - **−2,6** Stocks in Asia May Slip on US Chip Export Curbs: Markets Wrap (Bloomberg.com). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
-- **−2,0** Oil prices rise on supply worries stoked by Middle East attacks (CNBC). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
 - **−1,7** Senate Passes Cotton's Chip Export Curbs as House Readies 5 Bills | PolicyQuant (Howl.link). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,7** US Senate passes AI chip export controls amid Nvidia scrutiny, heads to House (The News International). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,5** AI Chip Export Controls Pass US Senate in Measure Aimed at China (Bloomberg Law News). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,5** US Senate passes chip export control package, putting Nvidia's foreign sales and allied toolmakers in the frame (digitimes). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
+- **−1,3** He Moves $300,000 of His 401(k) Out of Stocks and Into Copper to Escape the AI Hype. Copper Sinks Nearly 20% Anyway, Because the Metal Was Riding the Same Bet (24/7 Wall St.). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
+- **−1,3** Oil prices rise on supply worries stoked by Middle East attacks (The Business Standard). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
 - **−1,3** OpenAI delayed its IPO while Anthropic went public in a selloff. Now lenders are getting squeamish (Fortune). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,2** Senate passes chip export control legislation, sends package to House (Yahoo Finance). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,2** Oil Prices Rose As Red Sea And Hormuz Risks Grew (Finimize). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
 - **−1,1** A strategist who sold all his stocks sees waning AI capex driving a 30% crash before the end of 2027 (Business Insider). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
 - **+1,1** Micron CEO drops a bombshell after Micron’s huge earnings beat (TheStreet). Laba dan panduan di atas perkiraan menaikkan estimasi laba dan sering memicu pembelian institusi. Dampak ke indeks besar bila emitennya mega-cap.
-- **−1,0** Investors Pour $8.39 Billion Into Tech Funds: Is the AI Selloff Ending? (Coinpaper). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 
 ## Kalender risiko
 - 2026-12-23: PCE (pendapatan dan pengeluaran pribadi) (tinggi)
