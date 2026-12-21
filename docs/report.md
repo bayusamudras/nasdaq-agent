@@ -1,10 +1,10 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-22T05:22:40+07:00 · sesi Selasa 22 Des (pra-buka)_
+_Diperbarui 2026-12-22T05:23:40+07:00 · sesi Selasa 22 Des (pra-buka)_
 
-Peluang indeks naik **45%**, turun **55%** (skor −2,3 dari ±10, keyakinan 66%, 55% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **44%**, turun **56%** (skor −2,4 dari ±10, keyakinan 66%, 55% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
-- **Berita berbobot** (−2,23): Skor rata-rata −1,79 dari 35 kejadian bernilai; 12% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Berita berbobot** (−2,28): Skor rata-rata −1,82 dari 35 kejadian bernilai; 12% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
 - **Futures Nasdaq-100** (+2,00): +2,92% dari penutupan sebelumnya (28.171,00). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
 - **Yield obligasi 10 tahun** (−0,64): 5,010% (+3,1 bp dari sesi sebelumnya). Yield naik atau berada di level tinggi, sehingga nilai kini laba teknologi tertekan.
 - **Futures S&P 500** (+0,50): +2,79% dari penutupan sebelumnya (7.416,00). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
@@ -13,14 +13,14 @@ Peluang indeks naik **45%**, turun **55%** (skor −2,3 dari ±10, keyakinan 66%
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −1,79 dari 35 kejadian bernilai; 12% bobot bullish | −1,49 | 30% | −2,23 |
+| Berita berbobot | skor rata-rata −1,82 dari 35 kejadian bernilai; 12% bobot bullish | −1,52 | 30% | −2,28 |
 | Futures Nasdaq-100 | +2,92% dari penutupan sebelumnya (28.171,00) | +2,00 | 20% | +2,00 |
 | Futures S&P 500 | +2,79% dari penutupan sebelumnya (7.416,00) | +2,00 | 5% | +0,50 |
 | Semikonduktor (SOX) | −0,67% dari penutupan sebelumnya (10.125,62) | −0,67 | 10% | −0,34 |
 | Yield obligasi 10 tahun | 5,010% (+3,1 bp dari sesi sebelumnya) | −1,27 | 10% | −0,64 |
 | VIX (volatilitas) | 17,00 (−2,2% dari sesi sebelumnya); VXN (Nasdaq-100) 22,70 | +0,50 | 10% | +0,25 |
 | Minyak Brent | $88,73 (−1,43% dari sesi sebelumnya) | +0,71 | 5% | +0,18 |
-| Indeks dolar | −0,13% dari penutupan sebelumnya (106,15) | −0,33 | 5% | −0,08 |
+| Indeks dolar | −0,14% dari penutupan sebelumnya (106,15) | −0,35 | 5% | −0,09 |
 | Tren Nasdaq 5 sesi | +7,33% dalam 5 sesi; 9,8% di bawah puncak 52 minggu | +1,50 | 5% | +0,38 |
 
 ## Level hari ini
@@ -29,12 +29,12 @@ Perkiraan pembukaan dari futures: 25.748 (+2,92%).
 Rentang wajar 1σ (VXN): 24.660 sampai 25.375.
 
 ## Berita paling berdampak
+- **−2,6** House passes bill to tighten AI export controls in aftermath of Nvidia hearings (AP News). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−2,3** China accuses US of 'abusing export controls' in response to new chip restrictions (Yahoo Finance). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,8** Congress Should Focus on Enforcing Chip Export Controls, Not Burdening Legitimate Customers, Says ITIF (Information Technology and Innovation Foundation). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,8** Congress sends Trump China chip curbs in 331-0 vote as he sets 100% anthracite coal tariff (investingLive). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,7** Nvidia Stock Alternatives In AI Chips As Export Controls Reshape China Exposure (Yahoo Finance). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,6** Legislative Update: Tariffs, Exports, Imports, Semiconductors, Ex-Im Bank (Sandler, Travis & Rosenberg, P.A.). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
-- **−1,6** Sanity Is the U.S. Political Class Erasing Nvidia's Export Restrictions (RealClearMarkets). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,2** Anthropic’s Nasdaq 100 Welcome Party Just Turned Into Its Worst Day Since Going Public (Benzinga). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,1** Bond yields rise to start Christmas week (The Hill). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
 - **−1,1** The 10-year Treasury yield climbed back above 5% in December 2026 (qz.com). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
