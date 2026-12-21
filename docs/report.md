@@ -1,30 +1,30 @@
 # Bias Nasdaq: BULLISH TIPIS
-_Diperbarui 2026-12-21T08:31:05+07:00 · sesi Senin 21 Des (pra-buka)_
+_Diperbarui 2026-12-21T08:32:05+07:00 · sesi Senin 21 Des (pra-buka)_
 
 Peluang indeks naik **62%**, turun **38%** (skor +2,0 dari ±10, keyakinan 67%, 60% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
-- **Futures Nasdaq-100** (+2,00): +2,49% dari penutupan sebelumnya (28.053,25). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Futures Nasdaq-100** (+2,00): +2,45% dari penutupan sebelumnya (28.041,50). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
 - **Berita berbobot** (−1,47): Skor rata-rata −1,18 dari 30 kejadian bernilai; 36% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Futures S&P 500** (+0,50): +2,05% dari penutupan sebelumnya (7.362,75). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
+- **Futures S&P 500** (+0,50): +2,02% dari penutupan sebelumnya (7.360,50). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
 - **VIX (volatilitas)** (+0,50): 17,39 (−14,7% dari sesi sebelumnya); VXN (Nasdaq-100) 23,53. Volatilitas rendah atau turun, tanda investor tenang dan berani mengambil risiko.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −1,18 dari 30 kejadian bernilai; 36% bobot bullish | −0,98 | 30% | −1,47 |
-| Futures Nasdaq-100 | +2,49% dari penutupan sebelumnya (28.053,25) | +2,00 | 20% | +2,00 |
-| Futures S&P 500 | +2,05% dari penutupan sebelumnya (7.362,75) | +2,00 | 5% | +0,50 |
+| Futures Nasdaq-100 | +2,45% dari penutupan sebelumnya (28.041,50) | +2,00 | 20% | +2,00 |
+| Futures S&P 500 | +2,02% dari penutupan sebelumnya (7.360,50) | +2,00 | 5% | +0,50 |
 | Semikonduktor (SOX) | +0,14% dari penutupan sebelumnya (10.194,41) | +0,14 | 10% | +0,07 |
 | Yield obligasi 10 tahun | 4,979% (+0,8 bp dari sesi sebelumnya) | −0,20 | 10% | −0,10 |
 | VIX (volatilitas) | 17,39 (−14,7% dari sesi sebelumnya); VXN (Nasdaq-100) 23,53 | +1,00 | 10% | +0,50 |
 | Minyak Brent | $88,09 (−2,14% dari sesi sebelumnya) | +1,07 | 5% | +0,27 |
-| Indeks dolar | −0,03% dari penutupan sebelumnya (106,26) | −0,07 | 5% | −0,02 |
+| Indeks dolar | −0,02% dari penutupan sebelumnya (106,27) | −0,05 | 5% | −0,01 |
 | Tren Nasdaq 5 sesi | +5,51% dalam 5 sesi; 10,2% di bawah puncak 52 minggu | +1,00 | 5% | +0,25 |
 
 ## Level hari ini
 Pivot 24.699; resistensi 25.086 / 25.284; support 24.502 / 24.115.
-Perkiraan pembukaan dari futures: 25.508 (+2,49%).
+Perkiraan pembukaan dari futures: 25.498 (+2,45%).
 Rentang wajar 1σ (VXN): 24.519 sampai 25.257.
 
 ## Berita paling berdampak
@@ -39,7 +39,7 @@ Rentang wajar 1σ (VXN): 24.519 sampai 25.257.
 - **−1,2** A strategist who sold all his stocks sees waning AI capex driving a 30% crash before the end of 2027 (Business Insider). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
 - **+1,1** Micron CEO drops a bombshell after Micron’s huge earnings beat (TheStreet). Laba dan panduan di atas perkiraan menaikkan estimasi laba dan sering memicu pembelian institusi. Dampak ke indeks besar bila emitennya mega-cap.
 - **−1,1** Investors Pour $8.39 Billion Into Tech Funds: Is the AI Selloff Ending? (Coinpaper). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
-- **−1,1** Morningstar Warns AI Capex Growth to Decelerate Sharply in 2027, Nvidia and Micron in the Crosshairs (BigGo Finance). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
+- **−1,0** Morningstar Warns AI Capex Growth to Decelerate Sharply in 2027, Nvidia and Micron in the Crosshairs (BigGo Finance). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
 
 ## Kalender risiko
 - 2026-12-23: PCE (pendapatan dan pengeluaran pribadi) (tinggi)
