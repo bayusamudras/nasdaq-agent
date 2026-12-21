@@ -1,34 +1,34 @@
 # Bias Nasdaq: BULLISH TIPIS
-_Diperbarui 2026-12-21T09:55:47+07:00 · sesi Senin 21 Des (pra-buka)_
+_Diperbarui 2026-12-21T09:56:47+07:00 · sesi Senin 21 Des (pra-buka)_
 
-Peluang indeks naik **66%**, turun **34%** (skor +3,3 dari ±10, keyakinan 70%, 60% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **67%**, turun **33%** (skor +3,3 dari ±10, keyakinan 70%, 60% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
-- **Futures Nasdaq-100** (+2,00): +2,86% dari penutupan sebelumnya (28.154,25). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
-- **Berita berbobot** (−1,97): Skor rata-rata −1,57 dari 28 kejadian bernilai; 23% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Futures S&P 500** (+0,50): +2,23% dari penutupan sebelumnya (7.376,00). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
+- **Futures Nasdaq-100** (+2,00): +2,91% dari penutupan sebelumnya (28.167,50). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Berita berbobot** (−1,89): Skor rata-rata −1,51 dari 29 kejadian bernilai; 25% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Futures S&P 500** (+0,50): +2,24% dari penutupan sebelumnya (7.377,00). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
 - **VIX (volatilitas)** (+0,50): 17,39 (−14,7% dari sesi sebelumnya); VXN (Nasdaq-100) 23,53. Volatilitas rendah atau turun, tanda investor tenang dan berani mengambil risiko.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −1,57 dari 28 kejadian bernilai; 23% bobot bullish | −1,31 | 30% | −1,97 |
-| Futures Nasdaq-100 | +2,86% dari penutupan sebelumnya (28.154,25) | +2,00 | 20% | +2,00 |
-| Futures S&P 500 | +2,23% dari penutupan sebelumnya (7.376,00) | +2,00 | 5% | +0,50 |
+| Berita berbobot | skor rata-rata −1,51 dari 29 kejadian bernilai; 25% bobot bullish | −1,26 | 30% | −1,89 |
+| Futures Nasdaq-100 | +2,91% dari penutupan sebelumnya (28.167,50) | +2,00 | 20% | +2,00 |
+| Futures S&P 500 | +2,24% dari penutupan sebelumnya (7.377,00) | +2,00 | 5% | +0,50 |
 | Semikonduktor (SOX) | +0,14% dari penutupan sebelumnya (10.194,41) | +0,14 | 10% | +0,07 |
 | Yield obligasi 10 tahun | 4,979% (+0,8 bp dari sesi sebelumnya) | −0,20 | 10% | −0,10 |
 | VIX (volatilitas) | 17,39 (−14,7% dari sesi sebelumnya); VXN (Nasdaq-100) 23,53 | +1,00 | 10% | +0,50 |
-| Minyak Brent | $88,27 (−1,94% dari sesi sebelumnya) | +0,97 | 5% | +0,24 |
-| Indeks dolar | +0,03% dari penutupan sebelumnya (106,33) | +0,07 | 5% | +0,02 |
+| Minyak Brent | $88,26 (−1,96% dari sesi sebelumnya) | +0,98 | 5% | +0,24 |
+| Indeks dolar | +0,02% dari penutupan sebelumnya (106,31) | +0,05 | 5% | +0,01 |
 | Tren Nasdaq 5 sesi | +5,51% dalam 5 sesi; 10,2% di bawah puncak 52 minggu | +1,00 | 5% | +0,25 |
 
 ## Level hari ini
 Pivot 24.699; resistensi 25.086 / 25.284; support 24.502 / 24.115.
-Perkiraan pembukaan dari futures: 25.600 (+2,86%).
+Perkiraan pembukaan dari futures: 25.612 (+2,91%).
 Rentang wajar 1σ (VXN): 24.519 sampai 25.257.
 
 ## Berita paling berdampak
-- **−2,7** Stocks in Asia May Slip on US Chip Export Curbs: Markets Wrap (Bloomberg.com). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
+- **−2,6** Stocks in Asia May Slip on US Chip Export Curbs: Markets Wrap (Bloomberg.com). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,8** US markets today: Nvidia, AMD in focus as US Senate clears AI chip export control bills — What it means for AI stocks? (Livemint). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,6** Senate Passes Cotton's Chip Export Curbs as House Readies 5 Bills | PolicyQuant (Howl.link). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,6** US Senate passes AI chip export controls amid Nvidia scrutiny, heads to House (The News International). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
