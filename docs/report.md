@@ -1,20 +1,20 @@
 # Bias Nasdaq: NETRAL
-_Diperbarui 2026-12-21T12:22:39+07:00 · sesi Senin 21 Des (pra-buka)_
+_Diperbarui 2026-12-21T12:23:39+07:00 · sesi Senin 21 Des (pra-buka)_
 
 Peluang indeks naik **56%**, turun **44%** (skor +0,6 dari ±10, keyakinan 64%, 60% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
-- **Futures Nasdaq-100** (+2,00): +3,12% dari penutupan sebelumnya (28.224,00). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Futures Nasdaq-100** (+2,00): +3,13% dari penutupan sebelumnya (28.227,75). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
 - **Berita berbobot** (−1,75): Skor rata-rata −1,41 dari 30 kejadian bernilai; 28% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Futures S&P 500** (+0,50): +2,23% dari penutupan sebelumnya (7.376,00). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
+- **Futures S&P 500** (+0,50): +2,23% dari penutupan sebelumnya (7.376,25). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
 - **VIX (volatilitas)** (+0,50): 17,39 (−14,7% dari sesi sebelumnya); VXN (Nasdaq-100) 23,53. Volatilitas rendah atau turun, tanda investor tenang dan berani mengambil risiko.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −1,41 dari 30 kejadian bernilai; 28% bobot bullish | −1,17 | 30% | −1,75 |
-| Futures Nasdaq-100 | +3,12% dari penutupan sebelumnya (28.224,00) | +2,00 | 20% | +2,00 |
-| Futures S&P 500 | +2,23% dari penutupan sebelumnya (7.376,00) | +2,00 | 5% | +0,50 |
+| Futures Nasdaq-100 | +3,13% dari penutupan sebelumnya (28.227,75) | +2,00 | 20% | +2,00 |
+| Futures S&P 500 | +2,23% dari penutupan sebelumnya (7.376,25) | +2,00 | 5% | +0,50 |
 | Semikonduktor (SOX) | +0,14% dari penutupan sebelumnya (10.194,41) | +0,14 | 10% | +0,07 |
 | Yield obligasi 10 tahun | 4,979% (+0,8 bp dari sesi sebelumnya) | −0,20 | 10% | −0,10 |
 | VIX (volatilitas) | 17,39 (−14,7% dari sesi sebelumnya); VXN (Nasdaq-100) 23,53 | +1,00 | 10% | +0,50 |
@@ -24,12 +24,12 @@ Peluang indeks naik **56%**, turun **44%** (skor +0,6 dari ±10, keyakinan 64%, 
 
 ## Level hari ini
 Pivot 24.699; resistensi 25.086 / 25.284; support 24.502 / 24.115.
-Perkiraan pembukaan dari futures: 25.665 (+3,12%).
+Perkiraan pembukaan dari futures: 25.667 (+3,13%).
 Rentang wajar 1σ (VXN): 24.519 sampai 25.257.
 
 ## Berita paling berdampak
 - **−2,2** Stocks in Asia May Slip on US Chip Export Curbs: Markets Wrap (Bloomberg.com). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
-- **−1,9** Chanos Warns: AI Capex Boom May Echo Dot-Com Bubble, Tech Earnings Look Like They're "On Steroids" (BigGo Finance). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
+- **−1,8** Chanos Warns: AI Capex Boom May Echo Dot-Com Bubble, Tech Earnings Look Like They're "On Steroids" (BigGo Finance). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
 - **−1,5** US markets today: Nvidia, AMD in focus as US Senate clears AI chip export control bills — What it means for AI stocks? (Livemint). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,4** Congress rushes to tighten AI export controls in aftermath of Nvidia investigations (AP News). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,3** Senate Passes Cotton's Chip Export Curbs as House Readies 5 Bills | PolicyQuant (Howl.link). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
