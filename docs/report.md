@@ -1,30 +1,30 @@
 # Bias Nasdaq: NETRAL
-_Diperbarui 2026-12-21T15:58:28+07:00 · sesi Senin 21 Des (pra-buka)_
+_Diperbarui 2026-12-21T15:59:28+07:00 · sesi Senin 21 Des (pra-buka)_
 
 Peluang indeks naik **58%**, turun **42%** (skor +0,9 dari ±10, keyakinan 64%, 60% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
-- **Futures Nasdaq-100** (+2,00): +3,39% dari penutupan sebelumnya (28.298,00). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Futures Nasdaq-100** (+2,00): +3,38% dari penutupan sebelumnya (28.294,75). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
 - **Berita berbobot** (−1,20): Skor rata-rata −0,96 dari 31 kejadian bernilai; 35% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Futures S&P 500** (+0,50): +2,55% dari penutupan sebelumnya (7.398,75). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
+- **Futures S&P 500** (+0,50): +2,54% dari penutupan sebelumnya (7.398,25). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
 - **Minyak Brent** (+0,35): $87,46 (−2,84% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −0,96 dari 31 kejadian bernilai; 35% bobot bullish | −0,80 | 30% | −1,20 |
-| Futures Nasdaq-100 | +3,39% dari penutupan sebelumnya (28.298,00) | +2,00 | 20% | +2,00 |
-| Futures S&P 500 | +2,55% dari penutupan sebelumnya (7.398,75) | +2,00 | 5% | +0,50 |
+| Futures Nasdaq-100 | +3,38% dari penutupan sebelumnya (28.294,75) | +2,00 | 20% | +2,00 |
+| Futures S&P 500 | +2,54% dari penutupan sebelumnya (7.398,25) | +2,00 | 5% | +0,50 |
 | Semikonduktor (SOX) | +0,14% dari penutupan sebelumnya (10.194,41) | +0,14 | 10% | +0,07 |
 | Yield obligasi 10 tahun | 4,979% (+0,8 bp dari sesi sebelumnya) | −0,20 | 10% | −0,10 |
-| VIX (volatilitas) | 17,71 (+1,8% dari sesi sebelumnya); VXN (Nasdaq-100) 23,53 | +0,50 | 10% | +0,25 |
+| VIX (volatilitas) | 17,72 (+1,9% dari sesi sebelumnya); VXN (Nasdaq-100) 23,53 | +0,50 | 10% | +0,25 |
 | Minyak Brent | $87,46 (−2,84% dari sesi sebelumnya) | +1,42 | 5% | +0,35 |
-| Indeks dolar | +0,04% dari penutupan sebelumnya (106,34) | +0,10 | 5% | +0,03 |
+| Indeks dolar | +0,04% dari penutupan sebelumnya (106,33) | +0,10 | 5% | +0,03 |
 | Tren Nasdaq 5 sesi | +5,51% dalam 5 sesi; 10,2% di bawah puncak 52 minggu | +1,00 | 5% | +0,25 |
 
 ## Level hari ini
 Pivot 24.699; resistensi 25.086 / 25.284; support 24.502 / 24.115.
-Perkiraan pembukaan dari futures: 25.732 (+3,39%).
+Perkiraan pembukaan dari futures: 25.729 (+3,38%).
 Rentang wajar 1σ (VXN): 24.519 sampai 25.257.
 
 ## Berita paling berdampak
@@ -35,7 +35,7 @@ Rentang wajar 1σ (VXN): 24.519 sampai 25.257.
 - **−1,1** OpenAI Cash Burn Accelerates as Wall Street Shortens Loan Terms (조선일보). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
 - **−1,0** CAPITAL IDEAS: How might the Federal Reserve’s latest rate hike affect you? (The Berkshire Edge). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **+1,0** Asian Stocks Advance After Wall Street Tech Rally: Markets Wrap (Bloomberg.com). Pemulihan harga menandakan pembeli masuk. Rebound setelah aksi jual besar sering tidak berlanjut tanpa katalis baru.
-- **−1,0** Oil prices rise as attacks by Iran and Houthis fuel supply concerns (Iran International). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
+- **−0,9** Oil prices rise as attacks by Iran and Houthis fuel supply concerns (Iran International). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
 - **−0,9** AI Chip Export Controls Pass US Senate in Measure Aimed at China (Bloomberg Law News). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−0,8** ‘Big Short’ Michael Burry Is Getting Closer To Shorting Anthropic — Says 2027 Will Reveal AI Bubble Has Already Popped (Yahoo Finance). Kekhawatiran valuasi membuat investor lebih cepat menjual saat ada kabar buruk dan menahan pembelian saat kabar baik.
 - **+0,8** Trump Claims Rate Cuts Could Generate 20 Trillion Dollars (Peradaban.id). Peluang pelonggaran menurunkan biaya modal dan menopang valuasi saham growth.
