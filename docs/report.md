@@ -1,20 +1,20 @@
 # Bias Nasdaq: NETRAL
-_Diperbarui 2026-12-21T20:59:34+07:00 · sesi Senin 21 Des (pra-buka)_
+_Diperbarui 2026-12-21T21:00:34+07:00 · sesi Senin 21 Des (pra-buka)_
 
 Peluang indeks naik **51%**, turun **49%** (skor −0,7 dari ±10, keyakinan 59%, 50% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
-- **Futures Nasdaq-100** (+2,00): +3,01% dari penutupan sebelumnya (28.193,75). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Futures Nasdaq-100** (+2,00): +3,05% dari penutupan sebelumnya (28.204,50). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
 - **Berita berbobot** (−1,40): Skor rata-rata −1,11 dari 39 kejadian bernilai; 28% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
 - **Yield obligasi 10 tahun** (−0,64): 5,010% (+3,1 bp dari sesi sebelumnya). Yield naik atau berada di level tinggi, sehingga nilai kini laba teknologi tertekan.
-- **Futures S&P 500** (+0,50): +2,66% dari penutupan sebelumnya (7.406,75). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
+- **Futures S&P 500** (+0,50): +2,67% dari penutupan sebelumnya (7.408,00). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −1,11 dari 39 kejadian bernilai; 28% bobot bullish | −0,93 | 30% | −1,40 |
-| Futures Nasdaq-100 | +3,01% dari penutupan sebelumnya (28.193,75) | +2,00 | 20% | +2,00 |
-| Futures S&P 500 | +2,66% dari penutupan sebelumnya (7.406,75) | +2,00 | 5% | +0,50 |
+| Futures Nasdaq-100 | +3,05% dari penutupan sebelumnya (28.204,50) | +2,00 | 20% | +2,00 |
+| Futures S&P 500 | +2,67% dari penutupan sebelumnya (7.408,00) | +2,00 | 5% | +0,50 |
 | Semikonduktor (SOX) | +0,14% dari penutupan sebelumnya (10.194,41) | +0,14 | 10% | +0,07 |
 | Yield obligasi 10 tahun | 5,010% (+3,1 bp dari sesi sebelumnya) | −1,27 | 10% | −0,64 |
 | VIX (volatilitas) | 17,35 (−0,2% dari sesi sebelumnya); VXN (Nasdaq-100) 23,53 | +0,50 | 10% | +0,25 |
@@ -24,11 +24,11 @@ Peluang indeks naik **51%**, turun **49%** (skor −0,7 dari ±10, keyakinan 59%
 
 ## Level hari ini
 Pivot 24.699; resistensi 25.086 / 25.284; support 24.502 / 24.115.
-Perkiraan pembukaan dari futures: 25.637 (+3,01%).
+Perkiraan pembukaan dari futures: 25.647 (+3,05%).
 Rentang wajar 1σ (VXN): 24.519 sampai 25.257.
 
 ## Berita paling berdampak
-- **−2,1** China Threatens Retaliation Over US AI Chip Export Controls (cwibc.co.id). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
+- **−2,0** China Threatens Retaliation Over US AI Chip Export Controls (cwibc.co.id). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **+1,9** Stock Market Today: Dow Jones, S&P 500 Futures Rise After Trump Calls for 3-Point Fed Rate Cut — NVDA, AN (Benzinga). Peluang pelonggaran menurunkan biaya modal dan menopang valuasi saham growth.
 - **−1,7** Senate passes chip export control legislation, sends package to House (Yahoo Finance). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,6** JPMorgan, Bernstein See AI Capex Boom Giving Way To Credit Discipline In 2027 — Meta, Google, Hyperscalers Better Placed To Reap Gain (Yahoo Finance). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
