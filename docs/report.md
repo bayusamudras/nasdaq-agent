@@ -1,5 +1,5 @@
 # Bias Nasdaq: NETRAL
-_Diperbarui 2026-12-21T16:35:56+07:00 · sesi Senin 21 Des (pra-buka)_
+_Diperbarui 2026-12-21T16:36:56+07:00 · sesi Senin 21 Des (pra-buka)_
 
 Peluang indeks naik **52%**, turun **48%** (skor −0,6 dari ±10, keyakinan 55%, 40% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
@@ -17,7 +17,7 @@ Peluang indeks naik **52%**, turun **48%** (skor −0,6 dari ±10, keyakinan 55%
 | Futures S&P 500 | +2,53% dari penutupan sebelumnya (7.397,25) | +2,00 | 5% | +0,50 |
 | Semikonduktor (SOX) | +0,14% dari penutupan sebelumnya (10.194,41) | +0,14 | 10% | +0,07 |
 | Yield obligasi 10 tahun | 4,979% (+0,8 bp dari sesi sebelumnya) | −0,20 | 10% | −0,10 |
-| VIX (volatilitas) | 17,75 (+2,1% dari sesi sebelumnya); VXN (Nasdaq-100) 23,53 | +0,50 | 10% | +0,25 |
+| VIX (volatilitas) | 17,74 (+2,0% dari sesi sebelumnya); VXN (Nasdaq-100) 23,53 | +0,50 | 10% | +0,25 |
 | Minyak Brent | $87,50 (−2,80% dari sesi sebelumnya) | +1,40 | 5% | +0,35 |
 | Indeks dolar | −0,04% dari penutupan sebelumnya (106,25) | −0,10 | 5% | −0,03 |
 | Tren Nasdaq 5 sesi | +5,51% dalam 5 sesi; 10,2% di bawah puncak 52 minggu | +1,00 | 5% | +0,25 |
