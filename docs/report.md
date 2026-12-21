@@ -1,25 +1,25 @@
-# Bias Nasdaq: BULLISH TIPIS
-_Diperbarui 2026-12-21T15:31:00+07:00 · sesi Senin 21 Des (pra-buka)_
+# Bias Nasdaq: NETRAL
+_Diperbarui 2026-12-21T15:32:00+07:00 · sesi Senin 21 Des (pra-buka)_
 
-Peluang indeks naik **67%**, turun **33%** (skor +3,4 dari ±10, keyakinan 70%, 60% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **58%**, turun **42%** (skor +1,1 dari ±10, keyakinan 65%, 60% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
-- **Futures Nasdaq-100** (+2,00): +3,32% dari penutupan sebelumnya (28.280,50). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
-- **Berita berbobot** (−1,26): Skor rata-rata −1,01 dari 31 kejadian bernilai; 37% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Futures S&P 500** (+0,50): +2,50% dari penutupan sebelumnya (7.395,75). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
-- **Minyak Brent** (+0,34): $87,61 (−2,68% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
+- **Futures Nasdaq-100** (+2,00): +3,32% dari penutupan sebelumnya (28.279,75). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Berita berbobot** (−1,20): Skor rata-rata −0,96 dari 25 kejadian bernilai; 38% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Futures S&P 500** (+0,50): +2,50% dari penutupan sebelumnya (7.395,50). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
+- **Minyak Brent** (+0,33): $87,62 (−2,67% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −1,01 dari 31 kejadian bernilai; 37% bobot bullish | −0,84 | 30% | −1,26 |
-| Futures Nasdaq-100 | +3,32% dari penutupan sebelumnya (28.280,50) | +2,00 | 20% | +2,00 |
-| Futures S&P 500 | +2,50% dari penutupan sebelumnya (7.395,75) | +2,00 | 5% | +0,50 |
+| Berita berbobot | skor rata-rata −0,96 dari 25 kejadian bernilai; 38% bobot bullish | −0,80 | 30% | −1,20 |
+| Futures Nasdaq-100 | +3,32% dari penutupan sebelumnya (28.279,75) | +2,00 | 20% | +2,00 |
+| Futures S&P 500 | +2,50% dari penutupan sebelumnya (7.395,50) | +2,00 | 5% | +0,50 |
 | Semikonduktor (SOX) | +0,14% dari penutupan sebelumnya (10.194,41) | +0,14 | 10% | +0,07 |
 | Yield obligasi 10 tahun | 4,979% (+0,8 bp dari sesi sebelumnya) | −0,20 | 10% | −0,10 |
-| VIX (volatilitas) | 17,72 (+1,9% dari sesi sebelumnya); VXN (Nasdaq-100) 23,53 | +0,50 | 10% | +0,25 |
-| Minyak Brent | $87,61 (−2,68% dari sesi sebelumnya) | +1,34 | 5% | +0,34 |
-| Indeks dolar | +0,09% dari penutupan sebelumnya (106,39) | +0,22 | 5% | +0,06 |
+| VIX (volatilitas) | 17,74 (+2,0% dari sesi sebelumnya); VXN (Nasdaq-100) 23,53 | +0,50 | 10% | +0,25 |
+| Minyak Brent | $87,62 (−2,67% dari sesi sebelumnya) | +1,33 | 5% | +0,33 |
+| Indeks dolar | +0,09% dari penutupan sebelumnya (106,38) | +0,22 | 5% | +0,06 |
 | Tren Nasdaq 5 sesi | +5,51% dalam 5 sesi; 10,2% di bawah puncak 52 minggu | +1,00 | 5% | +0,25 |
 
 ## Level hari ini
@@ -28,18 +28,18 @@ Perkiraan pembukaan dari futures: 25.714 (+3,32%).
 Rentang wajar 1σ (VXN): 24.519 sampai 25.257.
 
 ## Berita paling berdampak
-- **−1,5** Chanos Warns: AI Capex Boom May Echo Dot-Com Bubble, Tech Earnings Look Like They're "On Steroids" (BigGo Finance). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
 - **−1,4** AI Stocks: Nvidia, AMD and Broadcom in Focus After US Senate Backs Stricter China Chip Export Controls (Kotak Neo). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,3** Morning Brief: Chip Export Controls Pass US Senate; China Plans More Proactive Fiscal Policy; Australia Is Already in a ‘Mild Recession’ - Christophe Barraud (Howl.link). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,2** US markets today: Nvidia, AMD in focus as US Senate clears AI chip export control bills — What it means for AI stocks? (Livemint). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,2** Congress rushes to tighten AI export controls in aftermath of Nvidia investigations (AP News). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,1** OpenAI Cash Burn Accelerates as Wall Street Shortens Loan Terms (조선일보). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
-- **−1,0** Oil prices rise as attacks by Iran and Houthis fuel supply concerns (Iran International). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
+- **−1,0** CAPITAL IDEAS: How might the Federal Reserve’s latest rate hike affect you? (The Berkshire Edge). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−1,0** AI Chip Export Controls Pass US Senate in Measure Aimed at China (Bloomberg Law News). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **+0,9** Asian Stocks Advance After Wall Street Tech Rally: Markets Wrap (Bloomberg.com). Pemulihan harga menandakan pembeli masuk. Rebound setelah aksi jual besar sering tidak berlanjut tanpa katalis baru.
-- **+0,9** Trump Claims Rate Cuts Could Generate 20 Trillion Dollars (cwibc.co.id). Peluang pelonggaran menurunkan biaya modal dan menopang valuasi saham growth.
+- **+0,9** Trump Claims Rate Cuts Could Generate 20 Trillion Dollars (BeritaJejaring.co.id). Peluang pelonggaran menurunkan biaya modal dan menopang valuasi saham growth.
 - **−0,8** He Moves $300,000 of His 401(k) Out of Stocks and Into Copper to Escape the AI Hype. Copper Sinks Nearly 20% Anyway, Because the Metal Was Riding the Same Bet (24/7 Wall St.). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−0,8** JPMorgan Micron Technology Research Report: Lowers Price Target to $1,075, Reiterates Overweight Rating (深潮TechFlow). Penurunan peringkat menggerakkan arus dana institusi keluar dari saham itu. Dampak ke indeks kecil kecuali emitennya mega-cap.
+- **−0,8** OpenAI delayed its IPO while Anthropic went public in a selloff. Now lenders are getting squeamish (Fortune). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 
 ## Kalender risiko
 - 2026-12-23: PCE (pendapatan dan pengeluaran pribadi) (tinggi)
