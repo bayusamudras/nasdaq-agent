@@ -1,11 +1,11 @@
 # Bias Nasdaq: BEARISH
-_Diperbarui 2026-12-22T14:35:29+07:00 · sesi Selasa 22 Des (pra-buka)_
+_Diperbarui 2026-12-22T14:36:29+07:00 · sesi Selasa 22 Des (pra-buka)_
 
 Peluang indeks naik **34%**, turun **66%** (skor −5,3 dari ±10, keyakinan 80%, 75% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
-- **Berita berbobot** (−1,77): Skor rata-rata −1,42 dari 39 kejadian bernilai; 29% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Futures Nasdaq-100** (−1,68): −0,84% dari penutupan sebelumnya (27.940,50). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
+- **Berita berbobot** (−1,77): Skor rata-rata −1,41 dari 40 kejadian bernilai; 28% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Futures Nasdaq-100** (−1,68): −0,84% dari penutupan sebelumnya (27.939,75). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
 - **Yield obligasi 10 tahun** (−0,64): 5,010% (+3,1 bp dari sesi sebelumnya). Yield naik atau berada di level tinggi, sehingga nilai kini laba teknologi tertekan.
 - **Tren Nasdaq 5 sesi** (+0,38): +7,33% dalam 5 sesi; 9,8% di bawah puncak 52 minggu. Indeks menguat selama lima sesi terakhir, dan momentum beli cenderung berlanjut.
 - **Semikonduktor (SOX)** (−0,34): −0,67% dari penutupan sebelumnya (10.125,62). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
@@ -13,8 +13,8 @@ Peluang indeks naik **34%**, turun **66%** (skor −5,3 dari ±10, keyakinan 80%
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −1,42 dari 39 kejadian bernilai; 29% bobot bullish | −1,18 | 30% | −1,77 |
-| Futures Nasdaq-100 | −0,84% dari penutupan sebelumnya (27.940,50) | −1,68 | 20% | −1,68 |
+| Berita berbobot | skor rata-rata −1,41 dari 40 kejadian bernilai; 28% bobot bullish | −1,18 | 30% | −1,77 |
+| Futures Nasdaq-100 | −0,84% dari penutupan sebelumnya (27.939,75) | −1,68 | 20% | −1,68 |
 | Futures S&P 500 | −0,23% dari penutupan sebelumnya (7.397,75) | −0,57 | 5% | −0,14 |
 | Semikonduktor (SOX) | −0,67% dari penutupan sebelumnya (10.125,62) | −0,67 | 10% | −0,34 |
 | Yield obligasi 10 tahun | 5,010% (+3,1 bp dari sesi sebelumnya) | −1,27 | 10% | −0,64 |
@@ -40,7 +40,7 @@ Rentang wajar 1σ (VXN): 24.660 sampai 25.375.
 - **−1,1** China warns it will oppose new chip export controls after U.S. Senate imposes tighter restrictions (SiliconANGLE). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,0** US Congress sends Trump sweeping chip export control bill targeting China (South China Morning Post). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,0** How could new US chip export restrictions reshape the global technology rivalry? (Latest news from Azerbaijan). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
-- **+1,0** Asian Tech Stocks May Decline as AI Rally Wavers: Markets Wrap (Bloomberg.com). Pemulihan harga menandakan pembeli masuk. Rebound setelah aksi jual besar sering tidak berlanjut tanpa katalis baru.
+- **+0,9** Asian Tech Stocks May Decline as AI Rally Wavers: Markets Wrap (Bloomberg.com). Pemulihan harga menandakan pembeli masuk. Rebound setelah aksi jual besar sering tidak berlanjut tanpa katalis baru.
 
 ## Kalender risiko
 - 2026-12-23: PCE (pendapatan dan pengeluaran pribadi) (tinggi)
