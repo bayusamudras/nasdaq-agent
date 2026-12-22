@@ -1,19 +1,19 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-23T05:59:06+07:00 · sesi Rabu 23 Des (pra-buka)_
+_Diperbarui 2026-12-23T06:00:06+07:00 · sesi Rabu 23 Des (pra-buka)_
 
-Peluang indeks naik **46%**, turun **54%** (skor −2,0 dari ±10, keyakinan 63%, 84% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **46%**, turun **54%** (skor −2,0 dari ±10, keyakinan 78%, 84% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
-**Catatan:** Ada rilis berdampak tinggi dalam 24 jam: PCE (pendapatan dan pengeluaran pribadi), PDB; Bias bearish kuat, tetapi struktur harga NQ berbalik: Liquidity sweep di bawah 27,627 lalu ditolak (5 jam lalu). Harga tertahan di bullish FVG 27,687–27,728. Skor dipangkas dari -9.9 menjadi -2.0.
+**Catatan:** Bias bearish kuat, tetapi struktur harga NQ berbalik: Liquidity sweep di bawah 27,627 lalu ditolak (5 jam lalu). Harga tertahan di bullish FVG 27,687–27,728. Skor dipangkas dari -9.9 menjadi -2.0.
 
 ## Alasan utama
-- **Berita berbobot** (−2,75): Skor rata-rata −2,19 dari 42 kejadian bernilai; 15% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Berita berbobot** (−2,75): Skor rata-rata −2,20 dari 40 kejadian bernilai; 15% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
 - **Futures Nasdaq-100** (−2,00): −1,05% dari penutupan sebelumnya (27.882,25). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
 - **Semikonduktor (SOX)** (−1,00): −4,57% dari penutupan sebelumnya (9.662,64). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −2,19 dari 42 kejadian bernilai; 15% bobot bullish | −1,83 | 30% | −2,75 |
+| Berita berbobot | skor rata-rata −2,20 dari 40 kejadian bernilai; 15% bobot bullish | −1,83 | 30% | −2,75 |
 | Futures Nasdaq-100 | −1,05% dari penutupan sebelumnya (27.882,25) | −2,00 | 20% | −2,00 |
 | Futures S&P 500 | −0,32% dari penutupan sebelumnya (7.390,75) | −0,80 | 5% | −0,20 |
 | Semikonduktor (SOX) | −4,57% dari penutupan sebelumnya (9.662,64) | −2,00 | 10% | −1,00 |
@@ -43,14 +43,13 @@ Rentang wajar 1σ (VXN): 24.376 sampai 25.116.
 - **−1,3** ‘Unnecessary and Unwise’: China, Europe and Japan Blast U.S. Chip Curbs (The New York Times). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 
 ## Kalender risiko
-- 2026-12-23: PCE (pendapatan dan pengeluaran pribadi) (tinggi)
-- 2026-12-23: PDB (tinggi)
 - 2027-01-27: Laporan laba Microsoft (MSFT) (tinggi)
 - 2027-01-27: Laporan laba Meta (META) (tinggi)
 - 2027-01-27: Laporan laba Tesla (TSLA) (tinggi)
 - 2027-01-28: Laporan laba Apple (AAPL) (tinggi)
 - 2027-02-03: Laporan laba Alphabet (GOOGL) (tinggi)
 - 2027-02-04: Laporan laba Amazon (AMZN) (tinggi)
+- 2027-02-24: Laporan laba Nvidia (NVDA) (tinggi)
 
 ## Rekam jejak
 20 benar dari 32 prediksi terevaluasi.
