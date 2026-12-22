@@ -1,34 +1,33 @@
-# Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-22T23:27:53+07:00 · sesi Selasa 22 Des (berjalan)_
+# Bias Nasdaq: BEARISH
+_Diperbarui 2026-12-22T23:28:53+07:00 · sesi Selasa 22 Des (berjalan)_
 
-Peluang indeks naik **46%**, turun **54%** (skor −2,0 dari ±10, keyakinan 63%, 84% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **19%**, turun **81%** (skor −10,0 dari ±10, keyakinan 73%, 84% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
-**Catatan:** Ada rilis berdampak tinggi dalam 24 jam: PCE (pendapatan dan pengeluaran pribadi), PDB; Bias bearish kuat, tetapi struktur harga NQ berbalik: Harga tertolak di bearish FVG 27,814–27,820. Liquidity sweep di bawah 27,666 lalu ditolak (1 jam lalu). Skor dipangkas dari -10.0 menjadi -2.0.
+**Catatan:** Ada rilis berdampak tinggi dalam 24 jam: PCE (pendapatan dan pengeluaran pribadi), PDB
 
 ## Alasan utama
 - **Berita berbobot** (−2,85): Skor rata-rata −2,27 dari 43 kejadian bernilai; 19% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Futures Nasdaq-100** (−2,00): −1,79% dari penutupan sebelumnya (27.674,25). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
-- **Semikonduktor (SOX)** (−1,00): −5,62% dari penutupan sebelumnya (9.556,44). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
-- **Futures S&P 500** (−0,42): −0,67% dari penutupan sebelumnya (7.365,25). S&P 500 ikut melemah, jadi tekanan meluas melampaui teknologi.
-- **Yield obligasi 10 tahun** (−0,35): 5,018% (+0,8 bp dari sesi sebelumnya). Yield naik atau berada di level tinggi, sehingga nilai kini laba teknologi tertekan.
+- **Futures Nasdaq-100** (−2,00): −1,80% dari penutupan sebelumnya (27.669,50). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
+- **Semikonduktor (SOX)** (−1,00): −5,71% dari penutupan sebelumnya (9.547,95). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
+- **Futures S&P 500** (−0,43): −0,68% dari penutupan sebelumnya (7.364,25). S&P 500 ikut melemah, jadi tekanan meluas melampaui teknologi.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −2,27 dari 43 kejadian bernilai; 19% bobot bullish | −1,90 | 30% | −2,85 |
-| Futures Nasdaq-100 | −1,79% dari penutupan sebelumnya (27.674,25) | −2,00 | 20% | −2,00 |
-| Futures S&P 500 | −0,67% dari penutupan sebelumnya (7.365,25) | −1,68 | 5% | −0,42 |
-| Semikonduktor (SOX) | −5,62% dari penutupan sebelumnya (9.556,44) | −2,00 | 10% | −1,00 |
-| Yield obligasi 10 tahun | 5,018% (+0,8 bp dari sesi sebelumnya) | −0,70 | 10% | −0,35 |
-| VIX (volatilitas) | 17,64 (+3,8% dari sesi sebelumnya); VXN (Nasdaq-100) 24,31 | +0,50 | 10% | +0,25 |
-| Minyak Brent | $91,27 (+0,73% dari sesi sebelumnya) | −0,36 | 5% | −0,09 |
-| Indeks dolar | 0,00% dari penutupan sebelumnya (106,16) | 0,00 | 5% | 0,00 |
-| Tren Nasdaq 5 sesi | +6,67% dalam 5 sesi; 11,1% di bawah puncak 52 minggu | +1,00 | 5% | +0,25 |
+| Futures Nasdaq-100 | −1,80% dari penutupan sebelumnya (27.669,50) | −2,00 | 20% | −2,00 |
+| Futures S&P 500 | −0,68% dari penutupan sebelumnya (7.364,25) | −1,70 | 5% | −0,43 |
+| Semikonduktor (SOX) | −5,71% dari penutupan sebelumnya (9.547,95) | −2,00 | 10% | −1,00 |
+| Yield obligasi 10 tahun | 5,013% (+0,3 bp dari sesi sebelumnya) | −0,57 | 10% | −0,28 |
+| VIX (volatilitas) | 17,66 (+3,9% dari sesi sebelumnya); VXN (Nasdaq-100) 24,32 | +0,50 | 10% | +0,25 |
+| Minyak Brent | $91,23 (+0,68% dari sesi sebelumnya) | −0,34 | 5% | −0,09 |
+| Indeks dolar | +0,01% dari penutupan sebelumnya (106,17) | +0,02 | 5% | +0,01 |
+| Tren Nasdaq 5 sesi | +6,64% dalam 5 sesi; 11,1% di bawah puncak 52 minggu | +1,00 | 5% | +0,25 |
 
 ## Level hari ini
 Pivot 25.024; resistensi 25.167 / 25.317; support 24.875 / 24.732.
-Perkiraan pembukaan dari futures: 24.569 (−1,79%).
-Rentang wajar 1σ (VXN): 24.634 sampai 25.400.
+Perkiraan pembukaan dari futures: 24.567 (−1,80%).
+Rentang wajar 1σ (VXN): 24.634 sampai 25.401.
 
 ## Berita paling berdampak
 - **−4,6** Oil prices jump 3% on escalating Middle East attacks (Reuters). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
