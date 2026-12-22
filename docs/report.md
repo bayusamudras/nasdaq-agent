@@ -1,47 +1,47 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-23T01:00:38+07:00 · sesi Selasa 22 Des (berjalan)_
+_Diperbarui 2026-12-23T01:01:37+07:00 · sesi Selasa 22 Des (berjalan)_
 
 Peluang indeks naik **46%**, turun **54%** (skor −2,0 dari ±10, keyakinan 63%, 84% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
-**Catatan:** Ada rilis berdampak tinggi dalam 24 jam: PCE (pendapatan dan pengeluaran pribadi), PDB; Bias bearish kuat, tetapi struktur harga NQ berbalik: Harga tertolak di bearish FVG 27,814–27,820. Liquidity sweep di bawah 27,627 lalu ditolak (1 jam lalu). Skor dipangkas dari -7.7 menjadi -2.0.
+**Catatan:** Ada rilis berdampak tinggi dalam 24 jam: PCE (pendapatan dan pengeluaran pribadi), PDB; Bias bearish kuat, tetapi struktur harga NQ berbalik: Harga tertolak di bearish FVG 27,814–27,820. Liquidity sweep di bawah 27,627 lalu ditolak (1 jam lalu). Skor dipangkas dari -5.5 menjadi -2.0.
 
 ## Alasan utama
-- **Berita berbobot** (−2,62): Skor rata-rata −2,11 dari 42 kejadian bernilai; 19% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Futures Nasdaq-100** (−2,00): −1,83% dari penutupan sebelumnya (27.661,25). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
-- **Semikonduktor (SOX)** (−1,00): −5,61% dari penutupan sebelumnya (9.557,33). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
-- **Futures S&P 500** (−0,46): −0,74% dari penutupan sebelumnya (7.359,75). S&P 500 ikut melemah, jadi tekanan meluas melampaui teknologi.
+- **Berita berbobot** (−2,25): Skor rata-rata −1,79 dari 33 kejadian bernilai; 25% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Futures Nasdaq-100** (−2,00): −1,81% dari penutupan sebelumnya (27.667,25). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
+- **Semikonduktor (SOX)** (−1,00): −5,59% dari penutupan sebelumnya (9.559,72). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
+- **Futures S&P 500** (−0,44): −0,71% dari penutupan sebelumnya (7.361,75). S&P 500 ikut melemah, jadi tekanan meluas melampaui teknologi.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −2,11 dari 42 kejadian bernilai; 19% bobot bullish | −1,75 | 30% | −2,62 |
-| Futures Nasdaq-100 | −1,83% dari penutupan sebelumnya (27.661,25) | −2,00 | 20% | −2,00 |
-| Futures S&P 500 | −0,74% dari penutupan sebelumnya (7.359,75) | −1,85 | 5% | −0,46 |
-| Semikonduktor (SOX) | −5,61% dari penutupan sebelumnya (9.557,33) | −2,00 | 10% | −1,00 |
+| Berita berbobot | skor rata-rata −1,79 dari 33 kejadian bernilai; 25% bobot bullish | −1,50 | 30% | −2,25 |
+| Futures Nasdaq-100 | −1,81% dari penutupan sebelumnya (27.667,25) | −2,00 | 20% | −2,00 |
+| Futures S&P 500 | −0,71% dari penutupan sebelumnya (7.361,75) | −1,77 | 5% | −0,44 |
+| Semikonduktor (SOX) | −5,59% dari penutupan sebelumnya (9.559,72) | −2,00 | 10% | −1,00 |
 | Yield obligasi 10 tahun | 5,011% (+0,1 bp dari sesi sebelumnya) | −0,53 | 10% | −0,27 |
-| VIX (volatilitas) | 17,72 (+4,2% dari sesi sebelumnya); VXN (Nasdaq-100) 24,52 | +0,50 | 10% | +0,25 |
-| Minyak Brent | $91,14 (+0,58% dari sesi sebelumnya) | −0,29 | 5% | −0,07 |
-| Indeks dolar | −0,01% dari penutupan sebelumnya (106,14) | −0,02 | 5% | −0,01 |
+| VIX (volatilitas) | 17,66 (+3,9% dari sesi sebelumnya); VXN (Nasdaq-100) 24,45 | +0,50 | 10% | +0,25 |
+| Minyak Brent | $91,13 (+0,57% dari sesi sebelumnya) | −0,28 | 5% | −0,07 |
+| Indeks dolar | −0,02% dari penutupan sebelumnya (106,14) | −0,05 | 5% | −0,01 |
 | Tren Nasdaq 5 sesi | +6,57% dalam 5 sesi; 11,2% di bawah puncak 52 minggu | +1,00 | 5% | +0,25 |
 
 ## Level hari ini
 Pivot 25.024; resistensi 25.167 / 25.317; support 24.875 / 24.732.
-Perkiraan pembukaan dari futures: 24.559 (−1,83%).
-Rentang wajar 1σ (VXN): 24.631 sampai 25.404.
+Perkiraan pembukaan dari futures: 24.564 (−1,81%).
+Rentang wajar 1σ (VXN): 24.632 sampai 25.403.
 
 ## Berita paling berdampak
 - **−3,7** Oil prices jump 3% on escalating Middle East attacks (Reuters). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
 - **−3,5** Chip stocks tumble as Washington moves to tighten AI export controls (Yahoo Finance UK). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
-- **−3,1** US Markets Today: Nvidia falls 5%, AMD drops 8% as chip export curbs trigger AI stock selloff; Nasdaq 100 sinks 2% (Livemint). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
-- **−2,9** US Stock Market Today: Nasdaq Slides 1% As Chip Stocks Tumble On China Export Curbs, Nvidia Down 4% (NDTV Profit). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−2,4** ‘Unnecessary and Unwise’: China, Europe and Japan Blast U.S. Chip Curbs (The New York Times). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−2,3** Oil Rallies on Hormuz Shipping Threats as Chip Selloff Hits Wall Street (kaohoon international). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
 - **−1,8** Majority of investors see an AI capex cliff by 2028, Barclays survey shows (Yahoo Finance). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
 - **−1,8** New US Chip Curbs Undercut Trade Truce, Daring China to Hit Back (Bloomberg.com). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,7** Stocks Pressured as Chipmakers Retreat on US Export Restrictions (Nasdaq). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
-- **−1,6** Nvidia Stock Slides 5% as Congress Passes Sweeping AI Chip Export Controls (CoinCodex). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,6** 'The Next Big Wave of AI Chips,' Says Morningstar's Dave Sekera About Broadcom. The Stock Just Fell 4% as China Chip Curbs Hit Semiconductors (24/7 Wall St.). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
-- **−1,5** US stock market crashes today: Why Nasdaq plunges 1.32% as Dow and S&P 500 also fall; Nvidia, Intel and Sa (The Economic Times). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
+- **−1,5** What US chip export controls will mean for Nvidia and the world (Financial Times). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
+- **+1,5** Darden Restaurants Raises Guidance as Uber Deal Adds a New Growth Catalyst (Yahoo Finance). Laba dan panduan di atas perkiraan menaikkan estimasi laba dan sering memicu pembelian institusi. Dampak ke indeks besar bila emitennya mega-cap.
+- **−1,4** Chip Curbs Could Become Headwind To Market Growth, JP Morgan Strategist Says — Flags Longer Fed Hiking Cycle As Key Risk (TradingView). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
+- **−1,4** First Shift: Tariff refunds and chip controls (Supply Chain Management Review). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 
 ## Kalender risiko
 - 2026-12-23: PCE (pendapatan dan pengeluaran pribadi) (tinggi)
