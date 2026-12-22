@@ -1,5 +1,5 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-22T18:04:04+07:00 · sesi Selasa 22 Des (pra-buka)_
+_Diperbarui 2026-12-22T18:05:04+07:00 · sesi Selasa 22 Des (pra-buka)_
 
 Peluang indeks naik **46%**, turun **54%** (skor −2,0 dari ±10, keyakinan 76%, 79% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
@@ -17,11 +17,11 @@ Peluang indeks naik **46%**, turun **54%** (skor −2,0 dari ±10, keyakinan 76%
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −1,74 dari 39 kejadian bernilai; 17% bobot bullish | −1,45 | 30% | −2,17 |
 | Futures Nasdaq-100 | −1,08% dari penutupan sebelumnya (27.873,00) | −2,00 | 20% | −2,00 |
-| Futures S&P 500 | −0,31% dari penutupan sebelumnya (7.391,50) | −0,77 | 5% | −0,19 |
+| Futures S&P 500 | −0,32% dari penutupan sebelumnya (7.391,25) | −0,80 | 5% | −0,20 |
 | Semikonduktor (SOX) | −0,67% dari penutupan sebelumnya (10.125,62) | −0,67 | 10% | −0,34 |
 | Yield obligasi 10 tahun | 5,010% (+3,1 bp dari sesi sebelumnya) | −1,27 | 10% | −0,64 |
-| VIX (volatilitas) | 17,71 (+4,2% dari sesi sebelumnya); VXN (Nasdaq-100) 22,70 | +0,50 | 10% | +0,25 |
-| Minyak Brent | $89,72 (−0,98% dari sesi sebelumnya) | +0,49 | 5% | +0,12 |
+| VIX (volatilitas) | 17,70 (+4,1% dari sesi sebelumnya); VXN (Nasdaq-100) 22,70 | +0,50 | 10% | +0,25 |
+| Minyak Brent | $89,74 (−0,96% dari sesi sebelumnya) | +0,48 | 5% | +0,12 |
 | Indeks dolar | −0,02% dari penutupan sebelumnya (106,14) | −0,05 | 5% | −0,01 |
 | Tren Nasdaq 5 sesi | +7,33% dalam 5 sesi; 9,8% di bawah puncak 52 minggu | +1,50 | 5% | +0,38 |
 
@@ -38,7 +38,7 @@ Rentang wajar 1σ (VXN): 24.660 sampai 25.375.
 - **−1,6** Business - EU "regrets" adoption of new US chip export restrictions while China vows "countermeasures" (France 24). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,4** Global risk appetite softens as US tightens China chip curbs (Anadolu Ajansı). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,4** US lawmakers pass chip export restrictions aimed at China (The New Indian Express). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
-- **−1,4** Selloff in Chip Stocks Puts Year-End Rally on Hold: Markets Wrap (Bloomberg.com). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
+- **−1,3** Selloff in Chip Stocks Puts Year-End Rally on Hold: Markets Wrap (Bloomberg.com). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,2** Will the Stock Market Crash in 2027? Here's What the Data Suggests Will Happen. (The Motley Fool). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,1** Apple AI Capex: $9.04B vs Microsoft $116B, Stock +24.6% (shattered.io). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
 - **−1,0** China accuses US of 'abusing export controls' in response to new chip restrictions (Yahoo Finance). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
