@@ -1,7 +1,7 @@
 # Bias Nasdaq: NETRAL
-_Diperbarui 2026-12-22T12:11:27+07:00 · sesi Selasa 22 Des (pra-buka)_
+_Diperbarui 2026-12-22T12:12:27+07:00 · sesi Selasa 22 Des (pra-buka)_
 
-Peluang indeks naik **52%**, turun **48%** (skor −0,6 dari ±10, keyakinan 60%, 53% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **52%**, turun **48%** (skor −0,5 dari ±10, keyakinan 60%, 53% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
 - **Berita berbobot** (−2,13): Skor rata-rata −1,70 dari 36 kejadian bernilai; 18% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
@@ -19,8 +19,8 @@ Peluang indeks naik **52%**, turun **48%** (skor −0,6 dari ±10, keyakinan 60%
 | Semikonduktor (SOX) | −0,67% dari penutupan sebelumnya (10.125,62) | −0,67 | 10% | −0,34 |
 | Yield obligasi 10 tahun | 5,010% (+3,1 bp dari sesi sebelumnya) | −1,27 | 10% | −0,64 |
 | VIX (volatilitas) | 17,00 (−2,2% dari sesi sebelumnya); VXN (Nasdaq-100) 22,70 | +0,50 | 10% | +0,25 |
-| Minyak Brent | $88,40 (−1,80% dari sesi sebelumnya) | +0,90 | 5% | +0,22 |
-| Indeks dolar | +0,09% dari penutupan sebelumnya (106,25) | +0,22 | 5% | +0,06 |
+| Minyak Brent | $88,33 (−2,52% dari sesi sebelumnya) | +1,26 | 5% | +0,32 |
+| Indeks dolar | +0,09% dari penutupan sebelumnya (106,26) | +0,22 | 5% | +0,06 |
 | Tren Nasdaq 5 sesi | +7,33% dalam 5 sesi; 9,8% di bawah puncak 52 minggu | +1,50 | 5% | +0,38 |
 
 ## Level hari ini
