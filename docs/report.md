@@ -1,33 +1,33 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-22T22:45:25+07:00 · sesi Selasa 22 Des (berjalan)_
+_Diperbarui 2026-12-22T22:46:24+07:00 · sesi Selasa 22 Des (berjalan)_
 
 Peluang indeks naik **46%**, turun **54%** (skor −2,0 dari ±10, keyakinan 63%, 84% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
-**Catatan:** Ada rilis berdampak tinggi dalam 24 jam: PCE (pendapatan dan pengeluaran pribadi), PDB; Bias bearish kuat, tetapi struktur harga NQ berbalik: Harga tertolak di bearish FVG 27,814–27,820. Liquidity sweep di bawah 27,691 lalu ditolak (1 jam lalu). Skor dipangkas dari -8.1 menjadi -2.0.
+**Catatan:** Ada rilis berdampak tinggi dalam 24 jam: PCE (pendapatan dan pengeluaran pribadi), PDB; Bias bearish kuat, tetapi struktur harga NQ berbalik: Harga tertolak di bearish FVG 27,814–27,820. Liquidity sweep di bawah 27,691 lalu ditolak (1 jam lalu). Skor dipangkas dari -8.2 menjadi -2.0.
 
 ## Alasan utama
 - **Berita berbobot** (−2,86): Skor rata-rata −2,29 dari 34 kejadian bernilai; 15% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Futures Nasdaq-100** (−2,00): −1,48% dari penutupan sebelumnya (27.761,00). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
-- **Semikonduktor (SOX)** (−1,00): −5,44% dari penutupan sebelumnya (9.574,82). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
-- **Futures S&P 500** (−0,32): −0,51% dari penutupan sebelumnya (7.377,00). S&P 500 ikut melemah, jadi tekanan meluas melampaui teknologi.
+- **Futures Nasdaq-100** (−2,00): −1,60% dari penutupan sebelumnya (27.726,25). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
+- **Semikonduktor (SOX)** (−1,00): −5,27% dari penutupan sebelumnya (9.591,75). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
+- **Futures S&P 500** (−0,35): −0,57% dari penutupan sebelumnya (7.372,50). S&P 500 ikut melemah, jadi tekanan meluas melampaui teknologi.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −2,29 dari 34 kejadian bernilai; 15% bobot bullish | −1,91 | 30% | −2,86 |
-| Futures Nasdaq-100 | −1,48% dari penutupan sebelumnya (27.761,00) | −2,00 | 20% | −2,00 |
-| Futures S&P 500 | −0,51% dari penutupan sebelumnya (7.377,00) | −1,27 | 5% | −0,32 |
-| Semikonduktor (SOX) | −5,44% dari penutupan sebelumnya (9.574,82) | −2,00 | 10% | −1,00 |
+| Futures Nasdaq-100 | −1,60% dari penutupan sebelumnya (27.726,25) | −2,00 | 20% | −2,00 |
+| Futures S&P 500 | −0,57% dari penutupan sebelumnya (7.372,50) | −1,42 | 5% | −0,35 |
+| Semikonduktor (SOX) | −5,27% dari penutupan sebelumnya (9.591,75) | −2,00 | 10% | −1,00 |
 | Yield obligasi 10 tahun | 5,011% (+0,1 bp dari sesi sebelumnya) | −0,53 | 10% | −0,27 |
-| VIX (volatilitas) | 17,29 (+1,7% dari sesi sebelumnya); VXN (Nasdaq-100) 24,00 | +0,50 | 10% | +0,25 |
-| Minyak Brent | $91,29 (+0,75% dari sesi sebelumnya) | −0,38 | 5% | −0,10 |
-| Indeks dolar | −0,07% dari penutupan sebelumnya (106,08) | −0,18 | 5% | −0,04 |
-| Tren Nasdaq 5 sesi | +6,96% dalam 5 sesi; 10,9% di bawah puncak 52 minggu | +1,00 | 5% | +0,25 |
+| VIX (volatilitas) | 17,34 (+2,0% dari sesi sebelumnya); VXN (Nasdaq-100) 24,05 | +0,50 | 10% | +0,25 |
+| Minyak Brent | $91,27 (+0,73% dari sesi sebelumnya) | −0,36 | 5% | −0,09 |
+| Indeks dolar | −0,09% dari penutupan sebelumnya (106,06) | −0,22 | 5% | −0,06 |
+| Tren Nasdaq 5 sesi | +7,04% dalam 5 sesi; 10,8% di bawah puncak 52 minggu | +1,00 | 5% | +0,25 |
 
 ## Level hari ini
 Pivot 25.024; resistensi 25.167 / 25.317; support 24.875 / 24.732.
-Perkiraan pembukaan dari futures: 24.647 (−1,48%).
-Rentang wajar 1σ (VXN): 24.639 sampai 25.396.
+Perkiraan pembukaan dari futures: 24.617 (−1,60%).
+Rentang wajar 1σ (VXN): 24.638 sampai 25.396.
 
 ## Berita paling berdampak
 - **−4,8** Oil prices jump 3% on escalating Middle East attacks (Reuters). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
