@@ -1,5 +1,5 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-22T10:25:28+07:00 · sesi Selasa 22 Des (pra-buka)_
+_Diperbarui 2026-12-22T10:26:28+07:00 · sesi Selasa 22 Des (pra-buka)_
 
 Peluang indeks naik **41%**, turun **59%** (skor −3,2 dari ±10, keyakinan 71%, 62% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
@@ -8,30 +8,30 @@ Peluang indeks naik **41%**, turun **59%** (skor −3,2 dari ±10, keyakinan 71%
 - **Yield obligasi 10 tahun** (−0,64): 5,010% (+3,1 bp dari sesi sebelumnya). Yield naik atau berada di level tinggi, sehingga nilai kini laba teknologi tertekan.
 - **Tren Nasdaq 5 sesi** (+0,38): +7,33% dalam 5 sesi; 9,8% di bawah puncak 52 minggu. Indeks menguat selama lima sesi terakhir, dan momentum beli cenderung berlanjut.
 - **Semikonduktor (SOX)** (−0,34): −0,67% dari penutupan sebelumnya (10.125,62). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
-- **Minyak Brent** (+0,30): $88,40 (−2,44% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
+- **Minyak Brent** (+0,31): $88,39 (−2,45% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −1,72 dari 36 kejadian bernilai; 18% bobot bullish | −1,44 | 30% | −2,16 |
-| Futures Nasdaq-100 | −0,08% dari penutupan sebelumnya (28.155,75) | −0,16 | 20% | −0,16 |
-| Futures S&P 500 | +0,12% dari penutupan sebelumnya (7.423,75) | +0,30 | 5% | +0,07 |
+| Futures Nasdaq-100 | −0,07% dari penutupan sebelumnya (28.157,50) | −0,14 | 20% | −0,14 |
+| Futures S&P 500 | +0,12% dari penutupan sebelumnya (7.424,00) | +0,30 | 5% | +0,07 |
 | Semikonduktor (SOX) | −0,67% dari penutupan sebelumnya (10.125,62) | −0,67 | 10% | −0,34 |
 | Yield obligasi 10 tahun | 5,010% (+3,1 bp dari sesi sebelumnya) | −1,27 | 10% | −0,64 |
 | VIX (volatilitas) | 17,00 (−2,2% dari sesi sebelumnya); VXN (Nasdaq-100) 22,70 | +0,50 | 10% | +0,25 |
-| Minyak Brent | $88,40 (−2,44% dari sesi sebelumnya) | +1,22 | 5% | +0,30 |
+| Minyak Brent | $88,39 (−2,45% dari sesi sebelumnya) | +1,23 | 5% | +0,31 |
 | Indeks dolar | +0,11% dari penutupan sebelumnya (106,27) | +0,27 | 5% | +0,07 |
 | Tren Nasdaq 5 sesi | +7,33% dalam 5 sesi; 9,8% di bawah puncak 52 minggu | +1,50 | 5% | +0,38 |
 
 ## Level hari ini
 Pivot 25.024; resistensi 25.167 / 25.317; support 24.875 / 24.732.
-Perkiraan pembukaan dari futures: 24.997 (−0,08%).
+Perkiraan pembukaan dari futures: 25.000 (−0,07%).
 Rentang wajar 1σ (VXN): 24.660 sampai 25.375.
 
 ## Berita paling berdampak
 - **−2,1** US Congress passes AI chip export restrictions in wake of Nvidia scandal (BBC). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−2,1** EU Expresses Dismay Over US Chip Curb Vote, Vows to Seeks Relief (Bloomberg.com). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
-- **−2,1** House passes bill to tighten AI export controls in aftermath of Nvidia hearings (AP News). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
+- **−2,0** House passes bill to tighten AI export controls in aftermath of Nvidia hearings (AP News). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,6** China accuses US of 'abusing export controls' in response to new chip restrictions (Yahoo Finance). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,6** House unanimously passes export control legislation after Nvidia hearings, bill heads to Trump's desk (Yahoo Finance). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,6** PRE-MARKET CHINESE STOCKS NEWS: S House unanimously voted to advance a package of advanced AI chip export control bills in an attempt to limit China’s access to the technology (Newsquawk). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
