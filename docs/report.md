@@ -1,5 +1,5 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-24T01:23:17+07:00 · sesi Rabu 23 Des (berjalan)_
+_Diperbarui 2026-12-24T01:24:16+07:00 · sesi Rabu 23 Des (berjalan)_
 
 Peluang indeks naik **46%**, turun **54%** (skor −2,0 dari ±10, keyakinan 62%, 50% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
@@ -7,27 +7,27 @@ Peluang indeks naik **46%**, turun **54%** (skor −2,0 dari ±10, keyakinan 62%
 
 ## Alasan utama
 - **Berita berbobot** (−2,73): Skor rata-rata −2,19 dari 41 kejadian bernilai; 10% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Futures Nasdaq-100** (+1,46): +0,73% dari penutupan sebelumnya (28.016,25). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
-- **Semikonduktor (SOX)** (−1,00): −4,22% dari penutupan sebelumnya (9.698,23). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
+- **Futures Nasdaq-100** (+1,50): +0,75% dari penutupan sebelumnya (28.023,75). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Semikonduktor (SOX)** (−1,00): −4,22% dari penutupan sebelumnya (9.698,57). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
 - **Yield obligasi 10 tahun** (−0,53): 5,032% (+2,2 bp dari sesi sebelumnya). Yield naik atau berada di level tinggi, sehingga nilai kini laba teknologi tertekan.
-- **Minyak Brent** (+0,38): $88,64 (−5,60% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
+- **Minyak Brent** (+0,38): $88,61 (−5,63% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −2,19 dari 41 kejadian bernilai; 10% bobot bullish | −1,82 | 30% | −2,73 |
-| Futures Nasdaq-100 | +0,73% dari penutupan sebelumnya (28.016,25) | +1,46 | 20% | +1,46 |
-| Futures S&P 500 | +0,44% dari penutupan sebelumnya (7.416,00) | +1,10 | 5% | +0,28 |
-| Semikonduktor (SOX) | −4,22% dari penutupan sebelumnya (9.698,23) | −2,00 | 10% | −1,00 |
+| Futures Nasdaq-100 | +0,75% dari penutupan sebelumnya (28.023,75) | +1,50 | 20% | +1,50 |
+| Futures S&P 500 | +0,46% dari penutupan sebelumnya (7.417,25) | +1,15 | 5% | +0,29 |
+| Semikonduktor (SOX) | −4,22% dari penutupan sebelumnya (9.698,57) | −2,00 | 10% | −1,00 |
 | Yield obligasi 10 tahun | 5,032% (+2,2 bp dari sesi sebelumnya) | −1,05 | 10% | −0,53 |
 | VIX (volatilitas) | 16,14 (−5,1% dari sesi sebelumnya); VXN (Nasdaq-100) 21,72 | +0,50 | 10% | +0,25 |
-| Minyak Brent | $88,64 (−5,60% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
-| Indeks dolar | +0,16% dari penutupan sebelumnya (106,33) | +0,40 | 5% | +0,10 |
-| Tren Nasdaq 5 sesi | +7,86% dalam 5 sesi; 10,1% di bawah puncak 52 minggu | +1,00 | 5% | +0,25 |
+| Minyak Brent | $88,61 (−5,63% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
+| Indeks dolar | +0,17% dari penutupan sebelumnya (106,34) | +0,42 | 5% | +0,11 |
+| Tren Nasdaq 5 sesi | +7,88% dalam 5 sesi; 10,1% di bawah puncak 52 minggu | +1,00 | 5% | +0,25 |
 
 ## Level hari ini
 Pivot 25.024; resistensi 25.167 / 25.317; support 24.875 / 24.732.
-Perkiraan pembukaan dari futures: 25.200 (+0,73%).
+Perkiraan pembukaan dari futures: 25.205 (+0,75%).
 Rentang wajar 1σ (VXN): 24.675 sampai 25.360.
 
 ## Berita paling berdampak
@@ -40,7 +40,7 @@ Rentang wajar 1σ (VXN): 24.675 sampai 25.360.
 - **−1,7** Trump warns proposed US chip export curbs to China could trigger large-scale trade war (ANI News). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,7** New AI Chip Curbs Expose the Strategic Folly of Trump’s Tariffs (Bloomberg.com). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,7** What We're Watching: China retaliates against US chip export controls, SpaceX catches rocket, & More (GZERO Media). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
-- **−1,7** Trupanion (TRUP) Stock Could Be Overvalued Following Its 70% Five Year Slump (Yahoo Finance). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
+- **−1,6** Trupanion (TRUP) Stock Could Be Overvalued Following Its 70% Five Year Slump (Yahoo Finance). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,6** US stocks end lower as Nvidia sinks 4.6%; chip curbs and oil price rattle markets (MSN). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,6** Trump says, 'We'll see' when asked if he will sign AI chips export control bill (Reuters). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 
