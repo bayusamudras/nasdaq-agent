@@ -1,5 +1,5 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-23T07:20:59+07:00 · sesi Rabu 23 Des (pra-buka)_
+_Diperbarui 2026-12-23T07:21:59+07:00 · sesi Rabu 23 Des (pra-buka)_
 
 Peluang indeks naik **46%**, turun **54%** (skor −2,0 dari ±10, keyakinan 63%, 85% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
@@ -7,14 +7,14 @@ Peluang indeks naik **46%**, turun **54%** (skor −2,0 dari ±10, keyakinan 63%
 
 ## Alasan utama
 - **Berita berbobot** (−2,70): Skor rata-rata −2,16 dari 38 kejadian bernilai; 15% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Futures Nasdaq-100** (−2,00): −1,16% dari penutupan sebelumnya (27.852,00). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
+- **Futures Nasdaq-100** (−2,00): −1,15% dari penutupan sebelumnya (27.852,75). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
 - **Semikonduktor (SOX)** (−1,00): −4,57% dari penutupan sebelumnya (9.662,64). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −2,16 dari 38 kejadian bernilai; 15% bobot bullish | −1,80 | 30% | −2,70 |
-| Futures Nasdaq-100 | −1,16% dari penutupan sebelumnya (27.852,00) | −2,00 | 20% | −2,00 |
+| Futures Nasdaq-100 | −1,15% dari penutupan sebelumnya (27.852,75) | −2,00 | 20% | −2,00 |
 | Futures S&P 500 | −0,34% dari penutupan sebelumnya (7.389,75) | −0,85 | 5% | −0,21 |
 | Semikonduktor (SOX) | −4,57% dari penutupan sebelumnya (9.662,64) | −2,00 | 10% | −1,00 |
 | Yield obligasi 10 tahun | 5,011% (+0,1 bp dari sesi sebelumnya) | −0,53 | 10% | −0,27 |
@@ -25,7 +25,7 @@ Peluang indeks naik **46%**, turun **54%** (skor −2,0 dari ±10, keyakinan 63%
 
 ## Level hari ini
 Pivot 24.700; resistensi 24.840 / 24.934; support 24.606 / 24.466.
-Perkiraan pembukaan dari futures: 24.459 (−1,16%).
+Perkiraan pembukaan dari futures: 24.461 (−1,15%).
 Rentang wajar 1σ (VXN): 24.392 sampai 25.100.
 
 ## Berita paling berdampak
