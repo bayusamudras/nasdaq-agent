@@ -1,33 +1,33 @@
 # Bias Nasdaq: BEARISH
-_Diperbarui 2026-12-23T13:50:09+07:00 · sesi Rabu 23 Des (pra-buka)_
+_Diperbarui 2026-12-23T13:51:09+07:00 · sesi Rabu 23 Des (pra-buka)_
 
 Peluang indeks naik **28%**, turun **72%** (skor −6,8 dari ±10, keyakinan 69%, 75% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 **Catatan:** Ada rilis berdampak tinggi dalam 24 jam: PCE (pendapatan dan pengeluaran pribadi), PDB
 
 ## Alasan utama
-- **Berita berbobot** (−2,66): Skor rata-rata −2,13 dari 44 kejadian bernilai; 15% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Futures Nasdaq-100** (−1,02): −0,51% dari penutupan sebelumnya (27.672,75). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
+- **Berita berbobot** (−2,72): Skor rata-rata −2,18 dari 41 kejadian bernilai; 15% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
 - **Semikonduktor (SOX)** (−1,00): −5,22% dari penutupan sebelumnya (9.662,64). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
+- **Futures Nasdaq-100** (−0,98): −0,49% dari penutupan sebelumnya (27.679,50). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
 - **Yield obligasi 10 tahun** (−0,65): 5,011% (+3,2 bp dari sesi sebelumnya). Yield naik atau berada di level tinggi, sehingga nilai kini laba teknologi tertekan.
 - **Minyak Brent** (+0,38): $90,30 (−3,83% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −2,13 dari 44 kejadian bernilai; 15% bobot bullish | −1,77 | 30% | −2,66 |
-| Futures Nasdaq-100 | −0,51% dari penutupan sebelumnya (27.672,75) | −1,02 | 20% | −1,02 |
-| Futures S&P 500 | −0,25% dari penutupan sebelumnya (7.365,00) | −0,62 | 5% | −0,15 |
+| Berita berbobot | skor rata-rata −2,18 dari 41 kejadian bernilai; 15% bobot bullish | −1,81 | 30% | −2,72 |
+| Futures Nasdaq-100 | −0,49% dari penutupan sebelumnya (27.679,50) | −0,98 | 20% | −0,98 |
+| Futures S&P 500 | −0,25% dari penutupan sebelumnya (7.365,25) | −0,62 | 5% | −0,15 |
 | Semikonduktor (SOX) | −5,22% dari penutupan sebelumnya (9.662,64) | −2,00 | 10% | −1,00 |
 | Yield obligasi 10 tahun | 5,011% (+3,2 bp dari sesi sebelumnya) | −1,30 | 10% | −0,65 |
 | VIX (volatilitas) | 17,35 (−0,2% dari sesi sebelumnya); VXN (Nasdaq-100) 23,72 | +0,50 | 10% | +0,25 |
 | Minyak Brent | $90,30 (−3,83% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
-| Indeks dolar | +0,15% dari penutupan sebelumnya (106,31) | +0,37 | 5% | +0,09 |
+| Indeks dolar | +0,15% dari penutupan sebelumnya (106,32) | +0,37 | 5% | +0,09 |
 | Tren Nasdaq 5 sesi | +7,33% dalam 5 sesi; 9,8% di bawah puncak 52 minggu | +1,50 | 5% | +0,38 |
 
 ## Level hari ini
 Pivot 25.024; resistensi 25.167 / 25.317; support 24.875 / 24.732.
-Perkiraan pembukaan dari futures: 24.890 (−0,51%).
+Perkiraan pembukaan dari futures: 24.895 (−0,49%).
 Rentang wajar 1σ (VXN): 24.643 sampai 25.391.
 
 ## Berita paling berdampak
@@ -36,13 +36,13 @@ Rentang wajar 1σ (VXN): 24.643 sampai 25.391.
 - **−2,2** New US Chip Curbs Undercut Trade Truce, Daring China to Hit Back (Bloomberg.com). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **+1,9** Oil prices fall after Trump says no immediate plan on Iran (Reuters). Minyak lebih murah dan risiko Timur Tengah yang mereda meredakan inflasi, membuka ruang bagi Fed, dan menaikkan selera risiko.
 - **−1,7** Congress passes tougher chip export controls (Morning Brew). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
-- **−1,6** U.S. Congress Semiconductor Export Controls Spark Pushback From EU, Japan and China (조선일보). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,6** China semiconductor body urges retaliatory measures against US chip curbs, warns of supply chain shock (ANI News). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,6** Dow Jones Futures: Market Falls From Key Levels As Nvidia, Anthropic, AI Stocks Tumble; Fed Inflation Data Due (Investor's Business Daily). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,6** U.S. Semiconductor Export Controls and NVIDIA Credit Downgrade Push New York Stocks Down (조선일보). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,4** Chip stocks tumble as Washington moves to tighten AI export controls (Yahoo Finance UK). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,4** China Semiconductor Industry Association Calls for Countermeasures, Urges Review of Tariffs on U.S. Chip Imports (BigGo Finance). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
-- **−1,4** Trump signals hesitation over signing chip export control bill (Yahoo Finance). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
+- **−1,4** US stocks fall as chip export controls, Nvidia downgrade hit tech sector (China Labour Bulletin). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
+- **−1,3** China chip industry body urges strong countermeasures against US export control bill (Global Times). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 
 ## Kalender risiko
 - 2026-12-23: PCE (pendapatan dan pengeluaran pribadi) (tinggi)
