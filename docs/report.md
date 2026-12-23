@@ -1,33 +1,33 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-23T23:02:54+07:00 · sesi Rabu 23 Des (berjalan)_
+_Diperbarui 2026-12-23T23:04:07+07:00 · sesi Rabu 23 Des (berjalan)_
 
 Peluang indeks naik **46%**, turun **54%** (skor −2,0 dari ±10, keyakinan 62%, 50% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 **Catatan:** Bias bearish kuat, tetapi struktur harga NQ berbalik: Liquidity sweep di atas 27,976 lalu ditolak (1 jam lalu). Harga tertahan di bullish FVG 27,705–27,771. Skor dipangkas dari -7.5 menjadi -2.0.
 
 ## Alasan utama
-- **Berita berbobot** (−3,00): Skor rata-rata −2,44 dari 38 kejadian bernilai; 7% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Semikonduktor (SOX)** (−1,00): −5,12% dari penutupan sebelumnya (9.607,12). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
-- **Futures Nasdaq-100** (+0,84): +0,42% dari penutupan sebelumnya (27.932,50). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
-- **Yield obligasi 10 tahun** (−0,43): 5,024% (+1,4 bp dari sesi sebelumnya). Yield naik atau berada di level tinggi, sehingga nilai kini laba teknologi tertekan.
-- **Minyak Brent** (+0,38): $88,15 (−6,12% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
+- **Berita berbobot** (−2,92): Skor rata-rata −2,34 dari 38 kejadian bernilai; 10% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Semikonduktor (SOX)** (−1,00): −5,10% dari penutupan sebelumnya (9.608,92). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
+- **Futures Nasdaq-100** (+0,68): +0,34% dari penutupan sebelumnya (27.909,00). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Yield obligasi 10 tahun** (−0,40): 5,022% (+1,2 bp dari sesi sebelumnya). Yield naik atau berada di level tinggi, sehingga nilai kini laba teknologi tertekan.
+- **Minyak Brent** (+0,38): $88,18 (−6,09% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −2,44 dari 38 kejadian bernilai; 7% bobot bullish | −2,00 | 30% | −3,00 |
-| Futures Nasdaq-100 | +0,42% dari penutupan sebelumnya (27.932,50) | +0,84 | 20% | +0,84 |
-| Futures S&P 500 | +0,16% dari penutupan sebelumnya (7.395,25) | +0,40 | 5% | +0,10 |
-| Semikonduktor (SOX) | −5,12% dari penutupan sebelumnya (9.607,12) | −2,00 | 10% | −1,00 |
-| Yield obligasi 10 tahun | 5,024% (+1,4 bp dari sesi sebelumnya) | −0,85 | 10% | −0,43 |
-| VIX (volatilitas) | 16,69 (−1,8% dari sesi sebelumnya); VXN (Nasdaq-100) 22,70 | +0,50 | 10% | +0,25 |
-| Minyak Brent | $88,15 (−6,12% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
-| Indeks dolar | +0,26% dari penutupan sebelumnya (106,43) | +0,65 | 5% | +0,16 |
-| Tren Nasdaq 5 sesi | +7,31% dalam 5 sesi; 10,6% di bawah puncak 52 minggu | +1,00 | 5% | +0,25 |
+| Berita berbobot | skor rata-rata −2,34 dari 38 kejadian bernilai; 10% bobot bullish | −1,95 | 30% | −2,92 |
+| Futures Nasdaq-100 | +0,34% dari penutupan sebelumnya (27.909,00) | +0,68 | 20% | +0,68 |
+| Futures S&P 500 | +0,10% dari penutupan sebelumnya (7.390,75) | +0,25 | 5% | +0,06 |
+| Semikonduktor (SOX) | −5,10% dari penutupan sebelumnya (9.608,92) | −2,00 | 10% | −1,00 |
+| Yield obligasi 10 tahun | 5,022% (+1,2 bp dari sesi sebelumnya) | −0,80 | 10% | −0,40 |
+| VIX (volatilitas) | 16,75 (−1,5% dari sesi sebelumnya); VXN (Nasdaq-100) 22,70 | +0,50 | 10% | +0,25 |
+| Minyak Brent | $88,18 (−6,09% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
+| Indeks dolar | +0,25% dari penutupan sebelumnya (106,43) | +0,62 | 5% | +0,15 |
+| Tren Nasdaq 5 sesi | +7,27% dalam 5 sesi; 10,6% di bawah puncak 52 minggu | +1,00 | 5% | +0,25 |
 
 ## Level hari ini
 Pivot 25.024; resistensi 25.167 / 25.317; support 24.875 / 24.732.
-Perkiraan pembukaan dari futures: 25.122 (+0,42%).
+Perkiraan pembukaan dari futures: 25.102 (+0,34%).
 Rentang wajar 1σ (VXN): 24.660 sampai 25.375.
 
 ## Berita paling berdampak
