@@ -1,31 +1,31 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-24T03:33:34+07:00 · sesi Rabu 23 Des (berjalan)_
+_Diperbarui 2026-12-24T03:34:34+07:00 · sesi Rabu 23 Des (berjalan)_
 
-Peluang indeks naik **42%**, turun **57%** (skor −2,9 dari ±10, keyakinan 65%, 50% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **42%**, turun **58%** (skor −2,9 dari ±10, keyakinan 65%, 50% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
-- **Berita berbobot** (−2,76): Skor rata-rata −2,21 dari 36 kejadian bernilai; 10% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Futures Nasdaq-100** (+1,96): +0,98% dari penutupan sebelumnya (28.086,75). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
-- **Semikonduktor (SOX)** (−1,00): −3,61% dari penutupan sebelumnya (9.760,44). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
+- **Berita berbobot** (−2,81): Skor rata-rata −2,25 dari 38 kejadian bernilai; 11% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Futures Nasdaq-100** (+1,98): +0,99% dari penutupan sebelumnya (28.090,50). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Semikonduktor (SOX)** (−1,00): −3,54% dari penutupan sebelumnya (9.767,41). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
 - **Yield obligasi 10 tahun** (−0,47): 5,028% (+1,8 bp dari sesi sebelumnya). Yield naik atau berada di level tinggi, sehingga nilai kini laba teknologi tertekan.
-- **Futures S&P 500** (+0,39): +0,63% dari penutupan sebelumnya (7.429,75). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
+- **Futures S&P 500** (+0,39): +0,63% dari penutupan sebelumnya (7.430,25). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −2,21 dari 36 kejadian bernilai; 10% bobot bullish | −1,84 | 30% | −2,76 |
-| Futures Nasdaq-100 | +0,98% dari penutupan sebelumnya (28.086,75) | +1,96 | 20% | +1,96 |
-| Futures S&P 500 | +0,63% dari penutupan sebelumnya (7.429,75) | +1,57 | 5% | +0,39 |
-| Semikonduktor (SOX) | −3,61% dari penutupan sebelumnya (9.760,44) | −2,00 | 10% | −1,00 |
+| Berita berbobot | skor rata-rata −2,25 dari 38 kejadian bernilai; 11% bobot bullish | −1,87 | 30% | −2,81 |
+| Futures Nasdaq-100 | +0,99% dari penutupan sebelumnya (28.090,50) | +1,98 | 20% | +1,98 |
+| Futures S&P 500 | +0,63% dari penutupan sebelumnya (7.430,25) | +1,57 | 5% | +0,39 |
+| Semikonduktor (SOX) | −3,54% dari penutupan sebelumnya (9.767,41) | −2,00 | 10% | −1,00 |
 | Yield obligasi 10 tahun | 5,028% (+1,8 bp dari sesi sebelumnya) | −0,95 | 10% | −0,47 |
-| VIX (volatilitas) | 15,83 (−6,9% dari sesi sebelumnya); VXN (Nasdaq-100) 21,58 | +0,50 | 10% | +0,25 |
-| Minyak Brent | $88,59 (−5,65% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
+| VIX (volatilitas) | 15,86 (−6,7% dari sesi sebelumnya); VXN (Nasdaq-100) 21,58 | +0,50 | 10% | +0,25 |
+| Minyak Brent | $88,60 (−5,64% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
 | Indeks dolar | +0,17% dari penutupan sebelumnya (106,34) | +0,42 | 5% | +0,11 |
-| Tren Nasdaq 5 sesi | +8,05% dalam 5 sesi; 9,9% di bawah puncak 52 minggu | +1,50 | 5% | +0,38 |
+| Tren Nasdaq 5 sesi | +8,08% dalam 5 sesi; 9,9% di bawah puncak 52 minggu | +1,50 | 5% | +0,38 |
 
 ## Level hari ini
 Pivot 25.024; resistensi 25.167 / 25.317; support 24.875 / 24.732.
-Perkiraan pembukaan dari futures: 25.262 (+0,98%).
+Perkiraan pembukaan dari futures: 25.265 (+0,99%).
 Rentang wajar 1σ (VXN): 24.677 sampai 25.357.
 
 ## Berita paling berdampak
@@ -36,11 +36,11 @@ Rentang wajar 1σ (VXN): 24.677 sampai 25.357.
 - **−1,7** Treasury Yields Rise After Hotter-than-expected PCE Reading (Briefs Finance). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−1,6** Exclusive | Trump Says Bill Restricting Chip Exports to China Will Likely Cause Trade War, Drive Stock Prices Down (WSJ). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,5** Nvidia Fell 4.6% and AMD Dropped 5.8%. Should Investors Buy the AI Chip Sell-Off Heading Into 2027? (24/7 Wall St.). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
+- **−1,5** Trump warns proposed US chip export curbs to China could trigger large-scale trade war (ANI News). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,4** New AI Chip Curbs Expose the Strategic Folly of Trump’s Tariffs (Bloomberg.com). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,4** What We're Watching: China retaliates against US chip export controls, SpaceX catches rocket, & More (GZERO Media). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,4** Trupanion (TRUP) Stock Could Be Overvalued Following Its 70% Five Year Slump (Yahoo Finance). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
-- **−1,4** US stocks end lower as Nvidia sinks 4.6%; chip curbs and oil price rattle markets (MSN). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
-- **−1,3** Beyond Nvidia, Mizuho Favors These 3 Chip Stocks amid Export Sell-Off (TipRanks). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
+- **−1,4** U.S. Tightens Semiconductor Export Controls on China, Prompting Retaliation Warnings and Allied Pushback (조선일보). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 
 ## Kalender risiko
 - 2026-12-23: PCE (pendapatan dan pengeluaran pribadi) (tinggi)
