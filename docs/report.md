@@ -1,32 +1,32 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-23T09:05:01+07:00 · sesi Rabu 23 Des (pra-buka)_
+_Diperbarui 2026-12-23T09:06:01+07:00 · sesi Rabu 23 Des (pra-buka)_
 
 Peluang indeks naik **46%**, turun **54%** (skor −2,0 dari ±10, keyakinan 61%, 79% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
-**Catatan:** Ada rilis berdampak tinggi dalam 24 jam: PCE (pendapatan dan pengeluaran pribadi), PDB; Bias bearish kuat, tetapi struktur harga NQ berbalik: Harga tertahan di bullish FVG 27,687–27,728. Skor dipangkas dari -7.3 menjadi -2.0.
+**Catatan:** Ada rilis berdampak tinggi dalam 24 jam: PCE (pendapatan dan pengeluaran pribadi), PDB; Bias bearish kuat, tetapi struktur harga NQ berbalik: Harga tertahan di bullish FVG 27,687–27,728. Skor dipangkas dari -7.0 menjadi -2.0.
 
 ## Alasan utama
-- **Berita berbobot** (−2,89): Skor rata-rata −2,32 dari 41 kejadian bernilai; 13% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Berita berbobot** (−2,60): Skor rata-rata −2,07 dari 41 kejadian bernilai; 18% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
 - **Semikonduktor (SOX)** (−1,00): −4,57% dari penutupan sebelumnya (9.662,64). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
-- **Futures Nasdaq-100** (−0,64): −0,32% dari penutupan sebelumnya (27.726,00). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
-- **Minyak Brent** (+0,38): $90,98 (−3,11% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
+- **Futures Nasdaq-100** (−0,60): −0,30% dari penutupan sebelumnya (27.731,50). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
+- **Minyak Brent** (+0,38): $90,96 (−3,13% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −2,32 dari 41 kejadian bernilai; 13% bobot bullish | −1,93 | 30% | −2,89 |
-| Futures Nasdaq-100 | −0,32% dari penutupan sebelumnya (27.726,00) | −0,64 | 20% | −0,64 |
-| Futures S&P 500 | −0,14% dari penutupan sebelumnya (7.373,25) | −0,35 | 5% | −0,09 |
+| Berita berbobot | skor rata-rata −2,07 dari 41 kejadian bernilai; 18% bobot bullish | −1,73 | 30% | −2,60 |
+| Futures Nasdaq-100 | −0,30% dari penutupan sebelumnya (27.731,50) | −0,60 | 20% | −0,60 |
+| Futures S&P 500 | −0,13% dari penutupan sebelumnya (7.374,25) | −0,33 | 5% | −0,08 |
 | Semikonduktor (SOX) | −4,57% dari penutupan sebelumnya (9.662,64) | −2,00 | 10% | −1,00 |
 | Yield obligasi 10 tahun | 5,011% (+0,1 bp dari sesi sebelumnya) | −0,53 | 10% | −0,27 |
 | VIX (volatilitas) | 17,35 (+2,1% dari sesi sebelumnya); VXN (Nasdaq-100) 23,72 | +0,50 | 10% | +0,25 |
-| Minyak Brent | $90,98 (−3,11% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
+| Minyak Brent | $90,96 (−3,13% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
 | Indeks dolar | +0,01% dari penutupan sebelumnya (106,17) | +0,02 | 5% | +0,01 |
 | Tren Nasdaq 5 sesi | +7,10% dalam 5 sesi; 10,7% di bawah puncak 52 minggu | +1,00 | 5% | +0,25 |
 
 ## Level hari ini
 Pivot 24.700; resistensi 24.840 / 24.934; support 24.606 / 24.466.
-Perkiraan pembukaan dari futures: 24.667 (−0,32%).
+Perkiraan pembukaan dari futures: 24.672 (−0,30%).
 Rentang wajar 1σ (VXN): 24.376 sampai 25.116.
 
 ## Berita paling berdampak
@@ -34,6 +34,7 @@ Rentang wajar 1σ (VXN): 24.376 sampai 25.116.
 - **−3,2** Trump Balks at AI Chip Export Control Bill, Fears Chip Stock Selloff, Says Only "We'll See" (BigGo Finance). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−2,5** New US Chip Curbs Undercut Trade Truce, Daring China to Hit Back (Bloomberg.com). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−2,1** U.S. Semiconductor Export Controls and NVIDIA Credit Downgrade Push New York Stocks Down (조선일보). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
+- **+2,0** Oil prices fall slightly after Trump says no Iran attack plan (Reuters). Minyak lebih murah dan risiko Timur Tengah yang mereda meredakan inflasi, membuka ruang bagi Fed, dan menaikkan selera risiko.
 - **−1,9** US stocks fall as chip export controls, Nvidia downgrade hit tech sector (China Labour Bulletin). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,7** Semiconductor Export Control Bill Passes, Nvidia Credit Rating Downgraded; New York Stocks Turn Lower After Five Sessions (BigGo Finance). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,6** Oil prices up more than 3% on escalating Middle East attacks (Reuters). Eskalasi militer mendorong harga minyak dan memicu lari ke aset aman, sehingga saham bervaluasi tinggi tertekan.
@@ -41,7 +42,6 @@ Rentang wajar 1σ (VXN): 24.376 sampai 25.116.
 - **−1,5** Stock Market Today, Dec. 22: AI Stocks Tumble as Congress Passes Sweeping China Chip Restrictions (Nasdaq). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,4** ‘Unnecessary and Unwise’: China, Europe and Japan Blast U.S. Chip Curbs (The New York Times). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,4** ‘Disappointed So Far’: Trump Sours on Fed Chair Kevin Warsh, His Own Pick, After Second Rate Hike (Benzinga). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
-- **−1,2** Why Mineralys Stock Stumbled Today After Soaring on Monday (Nasdaq). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 
 ## Kalender risiko
 - 2026-12-23: PCE (pendapatan dan pengeluaran pribadi) (tinggi)
