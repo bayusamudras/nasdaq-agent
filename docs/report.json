@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated_at": "2026-12-23T23:09:08+07:00",
+ "generated_at": "2026-12-23T23:10:08+07:00",
  "session": {
   "date": "2026-12-23",
   "phase": "berjalan",
@@ -17,23 +17,23 @@
   "factors_available": 9,
   "factors_total": 9,
   "warnings": [
-   "Bias bearish kuat, tetapi struktur harga NQ berbalik: Liquidity sweep di atas 27,976 lalu ditolak (1 jam lalu). Harga tertahan di bullish FVG 27,705–27,771. Skor dipangkas dari -7.7 menjadi -2.0."
+   "Bias bearish kuat, tetapi struktur harga NQ berbalik: Liquidity sweep di atas 27,976 lalu ditolak (2 jam lalu). Harga tertahan di bullish FVG 27,705–27,771. Skor dipangkas dari -7.7 menjadi -2.0."
   ],
   "breaker": {
    "active": true,
-   "raw_score": -7.73,
+   "raw_score": -7.7,
    "side": "bearish_dibatalkan",
-   "reason": "Bias bearish kuat, tetapi struktur harga NQ berbalik: Liquidity sweep di atas 27,976 lalu ditolak (1 jam lalu). Harga tertahan di bullish FVG 27,705–27,771."
+   "reason": "Bias bearish kuat, tetapi struktur harga NQ berbalik: Liquidity sweep di atas 27,976 lalu ditolak (2 jam lalu). Harga tertahan di bullish FVG 27,705–27,771."
   },
-  "base_score": -2.73,
+  "base_score": -2.7,
   "fed_overlay": -5.0,
-  "pre_gate_score": -7.73,
+  "pre_gate_score": -7.7,
   "gates": [
    {
     "key": "validator",
     "name": "Validator makro (yield dan dolar)",
     "active": false,
-    "detail": "Yield 10 tahun +0,28%, DXY +0,24%",
+    "detail": "Yield 10 tahun +0,28%, DXY +0,26%",
     "effect": null
    },
    {
@@ -46,7 +46,7 @@
   ],
   "calibrated": false,
   "avg_score": -2.338,
-  "total": -42.23,
+  "total": -42.18,
   "scored_items": 35
  },
  "factors": [
@@ -66,13 +66,13 @@
    "key": "nq_fut",
    "name": "Futures Nasdaq-100",
    "weight": 20,
-   "signal": 0.56,
-   "detail": "+0,28% dari penutupan sebelumnya (27.892,25)",
+   "signal": 0.58,
+   "detail": "+0,29% dari penutupan sebelumnya (27.894,50)",
    "what": "Penanda terdekat arah pembukaan sesi AS. Diperdagangkan hampir 24 jam sehingga bereaksi lebih dulu pada berita.",
    "why_bear": "Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.",
    "why_bull": "Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.",
    "note": null,
-   "contribution": 0.56
+   "contribution": 0.58
   },
   {
    "key": "es_fut",
@@ -91,7 +91,7 @@
    "name": "Semikonduktor (SOX)",
    "weight": 10,
    "signal": -2.0,
-   "detail": "−4,93% dari penutupan sebelumnya (9.626,84)",
+   "detail": "−4,89% dari penutupan sebelumnya (9.630,42)",
    "what": "Chip adalah penggerak terbesar Nasdaq. Arah SOX sering menentukan arah indeks.",
    "why_bear": "Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.",
    "why_bull": "Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.",
@@ -115,7 +115,7 @@
    "name": "VIX (volatilitas)",
    "weight": 10,
    "signal": 0.5,
-   "detail": "16,74 (−1,5% dari sesi sebelumnya); VXN (Nasdaq-100) 22,66",
+   "detail": "16,76 (−1,4% dari sesi sebelumnya); VXN (Nasdaq-100) 22,66",
    "what": "Mengukur ketakutan pasar. VIX tinggi atau melonjak berarti investor membayar mahal untuk perlindungan, umumnya tanda risk-off.",
    "why_bear": "Volatilitas tinggi atau naik, tanda investor membeli perlindungan.",
    "why_bull": "Volatilitas rendah atau turun, tanda investor tenang dan berani mengambil risiko.",
@@ -127,7 +127,7 @@
    "name": "Minyak Brent",
    "weight": 5,
    "signal": 1.5,
-   "detail": "$88,16 (−6,11% dari sesi sebelumnya)",
+   "detail": "$88,19 (−6,08% dari sesi sebelumnya)",
    "what": "Minyak mahal menaikkan inflasi dan menahan Fed melonggarkan. Minyak turun meredakan tekanan itu.",
    "why_bear": "Minyak tinggi atau naik, memperbesar tekanan inflasi dan suku bunga.",
    "why_bull": "Minyak turun, meredakan tekanan inflasi dan suku bunga.",
@@ -138,20 +138,20 @@
    "key": "dxy",
    "name": "Indeks dolar",
    "weight": 5,
-   "signal": 0.6,
-   "detail": "+0,24% dari penutupan sebelumnya (106,42)",
+   "signal": 0.65,
+   "detail": "+0,26% dari penutupan sebelumnya (106,43)",
    "what": "Dolar kuat mengetatkan kondisi keuangan global dan menekan laba perusahaan multinasional.",
    "why_bear": "Dolar menguat, mengetatkan kondisi keuangan dan menekan laba multinasional.",
    "why_bull": "Dolar melemah, melonggarkan kondisi keuangan global.",
    "note": null,
-   "contribution": 0.15
+   "contribution": 0.16
   },
   {
    "key": "trend",
    "name": "Tren Nasdaq 5 sesi",
    "weight": 5,
    "signal": 1.0,
-   "detail": "+7,33% dalam 5 sesi; 10,5% di bawah puncak 52 minggu",
+   "detail": "+7,34% dalam 5 sesi; 10,5% di bawah puncak 52 minggu",
    "what": "Momentum jangka pendek. Tren turun cenderung berlanjut beberapa hari, dan jarak dari puncak menunjukkan seberapa dalam koreksinya.",
    "why_bear": "Indeks melemah selama lima sesi terakhir, dan momentum jual cenderung berlanjut.",
    "why_bull": "Indeks menguat selama lima sesi terakhir, dan momentum beli cenderung berlanjut.",
@@ -169,14 +169,14 @@
   {
    "dir": "bearish",
    "title": "Semikonduktor (SOX)",
-   "text": "−4,93% dari penutupan sebelumnya (9.626,84). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.",
+   "text": "−4,89% dari penutupan sebelumnya (9.630,42). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.",
    "contribution": -1.0
   },
   {
    "dir": "bullish",
    "title": "Futures Nasdaq-100",
-   "text": "+0,28% dari penutupan sebelumnya (27.892,25). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.",
-   "contribution": 0.56
+   "text": "+0,29% dari penutupan sebelumnya (27.894,50). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.",
+   "contribution": 0.58
   },
   {
    "dir": "bearish",
@@ -187,7 +187,7 @@
   {
    "dir": "bullish",
    "title": "Minyak Brent",
-   "text": "$88,16 (−6,11% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.",
+   "text": "$88,19 (−6,08% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.",
    "contribution": 0.38
   }
  ],
@@ -266,7 +266,7 @@
     "sev": "kritis",
     "cat": "Struktur harga",
     "title": "Struktur NQ berlawanan dengan bias berita",
-    "text": "Bias bearish kuat, tetapi struktur harga NQ berbalik: Liquidity sweep di atas 27,976 lalu ditolak (1 jam lalu). Harga tertahan di bullish FVG 27,705–27,771.",
+    "text": "Bias bearish kuat, tetapi struktur harga NQ berbalik: Liquidity sweep di atas 27,976 lalu ditolak (2 jam lalu). Harga tertahan di bullish FVG 27,705–27,771.",
     "action": "Jangan kejar arah berita; tunggu harga merebut kembali level yang tertolak."
    },
    {
@@ -281,7 +281,7 @@
     "when": "now",
     "sev": "waspada",
     "cat": "Struktur harga",
-    "title": "Liquidity sweep di atas 27,976 lalu ditolak (1 jam lalu).",
+    "title": "Liquidity sweep di atas 27,976 lalu ditolak (2 jam lalu).",
     "text": "Sweep dan penolakan FVG sering mendahului pembalikan.",
     "action": null
    },
@@ -350,7 +350,7 @@
     "key": "dxy",
     "tone": "bear",
     "label": "DXY bullish (tekanan turun untuk NQ)",
-    "text": "Dolar +0.24%, menekan likuiditas dan laba multinasional."
+    "text": "Dolar +0.26%, menekan likuiditas dan laba multinasional."
    },
    {
     "key": "us10y",
@@ -368,20 +368,20 @@
     "key": "esnq",
     "tone": "neutral",
     "label": "ES dan NQ selaras",
-    "text": "NQ +0.28% vs ES +0.04%."
+    "text": "NQ +0.29% vs ES +0.04%."
    }
   ],
   "matrix": [
    {
     "pair": "NQ vs ES (S&P 500)",
-    "corr": 0.89,
+    "corr": 0.9,
     "expected": "positif",
     "n": 48,
     "state": "normal"
    },
    {
     "pair": "NQ vs DXY",
-    "corr": 0.13,
+    "corr": 0.07,
     "expected": "negatif",
     "n": 48,
     "state": "lemah"
@@ -401,19 +401,19 @@
   "sweep_high": {
    "level": 27975.75,
    "high": 28004.5,
-   "bars_ago": 1
+   "bars_ago": 2
   },
   "sweep_low": null,
   "bear_fvg": null,
   "bull_fvg": {
    "top": 27771.0,
    "bottom": 27704.75,
-   "bars_ago": 8
+   "bars_ago": 9
   },
   "bearish": true,
   "bullish": true,
   "notes": [
-   "Liquidity sweep di atas 27,976 lalu ditolak (1 jam lalu).",
+   "Liquidity sweep di atas 27,976 lalu ditolak (2 jam lalu).",
    "Harga tertahan di bullish FVG 27,705–27,771."
   ]
  },
@@ -478,7 +478,7 @@
     "title": "Fed Rate Hikes Could Rattle Stocks in 2027. Here's What History Says Investors Should Do.",
     "source": "The Motley Fool",
     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPQXJkVjhmMkZWb0t0alZoSTluR2JyOHFQOVg2MkZmYmF1VFBFU2d0MHVpUkVWcVgtUEVMSVhCdXBsOGpaajZIdjhGR0l3WGFCMklzYUFMb2t4ckJ5M2dPUGxfNi1QZy14VkhrdjczZ01GQUo5RHpqT3ZXbFpyQUJVV1BWN0dxU2dBQ204VzBJY1l6UDJzdW44U0EzUmxCV2dVN3dkc2lJMm1KX1FaSXMzTmhidnJYbmdEN25CNkZ3eGdXTmVCQ3BBSg?oc=5",
-    "age_h": 22.9,
+    "age_h": 23.0,
     "tone": -2,
     "label": "Hawkish",
     "weight": 0.13,
@@ -503,7 +503,7 @@
     "age_h": 2.5,
     "tone": 0,
     "label": "Netral",
-    "weight": 0.72,
+    "weight": 0.71,
     "scored": false,
     "sources_count": 1
    },
@@ -594,14 +594,14 @@
   "note": "Proksi dari T-bill 13 minggu, bukan angka CME FedWatch."
  },
  "breadth": {
-  "qqq": -0.96,
+  "qqq": -0.98,
   "qqqe": -1.24,
-  "soxx": -5.01,
-  "qqq5": 7.17,
+  "soxx": -5.0,
+  "qqq5": 7.16,
   "qqqe5": 5.27,
-  "soxx5": 9.14,
-  "rel1": -0.28,
-  "rel5": -1.9,
+  "soxx5": 9.15,
+  "rel1": -0.26,
+  "rel5": -1.89,
   "state": "menyempit",
   "text": "QQQE tertinggal dari QQQ: pergerakan ditopang segelintir megacap, kurang sehat."
  },
@@ -655,11 +655,11 @@
  },
  "volatility": {
   "term": {
-   "vix9d": 14.22,
-   "vix": 16.74,
-   "vix3m": 19.83,
-   "slope_pct": 18.5,
-   "short_pct": -15.1,
+   "vix9d": 14.24,
+   "vix": 16.76,
+   "vix3m": 19.84,
+   "slope_pct": 18.4,
+   "short_pct": -15.0,
    "state": "contango",
    "text": "VIX 3 bulan di atas spot: struktur normal, pasar relatif tenang."
   },
@@ -786,57 +786,57 @@
  },
  "options": {
   "underlying": "QQQ",
-  "spot": 671.38,
-  "nq_ratio": 41.545,
+  "spot": 671.34,
+  "nq_ratio": 41.55,
   "pcr_oi": 1.46,
-  "pcr_vol": 0.82,
+  "pcr_vol": 0.83,
   "sentiment": "Takut berlebihan (sinyal kontrarian bullish)",
   "call_wall": 675.0,
   "put_wall": 665.0,
   "gamma_flip": 645.0,
-  "call_wall_nq": 28043.0,
-  "put_wall_nq": 27627.0,
-  "gamma_flip_nq": 26796.0,
-  "net_gex_musd": 1554.1,
+  "call_wall_nq": 28047.0,
+  "put_wall_nq": 27631.0,
+  "gamma_flip_nq": 26800.0,
+  "net_gex_musd": 1531.2,
   "regime": "gamma positif (meredam gerak)",
   "top": [
    {
+    "strike": 670.0,
+    "nq": 27839.0,
+    "gex_musd": 102.0
+   },
+   {
     "strike": 671.0,
-    "nq": 27876.0,
-    "gex_musd": 132.9
+    "nq": 27880.0,
+    "gex_musd": 143.5
    },
    {
     "strike": 672.0,
-    "nq": 27918.0,
-    "gex_musd": 195.8
+    "nq": 27922.0,
+    "gex_musd": 200.2
    },
    {
     "strike": 673.0,
-    "nq": 27960.0,
-    "gex_musd": 187.1
+    "nq": 27963.0,
+    "gex_musd": 192.8
    },
    {
     "strike": 674.0,
-    "nq": 28001.0,
-    "gex_musd": 166.2
+    "nq": 28005.0,
+    "gex_musd": 162.8
    },
    {
     "strike": 675.0,
-    "nq": 28043.0,
-    "gex_musd": 334.0
-   },
-   {
-    "strike": 676.0,
-    "nq": 28084.0,
-    "gex_musd": 103.0
+    "nq": 28047.0,
+    "gex_musd": 322.8
    }
   ],
   "expiries": 3,
   "note": "Perkiraan dari open interest dan IV opsi QQQ (Yahoo), dipetakan ke NQ dengan rasio harga. Bukan data posisi dealer sebenarnya."
  },
  "volume": {
-  "z": 2.04,
-  "last_volume": 71261,
+  "z": 2.06,
+  "last_volume": 71688,
   "avg_volume": 21884,
   "spike": false,
   "direction": "turun",
@@ -857,21 +857,21 @@
     "kind": "bearish",
     "top": 28096.5,
     "bottom": 28083.2,
-    "bars_ago": 34
+    "bars_ago": 35
    },
    {
     "kind": "bearish",
     "top": 28122.0,
     "bottom": 28105.8,
-    "bars_ago": 35
+    "bars_ago": 36
    }
   ],
   "range_high": 28278.0,
   "range_low": 27577.8,
   "equilibrium": 27927.9,
-  "position_pct": 45,
+  "position_pct": 46,
   "zone": "equilibrium",
-  "price": 27893.2
+  "price": 27896.8
  },
  "alerts": [
   {
@@ -1075,121 +1075,121 @@
    "sent": true
   }
  ],
- "fetched_at": "2026-12-23T23:09:08+07:00",
+ "fetched_at": "2026-12-23T23:10:08+07:00",
  "feeds": {
   "nasdaq": {
    "ok": true,
-   "at": "2026-12-23T23:09:13+07:00",
+   "at": "2026-12-23T23:10:09+07:00",
    "err": null
   },
   "nq_fut": {
    "ok": true,
-   "at": "2026-12-23T23:09:13+07:00",
+   "at": "2026-12-23T23:10:09+07:00",
    "err": null
   },
   "es_fut": {
    "ok": true,
-   "at": "2026-12-23T23:09:13+07:00",
+   "at": "2026-12-23T23:10:10+07:00",
    "err": null
   },
   "sox": {
    "ok": true,
-   "at": "2026-12-23T23:09:14+07:00",
+   "at": "2026-12-23T23:10:10+07:00",
    "err": null
   },
   "vix": {
    "ok": true,
-   "at": "2026-12-23T23:09:14+07:00",
+   "at": "2026-12-23T23:10:10+07:00",
    "err": null
   },
   "vxn": {
    "ok": true,
-   "at": "2026-12-23T23:09:14+07:00",
+   "at": "2026-12-23T23:10:10+07:00",
    "err": null
   },
   "yield10": {
    "ok": true,
-   "at": "2026-12-23T23:09:14+07:00",
+   "at": "2026-12-23T23:10:10+07:00",
    "err": null
   },
   "brent": {
    "ok": true,
-   "at": "2026-12-23T23:09:14+07:00",
+   "at": "2026-12-23T23:10:10+07:00",
    "err": null
   },
   "dxy": {
    "ok": true,
-   "at": "2026-12-23T23:09:15+07:00",
+   "at": "2026-12-23T23:10:11+07:00",
    "err": null
   },
   "nvda": {
    "ok": true,
-   "at": "2026-12-23T23:09:15+07:00",
+   "at": "2026-12-23T23:10:11+07:00",
    "err": null
   },
   "irx": {
    "ok": true,
-   "at": "2026-12-23T23:09:15+07:00",
+   "at": "2026-12-23T23:10:11+07:00",
    "err": null
   },
   "fvx": {
    "ok": true,
-   "at": "2026-12-23T23:09:15+07:00",
+   "at": "2026-12-23T23:10:11+07:00",
    "err": null
   },
   "vix3m": {
    "ok": true,
-   "at": "2026-12-23T23:09:15+07:00",
+   "at": "2026-12-23T23:10:11+07:00",
    "err": null
   },
   "vix9d": {
    "ok": true,
-   "at": "2026-12-23T23:09:15+07:00",
+   "at": "2026-12-23T23:10:12+07:00",
    "err": null
   },
   "skew": {
    "ok": true,
-   "at": "2026-12-23T23:09:15+07:00",
+   "at": "2026-12-23T23:10:12+07:00",
    "err": null
   },
   "qqqe": {
    "ok": true,
-   "at": "2026-12-23T23:09:15+07:00",
+   "at": "2026-12-23T23:10:12+07:00",
    "err": null
   },
   "soxx": {
    "ok": true,
-   "at": "2026-12-23T23:09:16+07:00",
+   "at": "2026-12-23T23:10:12+07:00",
    "err": null
   },
   "qqq_y": {
    "ok": true,
-   "at": "2026-12-23T23:09:16+07:00",
+   "at": "2026-12-23T23:10:12+07:00",
    "err": null
   },
   "nq_hourly": {
    "ok": true,
-   "at": "2026-12-23T23:09:16+07:00",
+   "at": "2026-12-23T23:10:12+07:00",
    "err": null
   },
   "alpaca": {
    "ok": true,
-   "at": "2026-12-23T23:09:16+07:00",
+   "at": "2026-12-23T23:10:13+07:00",
    "err": null
   },
   "fred": {
    "ok": true,
-   "at": "2026-12-23T23:09:19+07:00",
+   "at": "2026-12-23T23:10:16+07:00",
    "err": null
   },
   "mag7_earnings": {
    "ok": true,
-   "at": "2026-12-23T23:09:20+07:00",
+   "at": "2026-12-23T23:10:18+07:00",
    "err": null
   },
   "options": {
    "ok": true,
-   "at": "2026-12-23T23:09:21+07:00",
+   "at": "2026-12-23T23:10:19+07:00",
    "err": null
   }
  },
@@ -1203,16 +1203,16 @@
   "r2": 25317.14,
   "s1": 24874.52,
   "s2": 24731.76,
-  "last": 24800.2,
+  "last": 24802.85,
   "sigma_pct": 1.43,
   "sigma_source": "VXN",
   "band_low": 24660.17,
   "band_high": 25374.39,
-  "implied_open": 25087.33,
-  "implied_open_pct": 0.28
+  "implied_open": 25089.83,
+  "implied_open_pct": 0.29
  },
  "forecast": {
-  "ref": 27892.25,
+  "ref": 27894.5,
   "ref_name": "NQ=F (MNQH2027)",
   "sigma_pct": 1.43,
   "p_up": 0.46,
@@ -1223,18 +1223,18 @@
     "label": "Sisa sesi / 1 hari",
     "exp_pts": -63.8,
     "exp_pct": -0.23,
-    "target": 27828.4,
-    "low": 27429.6,
-    "high": 28227.3,
+    "target": 27830.7,
+    "low": 27431.8,
+    "high": 28229.6,
     "sigma_pct": 1.43
    },
    {
     "label": "5 sesi ke depan",
     "exp_pts": -127.6,
     "exp_pct": -0.46,
-    "target": 27764.6,
-    "low": 26872.7,
-    "high": 28656.5,
+    "target": 27766.9,
+    "low": 26874.9,
+    "high": 28658.8,
     "sigma_pct": 3.2
    }
   ],
@@ -1280,7 +1280,7 @@
  },
  "scenarios": {
   "bull": [
-   "Futures Nasdaq-100 memangkas penurunan atau berbalik naik sebelum pembukaan AS (sekarang +0,28%).",
+   "Futures Nasdaq-100 memangkas penurunan atau berbalik naik sebelum pembukaan AS (sekarang +0,29%).",
    "Yield 10 tahun turun di bawah 4,97% bukan karena lari ke aset aman.",
    "VIX tetap di bawah 17.",
    "Nasdaq menutup di atas pivot 25.024, lalu menguji 25.167.",
@@ -1817,7 +1817,7 @@
      "brier_naive": 0.25
     }
    ],
-   "updated_at": "2026-12-23T23:09+07:00"
+   "updated_at": "2026-12-23T23:10+07:00"
   }
  },
  "market": {
@@ -1826,11 +1826,11 @@
    "note": "Rapat berikut 9 Des"
   },
   "nasdaq": {
-   "last": 24800.2,
+   "last": 24802.85,
    "prev_close": 25017.28,
-   "change_pct": -0.87,
+   "change_pct": -0.86,
    "high52": 27722.75,
-   "ret5_pct": 7.33,
+   "ret5_pct": 7.34,
    "closes": [
     [
      "15 Des",
@@ -1854,7 +1854,7 @@
     ],
     [
      "23 Des",
-     24800.2
+     24802.85
     ]
    ],
    "bars": [
@@ -2066,15 +2066,15 @@
      "o": 24721.828125,
      "h": 24899.408203125,
      "l": 24659.30078125,
-     "c": 24800.197265625
+     "c": 24802.849609375
     }
    ]
   },
   "nq_fut": {
-   "last": 27892.25,
+   "last": 27894.5,
    "prev": 27814.5,
-   "change_pct": 0.28,
-   "change5_pct": 6.26,
+   "change_pct": 0.29,
+   "change5_pct": 6.27,
    "contract": "NQ=F (MNQH2027)",
    "tv": "CME_MINI:MNQH2027",
    "expiry": "2027-03-19"
@@ -2086,16 +2086,16 @@
    "change5_pct": 5.94
   },
   "sox": {
-   "last": 9626.838,
+   "last": 9630.421,
    "prev": 10125.6201,
-   "change_pct": -4.93,
-   "change5_pct": 8.9
+   "change_pct": -4.89,
+   "change5_pct": 8.94
   },
   "vix": {
-   "last": 16.74,
+   "last": 16.76,
    "prev": 17.0,
-   "change_pct": -1.53,
-   "change5_pct": -34.09
+   "change_pct": -1.41,
+   "change5_pct": -34.02
   },
   "vxn": {
    "last": 22.66,
@@ -2112,22 +2112,22 @@
    "change5_bps": 18.5
   },
   "brent": {
-   "last": 88.16,
+   "last": 88.19,
    "prev": 93.9,
-   "change_pct": -6.11,
-   "change5_pct": 2.3
+   "change_pct": -6.08,
+   "change5_pct": 2.33
   },
   "dxy": {
-   "last": 106.419,
+   "last": 106.431,
    "prev": 106.16,
-   "change_pct": 0.24,
-   "change5_pct": 0.66
+   "change_pct": 0.26,
+   "change5_pct": 0.67
   },
   "nvda": {
-   "last": 135.77,
+   "last": 135.915,
    "prev": 141.44,
-   "change_pct": -4.01,
-   "change5_pct": 13.88
+   "change_pct": -3.91,
+   "change5_pct": 14.0
   },
   "irx": {
    "last": 4.338,
@@ -2142,16 +2142,16 @@
    "change5_pct": 4.19
   },
   "vix3m": {
-   "last": 19.83,
+   "last": 19.84,
    "prev": 19.89,
-   "change_pct": -0.3,
-   "change5_pct": -23.23
+   "change_pct": -0.25,
+   "change5_pct": -23.19
   },
   "vix9d": {
-   "last": 14.22,
+   "last": 14.24,
    "prev": 14.83,
-   "change_pct": -4.11,
-   "change5_pct": -45.39
+   "change_pct": -3.98,
+   "change5_pct": -45.31
   },
   "skew": {
    "last": 152.34,
@@ -2166,23 +2166,23 @@
    "change5_pct": 5.27
   },
   "soxx": {
-   "last": 140.13,
+   "last": 140.15,
    "prev": 147.52,
-   "change_pct": -5.01,
-   "change5_pct": 9.14
+   "change_pct": -5.0,
+   "change5_pct": 9.15
   },
   "qqq_y": {
-   "last": 671.48,
+   "last": 671.375,
    "prev": 677.99,
-   "change_pct": -0.96,
-   "change5_pct": 7.17
+   "change_pct": -0.98,
+   "change5_pct": 7.16
   },
   "qqq": {
    "symbol": "QQQ",
-   "last": 671.56,
+   "last": 671.34,
    "prev": 669.155,
-   "change_pct": 0.36,
-   "time": "2026-12-23T16:08:22.721330048Z",
+   "change_pct": 0.33,
+   "time": "2026-12-23T16:10:12.627562399Z",
    "feed": "IEX"
   },
   "fred": {
@@ -2264,9 +2264,9 @@
    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQ3BseWtsOFN5NzhOcW1UMzVnMXE4RmlUWHluSlhweWtDMGNpOUQxaGRnYkJNUHpid2JmSldSeUV1SDBkWFVDZ1JfNnBWOGFCMzJwS1k4UHJjY2YwR3BaN3EweU9FbnVhSXl5SW9YMGNoamdhV3BvNE9JWjF0WVdXaDhLR1cwbEJrcjNEVVFZWDFIeGMzYlFJTDhEUzhwak9odEtBYno4akY0TGtmQTA1NWZRUl9MUWlCbjZCalFraTJGd19hMnc?oc=5",
    "source": "Reuters",
    "published": "2026-12-23T11:36+00:00",
-   "age_h": 4.5,
+   "age_h": 4.6,
    "score": -2.8,
-   "weighted": -2.66,
+   "weighted": -2.65,
    "direction": "bearish",
    "strength": "sedang",
    "theme": "Semikonduktor",
@@ -2404,7 +2404,7 @@
    "published": "2026-12-23T12:58+00:00",
    "age_h": 3.2,
    "score": -2.8,
-   "weighted": -2.25,
+   "weighted": -2.24,
    "direction": "bearish",
    "strength": "sedang",
    "theme": "Semikonduktor",
@@ -2444,7 +2444,7 @@
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWjVkRjJBcmVSTVFydHJUa2tCcFZoUFpSNG1JTWNqa1hGT0NSa1dJZW5WSlgzQTVpRm1XSHR1RmxuOEpoZkVSZzBSWDUxV1RtMFlZdmdLOUJtQTJkN0tuazRmNVJ1TVpCQi1Qa1l0d3FuZ015MWNxMnFKZ2tyaXBPN2RyREJjbjN3bFo5aTdqaFB0SmwzblFkTW44SUhUSTV2cjFWSUt2c2VybE5vMTd4Yl8yOExtdw?oc=5",
    "source": "Bloomberg.com",
    "published": "2026-12-23T11:00+00:00",
-   "age_h": 5.1,
+   "age_h": 5.2,
    "score": -2.8,
    "weighted": -1.96,
    "direction": "bearish",
@@ -2532,9 +2532,9 @@
    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQNDIybjQtdk03c0pLd0JKOUg3TzJWUS1uOHd3eWJsNm5BVmUycnVkYUxHM0dvcFZzcThNQVN5WjE4SzRNNzNuZml1QUp1bkR2VV8yXzFiaUVpbjFyc3czd3NydEs0ZGNTRW4tVkpkcWFvY3JMYkZGOUh1dmJYelVXb0lPSnRnTFpfWlpJb21JNEJ5QjJkZXJTaHIwRkh3d3NYeEl4UjlPMWhGV1lzalJrYmxRaER3MmhYOUc3WUZpYWZpR3ZDS295N2JpcWNPY1RoOTF5VWlXQjNlR2RmdVZQbFRmQ2tSSjg0R214c0JBRDlydw?oc=5",
    "source": "MSN",
    "published": "2026-12-23T06:30+00:00",
-   "age_h": 9.6,
+   "age_h": 9.7,
    "score": -5.6,
-   "weighted": -1.87,
+   "weighted": -1.86,
    "direction": "bearish",
    "strength": "kuat",
    "theme": "Semikonduktor",
@@ -2627,7 +2627,7 @@
    "published": "2026-12-23T14:03+00:00",
    "age_h": 2.1,
    "score": -3.0,
-   "weighted": -1.69,
+   "weighted": -1.68,
    "direction": "bearish",
    "strength": "kuat",
    "theme": "Fed dan yield",
@@ -2793,7 +2793,7 @@
    "published": "2026-12-23T00:22+00:00",
    "age_h": 15.8,
    "score": -4.2,
-   "weighted": -1.41,
+   "weighted": -1.4,
    "direction": "bearish",
    "strength": "kuat",
    "theme": "Semikonduktor",
@@ -3140,7 +3140,7 @@
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOY01tS2NiNWlrWHVPdldnemZLdW5TelZCNlB2M0JkTjEzMDg1N1BERXlScE45dWRrNDJZM1BuX1lvdXVrZ3hJTV91SG0tS2w5UlVIR3FwejRzUVJDRDBUanlCeTVoMUYteGZ5SzZkOHo4TEZLZDFsbUI2X21lWHdyRGtJNkwzMkE?oc=5",
    "source": "Morning Brew",
    "published": "2026-12-23T06:01+00:00",
-   "age_h": 10.1,
+   "age_h": 10.2,
    "score": -2.8,
    "weighted": -0.9,
    "direction": "bearish",
@@ -3519,7 +3519,7 @@
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWmZZeFBxZ1VIQVVBSk1CLTk4eTVNWnBrRi1oX2JFLU5vYUVpbS12QmxFVHBSTklEcm9haFVjQ0tSa1JhaDNGMEFBUC1rdHdId0otTDJfVzJ1ZlNuNzRucEdCa1B0RHNkWXEzUjBSU0MyOEIyT0pPS2o5Z0ZiQ3F1QmVDSUhpQ0RyenlKV0MzcjIxUmVFYk9nX1BaOVNyREZhemFWNHhYaGF6ZGM?oc=5",
    "source": "Reuters",
    "published": "2026-12-22T20:54+00:00",
-   "age_h": 19.2,
+   "age_h": 19.3,
    "score": -2.0,
    "weighted": -0.53,
    "direction": "bearish",
@@ -3677,7 +3677,7 @@
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSUZPd3JGWVdqbTBqdlY0bHRwYXktUGtCOERWSmNtcDFqelRHem1WQ3M2SWttOUVrRVhtMjRVZ3FzNHpCREw5Q1czWDR0QlFqUGlEYjltWjdUcTBKbk93VjQ0Q2dYQVo1Tk1qeDIxSThaRlFiX3p2dVc1dG44emlNWmUzM2pKUnJMUnEyT1FwSy1mNGtOc21mUnJ4d2xxWFAzVFRIaGhzZ0FpX1hNa1BzcEhzNGpjbXNEWTFIY2VUcTNzNTNJQjRz?oc=5",
    "source": "TheStreet",
    "published": "2026-12-22T23:55+00:00",
-   "age_h": 16.2,
+   "age_h": 16.3,
    "score": -2.0,
    "weighted": -0.42,
    "direction": "bearish",
@@ -3793,7 +3793,7 @@
    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPQXJkVjhmMkZWb0t0alZoSTluR2JyOHFQOVg2MkZmYmF1VFBFU2d0MHVpUkVWcVgtUEVMSVhCdXBsOGpaajZIdjhGR0l3WGFCMklzYUFMb2t4ckJ5M2dPUGxfNi1QZy14VkhrdjczZ01GQUo5RHpqT3ZXbFpyQUJVV1BWN0dxU2dBQ204VzBJY1l6UDJzdW44U0EzUmxCV2dVN3dkc2lJMm1KX1FaSXMzTmhidnJYbmdEN25CNkZ3eGdXTmVCQ3BBSg?oc=5",
    "source": "The Motley Fool",
    "published": "2026-12-22T17:13+00:00",
-   "age_h": 22.9,
+   "age_h": 23.0,
    "score": -3.0,
    "weighted": -0.4,
    "direction": "bearish",
@@ -3872,7 +3872,7 @@
    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNVUZ6VXJXUDBHZFBuY2QwYXZXV2tlMUMxVlh2TVA0WVppMTVGV1kzUGpoVGVZNnlTdFdtSzV1dEtPVGNHU2N3TGlRSlhKNXVwYzhhYWFIQmRGTFV3SlVpLU1qVi1ZYjU4YmhnRU5TdVVBWnJfRGZaQzYydUF1bi02dm8wckdmbEwxSEVPOU1FbEZVT2tTVWUxbXNuM0xEX3B1b0dZQXNFY3R6TlNDQ0IxSzZoNHdxOEtUVnZWaFRLOG5yNy1TOGY0aWdLUUM3YTJLNEZF?oc=5",
    "source": "Yahoo Finance",
    "published": "2026-12-22T16:48+00:00",
-   "age_h": 23.3,
+   "age_h": 23.4,
    "score": -2.0,
    "weighted": -0.34,
    "direction": "bearish",
