@@ -1,11 +1,11 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-24T06:22:45+07:00 · sesi Kamis 24 Des (pra-buka)_
+_Diperbarui 2026-12-24T06:23:45+07:00 · sesi Kamis 24 Des (pra-buka)_
 
 Peluang indeks naik **47%**, turun **53%** (skor −1,8 dari ±10, keyakinan 62%, 50% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
-- **Futures Nasdaq-100** (+2,00): +1,53% dari penutupan sebelumnya (28.241,00). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
-- **Berita berbobot** (−1,59): Skor rata-rata −1,27 dari 37 kejadian bernilai; 29% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Futures Nasdaq-100** (+2,00): +1,55% dari penutupan sebelumnya (28.246,25). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Berita berbobot** (−1,64): Skor rata-rata −1,31 dari 37 kejadian bernilai; 29% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
 - **Semikonduktor (SOX)** (−1,00): −2,91% dari penutupan sebelumnya (9.831,26). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
 - **Futures S&P 500** (+0,50): +1,07% dari penutupan sebelumnya (7.462,50). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
 - **Yield obligasi 10 tahun** (−0,47): 5,028% (+1,8 bp dari sesi sebelumnya). Yield naik atau berada di level tinggi, sehingga nilai kini laba teknologi tertekan.
@@ -13,8 +13,8 @@ Peluang indeks naik **47%**, turun **53%** (skor −1,8 dari ±10, keyakinan 62%
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −1,27 dari 37 kejadian bernilai; 29% bobot bullish | −1,06 | 30% | −1,59 |
-| Futures Nasdaq-100 | +1,53% dari penutupan sebelumnya (28.241,00) | +2,00 | 20% | +2,00 |
+| Berita berbobot | skor rata-rata −1,31 dari 37 kejadian bernilai; 29% bobot bullish | −1,09 | 30% | −1,64 |
+| Futures Nasdaq-100 | +1,55% dari penutupan sebelumnya (28.246,25) | +2,00 | 20% | +2,00 |
 | Futures S&P 500 | +1,07% dari penutupan sebelumnya (7.462,50) | +2,00 | 5% | +0,50 |
 | Semikonduktor (SOX) | −2,91% dari penutupan sebelumnya (9.831,26) | −2,00 | 10% | −1,00 |
 | Yield obligasi 10 tahun | 5,028% (+1,8 bp dari sesi sebelumnya) | −0,95 | 10% | −0,47 |
@@ -25,11 +25,11 @@ Peluang indeks naik **47%**, turun **53%** (skor −1,8 dari ±10, keyakinan 62%
 
 ## Level hari ini
 Pivot 24.909; resistensi 25.159 / 25.289; support 24.779 / 24.529.
-Perkiraan pembukaan dari futures: 25.412 (+1,53%).
+Perkiraan pembukaan dari futures: 25.417 (+1,55%).
 Rentang wajar 1σ (VXN): 24.697 sampai 25.361.
 
 ## Berita paling berdampak
-- **−3,2** EXCLUSIVE: China weighs broader rare earth export curbs in showdown over US chip bill, sources say (Reuters). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
+- **−3,1** EXCLUSIVE: China weighs broader rare earth export curbs in showdown over US chip bill, sources say (Reuters). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **+2,4** MUFG Sees US Two-Year Yield at 3.75% in 2027 on Fed Rate Cuts (Bloomberg.com). Peluang pelonggaran menurunkan biaya modal dan menopang valuasi saham growth.
 - **+2,0** Is Chewy (CHWY) Fully Valued Following Its Earnings Beat And $1.25b Buyback? (Yahoo Finance). Laba dan panduan di atas perkiraan menaikkan estimasi laba dan sering memicu pembelian institusi. Dampak ke indeks besar bila emitennya mega-cap.
 - **−1,9** Oil prices settle 3% lower after Trump rules out immediate military action against Iran (Reuters). Eskalasi militer mendorong harga minyak dan memicu lari ke aset aman, sehingga saham bervaluasi tinggi tertekan.
