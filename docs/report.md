@@ -1,34 +1,34 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-23T22:00:07+07:00 · sesi Rabu 23 Des (berjalan)_
+_Diperbarui 2026-12-23T22:01:12+07:00 · sesi Rabu 23 Des (berjalan)_
 
 Peluang indeks naik **46%**, turun **54%** (skor −2,0 dari ±10, keyakinan 48%, 50% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
-**Catatan:** Ada rilis berdampak tinggi dalam 24 jam: PCE (pendapatan dan pengeluaran pribadi), PDB; Bias bearish kuat, tetapi struktur harga NQ berbalik: Harga tertahan di bullish FVG 27,705–27,771. Skor dipangkas dari -6.9 menjadi -2.0.
+**Catatan:** Ada rilis berdampak tinggi dalam 24 jam: PCE (pendapatan dan pengeluaran pribadi), PDB; Bias bearish kuat, tetapi struktur harga NQ berbalik: Harga tertahan di bullish FVG 27,705–27,771. Skor dipangkas dari -6.8 menjadi -2.0.
 
 ## Alasan utama
 - **Berita berbobot** (−2,85): Skor rata-rata −2,27 dari 38 kejadian bernilai; 10% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Futures Nasdaq-100** (+1,12): +0,56% dari penutupan sebelumnya (27.970,75). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
-- **Semikonduktor (SOX)** (−1,00): −4,71% dari penutupan sebelumnya (9.648,33). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
-- **Yield obligasi 10 tahun** (−0,45): 5,026% (+1,6 bp dari sesi sebelumnya). Yield naik atau berada di level tinggi, sehingga nilai kini laba teknologi tertekan.
-- **Minyak Brent** (+0,38): $88,17 (−6,10% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
+- **Futures Nasdaq-100** (+1,12): +0,56% dari penutupan sebelumnya (27.971,00). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Semikonduktor (SOX)** (−1,00): −4,48% dari penutupan sebelumnya (9.671,50). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
+- **Yield obligasi 10 tahun** (−0,38): 5,020% (+1,0 bp dari sesi sebelumnya). Yield naik atau berada di level tinggi, sehingga nilai kini laba teknologi tertekan.
+- **Minyak Brent** (+0,38): $88,23 (−6,04% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −2,27 dari 38 kejadian bernilai; 10% bobot bullish | −1,90 | 30% | −2,85 |
-| Futures Nasdaq-100 | +0,56% dari penutupan sebelumnya (27.970,75) | +1,12 | 20% | +1,12 |
-| Futures S&P 500 | +0,36% dari penutupan sebelumnya (7.410,00) | +0,90 | 5% | +0,22 |
-| Semikonduktor (SOX) | −4,71% dari penutupan sebelumnya (9.648,33) | −2,00 | 10% | −1,00 |
-| Yield obligasi 10 tahun | 5,026% (+1,6 bp dari sesi sebelumnya) | −0,90 | 10% | −0,45 |
-| VIX (volatilitas) | 16,76 (−1,4% dari sesi sebelumnya); VXN (Nasdaq-100) 22,70 | +0,50 | 10% | +0,25 |
-| Minyak Brent | $88,17 (−6,10% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
-| Indeks dolar | +0,27% dari penutupan sebelumnya (106,44) | +0,68 | 5% | +0,17 |
-| Tren Nasdaq 5 sesi | +7,62% dalam 5 sesi; 10,3% di bawah puncak 52 minggu | +1,00 | 5% | +0,25 |
+| Futures Nasdaq-100 | +0,56% dari penutupan sebelumnya (27.971,00) | +1,12 | 20% | +1,12 |
+| Futures S&P 500 | +0,36% dari penutupan sebelumnya (7.409,75) | +0,90 | 5% | +0,22 |
+| Semikonduktor (SOX) | −4,48% dari penutupan sebelumnya (9.671,50) | −2,00 | 10% | −1,00 |
+| Yield obligasi 10 tahun | 5,020% (+1,0 bp dari sesi sebelumnya) | −0,75 | 10% | −0,38 |
+| VIX (volatilitas) | 16,89 (−0,7% dari sesi sebelumnya); VXN (Nasdaq-100) 22,80 | +0,50 | 10% | +0,25 |
+| Minyak Brent | $88,23 (−6,04% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
+| Indeks dolar | +0,27% dari penutupan sebelumnya (106,45) | +0,68 | 5% | +0,17 |
+| Tren Nasdaq 5 sesi | +7,66% dalam 5 sesi; 10,3% di bawah puncak 52 minggu | +1,00 | 5% | +0,25 |
 
 ## Level hari ini
 Pivot 25.024; resistensi 25.167 / 25.317; support 24.875 / 24.732.
 Perkiraan pembukaan dari futures: 25.157 (+0,56%).
-Rentang wajar 1σ (VXN): 24.660 sampai 25.375.
+Rentang wajar 1σ (VXN): 24.658 sampai 25.377.
 
 ## Berita paling berdampak
 - **−2,9** Sticky US inflation keeps Fed on track for 2027 rate hikes (Reuters). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
