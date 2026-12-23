@@ -1,5 +1,5 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-24T00:14:35+07:00 · sesi Rabu 23 Des (berjalan)_
+_Diperbarui 2026-12-24T00:15:35+07:00 · sesi Rabu 23 Des (berjalan)_
 
 Peluang indeks naik **46%**, turun **54%** (skor −2,0 dari ±10, keyakinan 62%, 50% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
@@ -7,28 +7,28 @@ Peluang indeks naik **46%**, turun **54%** (skor −2,0 dari ±10, keyakinan 62%
 
 ## Alasan utama
 - **Berita berbobot** (−2,75): Skor rata-rata −2,20 dari 40 kejadian bernilai; 9% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Semikonduktor (SOX)** (−1,00): −4,85% dari penutupan sebelumnya (9.634,16). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
-- **Futures Nasdaq-100** (+0,96): +0,48% dari penutupan sebelumnya (27.949,00). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
-- **Yield obligasi 10 tahun** (−0,60): 5,038% (+2,8 bp dari sesi sebelumnya). Yield naik atau berada di level tinggi, sehingga nilai kini laba teknologi tertekan.
-- **Minyak Brent** (+0,38): $88,73 (−5,51% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
+- **Semikonduktor (SOX)** (−1,00): −4,88% dari penutupan sebelumnya (9.631,21). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
+- **Futures Nasdaq-100** (+0,94): +0,47% dari penutupan sebelumnya (27.944,00). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Yield obligasi 10 tahun** (−0,58): 5,036% (+2,6 bp dari sesi sebelumnya). Yield naik atau berada di level tinggi, sehingga nilai kini laba teknologi tertekan.
+- **Minyak Brent** (+0,38): $88,78 (−5,45% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −2,20 dari 40 kejadian bernilai; 9% bobot bullish | −1,83 | 30% | −2,75 |
-| Futures Nasdaq-100 | +0,48% dari penutupan sebelumnya (27.949,00) | +0,96 | 20% | +0,96 |
-| Futures S&P 500 | +0,24% dari penutupan sebelumnya (7.401,50) | +0,60 | 5% | +0,15 |
-| Semikonduktor (SOX) | −4,85% dari penutupan sebelumnya (9.634,16) | −2,00 | 10% | −1,00 |
-| Yield obligasi 10 tahun | 5,038% (+2,8 bp dari sesi sebelumnya) | −1,20 | 10% | −0,60 |
-| VIX (volatilitas) | 16,42 (−3,4% dari sesi sebelumnya); VXN (Nasdaq-100) 21,96 | +0,50 | 10% | +0,25 |
-| Minyak Brent | $88,73 (−5,51% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
-| Indeks dolar | +0,23% dari penutupan sebelumnya (106,40) | +0,57 | 5% | +0,14 |
-| Tren Nasdaq 5 sesi | +7,54% dalam 5 sesi; 10,4% di bawah puncak 52 minggu | +1,00 | 5% | +0,25 |
+| Futures Nasdaq-100 | +0,47% dari penutupan sebelumnya (27.944,00) | +0,94 | 20% | +0,94 |
+| Futures S&P 500 | +0,23% dari penutupan sebelumnya (7.400,25) | +0,57 | 5% | +0,14 |
+| Semikonduktor (SOX) | −4,88% dari penutupan sebelumnya (9.631,21) | −2,00 | 10% | −1,00 |
+| Yield obligasi 10 tahun | 5,036% (+2,6 bp dari sesi sebelumnya) | −1,15 | 10% | −0,58 |
+| VIX (volatilitas) | 16,41 (−3,5% dari sesi sebelumnya); VXN (Nasdaq-100) 21,94 | +0,50 | 10% | +0,25 |
+| Minyak Brent | $88,78 (−5,45% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
+| Indeks dolar | +0,22% dari penutupan sebelumnya (106,39) | +0,55 | 5% | +0,14 |
+| Tren Nasdaq 5 sesi | +7,51% dalam 5 sesi; 10,4% di bawah puncak 52 minggu | +1,00 | 5% | +0,25 |
 
 ## Level hari ini
 Pivot 25.024; resistensi 25.167 / 25.317; support 24.875 / 24.732.
-Perkiraan pembukaan dari futures: 25.137 (+0,48%).
-Rentang wajar 1σ (VXN): 24.671 sampai 25.363.
+Perkiraan pembukaan dari futures: 25.135 (+0,47%).
+Rentang wajar 1σ (VXN): 24.672 sampai 25.363.
 
 ## Berita paling berdampak
 - **−2,6** 10-year Treasury yield rises to 5.024% after hotter-than-expected PCE inflation (PrimeXBT). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
