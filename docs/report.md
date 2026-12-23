@@ -1,5 +1,5 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-24T05:26:07+07:00 · sesi Kamis 24 Des (pra-buka)_
+_Diperbarui 2026-12-24T05:27:07+07:00 · sesi Kamis 24 Des (pra-buka)_
 
 Peluang indeks naik **47%**, turun **53%** (skor −1,7 dari ±10, keyakinan 62%, 50% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
@@ -35,7 +35,7 @@ Rentang wajar 1σ (VXN): 24.697 sampai 25.361.
 - **−2,0** Oil prices settle 3% lower after Trump rules out immediate military action against Iran (Reuters). Eskalasi militer mendorong harga minyak dan memicu lari ke aset aman, sehingga saham bervaluasi tinggi tertekan.
 - **−1,8** 10-year Treasury yield rises to 5.024% after hotter-than-expected PCE inflation (PrimeXBT). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−1,8** The U.S. and China have extended their trade truce while Trump considers chip export controls (Oninvest). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
-- **−1,8** Interest rate odds: traders see 88% chance of Fed rate hike in January (Kalshi News). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
+- **−1,7** Interest rate odds: traders see 88% chance of Fed rate hike in January (Kalshi News). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−1,7** Sticky US inflation keeps Fed on track for 2027 rate hikes (Reuters). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **+1,7** US Stocks Rebound, Dow Gains 325 Points; Nvidia Buybacks Lift Market, Inflation Concerns Keep Trading Volatile (BigGo Finance). Pemulihan harga menandakan pembeli masuk. Rebound setelah aksi jual besar sering tidak berlanjut tanpa katalis baru.
 - **−1,5** Trump signals veto on chip export controls as he warns of ‘large-scale trade war’ (Washington Examiner). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
