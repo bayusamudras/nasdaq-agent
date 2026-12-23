@@ -1,33 +1,33 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-23T20:57:39+07:00 · sesi Rabu 23 Des (pra-buka)_
+_Diperbarui 2026-12-23T20:58:39+07:00 · sesi Rabu 23 Des (pra-buka)_
 
 Peluang indeks naik **46%**, turun **54%** (skor −2,0 dari ±10, keyakinan 58%, 74% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
-**Catatan:** Ada rilis berdampak tinggi dalam 24 jam: PCE (pendapatan dan pengeluaran pribadi), PDB; Bias bearish kuat, tetapi struktur harga NQ berbalik: Harga tertahan di bullish FVG 27,705–27,771. Skor dipangkas dari -8.6 menjadi -2.0.
+**Catatan:** Ada rilis berdampak tinggi dalam 24 jam: PCE (pendapatan dan pengeluaran pribadi), PDB; Bias bearish kuat, tetapi struktur harga NQ berbalik: Harga tertahan di bullish FVG 27,705–27,771. Skor dipangkas dari -8.5 menjadi -2.0.
 
 ## Alasan utama
-- **Berita berbobot** (−2,83): Skor rata-rata −2,27 dari 45 kejadian bernilai; 8% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Berita berbobot** (−2,81): Skor rata-rata −2,24 dari 44 kejadian bernilai; 9% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
 - **Semikonduktor (SOX)** (−1,00): −5,22% dari penutupan sebelumnya (9.662,64). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
-- **Futures Nasdaq-100** (−0,48): −0,24% dari penutupan sebelumnya (27.747,75). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
 - **Yield obligasi 10 tahun** (−0,43): 5,024% (+1,4 bp dari sesi sebelumnya). Yield naik atau berada di level tinggi, sehingga nilai kini laba teknologi tertekan.
-- **Minyak Brent** (+0,38): $89,10 (−5,11% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
+- **Futures Nasdaq-100** (−0,42): −0,21% dari penutupan sebelumnya (27.756,50). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
+- **Minyak Brent** (+0,38): $89,06 (−5,15% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −2,27 dari 45 kejadian bernilai; 8% bobot bullish | −1,89 | 30% | −2,83 |
-| Futures Nasdaq-100 | −0,24% dari penutupan sebelumnya (27.747,75) | −0,48 | 20% | −0,48 |
-| Futures S&P 500 | +0,01% dari penutupan sebelumnya (7.384,50) | +0,02 | 5% | +0,01 |
+| Berita berbobot | skor rata-rata −2,24 dari 44 kejadian bernilai; 9% bobot bullish | −1,87 | 30% | −2,81 |
+| Futures Nasdaq-100 | −0,21% dari penutupan sebelumnya (27.756,50) | −0,42 | 20% | −0,42 |
+| Futures S&P 500 | +0,03% dari penutupan sebelumnya (7.386,00) | +0,07 | 5% | +0,02 |
 | Semikonduktor (SOX) | −5,22% dari penutupan sebelumnya (9.662,64) | −2,00 | 10% | −1,00 |
 | Yield obligasi 10 tahun | 5,024% (+1,4 bp dari sesi sebelumnya) | −0,85 | 10% | −0,43 |
-| VIX (volatilitas) | 17,25 (+1,5% dari sesi sebelumnya); VXN (Nasdaq-100) 23,72 | +0,50 | 10% | +0,25 |
-| Minyak Brent | $89,10 (−5,11% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
-| Indeks dolar | +0,18% dari penutupan sebelumnya (106,36) | +0,45 | 5% | +0,11 |
+| VIX (volatilitas) | 17,29 (+1,7% dari sesi sebelumnya); VXN (Nasdaq-100) 23,72 | +0,50 | 10% | +0,25 |
+| Minyak Brent | $89,06 (−5,15% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
+| Indeks dolar | +0,22% dari penutupan sebelumnya (106,39) | +0,55 | 5% | +0,14 |
 | Tren Nasdaq 5 sesi | +7,33% dalam 5 sesi; 9,8% di bawah puncak 52 minggu | +1,50 | 5% | +0,38 |
 
 ## Level hari ini
 Pivot 25.024; resistensi 25.167 / 25.317; support 24.875 / 24.732.
-Perkiraan pembukaan dari futures: 24.957 (−0,24%).
+Perkiraan pembukaan dari futures: 24.965 (−0,21%).
 Rentang wajar 1σ (VXN): 24.643 sampai 25.391.
 
 ## Berita paling berdampak
@@ -39,10 +39,10 @@ Rentang wajar 1σ (VXN): 24.643 sampai 25.391.
 - **+1,9** Oil prices fall after Trump says no immediate plan on Iran (Reuters). Minyak lebih murah dan risiko Timur Tengah yang mereda meredakan inflasi, membuka ruang bagi Fed, dan menaikkan selera risiko.
 - **−1,9** China reportedly considering rare earth export ban after US curbs on AI chips (The Guardian). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,9** Trump warns US chip export curbs on China could trigger ‘large-scale trade war’: Report (Firstpost). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
-- **−1,8** Dow Jones Futures Rise After Market Falls From Key Levels, Nvidia, Anthropic Tumble; Fed Inflation Data Due (Investor's Business Daily). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
-- **−1,8** US-China Trade Escalation Threats Fly Into the Holidays (Bloomberg.com). Eskalasi militer mendorong harga minyak dan memicu lari ke aset aman, sehingga saham bervaluasi tinggi tertekan.
+- **−1,7** US-China Trade Escalation Threats Fly Into the Holidays (Bloomberg.com). Eskalasi militer mendorong harga minyak dan memicu lari ke aset aman, sehingga saham bervaluasi tinggi tertekan.
 - **−1,7** Trump balks at signing AI chip export restrictions bill, warns of ‘large-scale trade war’ (New York Post). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,6** S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade (Reuters). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
+- **−1,6** Trump to Veto Chip Export Restrictions Bill? President Warns Curbs Could Hurt Semiconductor Stocks 'Very (Benzinga). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 
 ## Kalender risiko
 - 2026-12-23: PCE (pendapatan dan pengeluaran pribadi) (tinggi)
