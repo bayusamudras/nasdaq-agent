@@ -1,34 +1,34 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-24T01:15:01+07:00 · sesi Rabu 23 Des (berjalan)_
+_Diperbarui 2026-12-24T01:16:01+07:00 · sesi Rabu 23 Des (berjalan)_
 
 Peluang indeks naik **46%**, turun **54%** (skor −2,0 dari ±10, keyakinan 62%, 50% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
-**Catatan:** Bias bearish kuat, tetapi struktur harga NQ berbalik: Harga tertahan di bullish FVG 27,705–27,771. Skor dipangkas dari -6.7 menjadi -2.0.
+**Catatan:** Bias bearish kuat, tetapi struktur harga NQ berbalik: Harga tertahan di bullish FVG 27,705–27,771. Skor dipangkas dari -6.6 menjadi -2.0.
 
 ## Alasan utama
-- **Berita berbobot** (−2,85): Skor rata-rata −2,29 dari 40 kejadian bernilai; 8% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Futures Nasdaq-100** (+1,42): +0,71% dari penutupan sebelumnya (28.012,00). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
-- **Semikonduktor (SOX)** (−1,00): −4,24% dari penutupan sebelumnya (9.696,64). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
+- **Berita berbobot** (−2,81): Skor rata-rata −2,24 dari 39 kejadian bernilai; 9% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Futures Nasdaq-100** (+1,40): +0,70% dari penutupan sebelumnya (28.008,00). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Semikonduktor (SOX)** (−1,00): −4,14% dari penutupan sebelumnya (9.706,49). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
 - **Yield obligasi 10 tahun** (−0,47): 5,028% (+1,8 bp dari sesi sebelumnya). Yield naik atau berada di level tinggi, sehingga nilai kini laba teknologi tertekan.
-- **Minyak Brent** (+0,38): $88,69 (−5,55% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
+- **Minyak Brent** (+0,38): $88,68 (−5,56% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −2,29 dari 40 kejadian bernilai; 8% bobot bullish | −1,90 | 30% | −2,85 |
-| Futures Nasdaq-100 | +0,71% dari penutupan sebelumnya (28.012,00) | +1,42 | 20% | +1,42 |
+| Berita berbobot | skor rata-rata −2,24 dari 39 kejadian bernilai; 9% bobot bullish | −1,87 | 30% | −2,81 |
+| Futures Nasdaq-100 | +0,70% dari penutupan sebelumnya (28.008,00) | +1,40 | 20% | +1,40 |
 | Futures S&P 500 | +0,41% dari penutupan sebelumnya (7.413,50) | +1,02 | 5% | +0,26 |
-| Semikonduktor (SOX) | −4,24% dari penutupan sebelumnya (9.696,64) | −2,00 | 10% | −1,00 |
+| Semikonduktor (SOX) | −4,14% dari penutupan sebelumnya (9.706,49) | −2,00 | 10% | −1,00 |
 | Yield obligasi 10 tahun | 5,028% (+1,8 bp dari sesi sebelumnya) | −0,95 | 10% | −0,47 |
-| VIX (volatilitas) | 16,21 (−4,7% dari sesi sebelumnya); VXN (Nasdaq-100) 21,73 | +0,50 | 10% | +0,25 |
-| Minyak Brent | $88,69 (−5,55% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
+| VIX (volatilitas) | 16,21 (−4,7% dari sesi sebelumnya); VXN (Nasdaq-100) 21,70 | +0,50 | 10% | +0,25 |
+| Minyak Brent | $88,68 (−5,56% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
 | Indeks dolar | +0,16% dari penutupan sebelumnya (106,33) | +0,40 | 5% | +0,10 |
-| Tren Nasdaq 5 sesi | +7,85% dalam 5 sesi; 10,1% di bawah puncak 52 minggu | +1,00 | 5% | +0,25 |
+| Tren Nasdaq 5 sesi | +7,90% dalam 5 sesi; 10,1% di bawah puncak 52 minggu | +1,00 | 5% | +0,25 |
 
 ## Level hari ini
 Pivot 25.024; resistensi 25.167 / 25.317; support 24.875 / 24.732.
-Perkiraan pembukaan dari futures: 25.195 (+0,71%).
-Rentang wajar 1σ (VXN): 24.675 sampai 25.360.
+Perkiraan pembukaan dari futures: 25.192 (+0,70%).
+Rentang wajar 1σ (VXN): 24.675 sampai 25.359.
 
 ## Berita paling berdampak
 - **−2,6** EXCLUSIVE: China weighs broader rare earth export curbs in showdown over US chip bill, sources say (Reuters). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
@@ -38,7 +38,7 @@ Rentang wajar 1σ (VXN): 24.675 sampai 25.360.
 - **−1,9** Exclusive | Trump Says Bill Restricting Chip Exports to China Will Likely Cause Trade War, Drive Stock Prices Down (WSJ). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,9** Fed’s Preferred Inflation Gauge Rises 3.4%, Keeping a January Rate Hike in Play (the deep dive). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−1,8** Nvidia Fell 4.6% and AMD Dropped 5.8%. Should Investors Buy the AI Chip Sell-Off Heading Into 2027? (24/7 Wall St.). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
-- **−1,8** Trump warns proposed US chip export curbs to China could trigger large-scale trade war (ANI News). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
+- **−1,7** Trump warns proposed US chip export curbs to China could trigger large-scale trade war (ANI News). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,7** New AI Chip Curbs Expose the Strategic Folly of Trump’s Tariffs (Bloomberg.com). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,7** What We're Watching: China retaliates against US chip export controls, SpaceX catches rocket, & More (GZERO Media). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,7** Trupanion (TRUP) Stock Could Be Overvalued Following Its 70% Five Year Slump (Yahoo Finance). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
