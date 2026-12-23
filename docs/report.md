@@ -1,5 +1,5 @@
 # Bias Nasdaq: BEARISH
-_Diperbarui 2026-12-23T09:26:25+07:00 · sesi Rabu 23 Des (pra-buka)_
+_Diperbarui 2026-12-23T09:27:24+07:00 · sesi Rabu 23 Des (pra-buka)_
 
 Peluang indeks naik **27%**, turun **73%** (skor −7,2 dari ±10, keyakinan 71%, 79% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
@@ -16,12 +16,12 @@ Peluang indeks naik **27%**, turun **73%** (skor −7,2 dari ±10, keyakinan 71%
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −2,12 dari 38 kejadian bernilai; 16% bobot bullish | −1,76 | 30% | −2,64 |
 | Futures Nasdaq-100 | −0,42% dari penutupan sebelumnya (27.696,50) | −0,84 | 20% | −0,84 |
-| Futures S&P 500 | −0,20% dari penutupan sebelumnya (7.368,75) | −0,50 | 5% | −0,12 |
+| Futures S&P 500 | −0,20% dari penutupan sebelumnya (7.369,00) | −0,50 | 5% | −0,12 |
 | Semikonduktor (SOX) | −4,57% dari penutupan sebelumnya (9.662,64) | −2,00 | 10% | −1,00 |
 | Yield obligasi 10 tahun | 5,011% (+0,1 bp dari sesi sebelumnya) | −0,53 | 10% | −0,27 |
 | VIX (volatilitas) | 17,35 (+2,1% dari sesi sebelumnya); VXN (Nasdaq-100) 23,72 | +0,50 | 10% | +0,25 |
 | Minyak Brent | $90,84 (−3,26% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
-| Indeks dolar | +0,01% dari penutupan sebelumnya (106,17) | +0,02 | 5% | +0,01 |
+| Indeks dolar | 0,00% dari penutupan sebelumnya (106,16) | 0,00 | 5% | 0,00 |
 | Tren Nasdaq 5 sesi | +7,10% dalam 5 sesi; 10,7% di bawah puncak 52 minggu | +1,00 | 5% | +0,25 |
 
 ## Level hari ini
@@ -36,7 +36,7 @@ Rentang wajar 1σ (VXN): 24.376 sampai 25.116.
 - **−2,1** U.S. Semiconductor Export Controls and NVIDIA Credit Downgrade Push New York Stocks Down (조선일보). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **+1,9** Oil prices fall slightly after Trump says no Iran attack plan (Reuters). Minyak lebih murah dan risiko Timur Tengah yang mereda meredakan inflasi, membuka ruang bagi Fed, dan menaikkan selera risiko.
 - **−1,9** US stocks fall as chip export controls, Nvidia downgrade hit tech sector (China Labour Bulletin). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
-- **−1,8** China chip industry body urges strong countermeasures against US export control bill (Global Times). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
+- **−1,7** China chip industry body urges strong countermeasures against US export control bill (Global Times). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,6** Semiconductor Export Control Bill Passes, Nvidia Credit Rating Downgraded; New York Stocks Turn Lower After Five Sessions (BigGo Finance). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,6** Oil prices up more than 3% on escalating Middle East attacks (Reuters). Eskalasi militer mendorong harga minyak dan memicu lari ke aset aman, sehingga saham bervaluasi tinggi tertekan.
 - **−1,5** Stock Market Today, Dec. 22: AI Stocks Tumble as Congress Passes Sweeping China Chip Restrictions (Nasdaq). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
@@ -46,12 +46,6 @@ Rentang wajar 1σ (VXN): 24.376 sampai 25.116.
 ## Kalender risiko
 - 2026-12-23: PCE (pendapatan dan pengeluaran pribadi) (tinggi)
 - 2026-12-23: PDB (tinggi)
-- 2027-01-27: Laporan laba Microsoft (MSFT) (tinggi)
-- 2027-01-27: Laporan laba Meta (META) (tinggi)
-- 2027-01-27: Laporan laba Tesla (TSLA) (tinggi)
-- 2027-01-28: Laporan laba Apple (AAPL) (tinggi)
-- 2027-02-03: Laporan laba Alphabet (GOOGL) (tinggi)
-- 2027-02-04: Laporan laba Amazon (AMZN) (tinggi)
 
 ## Rekam jejak
 20 benar dari 32 prediksi terevaluasi.
