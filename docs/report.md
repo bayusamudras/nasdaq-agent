@@ -1,33 +1,32 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-23T21:48:07+07:00 · sesi Rabu 23 Des (berjalan)_
+_Diperbarui 2026-12-23T21:49:07+07:00 · sesi Rabu 23 Des (berjalan)_
 
-Peluang indeks naik **46%**, turun **54%** (skor −2,0 dari ±10, keyakinan 58%, 74% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **46%**, turun **54%** (skor −2,0 dari ±10, keyakinan 55%, 67% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
-**Catatan:** Ada rilis berdampak tinggi dalam 24 jam: PCE (pendapatan dan pengeluaran pribadi), PDB; Bias bearish kuat, tetapi struktur harga NQ berbalik: Harga tertahan di bullish FVG 27,705–27,771. Skor dipangkas dari -8.6 menjadi -2.0.
+**Catatan:** Ada rilis berdampak tinggi dalam 24 jam: PCE (pendapatan dan pengeluaran pribadi), PDB; Bias bearish kuat, tetapi struktur harga NQ berbalik: Harga tertahan di bullish FVG 27,705–27,771. Skor dipangkas dari -8.2 menjadi -2.0.
 
 ## Alasan utama
-- **Berita berbobot** (−2,85): Skor rata-rata −2,28 dari 41 kejadian bernilai; 9% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Semikonduktor (SOX)** (−1,00): −4,45% dari penutupan sebelumnya (9.675,14). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
-- **Futures Nasdaq-100** (−0,40): −0,20% dari penutupan sebelumnya (27.760,25). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
-- **Minyak Brent** (+0,38): $88,19 (−6,08% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
+- **Berita berbobot** (−2,83): Skor rata-rata −2,27 dari 40 kejadian bernilai; 9% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Semikonduktor (SOX)** (−1,00): −4,35% dari penutupan sebelumnya (9.685,53). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
+- **Minyak Brent** (+0,38): $88,14 (−6,13% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −2,28 dari 41 kejadian bernilai; 9% bobot bullish | −1,90 | 30% | −2,85 |
-| Futures Nasdaq-100 | −0,20% dari penutupan sebelumnya (27.760,25) | −0,40 | 20% | −0,40 |
-| Futures S&P 500 | −0,07% dari penutupan sebelumnya (7.378,25) | −0,18 | 5% | −0,04 |
-| Semikonduktor (SOX) | −4,45% dari penutupan sebelumnya (9.675,14) | −2,00 | 10% | −1,00 |
-| Yield obligasi 10 tahun | 5,013% (+0,3 bp dari sesi sebelumnya) | −0,57 | 10% | −0,28 |
-| VIX (volatilitas) | 17,28 (+1,6% dari sesi sebelumnya); VXN (Nasdaq-100) 23,15 | +0,50 | 10% | +0,25 |
-| Minyak Brent | $88,19 (−6,08% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
-| Indeks dolar | +0,21% dari penutupan sebelumnya (106,39) | +0,52 | 5% | +0,13 |
-| Tren Nasdaq 5 sesi | +7,66% dalam 5 sesi; 10,3% di bawah puncak 52 minggu | +1,00 | 5% | +0,25 |
+| Berita berbobot | skor rata-rata −2,27 dari 40 kejadian bernilai; 9% bobot bullish | −1,89 | 30% | −2,83 |
+| Futures Nasdaq-100 | −0,06% dari penutupan sebelumnya (27.797,75) | −0,12 | 20% | −0,12 |
+| Futures S&P 500 | 0,00% dari penutupan sebelumnya (7.383,50) | 0,00 | 5% | 0,00 |
+| Semikonduktor (SOX) | −4,35% dari penutupan sebelumnya (9.685,53) | −2,00 | 10% | −1,00 |
+| Yield obligasi 10 tahun | 5,011% (+0,1 bp dari sesi sebelumnya) | −0,53 | 10% | −0,27 |
+| VIX (volatilitas) | 17,29 (+1,7% dari sesi sebelumnya); VXN (Nasdaq-100) 23,20 | +0,50 | 10% | +0,25 |
+| Minyak Brent | $88,14 (−6,13% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
+| Indeks dolar | +0,23% dari penutupan sebelumnya (106,40) | +0,57 | 5% | +0,14 |
+| Tren Nasdaq 5 sesi | +7,67% dalam 5 sesi; 10,3% di bawah puncak 52 minggu | +1,00 | 5% | +0,25 |
 
 ## Level hari ini
 Pivot 25.024; resistensi 25.167 / 25.317; support 24.875 / 24.732.
-Perkiraan pembukaan dari futures: 24.967 (−0,20%).
-Rentang wajar 1σ (VXN): 24.652 sampai 25.382.
+Perkiraan pembukaan dari futures: 25.002 (−0,06%).
+Rentang wajar 1σ (VXN): 24.652 sampai 25.383.
 
 ## Berita paling berdampak
 - **−2,9** Sticky US inflation keeps Fed on track for 2027 rate hikes (Reuters). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
@@ -39,7 +38,7 @@ Rentang wajar 1σ (VXN): 24.652 sampai 25.382.
 - **−1,9** Trump warns of trade war from chip export restrictions (The Hill). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,9** Exclusive | Trump Says Bill Restricting Chip Exports to China Will Likely Cause Trade War (WSJ). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,9** Treasury yields edge up as the Fed's preferred inflation gauge runs hotter than expected (Quartz). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
-- **−1,8** Traders bet on further Fed rate hikes in 2027 (Idaho Statesman). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
+- **−1,8** Traders bet on further Fed rate hikes in 2027 (Rock Hill Herald). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−1,8** China reportedly considering rare earth export ban after US curbs on AI chips (The Guardian). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,6** US-China Trade Escalation Threats Fly Into the Holidays (Bloomberg.com). Eskalasi militer mendorong harga minyak dan memicu lari ke aset aman, sehingga saham bervaluasi tinggi tertekan.
 
