@@ -1,32 +1,32 @@
 # Bias Nasdaq: NETRAL
-_Diperbarui 2026-12-24T23:50:26+07:00 · sesi Kamis 24 Des (berjalan)_
+_Diperbarui 2026-12-24T23:51:26+07:00 · sesi Kamis 24 Des (berjalan)_
 
-Peluang indeks naik **48%**, turun **52%** (skor −1,5 dari ±10, keyakinan 61%, 50% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **48%**, turun **52%** (skor −1,4 dari ±10, keyakinan 61%, 50% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
-- **Futures Nasdaq-100** (+1,34): +0,67% dari penutupan sebelumnya (28.331,25). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
-- **Berita berbobot** (−0,77): Skor rata-rata −0,61 dari 36 kejadian bernilai; 49% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Futures S&P 500** (+0,40): +0,64% dari penutupan sebelumnya (7.489,25). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
-- **Tren Nasdaq 5 sesi** (+0,38): +3,24% dalam 5 sesi; 9,1% di bawah puncak 52 minggu. Indeks menguat selama lima sesi terakhir, dan momentum beli cenderung berlanjut.
-- **Minyak Brent** (+0,35): $88,10 (−2,81% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
+- **Futures Nasdaq-100** (+1,36): +0,68% dari penutupan sebelumnya (28.333,25). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Berita berbobot** (−0,72): Skor rata-rata −0,58 dari 34 kejadian bernilai; 51% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Futures S&P 500** (+0,41): +0,65% dari penutupan sebelumnya (7.490,00). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
+- **Tren Nasdaq 5 sesi** (+0,38): +3,27% dalam 5 sesi; 9,0% di bawah puncak 52 minggu. Indeks menguat selama lima sesi terakhir, dan momentum beli cenderung berlanjut.
+- **Minyak Brent** (+0,35): $88,11 (−2,80% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −0,61 dari 36 kejadian bernilai; 49% bobot bullish | −0,51 | 30% | −0,77 |
-| Futures Nasdaq-100 | +0,67% dari penutupan sebelumnya (28.331,25) | +1,34 | 20% | +1,34 |
-| Futures S&P 500 | +0,64% dari penutupan sebelumnya (7.489,25) | +1,60 | 5% | +0,40 |
-| Semikonduktor (SOX) | −0,10% dari penutupan sebelumnya (9.821,68) | −0,10 | 10% | −0,05 |
-| Yield obligasi 10 tahun | 5,030% (+0,2 bp dari sesi sebelumnya) | −0,55 | 10% | −0,28 |
-| VIX (volatilitas) | 14,92 (−4,8% dari sesi sebelumnya); VXN (Nasdaq-100) 20,09 | +0,50 | 10% | +0,25 |
-| Minyak Brent | $88,10 (−2,81% dari sesi sebelumnya) | +1,41 | 5% | +0,35 |
-| Indeks dolar | −0,25% dari penutupan sebelumnya (106,10) | −0,62 | 5% | −0,15 |
-| Tren Nasdaq 5 sesi | +3,24% dalam 5 sesi; 9,1% di bawah puncak 52 minggu | +1,50 | 5% | +0,38 |
+| Berita berbobot | skor rata-rata −0,58 dari 34 kejadian bernilai; 51% bobot bullish | −0,48 | 30% | −0,72 |
+| Futures Nasdaq-100 | +0,68% dari penutupan sebelumnya (28.333,25) | +1,36 | 20% | +1,36 |
+| Futures S&P 500 | +0,65% dari penutupan sebelumnya (7.490,00) | +1,62 | 5% | +0,41 |
+| Semikonduktor (SOX) | −0,12% dari penutupan sebelumnya (9.819,84) | −0,12 | 10% | −0,06 |
+| Yield obligasi 10 tahun | 5,028% (0,0 bp dari sesi sebelumnya) | −0,50 | 10% | −0,25 |
+| VIX (volatilitas) | 14,94 (−4,7% dari sesi sebelumnya); VXN (Nasdaq-100) 20,06 | +0,50 | 10% | +0,25 |
+| Minyak Brent | $88,11 (−2,80% dari sesi sebelumnya) | +1,40 | 5% | +0,35 |
+| Indeks dolar | −0,26% dari penutupan sebelumnya (106,10) | −0,65 | 5% | −0,16 |
+| Tren Nasdaq 5 sesi | +3,27% dalam 5 sesi; 9,0% di bawah puncak 52 minggu | +1,50 | 5% | +0,38 |
 
 ## Level hari ini
 Pivot 24.909; resistensi 25.159 / 25.289; support 24.779 / 24.529.
-Perkiraan pembukaan dari futures: 25.197 (+0,67%).
-Rentang wajar 1σ (VXN): 24.712 sampai 25.346.
+Perkiraan pembukaan dari futures: 25.199 (+0,68%).
+Rentang wajar 1σ (VXN): 24.713 sampai 25.345.
 
 ## Berita paling berdampak
 - **−1,7** Gary Gensler Calls AI Boom A ‘Bubble,’ Sees Capex Cresting By 2028 (TradingView). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
