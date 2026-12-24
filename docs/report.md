@@ -1,5 +1,5 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-24T11:43:42+07:00 · sesi Kamis 24 Des (pra-buka)_
+_Diperbarui 2026-12-24T11:44:42+07:00 · sesi Kamis 24 Des (pra-buka)_
 
 Peluang indeks naik **37%**, turun **63%** (skor −4,3 dari ±10, keyakinan 71%, 56% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
@@ -14,24 +14,24 @@ Peluang indeks naik **37%**, turun **63%** (skor −4,3 dari ±10, keyakinan 71%
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −0,68 dari 33 kejadian bernilai; 42% bobot bullish | −0,57 | 30% | −0,85 |
-| Futures Nasdaq-100 | +0,07% dari penutupan sebelumnya (28.162,75) | +0,14 | 20% | +0,14 |
-| Futures S&P 500 | +0,18% dari penutupan sebelumnya (7.455,00) | +0,45 | 5% | +0,11 |
+| Futures Nasdaq-100 | +0,06% dari penutupan sebelumnya (28.159,75) | +0,12 | 20% | +0,12 |
+| Futures S&P 500 | +0,18% dari penutupan sebelumnya (7.454,75) | +0,45 | 5% | +0,11 |
 | Semikonduktor (SOX) | +1,75% dari penutupan sebelumnya (9.831,26) | +1,75 | 10% | +0,88 |
 | Yield obligasi 10 tahun | 5,028% (+1,7 bp dari sesi sebelumnya) | −0,93 | 10% | −0,47 |
 | VIX (volatilitas) | 15,68 (−9,6% dari sesi sebelumnya); VXN (Nasdaq-100) 21,07 | +0,50 | 10% | +0,25 |
 | Minyak Brent | $87,80 (−3,14% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
-| Indeks dolar | −0,15% dari penutupan sebelumnya (106,21) | −0,37 | 5% | −0,09 |
+| Indeks dolar | −0,15% dari penutupan sebelumnya (106,22) | −0,37 | 5% | −0,09 |
 | Tren Nasdaq 5 sesi | +6,74% dalam 5 sesi; 9,7% di bawah puncak 52 minggu | +1,50 | 5% | +0,38 |
 
 ## Level hari ini
 Pivot 24.909; resistensi 25.159 / 25.289; support 24.779 / 24.529.
-Perkiraan pembukaan dari futures: 25.046 (+0,07%).
+Perkiraan pembukaan dari futures: 25.044 (+0,06%).
 Rentang wajar 1σ (VXN): 24.697 sampai 25.361.
 
 ## Berita paling berdampak
 - **−1,9** Sticky US inflation keeps Fed on track for 2027 rate hikes (Reuters). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **+1,6** Oil prices drop as supply fears recede after Trump rules out immediate Iran action (Reuters). Minyak lebih murah dan risiko Timur Tengah yang mereda meredakan inflasi, membuka ruang bagi Fed, dan menaikkan selera risiko.
-- **−1,6** US-China trade truce: What it means for AI chip exports, rare earth supplies and tariffs, and why fresh tensions persist (Livemint). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
+- **−1,5** US-China trade truce: What it means for AI chip exports, rare earth supplies and tariffs, and why fresh tensions persist (Livemint). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,5** FOMC Preview: Will Warsh be Hawkish Enough for Traders Expecting Consecutive Hikes? (Forex.com). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **+1,4** Is Chewy (CHWY) Fully Valued Following Its Earnings Beat And $1.25b Buyback? (Yahoo Finance). Laba dan panduan di atas perkiraan menaikkan estimasi laba dan sering memicu pembelian institusi. Dampak ke indeks besar bila emitennya mega-cap.
 - **−1,4** China Weighs Rare Earth Export Ban Over US Chip Restrictions (ClashReport). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
