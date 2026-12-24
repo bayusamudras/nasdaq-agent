@@ -1,38 +1,38 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-24T22:32:47+07:00 · sesi Kamis 24 Des (berjalan)_
+_Diperbarui 2026-12-24T22:33:47+07:00 · sesi Kamis 24 Des (berjalan)_
 
-Peluang indeks naik **46%**, turun **54%** (skor −1,9 dari ±10, keyakinan 62%, 50% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **47%**, turun **53%** (skor −1,7 dari ±10, keyakinan 62%, 50% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
-- **Futures Nasdaq-100** (+1,42): +0,71% dari penutupan sebelumnya (28.341,00). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
-- **Berita berbobot** (−1,01): Skor rata-rata −0,80 dari 32 kejadian bernilai; 46% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Futures Nasdaq-100** (+1,44): +0,72% dari penutupan sebelumnya (28.344,00). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Berita berbobot** (−0,87): Skor rata-rata −0,70 dari 34 kejadian bernilai; 48% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Futures S&P 500** (+0,41): +0,65% dari penutupan sebelumnya (7.489,50). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
 - **Yield obligasi 10 tahun** (−0,41): 5,024% (+1,3 bp dari sesi sebelumnya). Yield naik atau berada di level tinggi, sehingga nilai kini laba teknologi tertekan.
-- **Futures S&P 500** (+0,39): +0,63% dari penutupan sebelumnya (7.488,25). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
-- **Minyak Brent** (+0,38): $87,89 (−3,04% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
+- **Minyak Brent** (+0,38): $87,84 (−3,10% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −0,80 dari 32 kejadian bernilai; 46% bobot bullish | −0,67 | 30% | −1,01 |
-| Futures Nasdaq-100 | +0,71% dari penutupan sebelumnya (28.341,00) | +1,42 | 20% | +1,42 |
-| Futures S&P 500 | +0,63% dari penutupan sebelumnya (7.488,25) | +1,57 | 5% | +0,39 |
-| Semikonduktor (SOX) | +0,09% dari penutupan sebelumnya (9.839,83) | +0,09 | 10% | +0,04 |
+| Berita berbobot | skor rata-rata −0,70 dari 34 kejadian bernilai; 48% bobot bullish | −0,58 | 30% | −0,87 |
+| Futures Nasdaq-100 | +0,72% dari penutupan sebelumnya (28.344,00) | +1,44 | 20% | +1,44 |
+| Futures S&P 500 | +0,65% dari penutupan sebelumnya (7.489,50) | +1,62 | 5% | +0,41 |
+| Semikonduktor (SOX) | +0,17% dari penutupan sebelumnya (9.848,11) | +0,17 | 10% | +0,09 |
 | Yield obligasi 10 tahun | 5,024% (+1,3 bp dari sesi sebelumnya) | −0,82 | 10% | −0,41 |
-| VIX (volatilitas) | 15,13 (−3,5% dari sesi sebelumnya); VXN (Nasdaq-100) 20,43 | +0,50 | 10% | +0,25 |
-| Minyak Brent | $87,89 (−3,04% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
-| Indeks dolar | −0,35% dari penutupan sebelumnya (106,00) | −0,87 | 5% | −0,22 |
-| Tren Nasdaq 5 sesi | +3,28% dalam 5 sesi; 9,0% di bawah puncak 52 minggu | +1,50 | 5% | +0,38 |
+| VIX (volatilitas) | 15,16 (−3,3% dari sesi sebelumnya); VXN (Nasdaq-100) 20,43 | +0,50 | 10% | +0,25 |
+| Minyak Brent | $87,84 (−3,10% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
+| Indeks dolar | −0,35% dari penutupan sebelumnya (105,99) | −0,87 | 5% | −0,22 |
+| Tren Nasdaq 5 sesi | +3,32% dalam 5 sesi; 9,0% di bawah puncak 52 minggu | +1,50 | 5% | +0,38 |
 
 ## Level hari ini
 Pivot 24.909; resistensi 25.159 / 25.289; support 24.779 / 24.529.
-Perkiraan pembukaan dari futures: 25.207 (+0,71%).
+Perkiraan pembukaan dari futures: 25.209 (+0,72%).
 Rentang wajar 1σ (VXN): 24.707 sampai 25.351.
 
 ## Berita paling berdampak
 - **−2,3** EXCLUSIVE: China weighs broader rare earth export curbs in showdown over US chip bill, sources say (Reuters). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,9** Gary Gensler Calls AI Boom A ‘Bubble,’ Sees Capex Cresting By 2028 (TradingView). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
 - **−1,7** Dow Jones Today: China Trade Truce Lifts Tech, but Chip Bill Could Sink Stocks (24/7 Wall St.). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
-- **−1,7** Trump says a new US Bill on AI chips could spark ‘large-scale’ trade war with China. Here’s why (The Indian Express). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
+- **−1,6** Trump says a new US Bill on AI chips could spark ‘large-scale’ trade war with China. Here’s why (The Indian Express). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **+1,6** Long-shot trade eyes $700M if 10-year U.S. Treasury yield falls below 4% (US10Y) (Seeking Alpha). Yield turun mengurangi tekanan diskonto pada saham growth. Jika turunnya karena lari ke aset aman saat saham jatuh, efek positifnya hanya sebagian.
 - **−1,6** Donald Trump Calls Fed, Not China, the 'Biggest Problem' Facing America After December Interest Rate Hike (inkl). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **+1,2** Fed Chair Warsh asserts Fed’s independence from Trump’s rate cut pressure (Crypto Briefing). Peluang pelonggaran menurunkan biaya modal dan menopang valuasi saham growth.
