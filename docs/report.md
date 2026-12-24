@@ -1,21 +1,21 @@
 # Bias Nasdaq: NETRAL
-_Diperbarui 2026-12-24T07:46:46+07:00 · sesi Kamis 24 Des (pra-buka)_
+_Diperbarui 2026-12-24T07:47:46+07:00 · sesi Kamis 24 Des (pra-buka)_
 
 Peluang indeks naik **52%**, turun **48%** (skor −0,6 dari ±10, keyakinan 55%, 40% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
-- **Futures Nasdaq-100** (+2,00): +1,23% dari penutupan sebelumnya (28.155,50). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Futures Nasdaq-100** (+2,00): +1,23% dari penutupan sebelumnya (28.156,75). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
 - **Berita berbobot** (−1,71): Skor rata-rata −1,36 dari 38 kejadian bernilai; 27% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
 - **Semikonduktor (SOX)** (+0,88): +1,75% dari penutupan sebelumnya (9.831,26). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
-- **Futures S&P 500** (+0,50): +0,88% dari penutupan sebelumnya (7.448,50). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
+- **Futures S&P 500** (+0,50): +0,89% dari penutupan sebelumnya (7.449,00). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
 - **Yield obligasi 10 tahun** (−0,47): 5,028% (+1,7 bp dari sesi sebelumnya). Yield naik atau berada di level tinggi, sehingga nilai kini laba teknologi tertekan.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −1,36 dari 38 kejadian bernilai; 27% bobot bullish | −1,14 | 30% | −1,71 |
-| Futures Nasdaq-100 | +1,23% dari penutupan sebelumnya (28.155,50) | +2,00 | 20% | +2,00 |
-| Futures S&P 500 | +0,88% dari penutupan sebelumnya (7.448,50) | +2,00 | 5% | +0,50 |
+| Futures Nasdaq-100 | +1,23% dari penutupan sebelumnya (28.156,75) | +2,00 | 20% | +2,00 |
+| Futures S&P 500 | +0,89% dari penutupan sebelumnya (7.449,00) | +2,00 | 5% | +0,50 |
 | Semikonduktor (SOX) | +1,75% dari penutupan sebelumnya (9.831,26) | +1,75 | 10% | +0,88 |
 | Yield obligasi 10 tahun | 5,028% (+1,7 bp dari sesi sebelumnya) | −0,93 | 10% | −0,47 |
 | VIX (volatilitas) | 15,68 (−9,6% dari sesi sebelumnya); VXN (Nasdaq-100) 21,07 | +0,50 | 10% | +0,25 |
