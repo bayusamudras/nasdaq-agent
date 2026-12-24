@@ -1,25 +1,25 @@
 # Bias Nasdaq: NETRAL
-_Diperbarui 2026-12-24T20:50:48+07:00 · sesi Kamis 24 Des (pra-buka)_
+_Diperbarui 2026-12-24T20:51:48+07:00 · sesi Kamis 24 Des (pra-buka)_
 
 Peluang indeks naik **52%**, turun **48%** (skor −0,4 dari ±10, keyakinan 56%, 45% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
 - **Semikonduktor (SOX)** (+0,88): +1,75% dari penutupan sebelumnya (9.831,26). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
 - **Berita berbobot** (−0,80): Skor rata-rata −0,64 dari 31 kejadian bernilai; 48% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Futures Nasdaq-100** (+0,54): +0,27% dari penutupan sebelumnya (28.217,50). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
-- **Minyak Brent** (+0,38): $87,75 (−3,20% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
+- **Futures Nasdaq-100** (+0,54): +0,27% dari penutupan sebelumnya (28.218,00). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Minyak Brent** (+0,38): $87,69 (−3,27% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
 - **Tren Nasdaq 5 sesi** (+0,38): +6,74% dalam 5 sesi; 9,7% di bawah puncak 52 minggu. Indeks menguat selama lima sesi terakhir, dan momentum beli cenderung berlanjut.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −0,64 dari 31 kejadian bernilai; 48% bobot bullish | −0,53 | 30% | −0,80 |
-| Futures Nasdaq-100 | +0,27% dari penutupan sebelumnya (28.217,50) | +0,54 | 20% | +0,54 |
+| Futures Nasdaq-100 | +0,27% dari penutupan sebelumnya (28.218,00) | +0,54 | 20% | +0,54 |
 | Futures S&P 500 | +0,26% dari penutupan sebelumnya (7.460,75) | +0,65 | 5% | +0,16 |
 | Semikonduktor (SOX) | +1,75% dari penutupan sebelumnya (9.831,26) | +1,75 | 10% | +0,88 |
 | Yield obligasi 10 tahun | 5,028% (0,0 bp dari sesi sebelumnya) | −0,50 | 10% | −0,25 |
-| VIX (volatilitas) | 15,47 (−1,3% dari sesi sebelumnya); VXN (Nasdaq-100) 21,07 | +0,50 | 10% | +0,25 |
-| Minyak Brent | $87,75 (−3,20% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
+| VIX (volatilitas) | 15,44 (−1,5% dari sesi sebelumnya); VXN (Nasdaq-100) 21,07 | +0,50 | 10% | +0,25 |
+| Minyak Brent | $87,69 (−3,27% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
 | Indeks dolar | −0,18% dari penutupan sebelumnya (106,17) | −0,45 | 5% | −0,11 |
 | Tren Nasdaq 5 sesi | +6,74% dalam 5 sesi; 9,7% di bawah puncak 52 minggu | +1,50 | 5% | +0,38 |
 
@@ -29,7 +29,7 @@ Perkiraan pembukaan dari futures: 25.097 (+0,27%).
 Rentang wajar 1σ (VXN): 24.697 sampai 25.361.
 
 ## Berita paling berdampak
-- **−1,8** Donald Trump Calls Fed, Not China, the 'Biggest Problem' Facing America After December Interest Rate Hike (inkl). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
+- **−1,7** Donald Trump Calls Fed, Not China, the 'Biggest Problem' Facing America After December Interest Rate Hike (inkl). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **+1,4** Fed Chair Warsh asserts Fed’s independence from Trump’s rate cut pressure (Crypto Briefing). Peluang pelonggaran menurunkan biaya modal dan menopang valuasi saham growth.
 - **−1,4** Democrat reacts to Trump’s hesitancy on AI chip bill: ‘Tariff King’ (NewsNation). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,2** US-China truce buys time for tariffs, not chip export controls (digitimes). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
@@ -38,7 +38,7 @@ Rentang wajar 1σ (VXN): 24.697 sampai 25.361.
 - **−1,1** US-China Trade Truce Extended: What It Means For AI Chips, Rare Earths And Tariffs, And Why Tensions Persist (Outlook India). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,0** AI Capex May Have Peaked! Man Group Estimates Five Tech Giants Face $150 Billion Free Cash Flow Gap Next Year (BigGo Finance). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
 - **−1,0** Sticky US inflation keeps Fed on track for 2027 rate hikes (Reuters). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
-- **+1,0** Anthropic Adds Trump’s “Super Intelligence” to Its IPO Filing After an SEC Letter (24/7 Wall St.). IPO perusahaan AI memvalidasi valuasi sektor dan menarik dana ke tema AI. Namun pasokan saham baru juga menyedot likuiditas.
+- **+0,9** Anthropic Adds Trump’s “Super Intelligence” to Its IPO Filing After an SEC Letter (24/7 Wall St.). IPO perusahaan AI memvalidasi valuasi sektor dan menarik dana ke tema AI. Namun pasokan saham baru juga menyedot likuiditas.
 - **+0,9** Asian Stocks to Rise on Trade Truce, Tech Rebound: Markets Wrap (Bloomberg.com). Pemulihan harga menandakan pembeli masuk. Rebound setelah aksi jual besar sering tidak berlanjut tanpa katalis baru.
 - **+0,9** MUFG Sees US Two-Year Yield at 3.75% in 2027 on Fed Rate Cuts (Bloomberg.com). Peluang pelonggaran menurunkan biaya modal dan menopang valuasi saham growth.
 
