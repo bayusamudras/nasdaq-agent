@@ -1,31 +1,31 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-25T00:41:07+07:00 · sesi Kamis 24 Des (berjalan)_
+_Diperbarui 2026-12-25T00:42:07+07:00 · sesi Kamis 24 Des (berjalan)_
 
-Peluang indeks naik **45%**, turun **55%** (skor −2,2 dari ±10, keyakinan 65%, 55% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **46%**, turun **55%** (skor −2,1 dari ±10, keyakinan 65%, 55% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
-- **Futures Nasdaq-100** (+1,22): +0,61% dari penutupan sebelumnya (28.313,50). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
-- **Berita berbobot** (−0,68): Skor rata-rata −0,54 dari 36 kejadian bernilai; 52% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Futures S&P 500** (+0,45): +0,72% dari penutupan sebelumnya (7.495,25). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
-- **Tren Nasdaq 5 sesi** (+0,38): +3,09% dalam 5 sesi; 9,2% di bawah puncak 52 minggu. Indeks menguat selama lima sesi terakhir, dan momentum beli cenderung berlanjut.
-- **Minyak Brent** (+0,32): $88,30 (−2,59% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
+- **Futures Nasdaq-100** (+1,04): +0,52% dari penutupan sebelumnya (28.289,75). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Berita berbobot** (−0,78): Skor rata-rata −0,62 dari 38 kejadian bernilai; 50% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Futures S&P 500** (+0,41): +0,66% dari penutupan sebelumnya (7.490,75). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
+- **Tren Nasdaq 5 sesi** (+0,38): +3,00% dalam 5 sesi; 9,3% di bawah puncak 52 minggu. Indeks menguat selama lima sesi terakhir, dan momentum beli cenderung berlanjut.
+- **Minyak Brent** (+0,33): $88,24 (−2,66% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −0,54 dari 36 kejadian bernilai; 52% bobot bullish | −0,45 | 30% | −0,68 |
-| Futures Nasdaq-100 | +0,61% dari penutupan sebelumnya (28.313,50) | +1,22 | 20% | +1,22 |
-| Futures S&P 500 | +0,72% dari penutupan sebelumnya (7.495,25) | +1,80 | 5% | +0,45 |
-| Semikonduktor (SOX) | −0,45% dari penutupan sebelumnya (9.786,98) | −0,45 | 10% | −0,22 |
+| Berita berbobot | skor rata-rata −0,62 dari 38 kejadian bernilai; 50% bobot bullish | −0,52 | 30% | −0,78 |
+| Futures Nasdaq-100 | +0,52% dari penutupan sebelumnya (28.289,75) | +1,04 | 20% | +1,04 |
+| Futures S&P 500 | +0,66% dari penutupan sebelumnya (7.490,75) | +1,65 | 5% | +0,41 |
+| Semikonduktor (SOX) | −0,62% dari penutupan sebelumnya (9.769,86) | −0,62 | 10% | −0,31 |
 | Yield obligasi 10 tahun | 5,032% (+0,4 bp dari sesi sebelumnya) | −0,60 | 10% | −0,30 |
 | VIX (volatilitas) | 14,95 (−4,7% dari sesi sebelumnya); VXN (Nasdaq-100) 19,97 | +0,50 | 10% | +0,25 |
-| Minyak Brent | $88,30 (−2,59% dari sesi sebelumnya) | +1,29 | 5% | +0,32 |
-| Indeks dolar | −0,29% dari penutupan sebelumnya (106,06) | −0,72 | 5% | −0,18 |
-| Tren Nasdaq 5 sesi | +3,09% dalam 5 sesi; 9,2% di bawah puncak 52 minggu | +1,50 | 5% | +0,38 |
+| Minyak Brent | $88,24 (−2,66% dari sesi sebelumnya) | +1,33 | 5% | +0,33 |
+| Indeks dolar | −0,30% dari penutupan sebelumnya (106,05) | −0,75 | 5% | −0,19 |
+| Tren Nasdaq 5 sesi | +3,00% dalam 5 sesi; 9,3% di bawah puncak 52 minggu | +1,50 | 5% | +0,38 |
 
 ## Level hari ini
 Pivot 24.909; resistensi 25.159 / 25.289; support 24.779 / 24.529.
-Perkiraan pembukaan dari futures: 25.182 (+0,61%).
+Perkiraan pembukaan dari futures: 25.159 (+0,52%).
 Rentang wajar 1σ (VXN): 24.714 sampai 25.344.
 
 ## Berita paling berdampak
@@ -36,11 +36,11 @@ Rentang wajar 1σ (VXN): 24.714 sampai 25.344.
 - **+1,4** Long-shot trade eyes $700M if 10-year U.S. Treasury yield falls below 4% (US10Y) (Seeking Alpha). Yield turun mengurangi tekanan diskonto pada saham growth. Jika turunnya karena lari ke aset aman saat saham jatuh, efek positifnya hanya sebagian.
 - **−1,4** AI Infrastructure Sell-Off: The 3 Best Chip Stocks to Buy With $15,000 for 2027 (AOL.com). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,3** Donald Trump Calls Fed, Not China, the 'Biggest Problem' Facing America After December Interest Rate Hike (inkl). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
-- **−1,2** Treasuries Steady as Investors Chew on Hotter-than-expected Inflation (Briefs Finance). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **+1,1** Fed Chair Warsh asserts Fed’s independence from Trump’s rate cut pressure (Crypto Briefing). Peluang pelonggaran menurunkan biaya modal dan menopang valuasi saham growth.
 - **−1,1** Treasury Yields Hold Steady With Rate Hikes In View (Finimize). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−0,9** US-China truce buys time for tariffs, not chip export controls (digitimes). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−0,9** Tariff Truce Does Not Mean Tech Unlocking: Taiwan Institute of Economic Research Says AI Contract Manufacturing Compliance Costs Soar, Second-Tier Players Under Pressure (BigGo Finance). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
+- **−0,9** US, China extend trade truce as Congress weighs stricter chip export controls (Türkiye Today). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 
 ## Kalender risiko
 - 2027-01-27: Laporan laba Microsoft (MSFT) (tinggi)
