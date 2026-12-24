@@ -1,5 +1,5 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-25T03:45:49+07:00 · sesi Kamis 24 Des (berjalan)_
+_Diperbarui 2026-12-25T03:46:49+07:00 · sesi Kamis 24 Des (berjalan)_
 
 Peluang indeks naik **43%**, turun **57%** (skor −2,8 dari ±10, keyakinan 67%, 55% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
@@ -34,7 +34,7 @@ Rentang wajar 1σ (VXN): 24.711 sampai 25.346.
 - **−1,3** Democrat reacts to Trump’s hesitancy on AI chip bill: ‘Tariff King’ (NewsNation). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **+1,1** Long-shot trade eyes $700M if 10-year U.S. Treasury yield falls below 4% (US10Y) (Seeking Alpha). Yield turun mengurangi tekanan diskonto pada saham growth. Jika turunnya karena lari ke aset aman saat saham jatuh, efek positifnya hanya sebagian.
 - **−1,1** AI Infrastructure Sell-Off: The 3 Best Chip Stocks to Buy With $15,000 for 2027 (AOL.com). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
-- **−1,1** Donald Trump Calls Fed, Not China, the 'Biggest Problem' Facing America After December Interest Rate Hike (International Business Times UK). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
+- **−1,1** Donald Trump Calls Fed, Not China, the 'Biggest Problem' Facing America After December Interest Rate Hike (inkl). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−1,0** Treasuries Steady as Investors Chew on Hotter-than-expected Inflation (Briefs Finance). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−0,9** JUST ACCEPT IT – Trump Urges Americans to Accept Higher Gas Prices as he Escalates Iran Rhetoric (EnergyNow.com). Eskalasi militer mendorong harga minyak dan memicu lari ke aset aman, sehingga saham bervaluasi tinggi tertekan.
 - **+0,9** Fed Chair Warsh asserts Fed’s independence from Trump’s rate cut pressure (Crypto Briefing). Peluang pelonggaran menurunkan biaya modal dan menopang valuasi saham growth.
