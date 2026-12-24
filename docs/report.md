@@ -1,5 +1,5 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-25T03:27:36+07:00 · sesi Kamis 24 Des (berjalan)_
+_Diperbarui 2026-12-25T03:28:36+07:00 · sesi Kamis 24 Des (berjalan)_
 
 Peluang indeks naik **43%**, turun **57%** (skor −2,9 dari ±10, keyakinan 67%, 55% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
@@ -29,7 +29,7 @@ Perkiraan pembukaan dari futures: 25.144 (+0,46%).
 Rentang wajar 1σ (VXN): 24.711 sampai 25.346.
 
 ## Berita paling berdampak
-- **−1,9** US-China Trade Truce Extended: What It Means for Tariffs, Farmers and Chips (Around Prague). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
+- **−1,8** US-China Trade Truce Extended: What It Means for Tariffs, Farmers and Chips (Around Prague). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,3** Gary Gensler Calls AI Boom A ‘Bubble,’ Sees Capex Cresting By 2028 (TradingView). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
 - **−1,3** Democrat reacts to Trump’s hesitancy on AI chip bill: ‘Tariff King’ (NewsNation). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **+1,2** Long-shot trade eyes $700M if 10-year U.S. Treasury yield falls below 4% (US10Y) (Seeking Alpha). Yield turun mengurangi tekanan diskonto pada saham growth. Jika turunnya karena lari ke aset aman saat saham jatuh, efek positifnya hanya sebagian.
