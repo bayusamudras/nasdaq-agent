@@ -1,5 +1,5 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-24T11:11:30+07:00 · sesi Kamis 24 Des (pra-buka)_
+_Diperbarui 2026-12-24T11:12:30+07:00 · sesi Kamis 24 Des (pra-buka)_
 
 Peluang indeks naik **36%**, turun **64%** (skor −4,5 dari ±10, keyakinan 72%, 56% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
@@ -14,8 +14,8 @@ Peluang indeks naik **36%**, turun **64%** (skor −4,5 dari ±10, keyakinan 72%
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −0,68 dari 35 kejadian bernilai; 42% bobot bullish | −0,57 | 30% | −0,85 |
-| Futures Nasdaq-100 | −0,02% dari penutupan sebelumnya (28.136,00) | −0,04 | 20% | −0,04 |
-| Futures S&P 500 | +0,12% dari penutupan sebelumnya (7.450,25) | +0,30 | 5% | +0,07 |
+| Futures Nasdaq-100 | −0,02% dari penutupan sebelumnya (28.137,50) | −0,04 | 20% | −0,04 |
+| Futures S&P 500 | +0,12% dari penutupan sebelumnya (7.450,75) | +0,30 | 5% | +0,07 |
 | Semikonduktor (SOX) | +1,75% dari penutupan sebelumnya (9.831,26) | +1,75 | 10% | +0,88 |
 | Yield obligasi 10 tahun | 5,028% (+1,7 bp dari sesi sebelumnya) | −0,93 | 10% | −0,47 |
 | VIX (volatilitas) | 15,68 (−9,6% dari sesi sebelumnya); VXN (Nasdaq-100) 21,07 | +0,50 | 10% | +0,25 |
@@ -34,7 +34,7 @@ Rentang wajar 1σ (VXN): 24.697 sampai 25.361.
 - **−1,6** US-China trade truce: What it means for AI chip exports, rare earth supplies and tariffs, and why fresh tensions persist (Livemint). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,6** FOMC Preview: Will Warsh be Hawkish Enough for Traders Expecting Consecutive Hikes? (Forex.com). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−1,6** China Weighs Rare Earth Export Ban Over US Chip Restrictions (ClashReport). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
-- **+1,5** Is Chewy (CHWY) Fully Valued Following Its Earnings Beat And $1.25b Buyback? (Yahoo Finance). Laba dan panduan di atas perkiraan menaikkan estimasi laba dan sering memicu pembelian institusi. Dampak ke indeks besar bila emitennya mega-cap.
+- **+1,4** Is Chewy (CHWY) Fully Valued Following Its Earnings Beat And $1.25b Buyback? (Yahoo Finance). Laba dan panduan di atas perkiraan menaikkan estimasi laba dan sering memicu pembelian institusi. Dampak ke indeks besar bila emitennya mega-cap.
 - **−1,3** U.S. chip control bill sparks global backlash, semiconductor sell-off (upi). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,2** 10-year Treasury yield rises to 5.024% after hotter-than-expected PCE inflation (PrimeXBT). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−1,2** Interest rate odds: traders see 88% chance of Fed rate hike in January (Kalshi News). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
