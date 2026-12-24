@@ -1,31 +1,31 @@
 # Bias Nasdaq: NETRAL
-_Diperbarui 2026-12-24T23:04:00+07:00 · sesi Kamis 24 Des (berjalan)_
+_Diperbarui 2026-12-24T23:05:00+07:00 · sesi Kamis 24 Des (berjalan)_
 
-Peluang indeks naik **49%**, turun **51%** (skor −1,3 dari ±10, keyakinan 61%, 50% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **48%**, turun **52%** (skor −1,4 dari ±10, keyakinan 61%, 50% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
-- **Futures Nasdaq-100** (+1,56): +0,78% dari penutupan sebelumnya (28.362,75). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
-- **Berita berbobot** (−0,85): Skor rata-rata −0,69 dari 35 kejadian bernilai; 47% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Futures S&P 500** (+0,45): +0,72% dari penutupan sebelumnya (7.494,75). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
-- **Tren Nasdaq 5 sesi** (+0,38): +3,30% dalam 5 sesi; 9,0% di bawah puncak 52 minggu. Indeks menguat selama lima sesi terakhir, dan momentum beli cenderung berlanjut.
-- **Minyak Brent** (+0,36): $88,07 (−2,85% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
+- **Futures Nasdaq-100** (+1,50): +0,75% dari penutupan sebelumnya (28.354,50). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Berita berbobot** (−0,83): Skor rata-rata −0,66 dari 33 kejadian bernilai; 48% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Futures S&P 500** (+0,44): +0,71% dari penutupan sebelumnya (7.494,00). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
+- **Tren Nasdaq 5 sesi** (+0,38): +3,33% dalam 5 sesi; 9,0% di bawah puncak 52 minggu. Indeks menguat selama lima sesi terakhir, dan momentum beli cenderung berlanjut.
+- **Minyak Brent** (+0,35): $88,11 (−2,80% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −0,69 dari 35 kejadian bernilai; 47% bobot bullish | −0,57 | 30% | −0,85 |
-| Futures Nasdaq-100 | +0,78% dari penutupan sebelumnya (28.362,75) | +1,56 | 20% | +1,56 |
-| Futures S&P 500 | +0,72% dari penutupan sebelumnya (7.494,75) | +1,80 | 5% | +0,45 |
-| Semikonduktor (SOX) | +0,12% dari penutupan sebelumnya (9.842,61) | +0,12 | 10% | +0,06 |
+| Berita berbobot | skor rata-rata −0,66 dari 33 kejadian bernilai; 48% bobot bullish | −0,55 | 30% | −0,83 |
+| Futures Nasdaq-100 | +0,75% dari penutupan sebelumnya (28.354,50) | +1,50 | 20% | +1,50 |
+| Futures S&P 500 | +0,71% dari penutupan sebelumnya (7.494,00) | +1,77 | 5% | +0,44 |
+| Semikonduktor (SOX) | +0,15% dari penutupan sebelumnya (9.845,56) | +0,15 | 10% | +0,07 |
 | Yield obligasi 10 tahun | 5,024% (−0,4 bp dari sesi sebelumnya) | −0,40 | 10% | −0,20 |
-| VIX (volatilitas) | 15,09 (−3,8% dari sesi sebelumnya); VXN (Nasdaq-100) 20,28 | +0,50 | 10% | +0,25 |
-| Minyak Brent | $88,07 (−2,85% dari sesi sebelumnya) | +1,43 | 5% | +0,36 |
-| Indeks dolar | −0,26% dari penutupan sebelumnya (106,09) | −0,65 | 5% | −0,16 |
-| Tren Nasdaq 5 sesi | +3,30% dalam 5 sesi; 9,0% di bawah puncak 52 minggu | +1,50 | 5% | +0,38 |
+| VIX (volatilitas) | 15,06 (−4,0% dari sesi sebelumnya); VXN (Nasdaq-100) 20,29 | +0,50 | 10% | +0,25 |
+| Minyak Brent | $88,11 (−2,80% dari sesi sebelumnya) | +1,40 | 5% | +0,35 |
+| Indeks dolar | −0,26% dari penutupan sebelumnya (106,10) | −0,65 | 5% | −0,16 |
+| Tren Nasdaq 5 sesi | +3,33% dalam 5 sesi; 9,0% di bawah puncak 52 minggu | +1,50 | 5% | +0,38 |
 
 ## Level hari ini
 Pivot 24.909; resistensi 25.159 / 25.289; support 24.779 / 24.529.
-Perkiraan pembukaan dari futures: 25.224 (+0,78%).
+Perkiraan pembukaan dari futures: 25.217 (+0,75%).
 Rentang wajar 1σ (VXN): 24.709 sampai 25.349.
 
 ## Berita paling berdampak
@@ -33,6 +33,7 @@ Rentang wajar 1σ (VXN): 24.709 sampai 25.349.
 - **−1,6** Dow Jones Today: China Trade Truce Lifts Tech, but Chip Bill Could Sink Stocks (24/7 Wall St.). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,6** Trump says a new US Bill on AI chips could spark ‘large-scale’ trade war with China. Here’s why (The Indian Express). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **+1,6** Long-shot trade eyes $700M if 10-year U.S. Treasury yield falls below 4% (US10Y) (Seeking Alpha). Yield turun mengurangi tekanan diskonto pada saham growth. Jika turunnya karena lari ke aset aman saat saham jatuh, efek positifnya hanya sebagian.
+- **−1,6** AI Infrastructure Sell-Off: The 3 Best Chip Stocks to Buy With $15,000 for 2027 (AOL.com). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,5** Donald Trump Calls Fed, Not China, the 'Biggest Problem' Facing America After December Interest Rate Hike (inkl). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **+1,2** Fed Chair Warsh asserts Fed’s independence from Trump’s rate cut pressure (Crypto Briefing). Peluang pelonggaran menurunkan biaya modal dan menopang valuasi saham growth.
 - **−1,2** Treasury Yields Hold Steady With Rate Hikes In View (Finimize). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
@@ -40,7 +41,6 @@ Rentang wajar 1σ (VXN): 24.709 sampai 25.349.
 - **−1,0** US-China truce buys time for tariffs, not chip export controls (digitimes). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,0** US, China extend trade truce as Congress weighs stricter chip export controls (Türkiye Today). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−0,9** US-China Trade Truce Extended: What It Means For AI Chips, Rare Earths And Tariffs, And Why Tensions Persist (Outlook India). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
-- **−0,9** Overseas Research Daily Digest 12/24 | Man Group Says AI Capex Expectations May Have Peaked; Blackstone Warns of Financing Pressures (富途牛牛). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
 
 ## Kalender risiko
 - 2027-01-27: Laporan laba Microsoft (MSFT) (tinggi)
