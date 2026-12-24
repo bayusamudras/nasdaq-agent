@@ -1,7 +1,7 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-24T08:27:00+07:00 · sesi Kamis 24 Des (pra-buka)_
+_Diperbarui 2026-12-24T08:28:00+07:00 · sesi Kamis 24 Des (pra-buka)_
 
-Peluang indeks naik **42%**, turun **58%** (skor −3,0 dari ±10, keyakinan 67%, 53% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **42%**, turun **58%** (skor −3,1 dari ±10, keyakinan 67%, 53% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
 - **Berita berbobot** (−1,65): Skor rata-rata −1,32 dari 36 kejadian bernilai; 25% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
@@ -14,18 +14,18 @@ Peluang indeks naik **42%**, turun **58%** (skor −3,0 dari ±10, keyakinan 67%
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −1,32 dari 36 kejadian bernilai; 25% bobot bullish | −1,10 | 30% | −1,65 |
-| Futures Nasdaq-100 | −0,08% dari penutupan sebelumnya (28.120,25) | −0,16 | 20% | −0,16 |
-| Futures S&P 500 | +0,08% dari penutupan sebelumnya (7.447,25) | +0,20 | 5% | +0,05 |
+| Futures Nasdaq-100 | −0,09% dari penutupan sebelumnya (28.117,00) | −0,18 | 20% | −0,18 |
+| Futures S&P 500 | +0,07% dari penutupan sebelumnya (7.446,50) | +0,18 | 5% | +0,04 |
 | Semikonduktor (SOX) | +1,75% dari penutupan sebelumnya (9.831,26) | +1,75 | 10% | +0,88 |
 | Yield obligasi 10 tahun | 5,028% (+1,7 bp dari sesi sebelumnya) | −0,93 | 10% | −0,47 |
 | VIX (volatilitas) | 15,68 (−9,6% dari sesi sebelumnya); VXN (Nasdaq-100) 21,07 | +0,50 | 10% | +0,25 |
 | Minyak Brent | $88,46 (−2,42% dari sesi sebelumnya) | +1,21 | 5% | +0,30 |
-| Indeks dolar | +0,21% dari penutupan sebelumnya (106,33) | +0,52 | 5% | +0,13 |
+| Indeks dolar | +0,20% dari penutupan sebelumnya (106,33) | +0,50 | 5% | +0,12 |
 | Tren Nasdaq 5 sesi | +6,74% dalam 5 sesi; 9,7% di bawah puncak 52 minggu | +1,50 | 5% | +0,38 |
 
 ## Level hari ini
 Pivot 24.909; resistensi 25.159 / 25.289; support 24.779 / 24.529.
-Perkiraan pembukaan dari futures: 25.009 (−0,08%).
+Perkiraan pembukaan dari futures: 25.006 (−0,09%).
 Rentang wajar 1σ (VXN): 24.697 sampai 25.361.
 
 ## Berita paling berdampak
@@ -35,7 +35,7 @@ Rentang wajar 1σ (VXN): 24.697 sampai 25.361.
 - **+1,8** Is Chewy (CHWY) Fully Valued Following Its Earnings Beat And $1.25b Buyback? (Yahoo Finance). Laba dan panduan di atas perkiraan menaikkan estimasi laba dan sering memicu pembelian institusi. Dampak ke indeks besar bila emitennya mega-cap.
 - **−1,6** US, China Buy Six More Months Of Tariff Calm As AI Chip Clash Looms (TradingView). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,6** Oil prices settle 3% lower after Trump rules out immediate military action against Iran (Reuters). Eskalasi militer mendorong harga minyak dan memicu lari ke aset aman, sehingga saham bervaluasi tinggi tertekan.
-- **−1,6** High PCE inflation reinforces hawkish Fed stance (Financial Times). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
+- **−1,5** High PCE inflation reinforces hawkish Fed stance (Financial Times). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−1,5** U.S. chip control bill sparks global backlash, semiconductor sell-off (upi). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,4** 10-year Treasury yield rises to 5.024% after hotter-than-expected PCE inflation (PrimeXBT). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **+1,4** US Stocks Rebound, Dow Gains 325 Points; Nvidia Buybacks Lift Market, Inflation Concerns Keep Trading Volatile (BigGo Finance). Pemulihan harga menandakan pembeli masuk. Rebound setelah aksi jual besar sering tidak berlanjut tanpa katalis baru.
