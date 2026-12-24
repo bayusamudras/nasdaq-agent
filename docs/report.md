@@ -1,5 +1,5 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-25T02:23:09+07:00 · sesi Kamis 24 Des (berjalan)_
+_Diperbarui 2026-12-25T02:24:09+07:00 · sesi Kamis 24 Des (berjalan)_
 
 Peluang indeks naik **46%**, turun **54%** (skor −1,9 dari ±10, keyakinan 65%, 55% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
@@ -38,7 +38,7 @@ Rentang wajar 1σ (VXN): 24.711 sampai 25.346.
 - **−1,2** Donald Trump Calls Fed, Not China, the 'Biggest Problem' Facing America After December Interest Rate Hike (inkl). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−1,1** Treasuries Steady as Investors Chew on Hotter-than-expected Inflation (Briefs Finance). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−1,0** JUST ACCEPT IT – Trump Urges Americans to Accept Higher Gas Prices as he Escalates Iran Rhetoric (EnergyNow.com). Eskalasi militer mendorong harga minyak dan memicu lari ke aset aman, sehingga saham bervaluasi tinggi tertekan.
-- **+1,0** Fed Chair Warsh asserts Fed’s independence from Trump’s rate cut pressure (Crypto Briefing). Peluang pelonggaran menurunkan biaya modal dan menopang valuasi saham growth.
+- **+0,9** Fed Chair Warsh asserts Fed’s independence from Trump’s rate cut pressure (Crypto Briefing). Peluang pelonggaran menurunkan biaya modal dan menopang valuasi saham growth.
 - **−0,9** Treasury Yields Hold Steady With Rate Hikes In View (Finimize). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−0,9** Hormuz blockade and global energy markets: what next? (Yahoo Finance Singapore). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
 
