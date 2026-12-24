@@ -1,5 +1,5 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-25T03:59:49+07:00 · sesi Kamis 24 Des (berjalan)_
+_Diperbarui 2026-12-25T04:00:49+07:00 · sesi Jumat 25 Des (pra-buka)_
 
 Peluang indeks naik **44%**, turun **56%** (skor −2,6 dari ±10, keyakinan 66%, 55% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
@@ -24,9 +24,9 @@ Peluang indeks naik **44%**, turun **56%** (skor −2,6 dari ±10, keyakinan 66%
 | Tren Nasdaq 5 sesi | +3,14% dalam 5 sesi; 9,1% di bawah puncak 52 minggu | +1,50 | 5% | +0,38 |
 
 ## Level hari ini
-Pivot 24.909; resistensi 25.159 / 25.289; support 24.779 / 24.529.
-Perkiraan pembukaan dari futures: 25.144 (+0,46%).
-Rentang wajar 1σ (VXN): 24.711 sampai 25.346.
+Pivot 25.185; resistensi 25.261 / 25.334; support 25.111 / 25.035.
+Perkiraan pembukaan dari futures: 25.303 (+0,46%).
+Rentang wajar 1σ (VXN): 24.868 sampai 25.507.
 
 ## Berita paling berdampak
 - **−1,8** US-China Trade Truce Extended: What It Means for Tariffs, Farmers and Chips (Around Prague). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
