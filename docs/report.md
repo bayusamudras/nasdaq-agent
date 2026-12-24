@@ -1,32 +1,32 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-24T22:02:35+07:00 · sesi Kamis 24 Des (berjalan)_
+_Diperbarui 2026-12-24T22:03:35+07:00 · sesi Kamis 24 Des (berjalan)_
 
-Peluang indeks naik **47%**, turun **53%** (skor −1,8 dari ±10, keyakinan 60%, 45% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **47%**, turun **53%** (skor −1,7 dari ±10, keyakinan 60%, 45% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
-- **Futures Nasdaq-100** (+1,30): +0,65% dari penutupan sebelumnya (28.325,75). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
-- **Berita berbobot** (−0,99): Skor rata-rata −0,79 dari 34 kejadian bernilai; 44% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Minyak Brent** (+0,38): $87,83 (−3,11% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
-- **Tren Nasdaq 5 sesi** (+0,38): +3,23% dalam 5 sesi; 9,1% di bawah puncak 52 minggu. Indeks menguat selama lima sesi terakhir, dan momentum beli cenderung berlanjut.
-- **Futures S&P 500** (+0,33): +0,52% dari penutupan sebelumnya (7.480,00). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
+- **Futures Nasdaq-100** (+1,46): +0,73% dari penutupan sebelumnya (28.348,25). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Berita berbobot** (−1,01): Skor rata-rata −0,81 dari 32 kejadian bernilai; 44% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Minyak Brent** (+0,38): $87,78 (−3,17% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
+- **Tren Nasdaq 5 sesi** (+0,38): +3,26% dalam 5 sesi; 9,0% di bawah puncak 52 minggu. Indeks menguat selama lima sesi terakhir, dan momentum beli cenderung berlanjut.
+- **Futures S&P 500** (+0,33): +0,53% dari penutupan sebelumnya (7.481,25). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −0,79 dari 34 kejadian bernilai; 44% bobot bullish | −0,66 | 30% | −0,99 |
-| Futures Nasdaq-100 | +0,65% dari penutupan sebelumnya (28.325,75) | +1,30 | 20% | +1,30 |
-| Futures S&P 500 | +0,52% dari penutupan sebelumnya (7.480,00) | +1,30 | 5% | +0,33 |
-| Semikonduktor (SOX) | +0,27% dari penutupan sebelumnya (9.858,30) | +0,27 | 10% | +0,14 |
+| Berita berbobot | skor rata-rata −0,81 dari 32 kejadian bernilai; 44% bobot bullish | −0,67 | 30% | −1,01 |
+| Futures Nasdaq-100 | +0,73% dari penutupan sebelumnya (28.348,25) | +1,46 | 20% | +1,46 |
+| Futures S&P 500 | +0,53% dari penutupan sebelumnya (7.481,25) | +1,32 | 5% | +0,33 |
+| Semikonduktor (SOX) | +0,28% dari penutupan sebelumnya (9.858,36) | +0,28 | 10% | +0,14 |
 | Yield obligasi 10 tahun | 5,032% (+0,4 bp dari sesi sebelumnya) | −0,60 | 10% | −0,30 |
-| VIX (volatilitas) | 15,32 (−2,3% dari sesi sebelumnya); VXN (Nasdaq-100) 20,47 | +0,50 | 10% | +0,25 |
-| Minyak Brent | $87,83 (−3,11% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
-| Indeks dolar | −0,26% dari penutupan sebelumnya (106,09) | −0,65 | 5% | −0,16 |
-| Tren Nasdaq 5 sesi | +3,23% dalam 5 sesi; 9,1% di bawah puncak 52 minggu | +1,50 | 5% | +0,38 |
+| VIX (volatilitas) | 15,32 (−2,3% dari sesi sebelumnya); VXN (Nasdaq-100) 20,45 | +0,50 | 10% | +0,25 |
+| Minyak Brent | $87,78 (−3,17% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
+| Indeks dolar | −0,27% dari penutupan sebelumnya (106,08) | −0,68 | 5% | −0,17 |
+| Tren Nasdaq 5 sesi | +3,26% dalam 5 sesi; 9,0% di bawah puncak 52 minggu | +1,50 | 5% | +0,38 |
 
 ## Level hari ini
 Pivot 24.909; resistensi 25.159 / 25.289; support 24.779 / 24.529.
-Perkiraan pembukaan dari futures: 25.192 (+0,65%).
-Rentang wajar 1σ (VXN): 24.706 sampai 25.352.
+Perkiraan pembukaan dari futures: 25.212 (+0,73%).
+Rentang wajar 1σ (VXN): 24.707 sampai 25.351.
 
 ## Berita paling berdampak
 - **−1,7** Dow Jones Today: China Trade Truce Lifts Tech, but Chip Bill Could Sink Stocks (24/7 Wall St.). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
