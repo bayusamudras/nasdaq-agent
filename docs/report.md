@@ -1,38 +1,38 @@
 # Bias Nasdaq: NETRAL
-_Diperbarui 2026-12-24T21:20:09+07:00 · sesi Kamis 24 Des (pra-buka)_
+_Diperbarui 2026-12-24T21:21:22+07:00 · sesi Kamis 24 Des (pra-buka)_
 
 Peluang indeks naik **50%**, turun **50%** (skor −1,0 dari ±10, keyakinan 58%, 45% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
 - **Semikonduktor (SOX)** (+0,88): +1,75% dari penutupan sebelumnya (9.831,26). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
 - **Berita berbobot** (−0,61): Skor rata-rata −0,49 dari 34 kejadian bernilai; 52% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Futures Nasdaq-100** (+0,60): +0,30% dari penutupan sebelumnya (28.226,25). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
-- **Minyak Brent** (+0,38): $87,61 (−3,35% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
+- **Futures Nasdaq-100** (+0,54): +0,27% dari penutupan sebelumnya (28.219,50). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Minyak Brent** (+0,38): $87,59 (−3,38% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
 - **Tren Nasdaq 5 sesi** (+0,38): +6,74% dalam 5 sesi; 9,7% di bawah puncak 52 minggu. Indeks menguat selama lima sesi terakhir, dan momentum beli cenderung berlanjut.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −0,49 dari 34 kejadian bernilai; 52% bobot bullish | −0,41 | 30% | −0,61 |
-| Futures Nasdaq-100 | +0,30% dari penutupan sebelumnya (28.226,25) | +0,60 | 20% | +0,60 |
-| Futures S&P 500 | +0,31% dari penutupan sebelumnya (7.464,25) | +0,77 | 5% | +0,19 |
+| Futures Nasdaq-100 | +0,27% dari penutupan sebelumnya (28.219,50) | +0,54 | 20% | +0,54 |
+| Futures S&P 500 | +0,30% dari penutupan sebelumnya (7.463,50) | +0,75 | 5% | +0,19 |
 | Semikonduktor (SOX) | +1,75% dari penutupan sebelumnya (9.831,26) | +1,75 | 10% | +0,88 |
 | Yield obligasi 10 tahun | 5,028% (0,0 bp dari sesi sebelumnya) | −0,50 | 10% | −0,25 |
-| VIX (volatilitas) | 15,44 (−1,5% dari sesi sebelumnya); VXN (Nasdaq-100) 21,07 | +0,50 | 10% | +0,25 |
-| Minyak Brent | $87,61 (−3,35% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
+| VIX (volatilitas) | 15,42 (−1,7% dari sesi sebelumnya); VXN (Nasdaq-100) 21,07 | +0,50 | 10% | +0,25 |
+| Minyak Brent | $87,59 (−3,38% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
 | Indeks dolar | −0,23% dari penutupan sebelumnya (106,13) | −0,57 | 5% | −0,14 |
 | Tren Nasdaq 5 sesi | +6,74% dalam 5 sesi; 9,7% di bawah puncak 52 minggu | +1,50 | 5% | +0,38 |
 
 ## Level hari ini
 Pivot 24.909; resistensi 25.159 / 25.289; support 24.779 / 24.529.
-Perkiraan pembukaan dari futures: 25.104 (+0,30%).
+Perkiraan pembukaan dari futures: 25.097 (+0,27%).
 Rentang wajar 1σ (VXN): 24.697 sampai 25.361.
 
 ## Berita paling berdampak
 - **−1,7** Donald Trump Calls Fed, Not China, the 'Biggest Problem' Facing America After December Interest Rate Hike (inkl). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **+1,4** Fed Chair Warsh asserts Fed’s independence from Trump’s rate cut pressure (Crypto Briefing). Peluang pelonggaran menurunkan biaya modal dan menopang valuasi saham growth.
 - **−1,3** Democrat reacts to Trump’s hesitancy on AI chip bill: ‘Tariff King’ (NewsNation). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
-- **−1,2** US-China truce buys time for tariffs, not chip export controls (digitimes). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
+- **−1,1** US-China truce buys time for tariffs, not chip export controls (digitimes). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,1** US, China extend trade truce as Congress weighs stricter chip export controls (Türkiye Today). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **+1,1** Asian Stocks to Rise on Trade Truce, Tech Rebound: Markets Wrap (Bloomberg.com). Pemulihan harga menandakan pembeli masuk. Rebound setelah aksi jual besar sering tidak berlanjut tanpa katalis baru.
 - **−1,1** China accuses U.S. of abusing trade remedies and export controls in 2026 WTO report (Seeking Alpha). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
