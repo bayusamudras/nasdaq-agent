@@ -1,5 +1,5 @@
 # Bias Nasdaq: NETRAL
-_Diperbarui 2026-12-26T05:40:15+07:00 · sesi Senin 28 Des (pra-buka)_
+_Diperbarui 2026-12-26T05:41:14+07:00 · sesi Senin 28 Des (pra-buka)_
 
 Peluang indeks naik **51%**, turun **49%** (skor −0,7 dari ±10, keyakinan 62%, 55% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
@@ -37,7 +37,7 @@ Rentang wajar 1σ (VXN): 24.868 sampai 25.507.
 - **−0,9** 10 Smartest Consumer Stocks to Buy as Tech Stocks Stumble (Insider Monkey). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−0,8** Could the AI Stock Bubble Burst in 2027? RBC Warning Puts Nvidia and AMD Stocks in Focus (Stocks Down Under). Kekhawatiran valuasi membuat investor lebih cepat menjual saat ada kabar buruk dan menahan pembelian saat kabar baik.
 - **+0,8** EXCLUSIVE: ‘Semis Flush, Then More Than Double’: Top Analyst Sees 110% Rally Ahead for Chip Stocks, Picks (Benzinga). Pemulihan harga menandakan pembeli masuk. Rebound setelah aksi jual besar sering tidak berlanjut tanpa katalis baru.
-- **−0,8** China Says US Chip Curbs Will Backfire, Spurring Breakthroughs (Bloomberg.com). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
+- **−0,7** China Says US Chip Curbs Will Backfire, Spurring Breakthroughs (Bloomberg.com). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **+0,7** AMD Stock $481: Chip-Bill Week Erases a Third of the Rally (FinanceFeeds). Pemulihan harga menandakan pembeli masuk. Rebound setelah aksi jual besar sering tidak berlanjut tanpa katalis baru.
 - **−0,7** Morningstar Sees Capex for Six Tech Giants Including Google, Microsoft Reaching $1.2 Trillion in 2027 (TradingKey). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
 - **−0,7** Trump set to sign bill seeking AI chip curbs on China: What we know (Al Jazeera). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
