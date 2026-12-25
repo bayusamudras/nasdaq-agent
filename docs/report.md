@@ -1,5 +1,5 @@
 # Bias Nasdaq: NETRAL
-_Diperbarui 2026-12-25T15:51:16+07:00 · sesi Jumat 25 Des (pra-buka)_
+_Diperbarui 2026-12-25T15:52:16+07:00 · sesi Jumat 25 Des (pra-buka)_
 
 Peluang indeks naik **53%**, turun **47%** (skor −0,1 dari ±10, keyakinan 60%, 55% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
@@ -39,7 +39,7 @@ Rentang wajar 1σ (VXN): 24.868 sampai 25.507.
 - **−0,9** Trump Extends China Trade Truce as AI Chip Bill Threatens to Rekindle Trade War (International Business Times). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **+0,8** [2026 Stock Market Chronicle] September: Overseas Markets | Fed raises rates for first time in three years… Nasdaq hits record high regardless (www.theconnectmoney.com). Pemulihan harga menandakan pembeli masuk. Rebound setelah aksi jual besar sering tidak berlanjut tanpa katalis baru.
 - **−0,7** US Lawmakers Reportedly Plot Harsher AI Chip Export Curbs For 2027, Defying Trump’s Possible Veto (TradingView). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
-- **+0,7** Brent crude drops 2.68% as copper jumps 1.89% in Thursday's cross-asset trading (CEO Economy). Minyak lebih murah dan risiko Timur Tengah yang mereda meredakan inflasi, membuka ruang bagi Fed, dan menaikkan selera risiko.
+- **+0,6** Brent crude drops 2.68% as copper jumps 1.89% in Thursday's cross-asset trading (CEO Economy). Minyak lebih murah dan risiko Timur Tengah yang mereda meredakan inflasi, membuka ruang bagi Fed, dan menaikkan selera risiko.
 - **−0,6** Gary Gensler Calls AI Boom A ‘Bubble,’ Sees Capex Cresting By 2028 (TradingView). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
 
 ## Kalender risiko
