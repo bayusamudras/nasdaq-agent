@@ -1,5 +1,5 @@
 # Bias Nasdaq: NETRAL
-_Diperbarui 2026-12-26T01:46:49+07:00 · sesi Jumat 25 Des (berjalan)_
+_Diperbarui 2026-12-26T01:47:50+07:00 · sesi Jumat 25 Des (berjalan)_
 
 Peluang indeks naik **51%**, turun **49%** (skor −0,8 dari ±10, keyakinan 62%, 55% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
@@ -39,7 +39,7 @@ Rentang wajar 1σ (VXN): 24.868 sampai 25.507.
 - **−0,9** Fed's "Warsh Era" Set to Fully Launch; Rate Hikes May Come First in 2027, With Uncertainty in Second Half (BigGo Finance). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−0,8** The Political Aftermath of This Year’s Energy Shock (Foreign Policy). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
 - **+0,8** How Apple Beat Its Rivals During a Turbulent Year in Tech (WSJ). Laba dan panduan di atas perkiraan menaikkan estimasi laba dan sering memicu pembelian institusi. Dampak ke indeks besar bila emitennya mega-cap.
-- **−0,8** US China Trade Truce Extended; Beijing Tariff Waivers Face December 31 Cutoff (Tech Times). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
+- **−0,7** US China Trade Truce Extended; Beijing Tariff Waivers Face December 31 Cutoff (Tech Times). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−0,7** Oil settles flat for the week even as Iran escalates ship attacks (The National). Eskalasi militer mendorong harga minyak dan memicu lari ke aset aman, sehingga saham bervaluasi tinggi tertekan.
 
 ## Kalender risiko
