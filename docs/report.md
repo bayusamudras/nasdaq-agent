@@ -1,11 +1,11 @@
 # Bias Nasdaq: NETRAL
-_Diperbarui 2026-12-26T03:46:52+07:00 · sesi Jumat 25 Des (berjalan)_
+_Diperbarui 2026-12-26T03:48:04+07:00 · sesi Jumat 25 Des (berjalan)_
 
-Peluang indeks naik **51%**, turun **49%** (skor −0,7 dari ±10, keyakinan 61%, 55% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **52%**, turun **48%** (skor −0,6 dari ±10, keyakinan 61%, 55% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
 - **Futures Nasdaq-100** (+0,92): +0,46% dari penutupan sebelumnya (28.272,50). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
-- **Berita berbobot** (−0,90): Skor rata-rata −0,72 dari 33 kejadian bernilai; 44% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Berita berbobot** (−0,78): Skor rata-rata −0,62 dari 32 kejadian bernilai; 48% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
 - **Semikonduktor (SOX)** (−0,45): −0,90% dari penutupan sebelumnya (9.743,25). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
 - **Futures S&P 500** (+0,44): +0,71% dari penutupan sebelumnya (7.494,25). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
 - **Tren Nasdaq 5 sesi** (+0,38): +3,14% dalam 5 sesi; 9,1% di bawah puncak 52 minggu. Indeks menguat selama lima sesi terakhir, dan momentum beli cenderung berlanjut.
@@ -13,7 +13,7 @@ Peluang indeks naik **51%**, turun **49%** (skor −0,7 dari ±10, keyakinan 61%
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −0,72 dari 33 kejadian bernilai; 44% bobot bullish | −0,60 | 30% | −0,90 |
+| Berita berbobot | skor rata-rata −0,62 dari 32 kejadian bernilai; 48% bobot bullish | −0,52 | 30% | −0,78 |
 | Futures Nasdaq-100 | +0,46% dari penutupan sebelumnya (28.272,50) | +0,92 | 20% | +0,92 |
 | Futures S&P 500 | +0,71% dari penutupan sebelumnya (7.494,25) | +1,77 | 5% | +0,44 |
 | Semikonduktor (SOX) | −0,90% dari penutupan sebelumnya (9.743,25) | −0,90 | 10% | −0,45 |
@@ -40,7 +40,7 @@ Rentang wajar 1σ (VXN): 24.868 sampai 25.507.
 - **−0,8** Morningstar Sees Capex for Six Tech Giants Including Google, Microsoft Reaching $1.2 Trillion in 2027 (TradingKey). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
 - **−0,8** Trump set to sign bill seeking AI chip curbs on China: What we know (Al Jazeera). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **+0,8** Santa Claus rally to the rescue — despite the new chip act (Berkshire Eagle). Pemulihan harga menandakan pembeli masuk. Rebound setelah aksi jual besar sering tidak berlanjut tanpa katalis baru.
-- **−0,8** Fed's "Warsh Era" Set to Fully Launch; Rate Hikes May Come First in 2027, With Uncertainty in Second Half (BigGo Finance). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
+- **−0,7** Fed's "Warsh Era" Set to Fully Launch; Rate Hikes May Come First in 2027, With Uncertainty in Second Half (BigGo Finance). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 
 ## Kalender risiko
 - 2027-01-27: Laporan laba Microsoft (MSFT) (tinggi)
