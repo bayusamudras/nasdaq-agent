@@ -1,5 +1,5 @@
 # Bias Nasdaq: NETRAL
-_Diperbarui 2026-12-25T10:46:30+07:00 · sesi Jumat 25 Des (pra-buka)_
+_Diperbarui 2026-12-25T10:47:31+07:00 · sesi Jumat 25 Des (pra-buka)_
 
 Peluang indeks naik **53%**, turun **47%** (skor −0,2 dari ±10, keyakinan 52%, 36% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
@@ -13,7 +13,7 @@ Peluang indeks naik **53%**, turun **47%** (skor −0,2 dari ±10, keyakinan 52%
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −0,12 dari 32 kejadian bernilai; 60% bobot bullish | −0,10 | 30% | −0,15 |
+| Berita berbobot | skor rata-rata −0,11 dari 32 kejadian bernilai; 60% bobot bullish | −0,09 | 30% | −0,13 |
 | Futures Nasdaq-100 | +0,46% dari penutupan sebelumnya (28.272,50) | +0,92 | 20% | +0,92 |
 | Futures S&P 500 | +0,71% dari penutupan sebelumnya (7.494,25) | +1,77 | 5% | +0,44 |
 | Semikonduktor (SOX) | −0,90% dari penutupan sebelumnya (9.743,25) | −0,90 | 10% | −0,45 |
