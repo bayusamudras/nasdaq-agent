@@ -1,5 +1,5 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-25T18:31:50+07:00 · sesi Jumat 25 Des (pra-buka)_
+_Diperbarui 2026-12-25T18:32:50+07:00 · sesi Jumat 25 Des (pra-buka)_
 
 Peluang indeks naik **41%**, turun **59%** (skor −3,2 dari ±10, keyakinan 68%, 55% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
