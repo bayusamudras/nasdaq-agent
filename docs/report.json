@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated_at": "2026-12-25T19:31:40+07:00",
+ "generated_at": "2026-12-25T19:32:40+07:00",
  "session": {
   "date": "2026-12-25",
   "phase": "pra-buka",
@@ -8,12 +8,12 @@
   "label": "Jumat 25 Des"
  },
  "verdict": {
-  "bias": "NETRAL",
-  "score10": 0.02,
-  "p_up": 0.541,
-  "p_down": 0.459,
-  "confidence_pct": 55,
-  "agreement_pct": 45,
+  "bias": "BEARISH TIPIS",
+  "score10": -2.17,
+  "p_up": 0.453,
+  "p_down": 0.547,
+  "confidence_pct": 65,
+  "agreement_pct": 55,
   "factors_available": 9,
   "factors_total": 9,
   "warnings": [],
@@ -21,8 +21,8 @@
    "active": false
   },
   "base_score": 0.75,
-  "fed_overlay": -0.73,
-  "pre_gate_score": 0.02,
+  "fed_overlay": -2.92,
+  "pre_gate_score": -2.17,
   "gates": [
    {
     "key": "validator",
@@ -41,7 +41,7 @@
   ],
   "calibrated": false,
   "avg_score": -0.568,
-  "total": -5.74,
+  "total": -7.05,
   "scored_items": 30
  },
  "factors": [
@@ -253,7 +253,7 @@
   "status": "waspada",
   "label": "Hati-hati: beberapa risiko aktif",
   "n_kritis": 0,
-  "n_waspada": 4,
+  "n_waspada": 5,
   "n_next": 0,
   "items": [
    {
@@ -284,9 +284,17 @@
     "when": "now",
     "sev": "waspada",
     "cat": "Keyakinan rendah",
-    "title": "Faktor tidak sepakat (kesepakatan 45%, keyakinan 55%)",
+    "title": "Faktor tidak sepakat (kesepakatan 55%, keyakinan 65%)",
     "text": "Sinyal bercampur, sehingga bias lebih rapuh.",
     "action": "Kurangi ukuran posisi atau tunggu sinyal lebih searah."
+   },
+   {
+    "when": "now",
+    "sev": "waspada",
+    "cat": "Fed",
+    "title": "Nada pejabat Fed hawkish (overlay −2,9)",
+    "text": "Pernyataan Fed menggeser skor; pasar biasanya bereaksi cepat dan bisa berbalik.",
+    "action": null
    },
    {
     "when": "now",
@@ -407,13 +415,24 @@
  "fed_radar": {
   "items": [
    {
+    "title": "Fed's \"Warsh Era\" Set to Fully Launch; Rate Hikes May Come First in 2027, With Uncertainty in Second Half",
+    "source": "BigGo Finance",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBGNVF4Sm56OUwyTGF0SF9GaWhuNmxJclZhVUtjTFZ0dHAtNk00dmJjWVFVYy13ME9pMWo0b0RaY19taGg2V2V2em1JRDNnZ2EwQzZSNjZ2cG8tYndpanZpWjNJamE3Q1JvejhnemhGSzFHSEstZkE?oc=5",
+    "age_h": 5.6,
+    "tone": -2,
+    "label": "Hawkish",
+    "weight": 0.44,
+    "scored": true,
+    "sources_count": 1
+   },
+   {
     "title": "Treasury Yields Hold Steady With Rate Hikes In View",
     "source": "Finimize",
     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQ3VrTFBfV0R6ODhGMUM5Z19lTGdFNE1WU1lGZUc0QTRhUks4MWJRVjZpMjZpd1M5d1UwdFBEaTROdXpwdHhEclhUU1hoTTNCYkRvczZnR3hUX3JMREgtVE5pTTZKcVpZWG1WLUNLODdlMDNPM3dWVlhfVm5nalJ1bF93Skl6ekE?oc=5",
-    "age_h": 21.6,
+    "age_h": 21.7,
     "tone": -2,
     "label": "Hawkish",
-    "weight": 0.15,
+    "weight": 0.14,
     "scored": true,
     "sources_count": 1
    },
@@ -451,10 +470,32 @@
     "sources_count": 1
    },
    {
+    "title": "What awaits Kevin Warsh and the US Fed in 2027",
+    "source": "Invezz",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQME9vdXJVanJCbGo2cTA2OV83OENjUS1VMXVFenUwaktGNTdZdUlYWF9pUW5zdmYzRFR4aG9Ia3pHN3VHN2t3ZUdCMm94QldIU09zVDY1MjZRQ01sRC1IYk5SeVJjSDNZdmFZM2FQZDhwT3p5elRjazRuWll0MGhmS2NpSkJmZHN3NTJVTWt3?oc=5",
+    "age_h": 7.5,
+    "tone": 0,
+    "label": "Netral",
+    "weight": 0.39,
+    "scored": false,
+    "sources_count": 1
+   },
+   {
+    "title": "Governments vs. Central Banks: From 'Warsh Fed' to BOK's Sejong Move",
+    "source": "Seoul Economic Daily",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNc1JiMWY0SnNacGs3Z3JXVmNHYTZpRnVpbDNlV3A1T3I5V0xsaWJ4YWVVak0welR2akpNcGR6VEFWdnAwZ1RESFFKbWZpazhRQUFIRWZhM2R3MW1mNWQ2RDkwaXVTQjBzWWNram9uT09NWHRFcm42VXBRZzZQMnBDeXBwRzE0VkRrUEctdm1SM21kcm9ZbUJEdXhqb2VOY1E?oc=5",
+    "age_h": 8.5,
+    "tone": 0,
+    "label": "Netral",
+    "weight": 0.36,
+    "scored": false,
+    "sources_count": 1
+   },
+   {
     "title": "A Retired Couple, Both 66, Can Turn $1 Million Into About $50,000 a Year for 30 Years, With a Raise Every Time Prices Rise, From Treasury Bonds Now Paying Close to 3% Above Inflation. The 4% Rule Starts Them at $40,000",
     "source": "24/7 Wall St.",
     "link": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxOWGQ0SWo0MkkxUW5xcndDUVlGemloUmpxS1l3RzN5OVU0dGRacWQyOG1IbHVpbHU3a096eTNDRTVrOVFneE5rNDNmVklkTTRHam0xS2pEdzVuV1dZcTVneUFtbDZlQkpkR3NzcGxNbDVEN0U4dGdjNFNrMVQtelF2OVNMeGFyUDJvMm5vWGlMZWtsd0tDTXFiZzhoVGVsUEp2R1hqdWNCWEpYcGdmMjR4TFp4VE8zZHp2dkNwdmtRQlNnRndFdHM2UXVvUWUyMk1qTlpQX25tc1J0RGdMWGZ4NHE0b0tJVWlBZzVyOTBSdklHSncwbkRiNjJ4QjFjb2ttc2w1djRNMnJyR3dsYmxwV0poRnZHcVZ2MV81X2FodUVSdTR5UWRoblBQeHNKVlVNLVRJRUVmVm95RHh6Y0diTDlSX3JORjZBMFp4bWd1eFgtLTNVbk00?oc=5",
-    "age_h": 16.2,
+    "age_h": 16.3,
     "tone": 0,
     "label": "Netral",
     "weight": 0.21,
@@ -471,12 +512,23 @@
     "weight": 0.17,
     "scored": false,
     "sources_count": 1
+   },
+   {
+    "title": "Trump Says Federal Reserve Is A Bigger Problem Than China In Christmas Eve Broadside",
+    "source": "AOL.ca",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPb083Vk1HNTFzSFpHLWN1SWhFQUFWeGtkd09UN1R6Z2syRDdOazc4VzJMWGZyZVBfMUZNaGdLSVBnWHZxWFBTd3hyREkwRl8wMWluOVlNZkVZZk5SV3Q5UEJUenZ5SElEVVFzbTg5OW50aEFPWmRBZ2kwRHhmYUR6Zk1n?oc=5",
+    "age_h": 20.2,
+    "tone": 0,
+    "label": "Netral",
+    "weight": 0.16,
+    "scored": false,
+    "sources_count": 1
    }
   ],
-  "n_scored": 1,
+  "n_scored": 2,
   "avg_tone": -2.0,
-  "strength": 0.15,
-  "overlay": -0.73,
+  "strength": 0.58,
+  "overlay": -2.92,
   "meter": -0.67,
   "earnings_week_halved": false
  },
@@ -1024,121 +1076,121 @@
    "sent": true
   }
  ],
- "fetched_at": "2026-12-25T19:31:40+07:00",
+ "fetched_at": "2026-12-25T19:32:40+07:00",
  "feeds": {
   "nasdaq": {
    "ok": true,
-   "at": "2026-12-25T19:31:48+07:00",
+   "at": "2026-12-25T19:32:41+07:00",
    "err": null
   },
   "nq_fut": {
    "ok": true,
-   "at": "2026-12-25T19:31:48+07:00",
+   "at": "2026-12-25T19:32:41+07:00",
    "err": null
   },
   "es_fut": {
    "ok": true,
-   "at": "2026-12-25T19:31:48+07:00",
+   "at": "2026-12-25T19:32:41+07:00",
    "err": null
   },
   "sox": {
    "ok": true,
-   "at": "2026-12-25T19:31:48+07:00",
+   "at": "2026-12-25T19:32:41+07:00",
    "err": null
   },
   "vix": {
    "ok": true,
-   "at": "2026-12-25T19:31:48+07:00",
+   "at": "2026-12-25T19:32:41+07:00",
    "err": null
   },
   "vxn": {
    "ok": true,
-   "at": "2026-12-25T19:31:48+07:00",
+   "at": "2026-12-25T19:32:41+07:00",
    "err": null
   },
   "yield10": {
    "ok": true,
-   "at": "2026-12-25T19:31:48+07:00",
+   "at": "2026-12-25T19:32:41+07:00",
    "err": null
   },
   "brent": {
    "ok": true,
-   "at": "2026-12-25T19:31:48+07:00",
+   "at": "2026-12-25T19:32:41+07:00",
    "err": null
   },
   "dxy": {
    "ok": true,
-   "at": "2026-12-25T19:31:49+07:00",
+   "at": "2026-12-25T19:32:41+07:00",
    "err": null
   },
   "nvda": {
    "ok": true,
-   "at": "2026-12-25T19:31:49+07:00",
+   "at": "2026-12-25T19:32:41+07:00",
    "err": null
   },
   "irx": {
    "ok": true,
-   "at": "2026-12-25T19:31:49+07:00",
+   "at": "2026-12-25T19:32:41+07:00",
    "err": null
   },
   "fvx": {
    "ok": true,
-   "at": "2026-12-25T19:31:49+07:00",
+   "at": "2026-12-25T19:32:41+07:00",
    "err": null
   },
   "vix3m": {
    "ok": true,
-   "at": "2026-12-25T19:31:49+07:00",
+   "at": "2026-12-25T19:32:41+07:00",
    "err": null
   },
   "vix9d": {
    "ok": true,
-   "at": "2026-12-25T19:31:49+07:00",
+   "at": "2026-12-25T19:32:41+07:00",
    "err": null
   },
   "skew": {
    "ok": true,
-   "at": "2026-12-25T19:31:49+07:00",
+   "at": "2026-12-25T19:32:41+07:00",
    "err": null
   },
   "qqqe": {
    "ok": true,
-   "at": "2026-12-25T19:31:49+07:00",
+   "at": "2026-12-25T19:32:41+07:00",
    "err": null
   },
   "soxx": {
    "ok": true,
-   "at": "2026-12-25T19:31:49+07:00",
+   "at": "2026-12-25T19:32:42+07:00",
    "err": null
   },
   "qqq_y": {
    "ok": true,
-   "at": "2026-12-25T19:31:49+07:00",
+   "at": "2026-12-25T19:32:42+07:00",
    "err": null
   },
   "nq_hourly": {
    "ok": true,
-   "at": "2026-12-25T19:31:49+07:00",
+   "at": "2026-12-25T19:32:42+07:00",
    "err": null
   },
   "alpaca": {
    "ok": true,
-   "at": "2026-12-25T19:31:50+07:00",
+   "at": "2026-12-25T19:32:42+07:00",
    "err": null
   },
   "fred": {
    "ok": true,
-   "at": "2026-12-25T19:31:52+07:00",
+   "at": "2026-12-25T19:32:44+07:00",
    "err": null
   },
   "mag7_earnings": {
    "ok": true,
-   "at": "2026-12-25T19:31:52+07:00",
+   "at": "2026-12-25T19:32:45+07:00",
    "err": null
   },
   "options": {
    "ok": true,
-   "at": "2026-12-25T19:31:53+07:00",
+   "at": "2026-12-25T19:32:45+07:00",
    "err": null
   }
  },
@@ -1164,63 +1216,63 @@
   "ref": 28272.5,
   "ref_name": "NQ=F (MNQH2027)",
   "sigma_pct": 1.27,
-  "p_up": 0.541,
+  "p_up": 0.453,
   "news_pts": -20.1,
-  "total_pts": 0.6,
+  "total_pts": -62.3,
   "horizons": [
    {
     "label": "Sisa sesi / 1 hari",
-    "exp_pts": 0.6,
-    "exp_pct": 0.0,
-    "target": 28273.1,
-    "low": 27914.0,
-    "high": 28632.1,
+    "exp_pts": -62.3,
+    "exp_pct": -0.22,
+    "target": 28210.2,
+    "low": 27851.1,
+    "high": 28569.2,
     "sigma_pct": 1.27
    },
    {
     "label": "5 sesi ke depan",
-    "exp_pts": 1.1,
-    "exp_pct": 0.0,
-    "target": 28273.6,
-    "low": 27470.8,
-    "high": 29076.5,
+    "exp_pts": -124.7,
+    "exp_pct": -0.44,
+    "target": 28147.8,
+    "low": 27344.9,
+    "high": 28950.7,
     "sigma_pct": 2.84
    }
   ],
   "news_moves": [
    {
     "title": "Morningstar Sees Capex for Six Tech Giants Including Google, Microsoft Reaching $1.2 Trillion in 2027",
-    "pts": -6.8,
+    "pts": -6.3,
     "direction": "bearish",
     "horizon": "Berhari-hari; memengaruhi tema, bukan satu saham"
    },
    {
     "title": "Trump set to sign bill seeking AI chip curbs on China: What we know",
-    "pts": -6.7,
+    "pts": -6.2,
     "direction": "bearish",
     "horizon": "Hari ini sampai beberapa pekan"
    },
    {
+    "title": "Fed's \"Warsh Era\" Set to Fully Launch; Rate Hikes May Come First in 2027, With Uncertainty in Second Half",
+    "pts": -5.8,
+    "direction": "bearish",
+    "horizon": "Beberapa hari sampai rapat Fed berikutnya"
+   },
+   {
     "title": "How Apple Beat Its Rivals During a Turbulent Year in Tech",
-    "pts": 5.9,
+    "pts": 5.5,
     "direction": "bullish",
     "horizon": "Hari reaksi dan beberapa hari"
    },
    {
     "title": "Oil settles flat for the week even as Iran escalates ship attacks",
-    "pts": -4.8,
+    "pts": -4.5,
     "direction": "bearish",
     "horizon": "Hari ini sampai beberapa hari"
    },
    {
     "title": "Trump says will not veto US chip export control bill",
-    "pts": -4.7,
-    "direction": "bearish",
-    "horizon": "Hari ini sampai beberapa pekan"
-   },
-   {
-    "title": "U.S. and China Extend Trade Truce to July 2027 as Trump Says He Will Sign New Chip Curbs",
-    "pts": -4.5,
+    "pts": -4.4,
     "direction": "bearish",
     "horizon": "Hari ini sampai beberapa pekan"
    }
@@ -1411,8 +1463,8 @@
   ],
   "pending": {
    "date": "2026-12-25",
-   "bias": "NETRAL",
-   "p_up": 0.541
+   "bias": "BEARISH TIPIS",
+   "p_up": 0.453
   },
   "metrics": {
    "n_trades": 33,
@@ -1757,7 +1809,7 @@
      "brier_naive": 0.2493
     }
    ],
-   "updated_at": "2026-12-25T19:31+07:00"
+   "updated_at": "2026-12-25T19:32+07:00"
   }
  },
  "market": {
@@ -2137,7 +2189,7 @@
  "news_stats": {
   "avg": -0.568,
   "n_scored": 30,
-  "n_total": 113,
+  "n_total": 116,
   "bull_share": 0.497
  },
  "items": [
@@ -2191,7 +2243,7 @@
    "published": "2026-12-25T09:00+00:00",
    "age_h": 3.5,
    "score": -2.8,
-   "weighted": -1.43,
+   "weighted": -1.42,
    "direction": "bearish",
    "strength": "sedang",
    "theme": "Semikonduktor",
@@ -2223,6 +2275,47 @@
    "why": "Risiko regulasi atau tarif",
    "tags": [
     "Risiko regulasi atau tarif"
+   ],
+   "theme_v1": null
+  },
+  {
+   "title": "Fed's \"Warsh Era\" Set to Fully Launch; Rate Hikes May Come First in 2027, With Uncertainty in Second Half",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBGNVF4Sm56OUwyTGF0SF9GaWhuNmxJclZhVUtjTFZ0dHAtNk00dmJjWVFVYy13ME9pMWo0b0RaY19taGg2V2V2em1JRDNnZ2EwQzZSNjZ2cG8tYndpanZpWjNJamE3Q1JvejhnemhGSzFHSEstZkE?oc=5",
+   "source": "BigGo Finance",
+   "published": "2026-12-25T06:55+00:00",
+   "age_h": 5.6,
+   "score": -3.0,
+   "weighted": -1.32,
+   "direction": "bearish",
+   "strength": "kuat",
+   "theme": "Fed dan yield",
+   "fed_speak": true,
+   "sources_count": 1,
+   "sources": [
+    "BigGo Finance"
+   ],
+   "labels": [
+    "Risiko kenaikan suku bunga"
+   ],
+   "impacts": [
+    {
+     "label": "Risiko kenaikan suku bunga",
+     "direction": "bearish",
+     "why": "Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow."
+    }
+   ],
+   "who": [
+    "QQQ",
+    "NVDA",
+    "MSFT",
+    "TSLA"
+   ],
+   "horizon": "Beberapa hari sampai rapat Fed berikutnya",
+   "small": true,
+   "small_note": "Hanya satu sumber non-utama yang memuat pola berdampak kuat ini. Bisa jadi sinyal dini, tetapi belum terkonfirmasi, jadi bobotnya diturunkan.",
+   "why": "Risiko kenaikan suku bunga",
+   "tags": [
+    "Risiko kenaikan suku bunga"
    ],
    "theme_v1": null
   },
@@ -2270,7 +2363,7 @@
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNjVSQnJqZ0RzSW1LWk10R2pFOUdXaVVBalZsZmxzdnVScm1uY3REdW5LR253bU9DeFIxeHFFY0pfcklNaUxYMFJxdEc5MFFBc2tkQWF6LUVVQlVwNFpsb0NSbHdRejV1Wm1DMktHN1VDMy1ERldyOHNmTXRVSUFMdmdBQm5sam5UUVZ0YzNGa1J3UVlIb1huR3hJN2hyZVhMSmZSdVlrbFE2U2pwVmNmMWpyaEpaTUdPakF4eFl1aXp1R00?oc=5",
    "source": "The National",
    "published": "2026-12-25T09:11+00:00",
-   "age_h": 3.3,
+   "age_h": 3.4,
    "score": -2.0,
    "weighted": -1.03,
    "direction": "bearish",
@@ -2520,7 +2613,7 @@
    "published": "2026-12-25T03:55+00:00",
    "age_h": 8.6,
    "score": -2.0,
-   "weighted": -0.72,
+   "weighted": -0.71,
    "direction": "bearish",
    "strength": "sedang",
    "theme": "Pendanaan AI",
@@ -2849,7 +2942,7 @@
    "published": "2026-12-25T00:51+00:00",
    "age_h": 11.7,
    "score": -1.4,
-   "weighted": -0.41,
+   "weighted": -0.4,
    "direction": "bearish",
    "strength": "lemah",
    "theme": "Semikonduktor",
@@ -3055,9 +3148,9 @@
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBtT2V0WWJKOGNPTE9sMGN2UjIwS08xOHhDcEVNQmdjaGhCWXBTNk9kd2ExVk1QdjdCMU9kajQtZGppSFkxMzlOZG1KeC1jS0lKM1RwZEw4eTQ4QjUxWDlLd0FMaUxVd3VkcThVaTAwU0E4LXV3YUE?oc=5",
    "source": "BigGo Finance",
    "published": "2026-12-25T02:05+00:00",
-   "age_h": 10.4,
+   "age_h": 10.5,
    "score": 1.0,
-   "weighted": 0.32,
+   "weighted": 0.31,
    "direction": "bullish",
    "strength": "lemah",
    "theme": "Sentimen pasar",
@@ -3168,7 +3261,7 @@
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQ3VrTFBfV0R6ODhGMUM5Z19lTGdFNE1WU1lGZUc0QTRhUks4MWJRVjZpMjZpd1M5d1UwdFBEaTROdXpwdHhEclhUU1hoTTNCYkRvczZnR3hUX3JMREgtVE5pTTZKcVpZWG1WLUNLODdlMDNPM3dWVlhfVm5nalJ1bF93Skl6ekE?oc=5",
    "source": "Finimize",
    "published": "2026-12-24T14:53+00:00",
-   "age_h": 21.6,
+   "age_h": 21.7,
    "score": -2.0,
    "weighted": -0.29,
    "direction": "bearish",
@@ -3608,32 +3701,6 @@
    "why": "Tidak ada pola dampak yang dikenali",
    "tags": [],
    "theme_v1": null
-  },
-  {
-   "title": "AI Data Center Risk: Demand Isn’t The Problem, Financing Is.",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZWppVTNpbUNEckpzN3NzWU15QXdrTmZsa2tERUhQeW8xQnhnMHRSWVZWN2hpN014Ukw0Rk9zMW9iRG11c2NDNTREMmdwVUwyZ2J3bHBVejBVQ3JpSVI4MEFXOXU5TmI5dHc0el9DcFRma2NiS1RfN2xISjFhamhSZU82S2I5c1MwVmh2Rzd0RWo3bmpCUllyQnBKUm9BM3J5NzFzcVFpQmg?oc=5",
-   "source": "Real Investment Advice",
-   "published": "2026-12-25T09:18+00:00",
-   "age_h": 3.2,
-   "score": 0.0,
-   "weighted": 0.0,
-   "direction": "netral",
-   "strength": "lemah",
-   "theme": "Pendanaan AI",
-   "fed_speak": false,
-   "sources_count": 1,
-   "sources": [
-    "Real Investment Advice"
-   ],
-   "labels": [],
-   "impacts": [],
-   "who": [],
-   "horizon": null,
-   "small": false,
-   "small_note": null,
-   "why": "Tidak ada pola dampak yang dikenali",
-   "tags": [],
-   "theme_v1": null
   }
  ],
  "news_feed": [
@@ -3878,6 +3945,21 @@
    "fed": false
   },
   {
+   "title": "Fed's \"Warsh Era\" Set to Fully Launch; Rate Hikes May Come First in 2027, With Uncertainty in Second Half",
+   "source": "BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBGNVF4Sm56OUwyTGF0SF9GaWhuNmxJclZhVUtjTFZ0dHAtNk00dmJjWVFVYy13ME9pMWo0b0RaY19taGg2V2V2em1JRDNnZ2EwQzZSNjZ2cG8tYndpanZpWjNJamE3Q1JvejhnemhGSzFHSEstZkE?oc=5",
+   "published": "2026-12-25T06:55+00:00",
+   "score": -3.0,
+   "direction": "bearish",
+   "sources": [
+    "BigGo Finance"
+   ],
+   "theme": "Fed dan yield",
+   "label": "Risiko kenaikan suku bunga",
+   "why": "Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.",
+   "fed": true
+  },
+  {
    "title": "Replacing NVIDIA as Wall Street's Top Semiconductor Pick! Broadcom Seeks Breakthrough with Samsung Advanced Packaging, Targeting $600 in the 2027 AI Bull Market?",
    "source": "Moomoo",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMlktUVVBRkliTXM3eDVqblQ4NjdDeFhqOUx0OU5qUGxHazBsT0g1MnJMWkFBNUNweGhmZlNEeW8yOHVYTDh4Tm5veEpIaVhCWGw1enhLV21IYnZxclBKQWtMeXhQUFNiYmduQnBfdUFzNm1WUGVVMHpOQ0VmTnR1NFdUbjB2TW9TMl9ONllMX1hPOHJ3OHU1TTB4ekxkUnViN19PUHVvZzM4YmZEaFE?oc=5",
@@ -3969,6 +4051,21 @@
    "fed": false
   },
   {
+   "title": "What awaits Kevin Warsh and the US Fed in 2027",
+   "source": "Invezz",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQME9vdXJVanJCbGo2cTA2OV83OENjUS1VMXVFenUwaktGNTdZdUlYWF9pUW5zdmYzRFR4aG9Ia3pHN3VHN2t3ZUdCMm94QldIU09zVDY1MjZRQ01sRC1IYk5SeVJjSDNZdmFZM2FQZDhwT3p5elRjazRuWll0MGhmS2NpSkJmZHN3NTJVTWt3?oc=5",
+   "published": "2026-12-25T05:05+00:00",
+   "score": 0.0,
+   "direction": "netral",
+   "sources": [
+    "Invezz"
+   ],
+   "theme": "Fed dan yield",
+   "label": null,
+   "why": null,
+   "fed": true
+  },
+  {
    "title": "Forget NVIDIA: 10 Under-the-Radar AI Stocks",
    "source": "Insider Monkey",
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZ3BYb2I5UjQxNmhROFVwanNjX1oydFF6bXRfM1dSU3pVaW9oOHNBUUJ4RGNEZGt1YTlYMXdFVmQ5dGdIT3BuVWM1QTNJZTlQN3pyT05CZnlkSUNFN3NiTWt1TGNaNXVSWGh6Tld1M1FrYTlaLVdmZUtCS2g2c3g4Ukw5WTdlYlJ1ZjNRMUFlYw?oc=5",
@@ -4027,6 +4124,21 @@
    "label": null,
    "why": null,
    "fed": false
+  },
+  {
+   "title": "Governments vs. Central Banks: From 'Warsh Fed' to BOK's Sejong Move",
+   "source": "Seoul Economic Daily",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNc1JiMWY0SnNacGs3Z3JXVmNHYTZpRnVpbDNlV3A1T3I5V0xsaWJ4YWVVak0welR2akpNcGR6VEFWdnAwZ1RESFFKbWZpazhRQUFIRWZhM2R3MW1mNWQ2RDkwaXVTQjBzWWNram9uT09NWHRFcm42VXBRZzZQMnBDeXBwRzE0VkRrUEctdm1SM21kcm9ZbUJEdXhqb2VOY1E?oc=5",
+   "published": "2026-12-25T04:00+00:00",
+   "score": 0.0,
+   "direction": "netral",
+   "sources": [
+    "Seoul Economic Daily"
+   ],
+   "theme": "Fed dan yield",
+   "label": null,
+   "why": null,
+   "fed": true
   },
   {
    "title": "Big Tech AI Capex Seen at $1.2 Trillion to $1.7 Trillion Next Year, Wall Street Forecasts Diverge",
@@ -4899,6 +5011,21 @@
    "label": "Minyak naik",
    "why": "Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.",
    "fed": false
+  },
+  {
+   "title": "Trump Says Federal Reserve Is A Bigger Problem Than China In Christmas Eve Broadside",
+   "source": "AOL.ca",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPb083Vk1HNTFzSFpHLWN1SWhFQUFWeGtkd09UN1R6Z2syRDdOazc4VzJMWGZyZVBfMUZNaGdLSVBnWHZxWFBTd3hyREkwRl8wMWluOVlNZkVZZk5SV3Q5UEJUenZ5SElEVVFzbTg5OW50aEFPWmRBZ2kwRHhmYUR6Zk1n?oc=5",
+   "published": "2026-12-24T16:18+00:00",
+   "score": 0.0,
+   "direction": "netral",
+   "sources": [
+    "AOL.ca"
+   ],
+   "theme": "Sentimen pasar",
+   "label": null,
+   "why": null,
+   "fed": true
   },
   {
    "title": "FTAI Aviation Stock Jumps 5% as Jefferies Spots SpaceX in a Texas Permit",
