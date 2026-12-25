@@ -1,7 +1,7 @@
 # Bias Nasdaq: NETRAL
-_Diperbarui 2026-12-25T13:27:07+07:00 · sesi Jumat 25 Des (pra-buka)_
+_Diperbarui 2026-12-25T13:28:07+07:00 · sesi Jumat 25 Des (pra-buka)_
 
-Peluang indeks naik **53%**, turun **47%** (skor −0,3 dari ±10, keyakinan 61%, 55% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **53%**, turun **47%** (skor −0,3 dari ±10, keyakinan 60%, 55% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
 - **Futures Nasdaq-100** (+0,92): +0,46% dari penutupan sebelumnya (28.272,50). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
@@ -35,7 +35,7 @@ Rentang wajar 1σ (VXN): 24.868 sampai 25.507.
 - **−1,1** Big Tech AI Capex Seen at $1.2 Trillion to $1.7 Trillion Next Year, Wall Street Forecasts Diverge (BigGo Finance). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
 - **−1,1** Trump says he will sign AI chip export control bill into law (upi). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,0** Democrat reacts to Trump’s hesitancy on AI chip bill: ‘Tariff King’ (NewsNation). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
-- **−1,0** Brent Crude Oil Price Jumps After Attack on Iran’s South Pars Field (EnergyNow.com). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
+- **−0,9** Brent Crude Oil Price Jumps After Attack on Iran’s South Pars Field (EnergyNow.com). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
 - **+0,8** Brent crude drops 2.68% as copper jumps 1.89% in Thursday's cross-asset trading (CEO Economy). Minyak lebih murah dan risiko Timur Tengah yang mereda meredakan inflasi, membuka ruang bagi Fed, dan menaikkan selera risiko.
 - **−0,7** Gary Gensler Calls AI Boom A ‘Bubble,’ Sees Capex Cresting By 2028 (TradingView). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
 - **+0,6** Alphabet and Meta Reportedly Suspended Buybacks Last Quarter to Pour Cash Into AI. Shareholders Now Fund the Build (TIKR.com). Buyback mengurangi jumlah saham beredar dan menopang laba per saham. Stock split memperluas basis investor ritel.
