@@ -1,5 +1,5 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-26T13:02:46+07:00 · sesi Senin 28 Des (pra-buka)_
+_Diperbarui 2026-12-26T13:07:46+07:00 · sesi Senin 28 Des (pra-buka)_
 
 Peluang indeks naik **38%**, turun **62%** (skor −4,0 dari ±10, keyakinan 70%, 55% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
@@ -34,7 +34,7 @@ Rentang wajar 1σ (VXN): 24.868 sampai 25.507.
 - **−1,4** Malaysian Bond Yields Rise Amid Political Uncertainty, Lighter Auction Calendar Expected In 2027 (BusinessToday Malaysia). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
 - **−1,4** Federal Reserve to Reshuffle 2027 FOMC Voting Roster as Four Hawkish Members Lose Voting Rights (TradingView). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−1,2** US Stock Market Faces Fresh Risks as Wall Street Braces for Two Potential Fed Rate Hikes in 2027 (Stocks Down Under). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
-- **−1,2** “This Bodes Well, a Strong Signal of a Comeback”... Which Stocks Will Draw Attention if the Fed Halts Rate Hikes? [Weekend Money] (아시아경제). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
+- **−1,1** “This Bodes Well, a Strong Signal of a Comeback”... Which Stocks Will Draw Attention if the Fed Halts Rate Hikes? [Weekend Money] (아시아경제). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−0,9** Trump drags Fed into affordability debate, argues rate hikes are another form of inflation (Washington Times). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **+0,8** SpaceX Stock Eyes $250 as Tesla Merger Talk Returns, TSLA Targets $500 on Analysts Upgrades (FXLeaders). Kenaikan peringkat menarik arus dana institusi ke saham itu. Dampak ke indeks kecil kecuali emitennya mega-cap.
 - **+0,8** Dow Jones Futures: Will Market Extend Santa Claus Rally? Amazon, SpaceX, Visa Lead 10 Stocks Near Buy Points (Investor's Business Daily). Pemulihan harga menandakan pembeli masuk. Rebound setelah aksi jual besar sering tidak berlanjut tanpa katalis baru.
