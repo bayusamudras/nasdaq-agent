@@ -1,11 +1,11 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-26T16:49:21+07:00 · sesi Senin 28 Des (pra-buka)_
+_Diperbarui 2026-12-26T16:54:21+07:00 · sesi Senin 28 Des (pra-buka)_
 
-Peluang indeks naik **47%**, turun **53%** (skor −1,6 dari ±10, keyakinan 64%, 55% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **47%**, turun **53%** (skor −1,7 dari ±10, keyakinan 64%, 55% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
 - **Futures Nasdaq-100** (+0,92): +0,46% dari penutupan sebelumnya (28.272,50). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
-- **Berita berbobot** (−0,48): Skor rata-rata −0,39 dari 28 kejadian bernilai; 56% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Berita berbobot** (−0,53): Skor rata-rata −0,42 dari 29 kejadian bernilai; 55% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
 - **Semikonduktor (SOX)** (−0,45): −0,90% dari penutupan sebelumnya (9.743,25). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
 - **Futures S&P 500** (+0,44): +0,71% dari penutupan sebelumnya (7.494,25). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
 - **Tren Nasdaq 5 sesi** (+0,38): +3,14% dalam 5 sesi; 9,1% di bawah puncak 52 minggu. Indeks menguat selama lima sesi terakhir, dan momentum beli cenderung berlanjut.
@@ -13,7 +13,7 @@ Peluang indeks naik **47%**, turun **53%** (skor −1,6 dari ±10, keyakinan 64%
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −0,39 dari 28 kejadian bernilai; 56% bobot bullish | −0,32 | 30% | −0,48 |
+| Berita berbobot | skor rata-rata −0,42 dari 29 kejadian bernilai; 55% bobot bullish | −0,35 | 30% | −0,53 |
 | Futures Nasdaq-100 | +0,46% dari penutupan sebelumnya (28.272,50) | +0,92 | 20% | +0,92 |
 | Futures S&P 500 | +0,71% dari penutupan sebelumnya (7.494,25) | +1,77 | 5% | +0,44 |
 | Semikonduktor (SOX) | −0,90% dari penutupan sebelumnya (9.743,25) | −0,90 | 10% | −0,45 |
@@ -37,7 +37,7 @@ Rentang wajar 1σ (VXN): 24.868 sampai 25.507.
 - **+0,9** Stock Market Today: Santa Rally Starts With a Trade Truce, but Trump Says He'll Sign the Chip Export Bill Anyway (ChartMill). Pemulihan harga menandakan pembeli masuk. Rebound setelah aksi jual besar sering tidak berlanjut tanpa katalis baru.
 - **−0,8** US Chip Export Curbs Trigger Broad Selloff in Asian Semiconductor Stocks (gadget.qoo10.co.id). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−0,7** Trump drags Fed into affordability debate, argues rate hikes are another form of inflation (Washington Times). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
-- **+0,7** SpaceX Stock Eyes $250 as Tesla Merger Talk Returns, TSLA Targets $500 on Analysts Upgrades (FXLeaders). Kenaikan peringkat menarik arus dana institusi ke saham itu. Dampak ke indeks kecil kecuali emitennya mega-cap.
+- **+0,6** SpaceX Stock Eyes $250 as Tesla Merger Talk Returns, TSLA Targets $500 on Analysts Upgrades (FXLeaders). Kenaikan peringkat menarik arus dana institusi ke saham itu. Dampak ke indeks kecil kecuali emitennya mega-cap.
 - **+0,6** Economy And Stock Market Outlook For 2027 (Upgrade) (Seeking Alpha). Kenaikan peringkat menarik arus dana institusi ke saham itu. Dampak ke indeks kecil kecuali emitennya mega-cap.
 - **+0,6** Dow Jones Futures: Will Market Extend Santa Claus Rally? Amazon, SpaceX, Visa Lead 10 Stocks Near Buy Points (Investor's Business Daily). Pemulihan harga menandakan pembeli masuk. Rebound setelah aksi jual besar sering tidak berlanjut tanpa katalis baru.
 - **+0,6** Zeta Global’s Agentic AI, Record Sales Gain Have Shares Up 81% in 2026 (Yahoo Finance Singapore). Laba dan panduan di atas perkiraan menaikkan estimasi laba dan sering memicu pembelian institusi. Dampak ke indeks besar bila emitennya mega-cap.
