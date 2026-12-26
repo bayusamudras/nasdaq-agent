@@ -1,5 +1,5 @@
 # Bias Nasdaq: NETRAL
-_Diperbarui 2026-12-26T11:11:55+07:00 · sesi Senin 28 Des (pra-buka)_
+_Diperbarui 2026-12-26T11:16:55+07:00 · sesi Senin 28 Des (pra-buka)_
 
 Peluang indeks naik **55%**, turun **46%** (skor +0,1 dari ±10, keyakinan 56%, 45% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
