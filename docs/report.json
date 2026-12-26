@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated_at": "2026-12-26T18:25:16+07:00",
+ "generated_at": "2026-12-26T18:30:15+07:00",
  "session": {
   "date": "2026-12-28",
   "phase": "pra-buka",
@@ -9,20 +9,20 @@
  },
  "verdict": {
   "bias": "NETRAL",
-  "score10": 0.09,
-  "p_up": 0.543,
-  "p_down": 0.457,
-  "confidence_pct": 64,
-  "agreement_pct": 64,
+  "score10": -0.02,
+  "p_up": 0.539,
+  "p_down": 0.461,
+  "confidence_pct": 60,
+  "agreement_pct": 55,
   "factors_available": 9,
   "factors_total": 9,
   "warnings": [],
   "breaker": {
    "active": false
   },
-  "base_score": 1.09,
-  "fed_overlay": -1.0,
-  "pre_gate_score": 0.09,
+  "base_score": 0.97,
+  "fed_overlay": -0.99,
+  "pre_gate_score": -0.02,
   "gates": [
    {
     "key": "validator",
@@ -40,22 +40,22 @@
    }
   ],
   "calibrated": false,
-  "avg_score": -0.292,
-  "total": -3.38,
-  "scored_items": 31
+  "avg_score": -0.387,
+  "total": -4.4,
+  "scored_items": 32
  },
  "factors": [
   {
    "key": "news",
    "name": "Berita berbobot",
    "weight": 30,
-   "signal": -0.24,
-   "detail": "skor rata-rata −0,29 dari 31 kejadian bernilai; 55% bobot bullish",
+   "signal": -0.32,
+   "detail": "skor rata-rata −0,39 dari 32 kejadian bernilai; 53% bobot bullish",
    "what": "Skor rata-rata berita yang sudah digabung per kejadian, dibobot kredibilitas sumber dan kesegaran. Menangkap katalis yang belum tercermin penuh di harga.",
    "why_bear": "Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.",
    "why_bull": "Arus berita lebih banyak membawa dampak positif ke valuasi dan laba.",
    "note": null,
-   "contribution": -0.36
+   "contribution": -0.48
   },
   {
    "key": "nq_fut",
@@ -163,6 +163,12 @@
   },
   {
    "dir": "bearish",
+   "title": "Berita berbobot",
+   "text": "Skor rata-rata −0,39 dari 32 kejadian bernilai; 53% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.",
+   "contribution": -0.48
+  },
+  {
+   "dir": "bearish",
    "title": "Semikonduktor (SOX)",
    "text": "−0,90% dari penutupan sebelumnya (9.743,25). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.",
    "contribution": -0.45
@@ -178,12 +184,6 @@
    "title": "Tren Nasdaq 5 sesi",
    "text": "+3,14% dalam 5 sesi; 9,1% di bawah puncak 52 minggu. Indeks menguat selama lima sesi terakhir, dan momentum beli cenderung berlanjut.",
    "contribution": 0.38
-  },
-  {
-   "dir": "bearish",
-   "title": "Berita berbobot",
-   "text": "Skor rata-rata −0,29 dari 31 kejadian bernilai; 55% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.",
-   "contribution": -0.36
   }
  ],
  "integrations": [
@@ -253,7 +253,7 @@
   "status": "kritis",
   "label": "Kondisi tidak ideal untuk entry sekarang",
   "n_kritis": 1,
-  "n_waspada": 3,
+  "n_waspada": 4,
   "n_next": 0,
   "items": [
    {
@@ -287,6 +287,14 @@
     "title": "Harga tertahan di bullish FVG 28,172–28,312.",
     "text": "Sweep dan penolakan FVG sering mendahului pembalikan.",
     "action": null
+   },
+   {
+    "when": "now",
+    "sev": "waspada",
+    "cat": "Keyakinan rendah",
+    "title": "Faktor tidak sepakat (kesepakatan 55%, keyakinan 60%)",
+    "text": "Sinyal bercampur, sehingga bias lebih rapuh.",
+    "action": "Kurangi ukuran posisi atau tunggu sinyal lebih searah."
    },
    {
     "when": "now",
@@ -397,7 +405,7 @@
     "title": "U.S. Treasury Yield Spread Narrows to Two-Year Low on Prospect of More Fed Hikes",
     "source": "WSJ",
     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdFpLSko1elFWcGx0Z2FKazVaWl9ad1FuMWhwaE9oclFaQzUtSkdudXhSUXR1eGl5SlkyUHRESzlBcFhaY0VicWViX09oLVlGNWVjQmpNNnA4Vk5qWGFuc2FyZ0lHSjRwQ0FGbGVTWWdYMEx2UzRwTkNVMHVoUHBQUk8yZERZNGhEZHgzV2RTbTVxWDVLSEhkQUhJQ3NHWVY2aDUxaTc0bkJ4eEdwN1p1WXU4emNBWWNLQVR4SjNwOA?oc=5",
-    "age_h": 5.3,
+    "age_h": 5.4,
     "tone": 0,
     "label": "Netral",
     "weight": 0.69,
@@ -408,7 +416,7 @@
     "title": "Trump and Federal Reserve set for confrontation in 2027",
     "source": "The Hill",
     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1uRTN0c0hYRlczdE5HM3JvVVhEYmtHc0dLbUtvcDJHMVJiVGZrZ2JMcC1zLWMzU0thMEpSZEROdGRMYS1fcUtFQm9YU1YxVGFNc2NmQ0xyTGhiY0pXRnQ1NWNYRVliYWM0NHZuRHJYYlFRNUd2Qmh5NGhUY9IBgAFBVV95cUxOdmVRUWVESHdIUlV6MGxicEFFdXFBN1IyMlM4d3JPVU95ZnFEdGFYaElHOUdCSlNESVNReklfbXdObWVFcHN5MEZyMU03OU5RTU16OHZ0N1E5WjA4elVYUUhqRXlweXh2UExDSHNlQzdFaVVEWGhmRXVONDd3WTh1OQ?oc=5",
-    "age_h": 0.4,
+    "age_h": 0.5,
     "tone": 0,
     "label": "Netral",
     "weight": 0.63,
@@ -422,7 +430,7 @@
     "age_h": 1.8,
     "tone": 0,
     "label": "Netral",
-    "weight": 0.58,
+    "weight": 0.57,
     "scored": false,
     "sources_count": 1
    },
@@ -430,10 +438,10 @@
     "title": "US dollar forecast: Fed set to deliver a dovish rate hike?",
     "source": "Forex.com",
     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZ2V3MmZ6WmNkTHB2aEt6MU83QTZSWHB5d3pEYmdzeTZsdkxwc0NxdDl6b1RxVm02QVlBVWcyWExBT2ZFRkZCX3F3TG1aUGFheFN4X3dwR3dmOFZjVVg5QnRpWnJXVzFlTHNrdGxSaXlHZUFCWjAwUXpUajVqUlRfdGJPdzBTeEhiNmo0bTJIM0RXYTVfd2w5c1pYQ0E1TkVadVE?oc=5",
-    "age_h": 2.0,
+    "age_h": 2.1,
     "tone": 0,
     "label": "Netral",
-    "weight": 0.57,
+    "weight": 0.56,
     "scored": false,
     "sources_count": 1
    },
@@ -441,7 +449,7 @@
     "title": "Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight",
     "source": "Dayton Daily News",
     "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOQUUzT053endqS3Y1ZDJlS0p5cnQ1a3pZWERxcVpJaENlc0tvOWZ6dGVjRTRTdWN4VFBCQWpFQnFmVHo4eTdDSUM0NlY3R2RHSnpxdmNyeW9BSkRya2xhanJoZkdfRGF1Z0RaSWlJNk85ajdEY1ZTaEZRLWRLY2IteWJZSWw0bEdCb2ZiR251eDRnTXB6RzNSblB0VlFTNzlXeWs0eHU1T0N6Y1FoLURvMVJZSFJONjUwQk9nZy1mVG5VcE5LMml6ZFRFZElSMXlXOVFSYktSS1VEOEF5aDhsM3pUM1JOb09adW10WENTVmg3NDZEZXdua2w0U25WcnZqRjhSZ3ItM1VrYXZ6N25fZXpZamt0aE1TdVlV?oc=5",
-    "age_h": 2.4,
+    "age_h": 2.5,
     "tone": 0,
     "label": "Netral",
     "weight": 0.55,
@@ -452,7 +460,7 @@
     "title": "Douglas Cohn and Eleanor Clift: Fed’s Warsh dispenses wrong medicine for ailing economy",
     "source": "reflector.com",
     "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNVXYyT3hXLUd2RzVUeTc0S0NuT2hmNDJHUDByanAyZnlBcFB3WDhNNHBtT1ZRaERJN2xZMzRxcTFhbXpERXN1SDlPWDlDTWgyTHNZeHJaSzFkT3JYcHFPeHRMUF80LXBHOXNDY2thWGtTUDRuNWlfejVsdTVvTEVLbW9yN1RzWWlrT3F5cGR0VkpCTmZQdjlkT1BVR3A0VVZfVXA4cHZERHFWTldWVmtDbXU4RWx6djJUS0Rha0lQWVdMRGd6V1BMejcwZVpwenFoRHZYbFZxVjIxWVRwd3ZxTUowVk1DbmtmVDNsUW5rOHdsdlVuc01NQnp6cUFQT0xYbkh2eXIyVUtfdjlrSDdsdjBEdkJyWVRUcXdj?oc=5",
-    "age_h": 6.2,
+    "age_h": 6.3,
     "tone": 0,
     "label": "Netral",
     "weight": 0.42,
@@ -463,10 +471,10 @@
     "title": "Gold forecast ahead of FOMC as year-end seasonality kicks in",
     "source": "Forex.com",
     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdHRPYlpUekhjYm11ZVJnTzhiR29xMk91SlVFRnc2TzZ6OWk0NHBlTXljM2RVTWRJaU9zQ3VhcTRZS1k0MG9YRjhqUHFTeWNvZ2diOWZhanRuWTZLcXhueExoaXJybUgyejVPZURZSzZFNm5LMmxobHdtQ1Z3cUVwMElUbDdFREowaDhscGtMbmhXYl9qN2FfaGhwVGxnQkVyaFBOSU1vR3lDQjg?oc=5",
-    "age_h": 6.4,
+    "age_h": 6.5,
     "tone": 0,
     "label": "Netral",
-    "weight": 0.42,
+    "weight": 0.41,
     "scored": false,
     "sources_count": 1
    },
@@ -474,10 +482,10 @@
     "title": "EUR/USD Forecast January 2027: Fed First, ECB 8 Days Later",
     "source": "Admirals",
     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNN1NEU1h2SDVXM3dPLUp6NEZxSEhZWGpESTZFVnJPN3BHU2JhOUVKaFlrdVBBQ2R3SjNzTnlrUDl6VGMwSkpuWkNrYlNxOUJmeW5XdXVDUkl6RGI5QVYyRGJsMXRCbjAwSzZRbTVZVlpWd2h1MDBOM3d2R1RpX3FSeXhWOFJZQQ?oc=5",
-    "age_h": 18.9,
+    "age_h": 19.0,
     "tone": 0,
     "label": "Netral",
-    "weight": 0.18,
+    "weight": 0.17,
     "scored": false,
     "sources_count": 1
    },
@@ -485,7 +493,7 @@
     "title": "The Fed Just Changed the Game. These 10 Stocks Are Built to Survive",
     "source": "Insider Monkey",
     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSFpHalpjSXFkYmVrZjcxWk85ZWtDNlpSMnlmWU9WUFA3NWZVUGRzaDZUWlNtbGlXYzlDZE45UnU5eTB3SUJveXVaRllGcWRubEhjVThOOFNTdEtRb0h2TU1aZFlYajctZ1VYV1YzMTk0SXM5UkpnaWxoRG9vUGx6UlNhWjNEdVpRX29nR0JyampoQXUtaUVZbDlPbzB6TDdSa1VQUllDRlNybEpXNE8w?oc=5",
-    "age_h": 20.0,
+    "age_h": 20.1,
     "tone": 0,
     "label": "Netral",
     "weight": 0.16,
@@ -496,7 +504,7 @@
   "n_scored": 1,
   "avg_tone": -2.0,
   "strength": 0.2,
-  "overlay": -1.0,
+  "overlay": -0.99,
   "meter": -0.67,
   "earnings_week_halved": false
  },
@@ -760,18 +768,18 @@
   "call_wall_nq": 27822.0,
   "put_wall_nq": 27407.0,
   "gamma_flip_nq": 27822.0,
-  "net_gex_musd": 660.0,
+  "net_gex_musd": 660.1,
   "regime": "gamma positif (meredam gerak)",
   "top": [
    {
     "strike": 670.0,
     "nq": 27822.0,
-    "gex_musd": 175.1
+    "gex_musd": 175.2
    },
    {
     "strike": 675.0,
     "nq": 28030.0,
-    "gex_musd": 32.6
+    "gex_musd": 32.5
    },
    {
     "strike": 677.0,
@@ -781,7 +789,7 @@
    {
     "strike": 680.0,
     "nq": 28238.0,
-    "gex_musd": 171.4
+    "gex_musd": 171.5
    },
    {
     "strike": 684.0,
@@ -1044,121 +1052,121 @@
    "sent": true
   }
  ],
- "fetched_at": "2026-12-26T18:25:16+07:00",
+ "fetched_at": "2026-12-26T18:30:15+07:00",
  "feeds": {
   "nasdaq": {
    "ok": true,
-   "at": "2026-12-26T18:25:19+07:00",
+   "at": "2026-12-26T18:30:19+07:00",
    "err": null
   },
   "nq_fut": {
    "ok": true,
-   "at": "2026-12-26T18:25:19+07:00",
+   "at": "2026-12-26T18:30:19+07:00",
    "err": null
   },
   "es_fut": {
    "ok": true,
-   "at": "2026-12-26T18:25:19+07:00",
+   "at": "2026-12-26T18:30:19+07:00",
    "err": null
   },
   "sox": {
    "ok": true,
-   "at": "2026-12-26T18:25:19+07:00",
+   "at": "2026-12-26T18:30:19+07:00",
    "err": null
   },
   "vix": {
    "ok": true,
-   "at": "2026-12-26T18:25:19+07:00",
+   "at": "2026-12-26T18:30:19+07:00",
    "err": null
   },
   "vxn": {
    "ok": true,
-   "at": "2026-12-26T18:25:19+07:00",
+   "at": "2026-12-26T18:30:19+07:00",
    "err": null
   },
   "yield10": {
    "ok": true,
-   "at": "2026-12-26T18:25:19+07:00",
+   "at": "2026-12-26T18:30:19+07:00",
    "err": null
   },
   "brent": {
    "ok": true,
-   "at": "2026-12-26T18:25:20+07:00",
+   "at": "2026-12-26T18:30:19+07:00",
    "err": null
   },
   "dxy": {
    "ok": true,
-   "at": "2026-12-26T18:25:20+07:00",
+   "at": "2026-12-26T18:30:19+07:00",
    "err": null
   },
   "nvda": {
    "ok": true,
-   "at": "2026-12-26T18:25:20+07:00",
+   "at": "2026-12-26T18:30:19+07:00",
    "err": null
   },
   "irx": {
    "ok": true,
-   "at": "2026-12-26T18:25:20+07:00",
+   "at": "2026-12-26T18:30:19+07:00",
    "err": null
   },
   "fvx": {
    "ok": true,
-   "at": "2026-12-26T18:25:20+07:00",
+   "at": "2026-12-26T18:30:19+07:00",
    "err": null
   },
   "vix3m": {
    "ok": true,
-   "at": "2026-12-26T18:25:20+07:00",
+   "at": "2026-12-26T18:30:19+07:00",
    "err": null
   },
   "vix9d": {
    "ok": true,
-   "at": "2026-12-26T18:25:20+07:00",
+   "at": "2026-12-26T18:30:20+07:00",
    "err": null
   },
   "skew": {
    "ok": true,
-   "at": "2026-12-26T18:25:20+07:00",
+   "at": "2026-12-26T18:30:20+07:00",
    "err": null
   },
   "qqqe": {
    "ok": true,
-   "at": "2026-12-26T18:25:20+07:00",
+   "at": "2026-12-26T18:30:20+07:00",
    "err": null
   },
   "soxx": {
    "ok": true,
-   "at": "2026-12-26T18:25:20+07:00",
+   "at": "2026-12-26T18:30:20+07:00",
    "err": null
   },
   "qqq_y": {
    "ok": true,
-   "at": "2026-12-26T18:25:20+07:00",
+   "at": "2026-12-26T18:30:20+07:00",
    "err": null
   },
   "nq_hourly": {
    "ok": true,
-   "at": "2026-12-26T18:25:20+07:00",
+   "at": "2026-12-26T18:30:20+07:00",
    "err": null
   },
   "alpaca": {
    "ok": true,
-   "at": "2026-12-26T18:25:21+07:00",
+   "at": "2026-12-26T18:30:20+07:00",
    "err": null
   },
   "fred": {
    "ok": true,
-   "at": "2026-12-26T18:25:22+07:00",
+   "at": "2026-12-26T18:30:23+07:00",
    "err": null
   },
   "mag7_earnings": {
    "ok": true,
-   "at": "2026-12-26T18:25:23+07:00",
+   "at": "2026-12-26T18:30:24+07:00",
    "err": null
   },
   "options": {
    "ok": true,
-   "at": "2026-12-26T18:25:23+07:00",
+   "at": "2026-12-26T18:30:24+07:00",
    "err": null
   }
  },
@@ -1184,62 +1192,62 @@
   "ref": 28272.5,
   "ref_name": "NQ=F (MNQH2027)",
   "sigma_pct": 1.27,
-  "p_up": 0.543,
-  "news_pts": -10.3,
-  "total_pts": 2.6,
+  "p_up": 0.539,
+  "news_pts": -13.8,
+  "total_pts": -0.6,
   "horizons": [
    {
     "label": "Sisa sesi / 1 hari",
-    "exp_pts": 2.6,
-    "exp_pct": 0.01,
-    "target": 28275.1,
-    "low": 27916.0,
-    "high": 28634.1,
+    "exp_pts": -0.6,
+    "exp_pct": -0.0,
+    "target": 28271.9,
+    "low": 27912.9,
+    "high": 28631.0,
     "sigma_pct": 1.27
    },
    {
     "label": "5 sesi ke depan",
-    "exp_pts": 5.2,
-    "exp_pct": 0.02,
-    "target": 28277.7,
-    "low": 27474.8,
-    "high": 29080.6,
+    "exp_pts": -1.1,
+    "exp_pct": -0.0,
+    "target": 28271.4,
+    "low": 27468.5,
+    "high": 29074.2,
     "sigma_pct": 2.84
    }
   ],
   "news_moves": [
    {
     "title": "China Vows Retaliation Against US Chip Export Controls",
-    "pts": -8.3,
+    "pts": -7.9,
     "direction": "bearish",
     "horizon": "Hari ini sampai beberapa pekan"
    },
    {
     "title": "3 US Bank Stocks In Focus As 10 Year Treasury Yield Tops 5%",
-    "pts": -5.8,
+    "pts": -5.5,
     "direction": "bearish",
     "horizon": "Hari ini sampai beberapa pekan"
    },
    {
     "title": "Fuel Prices Could Keep Rising for Months After Hormuz Reopens, US EIA Says",
-    "pts": 5.5,
+    "pts": 5.2,
     "direction": "bullish",
     "horizon": "Hari ini sampai beberapa pekan"
    },
    {
     "title": "Oil Prices Drop as Investors Weigh Potential Hormuz Deal Between Iran, Gulf States",
-    "pts": 5.4,
+    "pts": 5.1,
     "direction": "bullish",
     "horizon": "Hari ini sampai beberapa pekan"
    },
    {
-    "title": "Malaysian Bond Yields Rise Amid Political Uncertainty, Lighter Auction Calendar Expected In 2027",
-    "pts": -4.5,
+    "title": "US-China AI Chip Curbs: Trump Reverses Course on 3-Act Bill He Warned Could Cause a “Large-Scale Trade War”",
+    "pts": -4.6,
     "direction": "bearish",
     "horizon": "Hari ini sampai beberapa pekan"
    },
    {
-    "title": "Trump says he will sign chip export control legislation",
+    "title": "Malaysian Bond Yields Rise Amid Political Uncertainty, Lighter Auction Calendar Expected In 2027",
     "pts": -4.2,
     "direction": "bearish",
     "horizon": "Hari ini sampai beberapa pekan"
@@ -1273,7 +1281,7 @@
    "confirmed": true,
    "mag7": true,
    "why": "Microsoft termasuk 7 saham yang memegang lebih dari 40% bobot Nasdaq-100. Selama pekan laporan, hasil perusahaan lebih menggerakkan indeks daripada data makro, sehingga bobot berita makro dikurangi 50%.",
-   "hours_until": 777.6
+   "hours_until": 777.5
   },
   {
    "date": "2027-01-27",
@@ -1284,7 +1292,7 @@
    "confirmed": true,
    "mag7": true,
    "why": "Meta termasuk 7 saham yang memegang lebih dari 40% bobot Nasdaq-100. Selama pekan laporan, hasil perusahaan lebih menggerakkan indeks daripada data makro, sehingga bobot berita makro dikurangi 50%.",
-   "hours_until": 777.6
+   "hours_until": 777.5
   },
   {
    "date": "2027-01-27",
@@ -1295,7 +1303,7 @@
    "confirmed": true,
    "mag7": true,
    "why": "Tesla termasuk 7 saham yang memegang lebih dari 40% bobot Nasdaq-100. Selama pekan laporan, hasil perusahaan lebih menggerakkan indeks daripada data makro, sehingga bobot berita makro dikurangi 50%.",
-   "hours_until": 777.6
+   "hours_until": 777.5
   },
   {
    "date": "2027-01-28",
@@ -1306,7 +1314,7 @@
    "confirmed": true,
    "mag7": true,
    "why": "Apple termasuk 7 saham yang memegang lebih dari 40% bobot Nasdaq-100. Selama pekan laporan, hasil perusahaan lebih menggerakkan indeks daripada data makro, sehingga bobot berita makro dikurangi 50%.",
-   "hours_until": 801.6
+   "hours_until": 801.5
   },
   {
    "date": "2027-02-03",
@@ -1317,7 +1325,7 @@
    "confirmed": true,
    "mag7": true,
    "why": "Alphabet termasuk 7 saham yang memegang lebih dari 40% bobot Nasdaq-100. Selama pekan laporan, hasil perusahaan lebih menggerakkan indeks daripada data makro, sehingga bobot berita makro dikurangi 50%.",
-   "hours_until": 945.6
+   "hours_until": 945.5
   },
   {
    "date": "2027-02-04",
@@ -1328,7 +1336,7 @@
    "confirmed": true,
    "mag7": true,
    "why": "Amazon termasuk 7 saham yang memegang lebih dari 40% bobot Nasdaq-100. Selama pekan laporan, hasil perusahaan lebih menggerakkan indeks daripada data makro, sehingga bobot berita makro dikurangi 50%.",
-   "hours_until": 969.6
+   "hours_until": 969.5
   },
   {
    "date": "2027-02-24",
@@ -1339,7 +1347,7 @@
    "confirmed": true,
    "mag7": true,
    "why": "Nvidia termasuk 7 saham yang memegang lebih dari 40% bobot Nasdaq-100. Selama pekan laporan, hasil perusahaan lebih menggerakkan indeks daripada data makro, sehingga bobot berita makro dikurangi 50%.",
-   "hours_until": 1449.6
+   "hours_until": 1449.5
   }
  ],
  "track_record": {
@@ -1432,7 +1440,7 @@
   "pending": {
    "date": "2026-12-28",
    "bias": "NETRAL",
-   "p_up": 0.543
+   "p_up": 0.539
   },
   "metrics": {
    "n_trades": 33,
@@ -1777,7 +1785,7 @@
      "brier_naive": 0.2493
     }
    ],
-   "updated_at": "2026-12-26T18:25+07:00"
+   "updated_at": "2026-12-26T18:30+07:00"
   }
  },
  "market": {
@@ -2155,10 +2163,10 @@
   }
  },
  "news_stats": {
-  "avg": -0.292,
-  "n_scored": 31,
+  "avg": -0.387,
+  "n_scored": 32,
   "n_total": 123,
-  "bull_share": 0.548
+  "bull_share": 0.527
  },
  "items": [
   {
@@ -2166,9 +2174,9 @@
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWDYzWElZOW43TTAtampTZlZNZm5jbGp1LWhhYmdRMndMbDY2NHdtaWxoY0pJdWlJTkhid1A1SXpZcDNKdXZIXzF2ZmNWbjBuR0V0N1JxdjlFbGNFMEtMbUVtTjVCdUlEOVd5WlhjQldhTFBfT0U1YWk2TENtS0JoekRfa1BZSjRjTzVCblhVTnJKQQ?oc=5",
    "source": "The Diplomatic Insight",
    "published": "2026-12-26T07:29+00:00",
-   "age_h": 3.9,
+   "age_h": 4.0,
    "score": -2.8,
-   "weighted": -1.8,
+   "weighted": -1.79,
    "direction": "bearish",
    "strength": "sedang",
    "theme": "Semikonduktor",
@@ -2210,9 +2218,9 @@
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObGRxcnNEVldfZDg1djRFb1E4RDA0RTBKN0R3ZVMwc1k1X01rSXZPZ0F4ZHJmS0dOZjRFblpyNEU0Z0o3aVlWNWJLd1JLZGJnbkNLWm02Z3d0Sk1zeTNod1Nuc1ZuTUt2dzRKcS1DdXhhQ0tKZHFPWmRkRDdZaEtZM1lJdXNhWWlHeTNwOWROeG4?oc=5",
    "source": "Yahoo Finance",
    "published": "2026-12-26T07:07+00:00",
-   "age_h": 4.3,
+   "age_h": 4.4,
    "score": -2.0,
-   "weighted": -1.26,
+   "weighted": -1.25,
    "direction": "bearish",
    "strength": "sedang",
    "theme": "Fed dan yield",
@@ -2250,9 +2258,9 @@
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeXMxOTdGVzVOLUhfa3hkbXliUU40aGNWanZ1RFRPMktrQVFZTW82UGhoOXpkR0k2cTZxQS1OYlR3NVM4MDZ2dTBOSHVPYXpOdnZpSXNCOWVHYXFKUWdxV2NPVzdfdUl0NXhlcnY3SWdxMjdkMGQ2ZlZOS3U3dkZtYVRQaDFvQXJQcGNBdVB6UFlhY3RDSzd1bW1Hd3V3b0FTaEVSeUNiUQ?oc=5",
    "source": "EnergyNow.com",
    "published": "2026-12-26T10:12+00:00",
-   "age_h": 1.2,
+   "age_h": 1.3,
    "score": 2.0,
-   "weighted": 1.2,
+   "weighted": 1.19,
    "direction": "bullish",
    "strength": "sedang",
    "theme": "Energi dan geopolitik",
@@ -2289,7 +2297,7 @@
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWUVFbXlwMlkxTDJjOEZMcHFaNkNxamJzVFhhOUx2cEdQYzhVSVdKMHlmbzdfdUo5ZW1BRlhLXzR2bDVPU2FDYnAxSlpYMmVzYXBlYjVQeloyVXp2Rk1fTjJCcEpYMlYyeGRCSWRCSVVOeUw1UXZtbkxyWjZRSXB6Ym0tTllrTFBPMXZQaVR5STl0VTdGcGVaRkdwbWk0UVRxMW5qZnlFLWFDNERYNDZRSQ?oc=5",
    "source": "EnergyNow",
    "published": "2026-12-26T09:55+00:00",
-   "age_h": 1.5,
+   "age_h": 1.6,
    "score": 2.0,
    "weighted": 1.17,
    "direction": "bullish",
@@ -2324,13 +2332,55 @@
    "theme_v1": null
   },
   {
+   "title": "US-China AI Chip Curbs: Trump Reverses Course on 3-Act Bill He Warned Could Cause a “Large-Scale Trade War”",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9ZVFZldGtXSmx3M1VwT1dSZElBNmdHcU42WW1YQzhtbHM5anRWZDBaS0daUHoxa3JzZU02YktMSkpPbXVRVlRlb05Ib2J3YmhHWjhGeWItTzBDRzlTb04yWi01dmpCb1p1NkFFbjVDR3pkZGpzd2NRU2twTWd6dw?oc=5",
+   "source": "NiftyTrader",
+   "published": "2026-12-26T03:24+00:00",
+   "age_h": 8.1,
+   "score": -2.8,
+   "weighted": -1.04,
+   "direction": "bearish",
+   "strength": "sedang",
+   "theme": "Semikonduktor",
+   "fed_speak": false,
+   "sources_count": 1,
+   "sources": [
+    "NiftyTrader"
+   ],
+   "labels": [
+    "Risiko regulasi atau tarif"
+   ],
+   "impacts": [
+    {
+     "label": "Risiko regulasi atau tarif",
+     "direction": "bearish",
+     "why": "Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok."
+    }
+   ],
+   "who": [
+    "NVDA",
+    "AMD",
+    "AVGO",
+    "TSM",
+    "AAPL"
+   ],
+   "horizon": "Hari ini sampai beberapa pekan",
+   "small": true,
+   "small_note": "Hanya satu sumber non-utama yang memuat pola berdampak kuat ini. Bisa jadi sinyal dini, tetapi belum terkonfirmasi, jadi bobotnya diturunkan.",
+   "why": "Risiko regulasi atau tarif",
+   "tags": [
+    "Risiko regulasi atau tarif"
+   ],
+   "theme_v1": null
+  },
+  {
    "title": "Malaysian Bond Yields Rise Amid Political Uncertainty, Lighter Auction Calendar Expected In 2027",
    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOUFpxaGRCRm11SkhBMFZXVzJ0TEFPVkxiVWlHWEJVNHctRnAyNEFsUmRZTS0tLTBtQk1TWnRnUjljX09BanN4a1haUWtRWVNoS2JfQlk5UV80SXAteHRpU1JtR0ZBLWEzY2EtanljeS1OSmFDMlFGcUktdk9TeDZlejdqMVBBdTNLMGN6Tm5ybm9EbmtKcWRQdWZmM2J2MXJ0WUZJNGRGLXcyQUR5cjBFN1FwZFNxcFN5WWluMldzWVllQW1NNEJzRWxZaGZFZ1c3bTZCTDh0SQ?oc=5",
    "source": "BusinessToday Malaysia",
    "published": "2026-12-26T03:24+00:00",
-   "age_h": 8.0,
+   "age_h": 8.1,
    "score": -2.6,
-   "weighted": -0.97,
+   "weighted": -0.96,
    "direction": "bearish",
    "strength": "sedang",
    "theme": "Pendanaan AI",
@@ -2368,7 +2418,7 @@
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMi1TVWoxZlhKTTdLRjlKSnFWZ3lvR0hTN0R3SnFXYWpPZjNqZk4tbDNUbkQwVDdqQ3NjRW92OU5FM0lCYWJqZDJtSTd3UzNFdGEtcklMei1LbTdlc19YdUV1RXhVMGx5SFlpSTBqQXJ5cldnSzhyYW16ZG5vby14bVVmd1RYT1RjLVVTYmxsR25IS1VCS0daTWVsaFQzd3UxdURORw?oc=5",
    "source": "The Business Times",
    "published": "2026-12-26T01:17+00:00",
-   "age_h": 10.1,
+   "age_h": 10.2,
    "score": -2.8,
    "weighted": -0.9,
    "direction": "bearish",
@@ -2410,7 +2460,7 @@
    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBQbkRZNmNpNGdaTUNid24yWFNUQWRZRlh5Zkk1YXRKaFNMM3VKczJaUGt6N3k0SkZHRkdhcmlKSEtVcEZISk1qQzBKbkNPM0x1bUZSNDViZ2pHNzlRSnc?oc=5",
    "source": "Iran International",
    "published": "2026-12-26T05:29+00:00",
-   "age_h": 5.9,
+   "age_h": 6.0,
    "score": 2.0,
    "weighted": 0.86,
    "direction": "bullish",
@@ -2449,9 +2499,9 @@
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVC1pbnV1M0swbjViN0J1X1dJeFZCWVdwSENvVnRQZ2NzZjFaM3VlcndGQlZKODhDREpQVEUyUU1mTnJlaXJURllObVNlQ2diRzJkRlBzbVVwNHR6Q1lzMFVuX040b0tYVE1SaXBwT3VDek5zT09GbnVRSW1ZdXRpQkYwTjFJanRBMzZEbjNPM3phRWdwQnRHTVNvblJvdw?oc=5",
    "source": "ChartMill",
    "published": "2026-12-26T09:18+00:00",
-   "age_h": 2.1,
+   "age_h": 2.2,
    "score": 1.4,
-   "weighted": 0.79,
+   "weighted": 0.78,
    "direction": "bullish",
    "strength": "lemah",
    "theme": "Semikonduktor",
@@ -2487,7 +2537,7 @@
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRnlJalRaVk1aUkplaXRORlI4c3FpM0JGRUNoa1Qzc1daUG01ZWtBREdIamZRendROWZVNG9hcEk2TlBHSkZCUTdxV1p2WTU5QUlURGQyMzBxaW1HQ1dhV2U1a19NTjZuNkVQQl9UdWFWRVN1eFFHTFlDYUtsMGo5RUVWb2h2UjRQdXVR?oc=5",
    "source": "gadget.qoo10.co.id",
    "published": "2026-12-25T12:25+00:00",
-   "age_h": 23.0,
+   "age_h": 23.1,
    "score": -5.6,
    "weighted": -0.74,
    "direction": "bearish",
@@ -2539,7 +2589,7 @@
    "published": "2026-12-25T18:21+00:00",
    "age_h": 17.1,
    "score": -3.0,
-   "weighted": -0.6,
+   "weighted": -0.59,
    "direction": "bearish",
    "strength": "kuat",
    "theme": "Fed dan yield",
@@ -2578,7 +2628,7 @@
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNOXo4OEF4V2NFUThrb0NQZnYxNEZUdVBvLXBoVTAtbmhNTnplVWxxOTA3M29tUjdkWFNsTHJXa2dNTnA1d0xVZnNDSEN0c3dBcDVOQ2NOcml5TnRKcmRmQkoyaDlIdm5CZllRb21Jb1F1eU1oTkg5U1FzVjR1Z3dfWmpQMnU5VmlXUHpiYVdMYkVNNF9XV1NGZWYzZERCVEN5bVF3aFVjUEZMOG8ya2dKbVVLVktsZlhqYXl4UnpEZzNtTzFvU2Mwbks0UQ?oc=5",
    "source": "FXLeaders",
    "published": "2026-12-26T05:58+00:00",
-   "age_h": 5.4,
+   "age_h": 5.5,
    "score": 1.3,
    "weighted": 0.58,
    "direction": "bullish",
@@ -2616,9 +2666,9 @@
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYjlKTWVUSHVNNlhBRVNkXzR3Y2hVanpsMXdJa2tkN2R2NlNuX0xobjRRbXlheU5KMWVIVVZJN3VsMXMzTGJmbFJ3S1VudEl6czFLcmMyeE1JZUxUN1VPd1pSN08tcElWSk80dEl6bGJIT09hYnh6NkVUYTJsMmcxbFpzaTdqcFdCd2c?oc=5",
    "source": "Seeking Alpha",
    "published": "2026-12-26T05:17+00:00",
-   "age_h": 6.1,
+   "age_h": 6.2,
    "score": 1.0,
-   "weighted": 0.56,
+   "weighted": 0.55,
    "direction": "bullish",
    "strength": "lemah",
    "theme": "Sentimen pasar",
@@ -2652,7 +2702,7 @@
    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQjRhYWE3bWFjTl85ZnpLX0hFNlByZHhhRmxCLTQ3c3BqaExFSEQzMDcxVDVfYmx5cENXZENTU05yQ2ZMVWJlX0JZWkdlTERYOVJRV3RpV05BVjFpb3JTR3JRSWJjX3daUWhaS2FNckhpOUtOVHlpS3NMZ2xOM1hLN0VUb0RsSzNDUnZwaDdLQ2hNM2NjcHMtU3Z4dkdDSjViM09EQUJDZ2pqZHJnOENUQVktU2ZqYzVWTGJZdTJPM25WR0pYX2pNVEdiWjdEVmttX1RpcXNR?oc=5",
    "source": "Investor's Business Daily",
    "published": "2026-12-26T04:45+00:00",
-   "age_h": 6.7,
+   "age_h": 6.8,
    "score": 1.3,
    "weighted": 0.53,
    "direction": "bullish",
@@ -2691,9 +2741,9 @@
    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPOWNmc01TbGhxaGJkS2RCVmpXRkJ5WEpCSmxpUjRqeld4ZDRURXQ4aFZMbjNHMldIcTNFSHZVODJfTUYtT3ZVbExtcXp2MkRfTWxpYlA0VXJ5ODRDTFh4cEt3MzM4MlAxZXQ1UUF2TWd2ZDQ1TVdHTXFjR1ZWOVBFRUlYMWM0QjlIeHk4eWg2d0w0NklabGloV2lQZXR0SjBqbVpCb3kxRlBwSGhWVXVFNnVwNmN5SFk4VjRPX3RUZ1NObDh0Mk1FMlNTQW5aSkVTdjVBOW90OVpLU1d6aFE?oc=5",
    "source": "TIKR.com",
    "published": "2026-12-25T19:53+00:00",
-   "age_h": 15.5,
+   "age_h": 15.6,
    "score": -2.2,
-   "weighted": -0.49,
+   "weighted": -0.48,
    "direction": "bearish",
    "strength": "sedang",
    "theme": "Semikonduktor",
@@ -2741,7 +2791,7 @@
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE50UmVkR0NjOWg3aHhEVngwdl9fbE5aVldZb0U2cmlYc0RGVFZ0dWxTSU92MUFJOWlEQ2szcDFmUHFtWmtYYzVWcWtmak5zYnJpbUkya016bEFXUVZnYU54TzloYUlTc2ZaZ19SZEVNTDc2ZHZJcEE?oc=5",
    "source": "Taipei Times",
    "published": "2026-12-25T16:00+00:00",
-   "age_h": 19.4,
+   "age_h": 19.5,
    "score": -2.8,
    "weighted": -0.47,
    "direction": "bearish",
@@ -2779,52 +2829,11 @@
    "theme_v1": null
   },
   {
-   "title": "US markets today: Anthropic vs Nvidia vs Broadcom vs AMD: Which AI chip stock to buy amid Santa rally? Experts' views",
-   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQc1FvNFltNkRDTGZOSEVVYjMybHdGZzJxT1dkU05ZTWxCYzFKcmFIUWROTHRNN1Z3RG5pYWNtUWtzRHNYQ3hRekF1Y291SHExZUJIVzMwclZPWDZucHAzSGFTYWNkUjk0WVMzZldCMklLcUU4WkdiaUlCUDFXeWg0c3ljTDU2ZVFBZzA3SV9wUldGTjd5WERmNl9KTWRYQVlYcmtwVUFUa1ZMQ3VVT1ZNVG1pVzZWTE1aSEZIRHgwYWpsOW8yTjNhSFFpYzlUZUNmQmplWjhnUXJ0d0Y3b1B6U3RMZ2Jpc0Q1aTR4Y0d2TTlfTHJKOWowaWVDRXhleV9VM2I1UEhEOW84ajJWT1c5TtIBlgJBVV95cUxNc1MzaXVLaDhrUWdjUXVpQkZ6WTJPTi00d1laRUZ1OTV6Ymp2Y21tZ1lpeUdjRTdhdHhyOHUzazljSWY0Sm1yTUpzaDlaM01mRFYwcnhNSlF4Q2syclpnLWlWNFZhaUs4VjhWTGlmZ0RjOFNQbHpWbWhBLURzVVZQZjQ0cnE1bzdXbVdmMjh6akh2OFBKWTl2Tl9nRmJNc0Z4RFlOaFJueENHMUZKZ1hTWmYxbFRGN0ZZTVBGT05nY0NQcTYtTW1YdENHSzd0MmlaSjNjMUpaczJKY1JpQU9qeUlEWFQ0Uzh0ZERXRUZwVEM1ZTVlVDZ5MUNCZjc0SDJrMXROYlgxN2NkUXctcmtHUU1CdVdFdw?oc=5",
-   "source": "Livemint",
-   "published": "2026-12-26T01:00+00:00",
-   "age_h": 10.4,
-   "score": 1.4,
-   "weighted": 0.44,
-   "direction": "bullish",
-   "strength": "lemah",
-   "theme": "Semikonduktor",
-   "fed_speak": false,
-   "sources_count": 1,
-   "sources": [
-    "Livemint"
-   ],
-   "labels": [
-    "Rebound atau reli"
-   ],
-   "impacts": [
-    {
-     "label": "Rebound atau reli",
-     "direction": "bullish",
-     "why": "Pemulihan harga menandakan pembeli masuk. Rebound setelah aksi jual besar sering tidak berlanjut tanpa katalis baru."
-    }
-   ],
-   "who": [
-    "NVDA",
-    "AVGO",
-    "AMD",
-    "QQQ"
-   ],
-   "horizon": "Hari ini",
-   "small": false,
-   "small_note": null,
-   "why": "Rebound atau reli",
-   "tags": [
-    "Rebound atau reli"
-   ],
-   "theme_v1": null
-  },
-  {
    "title": "Apple Could “Become the Kings of Local AI,” Says Hugging Face’s CEO. That’s Why It Can Skip the Capex Race",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPaXBsVGdOc2lUU3dpdE5GV3lLdFZrQ3FNU2d2b2pzMkdHSWF4OW5vYzh3S1o1ODBEeWF0VzVwN2VMTGI3RjRNM0VDTmdIR0lrS01WY1U1LWxRM2FXRTFoNFY2Q2FRVFRoRmJ6MzRYTndCYmJocnBKdFR2akoxaVRkQ1NhM01STWtMVjR4djM3UkZOeDhmYVdsd1VR?oc=5",
    "source": "Yahoo Finance",
    "published": "2026-12-25T12:06+00:00",
-   "age_h": 23.3,
+   "age_h": 23.4,
    "score": -2.6,
    "weighted": -0.44,
    "direction": "bearish",
@@ -2863,11 +2872,52 @@
    "theme_v1": null
   },
   {
+   "title": "US markets today: Anthropic vs Nvidia vs Broadcom vs AMD: Which AI chip stock to buy amid Santa rally? Experts' views",
+   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQc1FvNFltNkRDTGZOSEVVYjMybHdGZzJxT1dkU05ZTWxCYzFKcmFIUWROTHRNN1Z3RG5pYWNtUWtzRHNYQ3hRekF1Y291SHExZUJIVzMwclZPWDZucHAzSGFTYWNkUjk0WVMzZldCMklLcUU4WkdiaUlCUDFXeWg0c3ljTDU2ZVFBZzA3SV9wUldGTjd5WERmNl9KTWRYQVlYcmtwVUFUa1ZMQ3VVT1ZNVG1pVzZWTE1aSEZIRHgwYWpsOW8yTjNhSFFpYzlUZUNmQmplWjhnUXJ0d0Y3b1B6U3RMZ2Jpc0Q1aTR4Y0d2TTlfTHJKOWowaWVDRXhleV9VM2I1UEhEOW84ajJWT1c5TtIBlgJBVV95cUxNc1MzaXVLaDhrUWdjUXVpQkZ6WTJPTi00d1laRUZ1OTV6Ymp2Y21tZ1lpeUdjRTdhdHhyOHUzazljSWY0Sm1yTUpzaDlaM01mRFYwcnhNSlF4Q2syclpnLWlWNFZhaUs4VjhWTGlmZ0RjOFNQbHpWbWhBLURzVVZQZjQ0cnE1bzdXbVdmMjh6akh2OFBKWTl2Tl9nRmJNc0Z4RFlOaFJueENHMUZKZ1hTWmYxbFRGN0ZZTVBGT05nY0NQcTYtTW1YdENHSzd0MmlaSjNjMUpaczJKY1JpQU9qeUlEWFQ0Uzh0ZERXRUZwVEM1ZTVlVDZ5MUNCZjc0SDJrMXROYlgxN2NkUXctcmtHUU1CdVdFdw?oc=5",
+   "source": "Livemint",
+   "published": "2026-12-26T01:00+00:00",
+   "age_h": 10.5,
+   "score": 1.4,
+   "weighted": 0.44,
+   "direction": "bullish",
+   "strength": "lemah",
+   "theme": "Semikonduktor",
+   "fed_speak": false,
+   "sources_count": 1,
+   "sources": [
+    "Livemint"
+   ],
+   "labels": [
+    "Rebound atau reli"
+   ],
+   "impacts": [
+    {
+     "label": "Rebound atau reli",
+     "direction": "bullish",
+     "why": "Pemulihan harga menandakan pembeli masuk. Rebound setelah aksi jual besar sering tidak berlanjut tanpa katalis baru."
+    }
+   ],
+   "who": [
+    "NVDA",
+    "AVGO",
+    "AMD",
+    "QQQ"
+   ],
+   "horizon": "Hari ini",
+   "small": false,
+   "small_note": null,
+   "why": "Rebound atau reli",
+   "tags": [
+    "Rebound atau reli"
+   ],
+   "theme_v1": null
+  },
+  {
    "title": "Trump Says He Will Sign Chip Export Controls Bill, Ending Veto Uncertainty",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOeEtBcE9rc0Jhd0dlMmdPWWpDVVEwUGJzVkc3WmZZcE82OGFYNjRvU3REUTFydC1aS09EVHF0VXZWYmtRQ25LNzJrYllCcmpkbkVISEhhNmxBNjJoWEhrSWI0VVY3UVNBaTRjSEUyUkh6TWhOZ1V4MlF2QnFNY3V6VElBakRWMHNVaEhMUG5YeG9oQQ?oc=5",
    "source": "immigration-analytics.com",
    "published": "2026-12-25T14:52+00:00",
-   "age_h": 20.5,
+   "age_h": 20.6,
    "score": -2.8,
    "weighted": -0.44,
    "direction": "bearish",
@@ -2909,9 +2959,9 @@
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5QQUNrd1VLV1F2bF80UjBIaFUtRnJzcDhYQkNKWVB3RGt6cHdtZ0Vwc1dpbV9EYU5aVnRwZ3JnZUlpZHV3YTR6ckZMSVAtVm9QTWtnV191TlNrbmEyOG5DU2lSMmVJX2F3V2l1OXFyMA?oc=5",
    "source": "Noahpinion",
    "published": "2026-12-25T19:37+00:00",
-   "age_h": 15.8,
+   "age_h": 15.9,
    "score": -2.0,
-   "weighted": -0.44,
+   "weighted": -0.43,
    "direction": "bearish",
    "strength": "sedang",
    "theme": "Sentimen pasar",
@@ -2951,7 +3001,7 @@
    "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOTlFoMzFGakVjemRQMzRaQzFWZ19WU0FMUGNJcmFudzAzb2diR2ZjeENLMHF0MmxoczE2d2pOMUsyUjE1S1ZaMzJuc2hobkZWTnVRbENUMTBiU01ZVWt2WTBKWHEtQ2pMN2sybXg5Qm8xazRnNDRfVFA5QmxZTEY4N0xkWlRKRkdJRm9GZV9PczdHbFpGTzVRcFBrX0RqYzg4WUI5aDRGcWtKWDlod1o0b1dSQ1Jyc3F6SzA2YUN3QUR5Q2ZSUFFRU3o1SngxaTJnSm9sQktydi1VLWVZNnhVVWNBNklrMGtOVWRrRFJQYjJVVF9NM1Q0eEsxYjVyWmdxYzZiQjk2dUXSAY4CQVVfeXFMTWpVT2pCdzZEdUJwbEExUEwwd2VGLWFsLUtHUm5pUzBrNzdJOVRpVDl2NkdKZTFKY3Y1c2pSci03d0FTWUROeWp4cTdOTlBvQ3cxQWFBQ2FzUVRkX093TUJERzZ5LUtDdXBQMnNZSHlVUkYtV1RKNzhQSDF3ME9jejl1Nkg1RTRrQmtseU1jRlpGdEFhUGM4VmpDV1pxOEhaaUpaa3hmRi1mWUVsSXB3ZXprZEZkc2dCZENERUh2dlVGNGdHSFEzaVFaYklyTHNjTTlCaDUwemNibmNxRFA2V1YzSWdrQVpSY1ZLNmRlbU0wNkl2b1JaX1NNT0ZMeFVxa2VCLWZGRWl0NjJ3SU5n?oc=5",
    "source": "The Economic Times",
    "published": "2026-12-26T04:50+00:00",
-   "age_h": 6.6,
+   "age_h": 6.7,
    "score": 1.0,
    "weighted": 0.41,
    "direction": "bullish",
@@ -3027,9 +3077,9 @@
    "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPZF8ySjdpYTBCWTZGMHNiRGhIcl80cDdzQ2NDSlFUMHcwdUZCZThqWVUyeGdyY3hRb0xPYjZlVzBfTTFQbVNjWmpReUhrbVVHUTZ0R05GeWpKWEdkSHJRNjlZRDFEVFdJUGFFSy12QmpteDh2WG5jdEZZX0tLR1MxSDFuSXVDVFkySVFqamRndHVlY3Q3eXIwWW1iSnRHRWZfVVl2dWdLd0VVQjdHVXlvRVBOdmZtZVVGT05oeHJEZjNUb0ZtWlRVT3pIdjJkVjJxTjMzRExyU3BsX3lUNzlaTjFCUHBRUFZnS0tHNWRR0gHzAUFVX3lxTFBJcDBoZ0lkLTBRNENJdjAtWVFSYkl4NzM0NVJpUmM3YVlhLVVJNTd6UDFOcHVSemxmcFJ6WjQyUmlVak1YYnd0cGZMQWJGcjJIaVBLNXI0YXo5cjYxb09iR0N5SFJvZTFpZ0dkUlNDUlp6cjAxM0ZzVExvSTdqUmUyY29ZUXZpZ0V3b1VxUHJhZE1NMjE1T3RUNFl2cmxldjJjOXFXNUUxMTktS1NrNWtBYWlFRjg2aVVDUnl3clZvSEViS3otTktRS2N4M0gxY3g0WFNBV0FKQkd2WEU4c2I1RUlraGZLSTZ0bzB1ck9IYi1hbw?oc=5",
    "source": "Organiser",
    "published": "2026-12-25T13:03+00:00",
-   "age_h": 22.4,
+   "age_h": 22.5,
    "score": -2.8,
-   "weighted": -0.39,
+   "weighted": -0.38,
    "direction": "bearish",
    "strength": "sedang",
    "theme": "Semikonduktor",
@@ -3189,7 +3239,7 @@
    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPZnlmMmk5M2YtbXAzSDNXSnZ3R0tDNVpHNkRiY2lxbFYtaENuaVI4Q19QNGgzdHk5cUZVYkVNT0oxbzNoQ1h4MV83WnVsZGNBenNxN0hDUVdERTlBMzU3d01TQkJSclNoM3FNYW1URU9YcmVGTnlaT3pfT0x3M2Q0UzZyQTc5VHlYMGQ2UHN6LU9pc2Q1MGJpcGJFbmg0SmtwaXVDUDJ4MnZxTkdNTEZQcExzdnFudC04TmFZYmFhOWw4UHpCUl9RdTV5OXAwTmlhM19NQThVVFdKT28?oc=5",
    "source": "TradingView",
    "published": "2026-12-25T15:18+00:00",
-   "age_h": 20.1,
+   "age_h": 20.2,
    "score": -2.0,
    "weighted": -0.32,
    "direction": "bearish",
@@ -3229,7 +3279,7 @@
    "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQTllTdGlDWGNLRVgwVWhPaDlMemNIaHNoRHhPUG5RYTVfb1hhaWVMdWVwb0J6WGc1LVRxWUJwVFplWVV3amtoNUdlUVJqWE53YThsMDIwdDNVRU44YjJraUZXUkFxSmdvaFZFNkxaZTVoX3EtSUZscVBpSnRRU3Z1Y0EwM1paakktZzdPdUYzOHh1bWw5aVB6R1AzUHNnQW80NWxzaVM3VjQ1emlJMW9yY1A4Q1JxNklpTmhfNkF0OUw4eWxjeld5UUNKMjhmRnN0c2pxNUgxOWVqbEN2NU5STmZOSVM2QTJJU0psTjdpLXd2TEk2dFJMeGplQ3lLTXdYNXhzN0JiWGl2UFU?oc=5",
    "source": "Benzinga",
    "published": "2026-12-25T16:00+00:00",
-   "age_h": 19.4,
+   "age_h": 19.5,
    "score": 1.4,
    "weighted": 0.31,
    "direction": "bullish",
@@ -3267,7 +3317,7 @@
    "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNMmZWMk9QUnpXbnVLNzFSU1ZFUVUwR0lGRHA1QWxLLVdJZUZoNFpUVElCd3NWRnJRb0lKS0tRSmlSRjNBQ1BZZ3BYcmZfWVN5STh2V3FtbFE4YzZFTl9GTGVVbTl3aXBjOF92elppZF9SUGVXN0lFRUZ1S1ZsYU1rVHlfaHFod0pQSUpoZWhSWktITThJQThUR3BKT0RMVGxXT185THNQakFmVGs2UEF6Q1hrY3k3SjR0Vm9vSnJQNzNLX2JRcFNQaEFGOTk3Y3A3bURuRHYyU2tKa3NEcDl3WXcwSm0zNEx3cFJqMDJMZTAtMUF2VWc?oc=5",
    "source": "Stocktwits",
    "published": "2026-12-25T13:54+00:00",
-   "age_h": 21.5,
+   "age_h": 21.6,
    "score": -2.0,
    "weighted": -0.29,
    "direction": "bearish",
@@ -3305,7 +3355,7 @@
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNaHFwSGp1aHc4eG5jYlJ0M1NsREo4c195QzlhQXRpd19nazhucTZwaWhlOFFqS1FYT2xpSEhfS3o2bXBsZXlJY01ySTdxX3B4VGdYVllTbmF6S2N1Ykpwa3NlWGZrcE9vd3F6UmlQMndFUVFETkdIR2M3eTFXWVZLbEhhOXVId2tCQnJEeTFmdGNqREZSNW1QVXVJbkJDc3VoVC1jZA?oc=5",
    "source": "Foreign Policy",
    "published": "2026-12-25T12:01+00:00",
-   "age_h": 23.4,
+   "age_h": 23.5,
    "score": -2.0,
    "weighted": -0.26,
    "direction": "bearish",
@@ -3344,7 +3394,7 @@
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVTRrZ0p1bWk5bHdKTnIxQVZOYk5PdVA2b0xwdVhLWk0wLThIbGVuNzRDYl9nUjViaVdVTWFkWlBPQ0pLNGdPc0FxVk14dzdaOG1nS3VfVU9MbzNLdkN1ZlFoWFltelFxTGpfU29ONTF4OVdlTElLeU9Wb0prdk5FMDVVNA?oc=5",
    "source": "Admirals",
    "published": "2026-12-25T14:01+00:00",
-   "age_h": 21.4,
+   "age_h": 21.5,
    "score": 1.5,
    "weighted": 0.22,
    "direction": "bullish",
@@ -3380,7 +3430,7 @@
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSGFpYmhXUkV1OGFZWnE2bnBfQ2Fick5yN29zbXgzOFFqcjRQWk5aOU51QV93cTVidDRwOHJQMnZ6aDQxd0tLQXV3OTREU0ZKUTF6NHpJd2VjUzluZmRPM0ducW5McXBfNDQtVk4zcjhQdS1OMU9qNlEtQVlGbnlTY2JwNDY1QUMwcjRkcWIyTmNWbjlWXzN2SnMyMjYySjA?oc=5",
    "source": "富途牛牛",
    "published": "2026-12-25T13:17+00:00",
-   "age_h": 22.1,
+   "age_h": 22.2,
    "score": 1.3,
    "weighted": 0.18,
    "direction": "bullish",
@@ -3418,7 +3468,7 @@
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE94d1p3LWhIejJBTUM0aTN0RmdfLXU4NjI0b0FmZEtWR2UxY0F0MWh0NEpYQ1JGRWMtZmVpaHY4d1VxOXJoRmJaYy1zSUFkV1Y5V3lycTZ2Tl9VMms?oc=5",
    "source": "BigGo Finance",
    "published": "2026-12-25T13:08+00:00",
-   "age_h": 22.3,
+   "age_h": 22.4,
    "score": -1.0,
    "weighted": -0.14,
    "direction": "bearish",
@@ -3457,7 +3507,7 @@
    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBpVTJIYnhWcW1kNFFKTHNoajhPeE9zSW9lTElhZkZvcEo3MExtQnpIZjBRek95cWJ0XzRKMzBtMHh0Ty1SYVRESUxfRTJ4Zw?oc=5",
    "source": "Yahoo Finance",
    "published": "2026-12-26T10:35+00:00",
-   "age_h": 0.8,
+   "age_h": 0.9,
    "score": 0.0,
    "weighted": 0.0,
    "direction": "netral",
@@ -3509,7 +3559,7 @@
    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA5UUFyQWdybG9hRVd3Tk4wejYtcFVkdXBXOWxDWnZRNVJZZFk5bDFjQ1VFUGxpd3lIZmZtQ0JsOTBXTHZTcUdLSjJHSW9JS012?oc=5",
    "source": "Yahoo! Finance Canada",
    "published": "2026-12-26T09:42+00:00",
-   "age_h": 1.7,
+   "age_h": 1.8,
    "score": 0.0,
    "weighted": 0.0,
    "direction": "netral",
@@ -3535,7 +3585,7 @@
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdFpLSko1elFWcGx0Z2FKazVaWl9ad1FuMWhwaE9oclFaQzUtSkdudXhSUXR1eGl5SlkyUHRESzlBcFhaY0VicWViX09oLVlGNWVjQmpNNnA4Vk5qWGFuc2FyZ0lHSjRwQ0FGbGVTWWdYMEx2UzRwTkNVMHVoUHBQUk8yZERZNGhEZHgzV2RTbTVxWDVLSEhkQUhJQ3NHWVY2aDUxaTc0bkJ4eEdwN1p1WXU4emNBWWNLQVR4SjNwOA?oc=5",
    "source": "WSJ",
    "published": "2026-12-26T06:07+00:00",
-   "age_h": 5.3,
+   "age_h": 5.4,
    "score": 0.0,
    "weighted": 0.0,
    "direction": "netral",
@@ -3561,7 +3611,7 @@
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSXdqeHc0alB0Rl9Mc2dXUEZPSmN0WG8zTllnUEdzN1NFTFdiSFNpMUVnSEN4bUIzSEpSX2F3enF5WS1uM21TX09rR19JTnFDNlA1LThaaUhqUXNGR1BPUDhMZ1lmT3h2MXV5bnVhWmRqeS1LbUJYUnlaaGNrajByUHlSME5sYm9wMWk3bHhDMA?oc=5",
    "source": "Seeking Alpha",
    "published": "2026-12-26T08:18+00:00",
-   "age_h": 3.1,
+   "age_h": 3.2,
    "score": 0.0,
    "weighted": 0.0,
    "direction": "netral",
@@ -3587,7 +3637,7 @@
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNalBaMjNPR2VuT2FsZG9iUFlnSEVsMENhTFl1SkFXUkhSRzQ5RXgyRi05Y0Y5SGhMZUVGNzk1cXVUZ3d5cFBBZ19ZU2MwN3o3VENXRnQwcm9CRGJOdUhBbFVGZmdPTm5YUkFKeTM2cDdTT0FqZUlTUTRrcEo0aElSaW53VGM0b3N1V2tSSXhRTkxnUlJ5Zl92Y1lHakIyR1NhekFpQ1NqOA?oc=5",
    "source": "Seeking Alpha",
    "published": "2026-12-26T07:11+00:00",
-   "age_h": 4.2,
+   "age_h": 4.3,
    "score": 0.0,
    "weighted": 0.0,
    "direction": "netral",
@@ -3615,7 +3665,7 @@
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1uRTN0c0hYRlczdE5HM3JvVVhEYmtHc0dLbUtvcDJHMVJiVGZrZ2JMcC1zLWMzU0thMEpSZEROdGRMYS1fcUtFQm9YU1YxVGFNc2NmQ0xyTGhiY0pXRnQ1NWNYRVliYWM0NHZuRHJYYlFRNUd2Qmh5NGhUY9IBgAFBVV95cUxOdmVRUWVESHdIUlV6MGxicEFFdXFBN1IyMlM4d3JPVU95ZnFEdGFYaElHOUdCSlNESVNReklfbXdObWVFcHN5MEZyMU03OU5RTU16OHZ0N1E5WjA4elVYUUhqRXlweXh2UExDSHNlQzdFaVVEWGhmRXVONDd3WTh1OQ?oc=5",
    "source": "The Hill",
    "published": "2026-12-26T11:00+00:00",
-   "age_h": 0.4,
+   "age_h": 0.5,
    "score": 0.0,
    "weighted": 0.0,
    "direction": "netral",
@@ -3625,32 +3675,6 @@
    "sources_count": 1,
    "sources": [
     "The Hill"
-   ],
-   "labels": [],
-   "impacts": [],
-   "who": [],
-   "horizon": null,
-   "small": false,
-   "small_note": null,
-   "why": "Tidak ada pola dampak yang dikenali",
-   "tags": [],
-   "theme_v1": null
-  },
-  {
-   "title": "Opinion: New Hampshire can’t control oil prices. It can control how much they hurt.",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBYcVF1MW15QVdLa0g4RTE0ZkIxaDYwTzVELVRlWEZSbnZYQWk5eDF0MFQ5TUNIalBtdldXUy1DQ202dmZudFJRblladDZDenZiYkhjTDgxdEtFdksyRU1Xak1zRG1vWkJUY3haUzdxX1FNT21SaDQzT0V2d01ldw?oc=5",
-   "source": "Concord Monitor",
-   "published": "2026-12-26T11:00+00:00",
-   "age_h": 0.4,
-   "score": 0.0,
-   "weighted": 0.0,
-   "direction": "netral",
-   "strength": "lemah",
-   "theme": "Energi dan geopolitik",
-   "fed_speak": false,
-   "sources_count": 1,
-   "sources": [
-    "Concord Monitor"
    ],
    "labels": [],
    "impacts": [],
@@ -4324,6 +4348,21 @@
    "theme": "Pendanaan AI",
    "label": "Imbal hasil naik",
    "why": "Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.",
+   "fed": false
+  },
+  {
+   "title": "US-China AI Chip Curbs: Trump Reverses Course on 3-Act Bill He Warned Could Cause a “Large-Scale Trade War”",
+   "source": "NiftyTrader",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9ZVFZldGtXSmx3M1VwT1dSZElBNmdHcU42WW1YQzhtbHM5anRWZDBaS0daUHoxa3JzZU02YktMSkpPbXVRVlRlb05Ib2J3YmhHWjhGeWItTzBDRzlTb04yWi01dmpCb1p1NkFFbjVDR3pkZGpzd2NRU2twTWd6dw?oc=5",
+   "published": "2026-12-26T03:24+00:00",
+   "score": -2.8,
+   "direction": "bearish",
+   "sources": [
+    "NiftyTrader"
+   ],
+   "theme": "Semikonduktor",
+   "label": "Risiko regulasi atau tarif",
+   "why": "Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.",
    "fed": false
   },
   {
@@ -5028,21 +5067,6 @@
     "Insider Monkey"
    ],
    "theme": "Sentimen pasar",
-   "label": null,
-   "why": null,
-   "fed": false
-  },
-  {
-   "title": "Forget Nvidia: 5 chip stocks you might own without knowing it could face a bigger risk from new China chip bill",
-   "source": "MoneyWise.com",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQkhXd2ZjZThVSmp2OUVlUXM3RGZmV1dfVE5SZW9zMFd4MGt0U29kNVdsSzZ5SVJETVY1bEVDTlpmeFZVUjVRQXYwSHl2ek5WZFpnUG5qdzFjV01nYnZ2Q1dER2hXOGpaWVg3aW9hXzlkNWFfcTVzM3ZNWWZUdTUydEw4UmZReGx5aWU3di12bzNuZ2ZW?oc=5",
-   "published": "2026-12-25T15:40+00:00",
-   "score": 0.0,
-   "direction": "netral",
-   "sources": [
-    "MoneyWise.com"
-   ],
-   "theme": "Semikonduktor",
    "label": null,
    "why": null,
    "fed": false
