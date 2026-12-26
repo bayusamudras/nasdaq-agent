@@ -1,7 +1,7 @@
 # Bias Nasdaq: NETRAL
-_Diperbarui 2026-12-26T22:47:34+07:00 · sesi Senin 28 Des (pra-buka)_
+_Diperbarui 2026-12-26T22:52:34+07:00 · sesi Senin 28 Des (pra-buka)_
 
-Peluang indeks naik **55%**, turun **45%** (skor +0,4 dari ±10, keyakinan 65%, 64% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **56%**, turun **44%** (skor +0,4 dari ±10, keyakinan 65%, 64% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
 - **Futures Nasdaq-100** (+0,92): +0,46% dari penutupan sebelumnya (28.272,50). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
