@@ -1,7 +1,7 @@
-# Bias Nasdaq: NETRAL
-_Diperbarui 2026-12-27T06:31:39+07:00 · sesi Senin 28 Des (pra-buka)_
+# Bias Nasdaq: BEARISH TIPIS
+_Diperbarui 2026-12-27T06:36:39+07:00 · sesi Senin 28 Des (pra-buka)_
 
-Peluang indeks naik **49%**, turun **51%** (skor −1,3 dari ±10, keyakinan 54%, 36% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **48%**, turun **52%** (skor −1,5 dari ±10, keyakinan 55%, 36% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
 - **Futures Nasdaq-100** (+0,92): +0,46% dari penutupan sebelumnya (28.272,50). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
@@ -13,7 +13,7 @@ Peluang indeks naik **49%**, turun **51%** (skor −1,3 dari ±10, keyakinan 54%
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −0,11 dari 14 kejadian bernilai; 60% bobot bullish | −0,09 | 30% | −0,13 |
+| Berita berbobot | skor rata-rata −0,26 dari 15 kejadian bernilai; 55% bobot bullish | −0,22 | 30% | −0,33 |
 | Futures Nasdaq-100 | +0,46% dari penutupan sebelumnya (28.272,50) | +0,92 | 20% | +0,92 |
 | Futures S&P 500 | +0,71% dari penutupan sebelumnya (7.494,25) | +1,77 | 5% | +0,44 |
 | Semikonduktor (SOX) | −0,90% dari penutupan sebelumnya (9.743,25) | −0,90 | 10% | −0,45 |
@@ -31,16 +31,16 @@ Rentang wajar 1σ (VXN): 24.868 sampai 25.507.
 ## Berita paling berdampak
 - **−1,6** Kevin Warsh Fed Policy: 2026 Rate Hikes And Inflation Focus (rancakmedia.com). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−0,9** While Wall Street Slept, China’s Tech Stocks Tumbled: What Trump’s AI Chip Export Bill Means When US Markets Reopen Monday (BBN Times). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
+- **−0,9** SpaceX: Scarcity Premium Is Fading; CapEx Risks Heighten Amid Tight Funding (NASDAQ:SPCX) (Seeking Alpha). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
+- **+0,8** Dow Jones Futures: Will Market Extend Santa Claus Rally? Amazon, SpaceX, Visa Lead 10 Stocks Near Buy Points (Investor's Business Daily). Pemulihan harga menandakan pembeli masuk. Rebound setelah aksi jual besar sering tidak berlanjut tanpa katalis baru.
 - **−0,7** China Vows Retaliation Against US Chip Export Controls (The Diplomatic Insight). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
-- **+0,7** Dow Jones Futures: Will Market Extend Santa Claus Rally? Amazon, SpaceX, Visa Lead 10 Stocks Near Buy Points (Investor's Business Daily). Pemulihan harga menandakan pembeli masuk. Rebound setelah aksi jual besar sering tidak berlanjut tanpa katalis baru.
 - **−0,6** TRUMP-XI POWER GAMES: The Friendship, The Trade War and the Battle for Global Power | Explained (Moneycontrol.com). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
-- **−0,6** 3 US Bank Stocks In Focus As 10 Year Treasury Yield Tops 5% (Yahoo Finance). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
+- **−0,5** 3 US Bank Stocks In Focus As 10 Year Treasury Yield Tops 5% (Yahoo Finance). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
 - **+0,5** Fuel Prices Could Keep Rising for Months After Hormuz Reopens, US EIA Says (EnergyNow.com). Minyak lebih murah dan risiko Timur Tengah yang mereda meredakan inflasi, membuka ruang bagi Fed, dan menaikkan selera risiko.
 - **+0,5** Oil Prices Drop as Investors Weigh Potential Hormuz Deal Between Iran, Gulf States (EnergyNow). Minyak lebih murah dan risiko Timur Tengah yang mereda meredakan inflasi, membuka ruang bagi Fed, dan menaikkan selera risiko.
 - **+0,5** Big Tech’s Buybacks Have Collapsed This Year. That Cash Is “Flowing Into the Microns,” per Josh Brown (TIKR.com). Buyback mengurangi jumlah saham beredar dan menopang laba per saham. Stock split memperluas basis investor ritel.
 - **−0,5** Congress Passes Sweeping Export Controls Package, With Key Details To Follow In BIS Rulemaking (Legal 500). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−0,4** Malaysian Bond Yields Rise Amid Political Uncertainty, Lighter Auction Calendar Expected In 2027 (BusinessToday Malaysia). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
-- **+0,4** Nasdaq 100 Forecast: AI Rally Faces US-China Trade Risks in 2027 (FXEmpire). Pemulihan harga menandakan pembeli masuk. Rebound setelah aksi jual besar sering tidak berlanjut tanpa katalis baru.
 
 ## Kalender risiko
 - 2027-01-27: Laporan laba Microsoft (MSFT) (tinggi)
