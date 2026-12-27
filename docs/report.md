@@ -1,10 +1,10 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-27T08:52:45+07:00 · sesi Senin 28 Des (pra-buka)_
+_Diperbarui 2026-12-27T08:57:45+07:00 · sesi Senin 28 Des (pra-buka)_
 
 Peluang indeks naik **37%**, turun **63%** (skor −4,4 dari ±10, keyakinan 71%, 55% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
-- **Berita berbobot** (−0,92): Skor rata-rata −0,73 dari 17 kejadian bernilai; 41% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Berita berbobot** (−0,93): Skor rata-rata −0,74 dari 17 kejadian bernilai; 40% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
 - **Futures Nasdaq-100** (+0,92): +0,46% dari penutupan sebelumnya (28.272,50). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
 - **Semikonduktor (SOX)** (−0,45): −0,90% dari penutupan sebelumnya (9.743,25). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
 - **Futures S&P 500** (+0,44): +0,71% dari penutupan sebelumnya (7.494,25). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
@@ -13,7 +13,7 @@ Peluang indeks naik **37%**, turun **63%** (skor −4,4 dari ±10, keyakinan 71%
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −0,73 dari 17 kejadian bernilai; 41% bobot bullish | −0,61 | 30% | −0,92 |
+| Berita berbobot | skor rata-rata −0,74 dari 17 kejadian bernilai; 40% bobot bullish | −0,62 | 30% | −0,93 |
 | Futures Nasdaq-100 | +0,46% dari penutupan sebelumnya (28.272,50) | +0,92 | 20% | +0,92 |
 | Futures S&P 500 | +0,71% dari penutupan sebelumnya (7.494,25) | +1,77 | 5% | +0,44 |
 | Semikonduktor (SOX) | −0,90% dari penutupan sebelumnya (9.743,25) | −0,90 | 10% | −0,45 |
@@ -36,7 +36,7 @@ Rentang wajar 1σ (VXN): 24.868 sampai 25.507.
 - **−0,8** While Wall Street Slept, China’s Tech Stocks Tumbled: What Trump’s AI Chip Export Bill Means When US Markets Reopen Monday (BBN Times). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−0,7** Trump blockade threatens to wipe out Iran’s oil revenue, lawmaker warns (New York Post). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **+0,7** Dow Jones Futures: Will Market Extend Santa Claus Rally? Amazon, SpaceX, Visa Lead 10 Stocks Near Buy Points (Investor's Business Daily). Pemulihan harga menandakan pembeli masuk. Rebound setelah aksi jual besar sering tidak berlanjut tanpa katalis baru.
-- **−0,6** China Vows Retaliation Against US Chip Export Controls (The Diplomatic Insight). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
+- **−0,6** China vows to retaliate against US chip export controls (eNCA). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−0,5** TRUMP-XI POWER GAMES: The Friendship, The Trade War and the Battle for Global Power | Explained (Moneycontrol.com). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−0,5** What Worries Investors Most Right Now Isn't an AI Bubble (The Globe and Mail). Kekhawatiran valuasi membuat investor lebih cepat menjual saat ada kabar buruk dan menahan pembelian saat kabar baik.
 - **−0,5** 3 US Bank Stocks In Focus As 10 Year Treasury Yield Tops 5% (Yahoo Finance). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
