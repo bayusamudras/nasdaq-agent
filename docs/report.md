@@ -1,7 +1,7 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-27T12:24:28+07:00 · sesi Senin 28 Des (pra-buka)_
+_Diperbarui 2026-12-27T12:29:28+07:00 · sesi Senin 28 Des (pra-buka)_
 
-Peluang indeks naik **41%**, turun **59%** (skor −3,3 dari ±10, keyakinan 59%, 36% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **42%**, turun **58%** (skor −3,1 dari ±10, keyakinan 59%, 36% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
 - **Futures Nasdaq-100** (+0,74): +0,37% dari penutupan sebelumnya (28.246,50). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
@@ -13,7 +13,7 @@ Peluang indeks naik **41%**, turun **59%** (skor −3,3 dari ±10, keyakinan 59%
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −0,25 dari 13 kejadian bernilai; 57% bobot bullish | −0,21 | 30% | −0,32 |
+| Berita berbobot | skor rata-rata −0,19 dari 14 kejadian bernilai; 60% bobot bullish | −0,16 | 30% | −0,24 |
 | Futures Nasdaq-100 | +0,37% dari penutupan sebelumnya (28.246,50) | +0,74 | 20% | +0,74 |
 | Futures S&P 500 | +0,66% dari penutupan sebelumnya (7.490,25) | +1,65 | 5% | +0,41 |
 | Semikonduktor (SOX) | −0,90% dari penutupan sebelumnya (9.743,25) | −0,90 | 10% | −0,45 |
@@ -29,7 +29,7 @@ Perkiraan pembukaan dari futures: 25.280 (+0,37%).
 Rentang wajar 1σ (VXN): 24.868 sampai 25.507.
 
 ## Berita paling berdampak
-- **−1,3** Prediction: Nvidia Could Be the Safest Semiconductor Investment for 2027 Despite Export Restrictions (Nasdaq). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
+- **−1,2** Prediction: Nvidia Could Be the Safest Semiconductor Investment for 2027 Despite Export Restrictions (Nasdaq). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,1** Kevin Warsh Fed Policy: 2026 Rate Hikes And Inflation Focus (rancakmedia.com). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−1,0** Stocks Have Plunged in December. Here's What Long-Term Investors Should Do Next. (Nasdaq). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **+0,8** Micron, SK hynix, Sandisk: After a 2026-27 rally, why memory stocks could face a tough year in 2028 (Livemint). Pemulihan harga menandakan pembeli masuk. Rebound setelah aksi jual besar sering tidak berlanjut tanpa katalis baru.
