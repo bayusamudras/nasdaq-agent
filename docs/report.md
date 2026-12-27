@@ -1,19 +1,19 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-27T14:40:17+07:00 · sesi Senin 28 Des (pra-buka)_
+_Diperbarui 2026-12-27T14:45:30+07:00 · sesi Senin 28 Des (pra-buka)_
 
-Peluang indeks naik **43%**, turun **57%** (skor −2,8 dari ±10, keyakinan 67%, 55% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **44%**, turun **56%** (skor −2,5 dari ±10, keyakinan 57%, 36% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
 - **Futures Nasdaq-100** (+0,74): +0,37% dari penutupan sebelumnya (28.246,50). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
-- **Berita berbobot** (−0,51): Skor rata-rata −0,41 dari 15 kejadian bernilai; 50% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
 - **Semikonduktor (SOX)** (−0,45): −0,90% dari penutupan sebelumnya (9.743,25). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
 - **Futures S&P 500** (+0,41): +0,66% dari penutupan sebelumnya (7.490,25). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
 - **Minyak Brent** (+0,38): $87,94 (−2,99% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
+- **Tren Nasdaq 5 sesi** (+0,38): +3,14% dalam 5 sesi; 9,1% di bawah puncak 52 minggu. Indeks menguat selama lima sesi terakhir, dan momentum beli cenderung berlanjut.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −0,41 dari 15 kejadian bernilai; 50% bobot bullish | −0,34 | 30% | −0,51 |
+| Berita berbobot | skor rata-rata −0,13 dari 15 kejadian bernilai; 59% bobot bullish | −0,11 | 30% | −0,17 |
 | Futures Nasdaq-100 | +0,37% dari penutupan sebelumnya (28.246,50) | +0,74 | 20% | +0,74 |
 | Futures S&P 500 | +0,66% dari penutupan sebelumnya (7.490,25) | +1,65 | 5% | +0,41 |
 | Semikonduktor (SOX) | −0,90% dari penutupan sebelumnya (9.743,25) | −0,90 | 10% | −0,45 |
@@ -31,6 +31,7 @@ Rentang wajar 1σ (VXN): 24.868 sampai 25.507.
 ## Berita paling berdampak
 - **−1,1** Prediction: Nvidia Could Be the Safest Semiconductor Investment for 2027 Despite Export Restrictions (Nasdaq). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−0,9** Kevin Warsh Fed Policy: 2026 Rate Hikes And Inflation Focus (rancakmedia.com). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
+- **+0,9** KOSPI Stock Price: Chip Index Rebounds 10%, Recovery Hinges (JournalArta). Pemulihan harga menandakan pembeli masuk. Rebound setelah aksi jual besar sering tidak berlanjut tanpa katalis baru.
 - **−0,8** Stocks Have Plunged in December. Here's What Long-Term Investors Should Do Next. (Nasdaq). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **+0,7** Micron, SK hynix, Sandisk: After a 2026-27 rally, why memory stocks could face a tough year in 2028 (Livemint). Pemulihan harga menandakan pembeli masuk. Rebound setelah aksi jual besar sering tidak berlanjut tanpa katalis baru.
 - **−0,7** Trump says will not veto US chip export control bill (New Age BD). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
@@ -40,7 +41,6 @@ Rentang wajar 1σ (VXN): 24.868 sampai 25.507.
 - **+0,5** KOSPI's January Rebound Hinges on Narrowing US Big Tech Credit Spreads and a Recovery in the Yield Gap (BigGo Finance). Pemulihan harga menandakan pembeli masuk. Rebound setelah aksi jual besar sering tidak berlanjut tanpa katalis baru.
 - **−0,4** China vows to retaliate against US chip export controls (eNCA). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−0,4** TRUMP-XI POWER GAMES: The Friendship, The Trade War and the Battle for Global Power | Explained (Moneycontrol.com). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
-- **−0,3** What Worries Investors Most Right Now Isn't an AI Bubble (The Globe and Mail). Kekhawatiran valuasi membuat investor lebih cepat menjual saat ada kabar buruk dan menahan pembelian saat kabar baik.
 
 ## Kalender risiko
 - 2027-01-27: Laporan laba Microsoft (MSFT) (tinggi)
