@@ -1,5 +1,5 @@
 # Bias Nasdaq: NETRAL
-_Diperbarui 2026-12-28T02:20:32+07:00 · sesi Senin 28 Des (pra-buka)_
+_Diperbarui 2026-12-28T02:25:32+07:00 · sesi Senin 28 Des (pra-buka)_
 
 Peluang indeks naik **57%**, turun **43%** (skor +0,9 dari ±10, keyakinan 57%, 45% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
@@ -29,10 +29,10 @@ Perkiraan pembukaan dari futures: 25.280 (+0,37%).
 Rentang wajar 1σ (VXN): 24.868 sampai 25.507.
 
 ## Berita paling berdampak
-- **+2,5** How Apple Beat Its Rivals During a Turbulent Year in Tech (WSJ). Laba dan panduan di atas perkiraan menaikkan estimasi laba dan sering memicu pembelian institusi. Dampak ke indeks besar bila emitennya mega-cap.
+- **+2,4** How Apple Beat Its Rivals During a Turbulent Year in Tech (WSJ). Laba dan panduan di atas perkiraan menaikkan estimasi laba dan sering memicu pembelian institusi. Dampak ke indeks besar bila emitennya mega-cap.
 - **−1,2** House Moves to Block Advanced Chip Exports; NVIDIA Shares Plunge 4.5%, Analyst Still Sees 65% Upside Next Year (BigGo Finance). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **+1,1** Solana Co-Founder Shares 2027 Predictions: No Fed Rate Cuts and $1 Trillion for Stablecoins (TradingView). Peluang pelonggaran menurunkan biaya modal dan menopang valuasi saham growth.
-- **−1,1** The AI Sell-Off May Have Gone Too Far: 3 Stocks to Buy and 2 to Avoid for 2027 (inkl). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
+- **−1,0** The AI Sell-Off May Have Gone Too Far: 3 Stocks to Buy and 2 to Avoid for 2027 (inkl). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,0** Copper Prices Face a 2027 Tariff Test as Million-Ton US Stockpile Starves China (NewsBreak: Local News & Alerts). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,0** US Congress Approves Tougher Chip Export Controls on China (bsinews.id). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,0** DAY 100: Oracle raised $29.8bn from shares, almost exactly its capex gap (Howl.link). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
