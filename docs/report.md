@@ -1,10 +1,10 @@
 # Bias Nasdaq: NETRAL
-_Diperbarui 2026-12-27T23:59:26+07:00 · sesi Senin 28 Des (pra-buka)_
+_Diperbarui 2026-12-28T00:04:26+07:00 · sesi Senin 28 Des (pra-buka)_
 
-Peluang indeks naik **56%**, turun **44%** (skor +0,5 dari ±10, keyakinan 56%, 45% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **57%**, turun **43%** (skor +0,7 dari ±10, keyakinan 57%, 45% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
-- **Berita berbobot** (−1,03): Skor rata-rata −0,83 dari 17 kejadian bernilai; 42% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Berita berbobot** (−0,80): Skor rata-rata −0,64 dari 20 kejadian bernilai; 43% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
 - **Futures Nasdaq-100** (+0,74): +0,37% dari penutupan sebelumnya (28.246,50). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
 - **Semikonduktor (SOX)** (−0,45): −0,90% dari penutupan sebelumnya (9.743,25). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
 - **Futures S&P 500** (+0,41): +0,66% dari penutupan sebelumnya (7.490,25). S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.
@@ -13,7 +13,7 @@ Peluang indeks naik **56%**, turun **44%** (skor +0,5 dari ±10, keyakinan 56%, 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −0,83 dari 17 kejadian bernilai; 42% bobot bullish | −0,69 | 30% | −1,03 |
+| Berita berbobot | skor rata-rata −0,64 dari 20 kejadian bernilai; 43% bobot bullish | −0,53 | 30% | −0,80 |
 | Futures Nasdaq-100 | +0,37% dari penutupan sebelumnya (28.246,50) | +0,74 | 20% | +0,74 |
 | Futures S&P 500 | +0,66% dari penutupan sebelumnya (7.490,25) | +1,65 | 5% | +0,41 |
 | Semikonduktor (SOX) | −0,90% dari penutupan sebelumnya (9.743,25) | −0,90 | 10% | −0,45 |
@@ -29,18 +29,18 @@ Perkiraan pembukaan dari futures: 25.280 (+0,37%).
 Rentang wajar 1σ (VXN): 24.868 sampai 25.507.
 
 ## Berita paling berdampak
+- **+2,1** How Apple Beat Its Rivals During a Turbulent Year in Tech (WSJ). Laba dan panduan di atas perkiraan menaikkan estimasi laba dan sering memicu pembelian institusi. Dampak ke indeks besar bila emitennya mega-cap.
 - **−1,4** House Moves to Block Advanced Chip Exports; NVIDIA Shares Plunge 4.5%, Analyst Still Sees 65% Upside Next Year (BigGo Finance). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **+1,2** Solana Co-Founder Shares 2027 Predictions: No Fed Rate Cuts and $1 Trillion for Stablecoins (TradingView). Peluang pelonggaran menurunkan biaya modal dan menopang valuasi saham growth.
 - **−1,2** The AI Sell-Off May Have Gone Too Far: 3 Stocks to Buy and 2 to Avoid for 2027 (MarketBeat). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
+- **−1,2** Musk's Two-Rocket Reply Spotlights SpaceX's AI Compute Push as $1 Trillion Capex Looms (BigGo Finance). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
 - **−1,2** US Congress Approves Tougher Chip Export Controls on China (bsinews.id). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
-- **−1,2** DAY 100: Oracle raised $29.8bn from shares, almost exactly its capex gap (Howl.link). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
-- **−1,1** Trump Says He Will Sign Chip Export Controls Bill, Ending Veto Uncertainty (immigration-analytics.com). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
-- **+0,9** Oil Prices Drop as Investors Weigh Potential Hormuz Deal Between Iran, Gulf States (EnergyNow). Minyak lebih murah dan risiko Timur Tengah yang mereda meredakan inflasi, membuka ruang bagi Fed, dan menaikkan selera risiko.
+- **−1,1** DAY 100: Oracle raised $29.8bn from shares, almost exactly its capex gap (Howl.link). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
+- **−1,0** U.S. Chip Curbs Seen Widening AI Gap With China by Two Months (Seoul Economic Daily). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
+- **−1,0** Trump Says He Will Sign Chip Export Controls Bill, Ending Veto Uncertainty (immigration-analytics.com). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
+- **+0,8** Oil Prices Drop as Investors Weigh Potential Hormuz Deal Between Iran, Gulf States (EnergyNow). Minyak lebih murah dan risiko Timur Tengah yang mereda meredakan inflasi, membuka ruang bagi Fed, dan menaikkan selera risiko.
 - **+0,6** Samsung Electronics, SK Hynix "Bottoming Out"… Experts Point to January Congress, February Earnings as Rebound Triggers (BigGo Finance). Pemulihan harga menandakan pembeli masuk. Rebound setelah aksi jual besar sering tidak berlanjut tanpa katalis baru.
 - **−0,6** Prediction: Nvidia Could Be the Safest Semiconductor Investment for 2027 Despite Export Restrictions (Nasdaq). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
-- **+0,5** Microsoft's Azure Turbo: Beat on Revenue and Earnings, Raised Growth Guidance, Stock Jumped 15% (TradingKey). Laba dan panduan di atas perkiraan menaikkan estimasi laba dan sering memicu pembelian institusi. Dampak ke indeks besar bila emitennya mega-cap.
-- **+0,5** Will Market Extend Santa Claus Rally? 10 Stocks Near Buy Points (Investor's Business Daily). Pemulihan harga menandakan pembeli masuk. Rebound setelah aksi jual besar sering tidak berlanjut tanpa katalis baru.
-- **−0,5** Kevin Warsh Fed Policy: 2026 Rate Hikes And Inflation Focus (rancakmedia.com). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 
 ## Kalender risiko
 - 2027-01-27: Laporan laba Microsoft (MSFT) (tinggi)
