@@ -1,11 +1,11 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-28T07:35:43+07:00 · sesi Senin 28 Des (pra-buka)_
+_Diperbarui 2026-12-28T07:36:43+07:00 · sesi Senin 28 Des (pra-buka)_
 
-Peluang indeks naik **43%**, turun **57%** (skor −2,8 dari ±10, keyakinan 77%, 79% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **43%**, turun **57%** (skor −2,7 dari ±10, keyakinan 77%, 79% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
-- **Berita berbobot** (−2,34): Skor rata-rata −1,87 dari 21 kejadian bernilai; 17% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Futures Nasdaq-100** (−1,10): −0,55% dari penutupan sebelumnya (28.115,75). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
+- **Berita berbobot** (−2,34): Skor rata-rata −1,88 dari 21 kejadian bernilai; 17% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Futures Nasdaq-100** (−1,06): −0,53% dari penutupan sebelumnya (28.121,25). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
 - **Semikonduktor (SOX)** (−0,45): −0,90% dari penutupan sebelumnya (9.743,25). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
 - **Minyak Brent** (+0,38): $87,33 (−3,82% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
 - **Tren Nasdaq 5 sesi** (+0,38): +3,14% dalam 5 sesi; 9,1% di bawah puncak 52 minggu. Indeks menguat selama lima sesi terakhir, dan momentum beli cenderung berlanjut.
@@ -13,9 +13,9 @@ Peluang indeks naik **43%**, turun **57%** (skor −2,8 dari ±10, keyakinan 77%
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −1,87 dari 21 kejadian bernilai; 17% bobot bullish | −1,56 | 30% | −2,34 |
-| Futures Nasdaq-100 | −0,55% dari penutupan sebelumnya (28.115,75) | −1,10 | 20% | −1,10 |
-| Futures S&P 500 | −0,35% dari penutupan sebelumnya (7.468,00) | −0,87 | 5% | −0,22 |
+| Berita berbobot | skor rata-rata −1,88 dari 21 kejadian bernilai; 17% bobot bullish | −1,56 | 30% | −2,34 |
+| Futures Nasdaq-100 | −0,53% dari penutupan sebelumnya (28.121,25) | −1,06 | 20% | −1,06 |
+| Futures S&P 500 | −0,34% dari penutupan sebelumnya (7.469,00) | −0,85 | 5% | −0,21 |
 | Semikonduktor (SOX) | −0,90% dari penutupan sebelumnya (9.743,25) | −0,90 | 10% | −0,45 |
 | Yield obligasi 10 tahun | 5,028% (0,0 bp dari sesi sebelumnya) | −0,50 | 10% | −0,25 |
 | VIX (volatilitas) | 14,82 (−5,5% dari sesi sebelumnya); VXN (Nasdaq-100) 20,14 | +0,50 | 10% | +0,25 |
@@ -25,14 +25,14 @@ Peluang indeks naik **43%**, turun **57%** (skor −2,8 dari ±10, keyakinan 77%
 
 ## Level hari ini
 Pivot 25.185; resistensi 25.261 / 25.334; support 25.111 / 25.035.
-Perkiraan pembukaan dari futures: 25.049 (−0,55%).
+Perkiraan pembukaan dari futures: 25.054 (−0,53%).
 Rentang wajar 1σ (VXN): 24.868 sampai 25.507.
 
 ## Berita paling berdampak
 - **−2,4** Trump says he will let US chip export controls bill become law without his signature (Anadolu Ajansı). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,9** Trump abandons pledge to sign chip bill, leaving China export curbs to take effect (KRCR). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,9** Citing pressure of ‘damaging ties with China’, Trump refuses to sign AI Chip export control bill, allows it to take effect (The Tribune). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
-- **−1,8** Brent Crude Oil Price Jumps After Attack on Iran’s South Pars Field (EnergyNow.com). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
+- **−1,7** Brent Crude Oil Price Jumps After Attack on Iran’s South Pars Field (EnergyNow.com). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
 - **−1,7** Trump warns new chip export restrictions could spur China to invade Taiwan, trigger World War III — says Taiwan 'is China,' demands emergency meeting with Congress (Tom's Hardware). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,6** Trump Faces Pressure as AI Chip Curbs Put Taiwan and China Policy at Risk (BigGo Finance). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,6** Trump and the US AI chip export restrictions (KarloBag.eu). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
