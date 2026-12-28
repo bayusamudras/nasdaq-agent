@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated_at": "2026-12-28T12:36:12+07:00",
+ "generated_at": "2026-12-28T12:37:12+07:00",
  "session": {
   "date": "2026-12-28",
   "phase": "pra-buka",
@@ -9,9 +9,9 @@
  },
  "verdict": {
   "bias": "NETRAL",
-  "score10": 0.34,
-  "p_up": 0.553,
-  "p_down": 0.447,
+  "score10": 0.4,
+  "p_up": 0.556,
+  "p_down": 0.444,
   "confidence_pct": 47,
   "agreement_pct": 25,
   "factors_available": 9,
@@ -20,9 +20,9 @@
   "breaker": {
    "active": false
   },
-  "base_score": -3.18,
-  "fed_overlay": 3.52,
-  "pre_gate_score": 0.34,
+  "base_score": -3.11,
+  "fed_overlay": 3.51,
+  "pre_gate_score": 0.4,
   "gates": [
    {
     "key": "validator",
@@ -40,41 +40,41 @@
    }
   ],
   "calibrated": false,
-  "avg_score": -1.515,
-  "total": -13.23,
-  "scored_items": 23
+  "avg_score": -1.434,
+  "total": -11.98,
+  "scored_items": 22
  },
  "factors": [
   {
    "key": "news",
    "name": "Berita berbobot",
    "weight": 30,
-   "signal": -1.26,
-   "detail": "skor rata-rata −1,51 dari 23 kejadian bernilai; 22% bobot bullish",
+   "signal": -1.2,
+   "detail": "skor rata-rata −1,43 dari 22 kejadian bernilai; 23% bobot bullish",
    "what": "Skor rata-rata berita yang sudah digabung per kejadian, dibobot kredibilitas sumber dan kesegaran. Menangkap katalis yang belum tercermin penuh di harga.",
    "why_bear": "Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.",
    "why_bull": "Arus berita lebih banyak membawa dampak positif ke valuasi dan laba.",
    "note": null,
-   "contribution": -1.89
+   "contribution": -1.8
   },
   {
    "key": "nq_fut",
    "name": "Futures Nasdaq-100",
    "weight": 20,
-   "signal": -1.5,
-   "detail": "−0,75% dari penutupan sebelumnya (28.060,00)",
+   "signal": -1.52,
+   "detail": "−0,76% dari penutupan sebelumnya (28.057,75)",
    "what": "Penanda terdekat arah pembukaan sesi AS. Diperdagangkan hampir 24 jam sehingga bereaksi lebih dulu pada berita.",
    "why_bear": "Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.",
    "why_bull": "Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.",
    "note": null,
-   "contribution": -1.5
+   "contribution": -1.52
   },
   {
    "key": "es_fut",
    "name": "Futures S&P 500",
    "weight": 5,
    "signal": -0.9,
-   "detail": "−0,36% dari penutupan sebelumnya (7.467,50)",
+   "detail": "−0,36% dari penutupan sebelumnya (7.467,00)",
    "what": "Pembanding luas. Jika S&P ikut turun, tekanan bukan hanya di teknologi.",
    "why_bear": "S&P 500 ikut melemah, jadi tekanan meluas melampaui teknologi.",
    "why_bull": "S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.",
@@ -158,14 +158,14 @@
   {
    "dir": "bearish",
    "title": "Berita berbobot",
-   "text": "Skor rata-rata −1,51 dari 23 kejadian bernilai; 22% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.",
-   "contribution": -1.89
+   "text": "Skor rata-rata −1,43 dari 22 kejadian bernilai; 23% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.",
+   "contribution": -1.8
   },
   {
    "dir": "bearish",
    "title": "Futures Nasdaq-100",
-   "text": "−0,75% dari penutupan sebelumnya (28.060,00). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.",
-   "contribution": -1.5
+   "text": "−0,76% dari penutupan sebelumnya (28.057,75). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.",
+   "contribution": -1.52
   },
   {
    "dir": "bearish",
@@ -253,7 +253,7 @@
   "status": "waspada",
   "label": "Hati-hati: beberapa risiko aktif",
   "n_kritis": 0,
-  "n_waspada": 4,
+  "n_waspada": 5,
   "n_next": 0,
   "items": [
    {
@@ -279,6 +279,14 @@
     "title": "Faktor tidak sepakat (kesepakatan 25%, keyakinan 47%)",
     "text": "Sinyal bercampur, sehingga bias lebih rapuh.",
     "action": "Kurangi ukuran posisi atau tunggu sinyal lebih searah."
+   },
+   {
+    "when": "now",
+    "sev": "waspada",
+    "cat": "Intermarket",
+    "title": "NQ lebih lemah dari ES",
+    "text": "Selisih -0.40 poin persen: pergerakan didorong oleh luar teknologi, teknologi tertinggal.",
+    "action": "Tunggu ES dan NQ kembali searah sebelum entry."
    },
    {
     "when": "now",
@@ -345,9 +353,9 @@
    },
    {
     "key": "esnq",
-    "tone": "neutral",
-    "label": "ES dan NQ selaras",
-    "text": "NQ -0.75% vs ES -0.36%."
+    "tone": "warn",
+    "label": "NQ lebih lemah dari ES",
+    "text": "Selisih -0.40 poin persen: pergerakan didorong oleh luar teknologi, teknologi tertinggal."
    }
   ],
   "matrix": [
@@ -430,7 +438,7 @@
     "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
     "source": "CNBC",
     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5QRUViWUEzVTJnVnZJbFVTOVJ3RFVYRkJENEFWNDcwMjBUT3VMN1h0NUl1QWo5MExEcDg1T1VWenVQcndoMk5kNjdhVEtfUFZLN0ZBWG10Y1RVWFRWd2tINzlZbVRJVDFoZV9MYmtzblZHcmlvV1BB0gF8QVVfeXFMTTZjQWJxVmN5X0U3cXduNFJRbE5QQ2F6X1BXcVdEVWR4YVlsQzlVUld3dENJY2EzN2xQSVpwU0cwUzdyYlo2Wjhpc2VrVHBVZ2pjYUw4TWlXM3JONV9yQkVJaHVkNEhRNl9uVmFzQ3RFc0I3NXdhS3RyTU9YYg?oc=5",
-    "age_h": 3.1,
+    "age_h": 3.2,
     "tone": 0,
     "label": "Netral",
     "weight": 0.8,
@@ -452,7 +460,7 @@
     "title": "Trump targets Federal Reserve as \"most dangerous enemy\" of US: \"Not China, Russia, or anyone else\"",
     "source": "TAG24 NEWS USA INC",
     "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNTGo2UmlDNXk1YkVOR2FPc25RRWxHZHMxRmZmdW9xc1lYZVJGN1FZMkN6WXVMbVVfbUN6a0hmQXFaaC1UbFdZd0FxR1Mxa09ORDVvTW5XWW0zNGM1d3BDakRaUTRDNzBQc2Fmcm9OaVMzTkNIV3l1VW9PZDYzZGdDXzFDdDVSNkRlQ3lCNjctR2xrVmNjb2NOcGxvQTNZc0FMelRZSEFhRW5YcUdsYXFEeFNlem1BcTk0bHpUUGtqV0NhRW9XSEk1YWlCWEFmRnRtR1VfUTk5QXU4amI1cWdwTC1QTW5fVGMzd0JtdFF0Nkp4WGdiaVHSAfsBQVVfeXFMTm9oWEFoVTdIR3VDNFpNeEQtR3pEeXN5eF8zZ2E4TWNIdUsyOS1sSDk2bUVrZnNJLVM0Rl92Q042UF9US2wtMHZ2dUpDTGEtYkRWaVRNTTA3bUJ3eGc4LXRycDk0b29jWF9BZmxrZ24xWVNrc1Z4amJFaXZ6RmlySzJnMEU4czQxRE9ta2xqWUwyNEFwLU1aZlVabnNseTF4VE83dTZZRTc3dVlxWkdvT2RUUW5lU2RlZXRsZkNmNk13Zm5rOEFqYWhEc0hRR2J5blhLRGdTR2d2LUJaWEZEQUd4REtlVEZmUVFLOEo2eGtoZDlyLWpJdFRTZW8?oc=5",
-    "age_h": 2.9,
+    "age_h": 3.0,
     "tone": 0,
     "label": "Netral",
     "weight": 0.53,
@@ -485,7 +493,7 @@
     "title": "2027 Market Outlook: Fed, SpaceX, Anthropic Could Take S&P 500 Down 18% (NYSEARCA:IWM)",
     "source": "Seeking Alpha",
     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZEh4T2JySGFONk1fY0tkSDdqQkRBaG1mcV9nS2JKNWw0NFlFUk9LczB4RVJocXA1bzN2bVZodnc0WkN6WVlZOVhaQ2xjSGtmd3VIdjBjbnF0WW1YRUlxMHdPd2NDMG5GMHN3NV9ySDlJMmx0SkhTVGJTY3BnOVZGb1k2eHg0RWlLT2p3aGR6NVE3b01aZlhIVXUtNHhRTmxDN2lXRy1FRXJGelhVU19FRWd1UmNfZ0dOMFEwWA?oc=5",
-    "age_h": 9.1,
+    "age_h": 9.2,
     "tone": 0,
     "label": "Netral",
     "weight": 0.45,
@@ -507,7 +515,7 @@
   "n_scored": 2,
   "avg_tone": 2.0,
   "strength": 0.7,
-  "overlay": 3.52,
+  "overlay": 3.51,
   "meter": 0.67,
   "earnings_week_halved": false
  },
@@ -761,47 +769,47 @@
  "options": {
   "underlying": "QQQ",
   "spot": 680.84,
-  "nq_ratio": 41.214,
+  "nq_ratio": 41.21,
   "pcr_oi": 1.45,
   "pcr_vol": 0.78,
   "sentiment": "Takut berlebihan (sinyal kontrarian bullish)",
   "call_wall": 684.0,
   "put_wall": 678.0,
   "gamma_flip": 684.0,
-  "call_wall_nq": 28190.0,
-  "put_wall_nq": 27943.0,
-  "gamma_flip_nq": 28190.0,
+  "call_wall_nq": 28188.0,
+  "put_wall_nq": 27941.0,
+  "gamma_flip_nq": 28188.0,
   "net_gex_musd": 0.2,
   "regime": "gamma positif (meredam gerak)",
   "top": [
    {
     "strike": 674.0,
-    "nq": 27778.0,
+    "nq": 27776.0,
     "gex_musd": -0.0
    },
    {
     "strike": 675.0,
-    "nq": 27819.0,
+    "nq": 27817.0,
     "gex_musd": -0.0
    },
    {
     "strike": 678.0,
-    "nq": 27943.0,
+    "nq": 27941.0,
     "gex_musd": -0.0
    },
    {
     "strike": 683.0,
-    "nq": 28149.0,
+    "nq": 28147.0,
     "gex_musd": 0.0
    },
    {
     "strike": 684.0,
-    "nq": 28190.0,
+    "nq": 28188.0,
     "gex_musd": 0.2
    },
    {
     "strike": 687.0,
-    "nq": 28314.0,
+    "nq": 28312.0,
     "gex_musd": 0.0
    }
   ],
@@ -809,8 +817,8 @@
   "note": "Perkiraan dari open interest dan IV opsi QQQ (Yahoo), dipetakan ke NQ dengan rasio harga. Bukan data posisi dealer sebenarnya."
  },
  "volume": {
-  "z": -0.92,
-  "last_volume": 2101,
+  "z": -0.91,
+  "last_volume": 2135,
   "avg_volume": 21473,
   "spike": false,
   "direction": "turun",
@@ -845,7 +853,7 @@
   "equilibrium": 27983.6,
   "position_pct": 59,
   "zone": "premium",
-  "price": 28059.8
+  "price": 28057.8
  },
  "alerts": [
   {
@@ -1049,121 +1057,121 @@
    "sent": true
   }
  ],
- "fetched_at": "2026-12-28T12:36:12+07:00",
+ "fetched_at": "2026-12-28T12:37:12+07:00",
  "feeds": {
   "nasdaq": {
    "ok": true,
-   "at": "2026-12-28T12:36:14+07:00",
+   "at": "2026-12-28T12:37:15+07:00",
    "err": null
   },
   "nq_fut": {
    "ok": true,
-   "at": "2026-12-28T12:36:14+07:00",
+   "at": "2026-12-28T12:37:16+07:00",
    "err": null
   },
   "es_fut": {
    "ok": true,
-   "at": "2026-12-28T12:36:14+07:00",
+   "at": "2026-12-28T12:37:16+07:00",
    "err": null
   },
   "sox": {
    "ok": true,
-   "at": "2026-12-28T12:36:14+07:00",
+   "at": "2026-12-28T12:37:16+07:00",
    "err": null
   },
   "vix": {
    "ok": true,
-   "at": "2026-12-28T12:36:14+07:00",
+   "at": "2026-12-28T12:37:16+07:00",
    "err": null
   },
   "vxn": {
    "ok": true,
-   "at": "2026-12-28T12:36:15+07:00",
+   "at": "2026-12-28T12:37:17+07:00",
    "err": null
   },
   "yield10": {
    "ok": true,
-   "at": "2026-12-28T12:36:15+07:00",
+   "at": "2026-12-28T12:37:17+07:00",
    "err": null
   },
   "brent": {
    "ok": true,
-   "at": "2026-12-28T12:36:15+07:00",
+   "at": "2026-12-28T12:37:17+07:00",
    "err": null
   },
   "dxy": {
    "ok": true,
-   "at": "2026-12-28T12:36:15+07:00",
+   "at": "2026-12-28T12:37:17+07:00",
    "err": null
   },
   "nvda": {
    "ok": true,
-   "at": "2026-12-28T12:36:15+07:00",
+   "at": "2026-12-28T12:37:17+07:00",
    "err": null
   },
   "irx": {
    "ok": true,
-   "at": "2026-12-28T12:36:16+07:00",
+   "at": "2026-12-28T12:37:17+07:00",
    "err": null
   },
   "fvx": {
    "ok": true,
-   "at": "2026-12-28T12:36:16+07:00",
+   "at": "2026-12-28T12:37:18+07:00",
    "err": null
   },
   "vix3m": {
    "ok": true,
-   "at": "2026-12-28T12:36:16+07:00",
+   "at": "2026-12-28T12:37:18+07:00",
    "err": null
   },
   "vix9d": {
    "ok": true,
-   "at": "2026-12-28T12:36:16+07:00",
+   "at": "2026-12-28T12:37:18+07:00",
    "err": null
   },
   "skew": {
    "ok": true,
-   "at": "2026-12-28T12:36:16+07:00",
+   "at": "2026-12-28T12:37:18+07:00",
    "err": null
   },
   "qqqe": {
    "ok": true,
-   "at": "2026-12-28T12:36:16+07:00",
+   "at": "2026-12-28T12:37:18+07:00",
    "err": null
   },
   "soxx": {
    "ok": true,
-   "at": "2026-12-28T12:36:17+07:00",
+   "at": "2026-12-28T12:37:18+07:00",
    "err": null
   },
   "qqq_y": {
    "ok": true,
-   "at": "2026-12-28T12:36:17+07:00",
+   "at": "2026-12-28T12:37:19+07:00",
    "err": null
   },
   "nq_hourly": {
    "ok": true,
-   "at": "2026-12-28T12:36:17+07:00",
+   "at": "2026-12-28T12:37:19+07:00",
    "err": null
   },
   "alpaca": {
    "ok": true,
-   "at": "2026-12-28T12:36:18+07:00",
+   "at": "2026-12-28T12:37:20+07:00",
    "err": null
   },
   "fred": {
    "ok": true,
-   "at": "2026-12-28T12:36:20+07:00",
+   "at": "2026-12-28T12:37:22+07:00",
    "err": null
   },
   "mag7_earnings": {
    "ok": true,
-   "at": "2026-12-28T12:36:22+07:00",
+   "at": "2026-12-28T12:37:24+07:00",
    "err": null
   },
   "options": {
    "ok": true,
-   "at": "2026-12-28T12:36:23+07:00",
+   "at": "2026-12-28T12:37:25+07:00",
    "err": null
   }
  },
@@ -1182,70 +1190,70 @@
   "sigma_source": "VXN",
   "band_low": 24867.6,
   "band_high": 25506.7,
-  "implied_open": 24998.25,
-  "implied_open_pct": -0.75
+  "implied_open": 24995.73,
+  "implied_open_pct": -0.76
  },
  "forecast": {
-  "ref": 28060.0,
+  "ref": 28057.75,
   "ref_name": "NQ=F (MNQH2027)",
   "sigma_pct": 1.27,
-  "p_up": 0.553,
-  "news_pts": -53.9,
-  "total_pts": 9.7,
+  "p_up": 0.556,
+  "news_pts": -51.3,
+  "total_pts": 11.4,
   "horizons": [
    {
     "label": "Sisa sesi / 1 hari",
-    "exp_pts": 9.7,
-    "exp_pct": 0.03,
-    "target": 28069.7,
-    "low": 27713.3,
-    "high": 28426.1,
+    "exp_pts": 11.4,
+    "exp_pct": 0.04,
+    "target": 28069.2,
+    "low": 27712.8,
+    "high": 28425.5,
     "sigma_pct": 1.27
    },
    {
     "label": "5 sesi ke depan",
-    "exp_pts": 19.4,
-    "exp_pct": 0.07,
-    "target": 28079.4,
-    "low": 27282.5,
-    "high": 28876.2,
+    "exp_pts": 22.8,
+    "exp_pct": 0.08,
+    "target": 28080.6,
+    "low": 27283.8,
+    "high": 28877.3,
     "sigma_pct": 2.84
    }
   ],
   "news_moves": [
    {
     "title": "Trump says he won’t sign chips export control bill but it will become law without him",
-    "pts": -9.7,
+    "pts": -10.2,
     "direction": "bearish",
     "horizon": "Hari ini sampai beberapa pekan"
    },
    {
     "title": "Trump Signals He’ll Allow China Chip Curbs to Become Law",
-    "pts": -9.4,
+    "pts": -9.9,
     "direction": "bearish",
     "horizon": "Hari ini sampai beberapa pekan"
    },
    {
     "title": "Trump refuses to sign chip export restrictions bill",
-    "pts": -6.2,
+    "pts": -6.5,
     "direction": "bearish",
     "horizon": "Hari ini sampai beberapa pekan"
    },
    {
     "title": "Trump to let chip export restrictions become law without his signature",
-    "pts": -4.8,
+    "pts": -5.1,
     "direction": "bearish",
     "horizon": "Hari ini sampai beberapa pekan"
    },
    {
     "title": "Oil Prices Climb Over 3% After Israeli Strikes on Iran and Lebanon",
-    "pts": -4.7,
+    "pts": -5.0,
     "direction": "bearish",
     "horizon": "Hari ini sampai beberapa pekan"
    },
    {
     "title": "Trump abandons pledge to sign chip bill, leaving China export curbs to take effect",
-    "pts": -4.6,
+    "pts": -4.9,
     "direction": "bearish",
     "horizon": "Hari ini sampai beberapa pekan"
    }
@@ -1254,7 +1262,7 @@
  },
  "scenarios": {
   "bull": [
-   "Futures Nasdaq-100 memangkas penurunan atau berbalik naik sebelum pembukaan AS (sekarang −0,75%).",
+   "Futures Nasdaq-100 memangkas penurunan atau berbalik naik sebelum pembukaan AS (sekarang −0,76%).",
    "Yield 10 tahun turun di bawah 4,98% bukan karena lari ke aset aman.",
    "VIX tetap di bawah 17.",
    "Nasdaq menutup di atas pivot 25.185, lalu menguji 25.261.",
@@ -1437,7 +1445,7 @@
   "pending": {
    "date": "2026-12-28",
    "bias": "NETRAL",
-   "p_up": 0.553
+   "p_up": 0.556
   },
   "metrics": {
    "n_trades": 33,
@@ -1782,7 +1790,7 @@
      "brier_naive": 0.2493
     }
    ],
-   "updated_at": "2026-12-28T12:36+07:00"
+   "updated_at": "2026-12-28T12:37+07:00"
   }
  },
  "market": {
@@ -2036,19 +2044,19 @@
    ]
   },
   "nq_fut": {
-   "last": 28060.0,
+   "last": 28057.75,
    "prev": 28272.5,
-   "change_pct": -0.75,
-   "change5_pct": 2.52,
+   "change_pct": -0.76,
+   "change5_pct": 2.51,
    "contract": "NQ=F (MNQH2027)",
    "tv": "CME_MINI:MNQH2027",
    "expiry": "2027-03-19"
   },
   "es_fut": {
-   "last": 7467.5,
+   "last": 7467.0,
    "prev": 7494.25,
    "change_pct": -0.36,
-   "change5_pct": 3.5
+   "change5_pct": 3.49
   },
   "sox": {
    "last": 9743.253,
@@ -2160,10 +2168,10 @@
   }
  },
  "news_stats": {
-  "avg": -1.515,
-  "n_scored": 23,
+  "avg": -1.434,
+  "n_scored": 22,
   "n_total": 120,
-  "bull_share": 0.224
+  "bull_share": 0.232
  },
  "items": [
   {
@@ -2173,7 +2181,7 @@
    "published": "2026-12-27T23:19+00:00",
    "age_h": 6.3,
    "score": -2.8,
-   "weighted": -2.63,
+   "weighted": -2.62,
    "direction": "bearish",
    "strength": "sedang",
    "theme": "Semikonduktor",
@@ -2303,7 +2311,7 @@
    "published": "2026-12-27T22:48+00:00",
    "age_h": 6.8,
    "score": -2.8,
-   "weighted": -1.31,
+   "weighted": -1.3,
    "direction": "bearish",
    "strength": "sedang",
    "theme": "Semikonduktor",
@@ -2425,53 +2433,6 @@
    "why": "Risiko regulasi atau tarif",
    "tags": [
     "Risiko regulasi atau tarif"
-   ],
-   "theme_v1": null
-  },
-  {
-   "title": "Brent Crude Oil Price Jumps After Attack on Iran’s South Pars Field",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxON1BJTnRPVzRvWThVQmxiYVA5SDRZc1lJVXhCeENHMGVpaThRRTVJN0hvbGtXaWsxZmc2VEctOE1SRjhhR0lRcUVWeVdtdGJZbzVIWUpNelVha0M2aFctTEZzYUxKOHpiVkpvMlp6LVotLXF1MVlrWTNFemRsVjlmcE1Rd2hoT2FTUElLLUVCUEN1ZUhXTjRjdDNoZw?oc=5",
-   "source": "EnergyNow.com",
-   "published": "2026-12-27T18:51+00:00",
-   "age_h": 10.7,
-   "score": -4.0,
-   "weighted": -1.23,
-   "direction": "bearish",
-   "strength": "kuat",
-   "theme": "Energi dan geopolitik",
-   "fed_speak": false,
-   "sources_count": 1,
-   "sources": [
-    "EnergyNow.com"
-   ],
-   "labels": [
-    "Minyak naik",
-    "Eskalasi geopolitik"
-   ],
-   "impacts": [
-    {
-     "label": "Minyak naik",
-     "direction": "bearish",
-     "why": "Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama."
-    },
-    {
-     "label": "Eskalasi geopolitik",
-     "direction": "bearish",
-     "why": "Eskalasi militer mendorong harga minyak dan memicu lari ke aset aman, sehingga saham bervaluasi tinggi tertekan."
-    }
-   ],
-   "who": [
-    "QQQ",
-    "SPY",
-    "XLE"
-   ],
-   "horizon": "Hari ini sampai beberapa pekan",
-   "small": true,
-   "small_note": "Hanya satu sumber non-utama yang memuat pola berdampak kuat ini. Bisa jadi sinyal dini, tetapi belum terkonfirmasi, jadi bobotnya diturunkan.",
-   "why": "Minyak naik · Eskalasi geopolitik",
-   "tags": [
-    "Minyak naik",
-    "Eskalasi geopolitik"
    ],
    "theme_v1": null
   },
@@ -2724,7 +2685,7 @@
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeXMxOTdGVzVOLUhfa3hkbXliUU40aGNWanZ1RFRPMktrQVFZTW82UGhoOXpkR0k2cTZxQS1OYlR3NVM4MDZ2dTBOSHVPYXpOdnZpSXNCOWVHYXFKUWdxV2NPVzdfdUl0NXhlcnY3SWdxMjdkMGQ2ZlZOS3U3dkZtYVRQaDFvQXJQcGNBdVB6UFlhY3RDSzd1bW1Hd3V3b0FTaEVSeUNiUQ?oc=5",
    "source": "EnergyNow.com",
    "published": "2026-12-27T19:15+00:00",
-   "age_h": 10.3,
+   "age_h": 10.4,
    "score": 2.0,
    "weighted": 0.63,
    "direction": "bullish",
@@ -2765,7 +2726,7 @@
    "published": "2026-12-27T18:34+00:00",
    "age_h": 11.0,
    "score": -2.0,
-   "weighted": -0.61,
+   "weighted": -0.6,
    "direction": "bearish",
    "strength": "sedang",
    "theme": "Pendanaan AI",
@@ -2885,7 +2846,7 @@
    "published": "2026-12-27T16:47+00:00",
    "age_h": 12.8,
    "score": -2.0,
-   "weighted": -0.54,
+   "weighted": -0.53,
    "direction": "bearish",
    "strength": "sedang",
    "theme": "Sentimen pasar",
@@ -3203,7 +3164,7 @@
    "title": "OpenAI’s rocky road to IPO",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQazk2SDZhRG8wclJHRlFPbzRNc1ZKaVBkdHRLaFVTMXFjdUlXZHBjSlVOUG5GN21MdlRKd0Q5VTlvUGczV2x6Zk5HWFZfbGFQSV9IWHRaZFhrUS1YejltM3F3dER6TzVDcnlhNVJWMS1TcU5HOHJSWHdtTFVMVi1QdnhqU0c?oc=5",
    "source": "Financial Times",
-   "published": "2026-12-28T05:00+00:00",
+   "published": "2026-12-28T05:01+00:00",
    "age_h": 0.6,
    "score": 0.0,
    "weighted": 0.0,
@@ -3366,7 +3327,7 @@
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5QRUViWUEzVTJnVnZJbFVTOVJ3RFVYRkJENEFWNDcwMjBUT3VMN1h0NUl1QWo5MExEcDg1T1VWenVQcndoMk5kNjdhVEtfUFZLN0ZBWG10Y1RVWFRWd2tINzlZbVRJVDFoZV9MYmtzblZHcmlvV1BB0gF8QVVfeXFMTTZjQWJxVmN5X0U3cXduNFJRbE5QQ2F6X1BXcVdEVWR4YVlsQzlVUld3dENJY2EzN2xQSVpwU0cwUzdyYlo2Wjhpc2VrVHBVZ2pjYUw4TWlXM3JONV9yQkVJaHVkNEhRNl9uVmFzQ3RFc0I3NXdhS3RyTU9YYg?oc=5",
    "source": "CNBC",
    "published": "2026-12-28T02:28+00:00",
-   "age_h": 3.1,
+   "age_h": 3.2,
    "score": 0.0,
    "weighted": 0.0,
    "direction": "netral",
@@ -3594,6 +3555,34 @@
    "why": "Tidak ada pola dampak yang dikenali",
    "tags": [],
    "theme_v1": null
+  },
+  {
+   "title": "Trade the Semiconductor Sector Both Ways: New TSMC & SOXX DLCs Now Trading!",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0wUGc1NUwtbHNrVWZUWEl2X1R6TDRLWE5iT3NVSmItdXNMX3BfdmpWUjY1QzlvaVRDQk95YTlsa3ZhOXNHelpLN2NXSkh1eDJyemFWNUdDdS0?oc=5",
+   "source": "Longbridge",
+   "published": "2026-12-28T03:32+00:00",
+   "age_h": 2.1,
+   "score": 0.0,
+   "weighted": 0.0,
+   "direction": "netral",
+   "strength": "lemah",
+   "theme": "Semikonduktor",
+   "fed_speak": false,
+   "sources_count": 1,
+   "sources": [
+    "Longbridge"
+   ],
+   "labels": [],
+   "impacts": [],
+   "who": [
+    "TSM"
+   ],
+   "horizon": null,
+   "small": false,
+   "small_note": null,
+   "why": "Tidak ada pola dampak yang dikenali",
+   "tags": [],
+   "theme_v1": null
   }
  ],
  "news_feed": [
@@ -3616,7 +3605,7 @@
    "title": "OpenAI’s rocky road to IPO",
    "source": "Financial Times",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQazk2SDZhRG8wclJHRlFPbzRNc1ZKaVBkdHRLaFVTMXFjdUlXZHBjSlVOUG5GN21MdlRKd0Q5VTlvUGczV2x6Zk5HWFZfbGFQSV9IWHRaZFhrUS1YejltM3F3dER6TzVDcnlhNVJWMS1TcU5HOHJSWHdtTFVMVi1QdnhqU0c?oc=5",
-   "published": "2026-12-28T05:00+00:00",
+   "published": "2026-12-28T05:01+00:00",
    "score": 0.0,
    "direction": "netral",
    "sources": [
@@ -4552,6 +4541,21 @@
    "fed": false
   },
   {
+   "title": "CHARTED: Oil Trade Through the Strait of Hormuz by Country – Visual Capitalist",
+   "source": "EnergyNow.com",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeU1tdWFDbEwyc2R5ZEFYN3Y4Q3czZEZKX2ZMWUZWUjVDaHljOVZXY1dTX1h1LXFMSlNJcGtad1VURWhBaHFPWm5nNmY5YzJDX1B1RU1ISDFKWEs1US1TNkptS3lIYXVyWUZsdUM4OTFzRk8zOU1abWE5M3IwV0dtX2VqWlhBUW5mbERvOVVoU2EyR25PQk5qbk9PNXBfbmZ3NTFlR1hXVVZNUQ?oc=5",
+   "published": "2026-12-27T19:07+00:00",
+   "score": 0.0,
+   "direction": "netral",
+   "sources": [
+    "EnergyNow.com"
+   ],
+   "theme": "Pendanaan AI",
+   "label": null,
+   "why": null,
+   "fed": false
+  },
+  {
    "title": "Oil Price Uncertainty as Negotiations Continue",
    "source": "EnergyNow.com",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUWMzSkp0RHJnYTQtRk83NFVnaTlsNnE3eGhWbmZ1WDZXNkZuZUk2UXZoTGxZMTRhVG1xYWxQQ0JQSnFPN1JhaG1nR200Z25XTk16d3AzSkxzTE1wUHhUWVJTLXFNRzhLMnhBLWNnakpOU2VDMDVILXRsLWVJck1PVnR4UGw?oc=5",
@@ -4564,21 +4568,6 @@
    "theme": "Energi dan geopolitik",
    "label": null,
    "why": null,
-   "fed": false
-  },
-  {
-   "title": "Brent Crude Oil Price Jumps After Attack on Iran’s South Pars Field",
-   "source": "EnergyNow.com",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxON1BJTnRPVzRvWThVQmxiYVA5SDRZc1lJVXhCeENHMGVpaThRRTVJN0hvbGtXaWsxZmc2VEctOE1SRjhhR0lRcUVWeVdtdGJZbzVIWUpNelVha0M2aFctTEZzYUxKOHpiVkpvMlp6LVotLXF1MVlrWTNFemRsVjlmcE1Rd2hoT2FTUElLLUVCUEN1ZUhXTjRjdDNoZw?oc=5",
-   "published": "2026-12-27T18:51+00:00",
-   "score": -4.0,
-   "direction": "bearish",
-   "sources": [
-    "EnergyNow.com"
-   ],
-   "theme": "Energi dan geopolitik",
-   "label": "Minyak naik",
-   "why": "Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.",
    "fed": false
   },
   {
