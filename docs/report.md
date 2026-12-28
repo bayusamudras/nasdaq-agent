@@ -1,32 +1,32 @@
-# Bias Nasdaq: BEARISH
-_Diperbarui 2026-12-28T21:49:35+07:00 · sesi Senin 28 Des (berjalan)_
+# Bias Nasdaq: BEARISH TIPIS
+_Diperbarui 2026-12-28T21:50:50+07:00 · sesi Senin 28 Des (berjalan)_
 
-Peluang indeks naik **34%**, turun **66%** (skor −5,1 dari ±10, keyakinan 80%, 89% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **36%**, turun **64%** (skor −4,7 dari ±10, keyakinan 80%, 88% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
-- **Futures Nasdaq-100** (−1,98): −0,99% dari penutupan sebelumnya (27.991,75). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
-- **Berita berbobot** (−1,31): Skor rata-rata −1,05 dari 31 kejadian bernilai; 33% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Semikonduktor (SOX)** (−0,55): −1,09% dari penutupan sebelumnya (9.636,94). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
-- **Futures S&P 500** (−0,38): −0,61% dari penutupan sebelumnya (7.448,25). S&P 500 ikut melemah, jadi tekanan meluas melampaui teknologi.
-- **Minyak Brent** (+0,34): $88,34 (−2,71% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
+- **Futures Nasdaq-100** (−2,00): −1,02% dari penutupan sebelumnya (27.983,75). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
+- **Berita berbobot** (−1,23): Skor rata-rata −0,98 dari 32 kejadian bernilai; 34% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Semikonduktor (SOX)** (−0,56): −1,13% dari penutupan sebelumnya (9.633,31). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
+- **Futures S&P 500** (−0,39): −0,63% dari penutupan sebelumnya (7.447,00). S&P 500 ikut melemah, jadi tekanan meluas melampaui teknologi.
+- **Minyak Brent** (+0,34): $88,31 (−2,74% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −1,05 dari 31 kejadian bernilai; 33% bobot bullish | −0,87 | 30% | −1,31 |
-| Futures Nasdaq-100 | −0,99% dari penutupan sebelumnya (27.991,75) | −1,98 | 20% | −1,98 |
-| Futures S&P 500 | −0,61% dari penutupan sebelumnya (7.448,25) | −1,52 | 5% | −0,38 |
-| Semikonduktor (SOX) | −1,09% dari penutupan sebelumnya (9.636,94) | −1,09 | 10% | −0,55 |
-| Yield obligasi 10 tahun | 5,019% (−0,9 bp dari sesi sebelumnya) | −0,28 | 10% | −0,14 |
-| VIX (volatilitas) | 16,85 (+13,7% dari sesi sebelumnya); VXN (Nasdaq-100) 22,80 | 0,00 | 10% | 0,00 |
-| Minyak Brent | $88,34 (−2,71% dari sesi sebelumnya) | +1,35 | 5% | +0,34 |
-| Indeks dolar | +0,29% dari penutupan sebelumnya (106,37) | +0,72 | 5% | +0,18 |
-| Tren Nasdaq 5 sesi | +0,16% dalam 5 sesi; 10,1% di bawah puncak 52 minggu | −0,39 | 5% | −0,10 |
+| Berita berbobot | skor rata-rata −0,98 dari 32 kejadian bernilai; 34% bobot bullish | −0,82 | 30% | −1,23 |
+| Futures Nasdaq-100 | −1,02% dari penutupan sebelumnya (27.983,75) | −2,00 | 20% | −2,00 |
+| Futures S&P 500 | −0,63% dari penutupan sebelumnya (7.447,00) | −1,57 | 5% | −0,39 |
+| Semikonduktor (SOX) | −1,13% dari penutupan sebelumnya (9.633,31) | −1,13 | 10% | −0,56 |
+| Yield obligasi 10 tahun | 5,016% (−1,2 bp dari sesi sebelumnya) | −0,20 | 10% | −0,10 |
+| VIX (volatilitas) | 16,85 (+13,7% dari sesi sebelumnya); VXN (Nasdaq-100) 22,77 | 0,00 | 10% | 0,00 |
+| Minyak Brent | $88,31 (−2,74% dari sesi sebelumnya) | +1,37 | 5% | +0,34 |
+| Indeks dolar | +0,28% dari penutupan sebelumnya (106,36) | +0,70 | 5% | +0,18 |
+| Tren Nasdaq 5 sesi | +0,19% dalam 5 sesi; 10,1% di bawah puncak 52 minggu | −0,37 | 5% | −0,09 |
 
 ## Level hari ini
 Pivot 25.185; resistensi 25.261 / 25.334; support 25.111 / 25.035.
-Perkiraan pembukaan dari futures: 24.938 (−0,99%).
-Rentang wajar 1σ (VXN): 24.825 sampai 25.549.
+Perkiraan pembukaan dari futures: 24.930 (−1,02%).
+Rentang wajar 1σ (VXN): 24.826 sampai 25.548.
 
 ## Berita paling berdampak
 - **−3,5** Trump Calls Taiwan Part Of China, Reportedly Warns US Chip Curbs Could Make a Beijing Invasion of Taipei 'Inevitable' (International Business Times). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
@@ -37,8 +37,8 @@ Rentang wajar 1σ (VXN): 24.825 sampai 25.549.
 - **+1,7** Apple Beats Nvidia In AI’s Biggest Year — Dan Niles Says AI Stocks Could Hit A ‘Rough’ Patch In Q1 2027 Before The Rebound (TradingView). Laba dan panduan di atas perkiraan menaikkan estimasi laba dan sering memicu pembelian institusi. Dampak ke indeks besar bila emitennya mega-cap.
 - **−1,7** Meta, Amazon, Google AI Trade: $1.2T Capex Test in 2027 (shattered.io). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
 - **−1,7** Why did Trump call the Fed America's biggest enemy? He is furious about the December rate hike (Nacionale). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
+- **+1,5** Trump calls Federal Reserve the 'biggest' enemy of the US, ahead of China and Russia, as he demands rate cuts (Yahoo Finance Singapore). Peluang pelonggaran menurunkan biaya modal dan menopang valuasi saham growth.
 - **+1,5** US Treasury yields slip as 10-year yield stays above 5%, Fed meeting minutes in focus | Hindustan Times (Hindustan Times). Yield turun mengurangi tekanan diskonto pada saham growth. Jika turunnya karena lari ke aset aman saat saham jatuh, efek positifnya hanya sebagian.
-- **+1,3** Trump calls Federal Reserve the 'biggest' enemy of the US, ahead of China and Russia, as he demands rate cuts (Yahoo Finance Singapore). Peluang pelonggaran menurunkan biaya modal dan menopang valuasi saham growth.
 - **−1,3** Claude AI's viral 2027 forecast puts odds on Fed rate hikes, Amazon layoffs and OpenAI IPO (ANT) (Seeking Alpha). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−1,2** Trump calls Taiwan part of China, refuses to sign chip export controls bill (Türkiye Today). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 
