@@ -1,5 +1,5 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-29T05:30:36+07:00 · sesi Selasa 29 Des (pra-buka)_
+_Diperbarui 2026-12-29T05:31:36+07:00 · sesi Selasa 29 Des (pra-buka)_
 
 Peluang indeks naik **42%**, turun **58%** (skor −3,1 dari ±10, keyakinan 72%, 65% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
@@ -43,13 +43,6 @@ Rentang wajar 1σ (VXN): 24.758 sampai 25.423.
 - **−1,1** US Chip Stocks Fall: Nvidia, AMD, Micron and Intel Slide as Trump Allows China Export Curbs to Become Law (Kotak Neo). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 
 ## Kalender risiko
-- 2027-01-27: Laporan laba Microsoft (MSFT) (tinggi)
-- 2027-01-27: Laporan laba Meta (META) (tinggi)
-- 2027-01-27: Laporan laba Tesla (TSLA) (tinggi)
-- 2027-01-28: Laporan laba Apple (AAPL) (tinggi)
-- 2027-02-03: Laporan laba Alphabet (GOOGL) (tinggi)
-- 2027-02-04: Laporan laba Amazon (AMZN) (tinggi)
-- 2027-02-24: Laporan laba Nvidia (NVDA) (tinggi)
 
 ## Rekam jejak
 21 benar dari 34 prediksi terevaluasi.
