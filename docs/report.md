@@ -1,10 +1,10 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-28T19:19:23+07:00 · sesi Senin 28 Des (pra-buka)_
+_Diperbarui 2026-12-28T19:20:23+07:00 · sesi Senin 28 Des (pra-buka)_
 
-Peluang indeks naik **46%**, turun **54%** (skor −2,1 dari ±10, keyakinan 78%, 83% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **46%**, turun **54%** (skor −2,0 dari ±10, keyakinan 78%, 83% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
-- **Futures Nasdaq-100** (−2,00): −1,10% dari penutupan sebelumnya (27.962,25). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
+- **Futures Nasdaq-100** (−2,00): −1,10% dari penutupan sebelumnya (27.961,00). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
 - **Berita berbobot** (−0,77): Skor rata-rata −0,61 dari 29 kejadian bernilai; 40% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
 - **Semikonduktor (SOX)** (−0,45): −0,90% dari penutupan sebelumnya (9.743,25). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
 - **Futures S&P 500** (−0,38): −0,60% dari penutupan sebelumnya (7.449,25). S&P 500 ikut melemah, jadi tekanan meluas melampaui teknologi.
@@ -14,13 +14,13 @@ Peluang indeks naik **46%**, turun **54%** (skor −2,1 dari ±10, keyakinan 78%
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −0,61 dari 29 kejadian bernilai; 40% bobot bullish | −0,51 | 30% | −0,77 |
-| Futures Nasdaq-100 | −1,10% dari penutupan sebelumnya (27.962,25) | −2,00 | 20% | −2,00 |
+| Futures Nasdaq-100 | −1,10% dari penutupan sebelumnya (27.961,00) | −2,00 | 20% | −2,00 |
 | Futures S&P 500 | −0,60% dari penutupan sebelumnya (7.449,25) | −1,50 | 5% | −0,38 |
 | Semikonduktor (SOX) | −0,90% dari penutupan sebelumnya (9.743,25) | −0,90 | 10% | −0,45 |
 | Yield obligasi 10 tahun | 5,028% (0,0 bp dari sesi sebelumnya) | −0,50 | 10% | −0,25 |
-| VIX (volatilitas) | 17,18 (+15,9% dari sesi sebelumnya); VXN (Nasdaq-100) 20,14 | 0,00 | 10% | 0,00 |
-| Minyak Brent | $88,49 (−2,54% dari sesi sebelumnya) | +1,27 | 5% | +0,32 |
-| Indeks dolar | +0,33% dari penutupan sebelumnya (106,42) | +0,82 | 5% | +0,20 |
+| VIX (volatilitas) | 17,20 (+16,1% dari sesi sebelumnya); VXN (Nasdaq-100) 20,14 | 0,00 | 10% | 0,00 |
+| Minyak Brent | $88,36 (−2,69% dari sesi sebelumnya) | +1,34 | 5% | +0,34 |
+| Indeks dolar | +0,35% dari penutupan sebelumnya (106,43) | +0,87 | 5% | +0,22 |
 | Tren Nasdaq 5 sesi | +3,14% dalam 5 sesi; 9,1% di bawah puncak 52 minggu | +1,50 | 5% | +0,38 |
 
 ## Level hari ini
@@ -31,7 +31,7 @@ Rentang wajar 1σ (VXN): 24.868 sampai 25.507.
 ## Berita paling berdampak
 - **−2,2** What to know about how new US chip export curbs would impact China and the world (ABC News - Breaking News, Latest News and Videos). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−2,1** Trump to Let China Chip Curbs Become Law, Testing Trade Truce (Bloomberg.com). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
-- **+2,1** Apple Beats Nvidia In AI’s Biggest Year — Dan Niles Says AI Stocks Could Hit A ‘Rough’ Patch In Q1 2027 Before The Rebound (Stocktwits). Laba dan panduan di atas perkiraan menaikkan estimasi laba dan sering memicu pembelian institusi. Dampak ke indeks besar bila emitennya mega-cap.
+- **+2,0** Apple Beats Nvidia In AI’s Biggest Year — Dan Niles Says AI Stocks Could Hit A ‘Rough’ Patch In Q1 2027 Before The Rebound (Stocktwits). Laba dan panduan di atas perkiraan menaikkan estimasi laba dan sering memicu pembelian institusi. Dampak ke indeks besar bila emitennya mega-cap.
 - **+1,8** Trump calls Federal Reserve the 'biggest' enemy of the US, ahead of China and Russia, as he demands rate cuts (Yahoo Finance Singapore). Peluang pelonggaran menurunkan biaya modal dan menopang valuasi saham growth.
 - **+1,8** US Treasury yields slip as 10-year yield stays above 5%, Fed meeting minutes in focus | Hindustan Times (Hindustan Times). Yield turun mengurangi tekanan diskonto pada saham growth. Jika turunnya karena lari ke aset aman saat saham jatuh, efek positifnya hanya sebagian.
 - **−1,6** Stock Market Today: Dow, S&P 500, Nasdaq Futures Fall as US Strikes Cuba and Trump Lets China Chip Curbs Become Law (CoinCodex). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
