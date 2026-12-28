@@ -1,31 +1,31 @@
 # Bias Nasdaq: NETRAL
-_Diperbarui 2026-12-28T12:46:27+07:00 · sesi Senin 28 Des (pra-buka)_
+_Diperbarui 2026-12-28T12:47:26+07:00 · sesi Senin 28 Des (pra-buka)_
 
 Peluang indeks naik **56%**, turun **44%** (skor +0,4 dari ±10, keyakinan 47%, 25% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
-- **Futures Nasdaq-100** (−1,70): −0,85% dari penutupan sebelumnya (28.033,25). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
+- **Futures Nasdaq-100** (−1,66): −0,83% dari penutupan sebelumnya (28.039,00). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
 - **Berita berbobot** (−1,57): Skor rata-rata −1,26 dari 25 kejadian bernilai; 28% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
 - **Semikonduktor (SOX)** (−0,45): −0,90% dari penutupan sebelumnya (9.743,25). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
 - **Tren Nasdaq 5 sesi** (+0,38): +3,14% dalam 5 sesi; 9,1% di bawah puncak 52 minggu. Indeks menguat selama lima sesi terakhir, dan momentum beli cenderung berlanjut.
-- **Minyak Brent** (+0,35): $88,23 (−2,83% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
+- **Minyak Brent** (+0,35): $88,28 (−2,78% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −1,26 dari 25 kejadian bernilai; 28% bobot bullish | −1,05 | 30% | −1,57 |
-| Futures Nasdaq-100 | −0,85% dari penutupan sebelumnya (28.033,25) | −1,70 | 20% | −1,70 |
-| Futures S&P 500 | −0,42% dari penutupan sebelumnya (7.463,00) | −1,05 | 5% | −0,26 |
+| Futures Nasdaq-100 | −0,83% dari penutupan sebelumnya (28.039,00) | −1,66 | 20% | −1,66 |
+| Futures S&P 500 | −0,41% dari penutupan sebelumnya (7.463,75) | −1,02 | 5% | −0,26 |
 | Semikonduktor (SOX) | −0,90% dari penutupan sebelumnya (9.743,25) | −0,90 | 10% | −0,45 |
 | Yield obligasi 10 tahun | 5,028% (0,0 bp dari sesi sebelumnya) | −0,50 | 10% | −0,25 |
 | VIX (volatilitas) | 14,82 (−5,5% dari sesi sebelumnya); VXN (Nasdaq-100) 20,14 | +0,50 | 10% | +0,25 |
-| Minyak Brent | $88,23 (−2,83% dari sesi sebelumnya) | +1,42 | 5% | +0,35 |
+| Minyak Brent | $88,28 (−2,78% dari sesi sebelumnya) | +1,39 | 5% | +0,35 |
 | Indeks dolar | +0,26% dari penutupan sebelumnya (106,34) | +0,65 | 5% | +0,16 |
 | Tren Nasdaq 5 sesi | +3,14% dalam 5 sesi; 9,1% di bawah puncak 52 minggu | +1,50 | 5% | +0,38 |
 
 ## Level hari ini
 Pivot 25.185; resistensi 25.261 / 25.334; support 25.111 / 25.035.
-Perkiraan pembukaan dari futures: 24.973 (−0,85%).
+Perkiraan pembukaan dari futures: 24.978 (−0,83%).
 Rentang wajar 1σ (VXN): 24.868 sampai 25.507.
 
 ## Berita paling berdampak
@@ -37,7 +37,7 @@ Rentang wajar 1σ (VXN): 24.868 sampai 25.507.
 - **−1,2** Oil Prices Climb Over 3% After Israeli Strikes on Iran and Lebanon (EnergyNow.com). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
 - **−1,2** Trump abandons pledge to sign chip bill, leaving China export curbs to take effect (KTXS). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,2** Trump warns new chip export bans could spur China to invade Taiwan, trigger World War III — says Taiwan 'is China,' demands emergency meeting with Congress (Tom's Hardware). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
-- **+1,1** Trump calls Federal Reserve 'most dangerous enemy' of the U.S. in renewed push for rate cuts (MLQ.ai). Peluang pelonggaran menurunkan biaya modal dan menopang valuasi saham growth.
+- **+1,0** Trump calls Federal Reserve 'most dangerous enemy' of the U.S. in renewed push for rate cuts (MLQ.ai). Peluang pelonggaran menurunkan biaya modal dan menopang valuasi saham growth.
 - **−1,0** Tariff Turbulence Tests U.S.–Taiwan Trade Momentum (Taiwan Business TOPICS). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **+1,0** Brent Crude Falls Below $90 Despite Strait of Hormuz Tensions; Iran Says "No Negotiations," Supply Glut Fears Weigh (BigGo Finance). Minyak lebih murah dan risiko Timur Tengah yang mereda meredakan inflasi, membuka ruang bagi Fed, dan menaikkan selera risiko.
 - **+0,8** Weekly Setup | Can the Santa rally last without Nvidia and the chipmakers? (Moomoo). Pemulihan harga menandakan pembeli masuk. Rebound setelah aksi jual besar sering tidak berlanjut tanpa katalis baru.
