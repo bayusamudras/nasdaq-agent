@@ -1,34 +1,34 @@
 # Bias Nasdaq: BEARISH
-_Diperbarui 2026-12-28T22:50:17+07:00 · sesi Senin 28 Des (berjalan)_
+_Diperbarui 2026-12-28T22:51:17+07:00 · sesi Senin 28 Des (berjalan)_
 
-Peluang indeks naik **34%**, turun **66%** (skor −5,2 dari ±10, keyakinan 80%, 75% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **34%**, turun **66%** (skor −5,2 dari ±10, keyakinan 80%, 79% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
 - **Berita berbobot** (−2,04): Skor rata-rata −1,63 dari 33 kejadian bernilai; 22% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Futures Nasdaq-100** (−1,60): −0,80% dari penutupan sebelumnya (28.045,50). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
-- **Semikonduktor (SOX)** (−0,44): −0,88% dari penutupan sebelumnya (9.657,41). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
-- **Minyak Brent** (+0,38): $87,42 (−3,72% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
+- **Futures Nasdaq-100** (−1,62): −0,81% dari penutupan sebelumnya (28.043,75). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
+- **Semikonduktor (SOX)** (−0,43): −0,87% dari penutupan sebelumnya (9.658,52). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
+- **Minyak Brent** (+0,38): $87,44 (−3,70% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −1,63 dari 33 kejadian bernilai; 22% bobot bullish | −1,36 | 30% | −2,04 |
-| Futures Nasdaq-100 | −0,80% dari penutupan sebelumnya (28.045,50) | −1,60 | 20% | −1,60 |
+| Futures Nasdaq-100 | −0,81% dari penutupan sebelumnya (28.043,75) | −1,62 | 20% | −1,62 |
 | Futures S&P 500 | −0,44% dari penutupan sebelumnya (7.461,00) | −1,10 | 5% | −0,28 |
-| Semikonduktor (SOX) | −0,88% dari penutupan sebelumnya (9.657,41) | −0,88 | 10% | −0,44 |
-| Yield obligasi 10 tahun | 5,026% (−0,2 bp dari sesi sebelumnya) | −0,45 | 10% | −0,22 |
-| VIX (volatilitas) | 16,11 (+8,7% dari sesi sebelumnya); VXN (Nasdaq-100) 21,88 | +0,50 | 10% | +0,25 |
-| Minyak Brent | $87,42 (−3,72% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
-| Indeks dolar | +0,32% dari penutupan sebelumnya (106,40) | +0,80 | 5% | +0,20 |
-| Tren Nasdaq 5 sesi | +0,37% dalam 5 sesi; 9,9% di bawah puncak 52 minggu | +0,25 | 5% | +0,06 |
+| Semikonduktor (SOX) | −0,87% dari penutupan sebelumnya (9.658,52) | −0,87 | 10% | −0,43 |
+| Yield obligasi 10 tahun | 5,021% (−0,7 bp dari sesi sebelumnya) | −0,33 | 10% | −0,17 |
+| VIX (volatilitas) | 16,09 (+8,6% dari sesi sebelumnya); VXN (Nasdaq-100) 21,81 | +0,50 | 10% | +0,25 |
+| Minyak Brent | $87,44 (−3,70% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
+| Indeks dolar | +0,31% dari penutupan sebelumnya (106,39) | +0,77 | 5% | +0,19 |
+| Tren Nasdaq 5 sesi | +0,34% dalam 5 sesi; 9,9% di bawah puncak 52 minggu | +0,23 | 5% | +0,06 |
 
 ## Level hari ini
 Pivot 25.185; resistensi 25.261 / 25.334; support 25.111 / 25.035.
-Perkiraan pembukaan dari futures: 24.986 (−0,80%).
-Rentang wajar 1σ (VXN): 24.840 sampai 25.534.
+Perkiraan pembukaan dari futures: 24.983 (−0,81%).
+Rentang wajar 1σ (VXN): 24.841 sampai 25.533.
 
 ## Berita paling berdampak
-- **−3,3** Trump Calls Taiwan Part Of China, Reportedly Warns US Chip Curbs Could Make a Beijing Invasion of Taipei 'Inevitable' (International Business Times). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
+- **−3,2** Trump Calls Taiwan Part Of China, Reportedly Warns US Chip Curbs Could Make a Beijing Invasion of Taipei 'Inevitable' (International Business Times). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−2,3** Stock market sinks after U.S. airstrikes against Cuba (CBS News). Eskalasi militer mendorong harga minyak dan memicu lari ke aset aman, sehingga saham bervaluasi tinggi tertekan.
 - **−2,1** Treasury yields hold above 5% as dollar draws demand from chip curbs, Cuba strikes (Investing.com Nigeria). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,8** Nvidia, Chip Stocks Fall Amid U.S.-China Trade Tensions Over Export Curbs, Cuba Attack (Investor's Business Daily). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
@@ -39,7 +39,7 @@ Rentang wajar 1σ (VXN): 24.840 sampai 25.534.
 - **−1,6** Meta, Amazon, Google AI Trade: $1.2T Capex Test in 2027 (shattered.io). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
 - **−1,6** Why did Trump call the Fed America's biggest enemy? He is furious about the December rate hike (Nacionale). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **+1,4** US Treasury yields slip as 10-year yield stays above 5%, Fed meeting minutes in focus | Hindustan Times (Hindustan Times). Yield turun mengurangi tekanan diskonto pada saham growth. Jika turunnya karena lari ke aset aman saat saham jatuh, efek positifnya hanya sebagian.
-- **−1,2** Claude AI's viral 2027 forecast puts odds on Fed rate hikes, Amazon layoffs and OpenAI IPO (ANT) (Seeking Alpha). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
+- **−1,3** OpenAI reportedly misses fourth-quarter targets as cash burn hits $13.5bn ahead of planned IPO (Arageek). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
 
 ## Kalender risiko
 - 2027-01-27: Laporan laba Microsoft (MSFT) (tinggi)
