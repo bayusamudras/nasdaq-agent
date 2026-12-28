@@ -1,32 +1,32 @@
 # Bias Nasdaq: BEARISH
-_Diperbarui 2026-12-28T23:33:29+07:00 · sesi Senin 28 Des (berjalan)_
+_Diperbarui 2026-12-28T23:34:29+07:00 · sesi Senin 28 Des (berjalan)_
 
-Peluang indeks naik **33%**, turun **67%** (skor −5,4 dari ±10, keyakinan 80%, 79% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **34%**, turun **66%** (skor −5,3 dari ±10, keyakinan 80%, 75% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
 - **Berita berbobot** (−1,92): Skor rata-rata −1,54 dari 31 kejadian bernilai; 22% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Futures Nasdaq-100** (−1,88): −0,94% dari penutupan sebelumnya (28.007,00). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
-- **Semikonduktor (SOX)** (−0,43): −0,87% dari penutupan sebelumnya (9.658,93). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
-- **Minyak Brent** (+0,38): $87,51 (−3,62% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
-- **Futures S&P 500** (−0,33): −0,52% dari penutupan sebelumnya (7.455,00). S&P 500 ikut melemah, jadi tekanan meluas melampaui teknologi.
+- **Futures Nasdaq-100** (−1,82): −0,91% dari penutupan sebelumnya (28.015,75). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
+- **Semikonduktor (SOX)** (−0,39): −0,78% dari penutupan sebelumnya (9.667,64). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
+- **Minyak Brent** (+0,38): $87,56 (−3,57% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
+- **Futures S&P 500** (−0,32): −0,51% dari penutupan sebelumnya (7.456,25). S&P 500 ikut melemah, jadi tekanan meluas melampaui teknologi.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −1,54 dari 31 kejadian bernilai; 22% bobot bullish | −1,28 | 30% | −1,92 |
-| Futures Nasdaq-100 | −0,94% dari penutupan sebelumnya (28.007,00) | −1,88 | 20% | −1,88 |
-| Futures S&P 500 | −0,52% dari penutupan sebelumnya (7.455,00) | −1,30 | 5% | −0,33 |
-| Semikonduktor (SOX) | −0,87% dari penutupan sebelumnya (9.658,93) | −0,87 | 10% | −0,43 |
-| Yield obligasi 10 tahun | 5,026% (−0,2 bp dari sesi sebelumnya) | −0,45 | 10% | −0,22 |
-| VIX (volatilitas) | 16,21 (+9,4% dari sesi sebelumnya); VXN (Nasdaq-100) 21,99 | +0,50 | 10% | +0,25 |
-| Minyak Brent | $87,51 (−3,62% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
-| Indeks dolar | +0,31% dari penutupan sebelumnya (106,39) | +0,77 | 5% | +0,19 |
-| Tren Nasdaq 5 sesi | +0,36% dalam 5 sesi; 9,9% di bawah puncak 52 minggu | +0,24 | 5% | +0,06 |
+| Futures Nasdaq-100 | −0,91% dari penutupan sebelumnya (28.015,75) | −1,82 | 20% | −1,82 |
+| Futures S&P 500 | −0,51% dari penutupan sebelumnya (7.456,25) | −1,27 | 5% | −0,32 |
+| Semikonduktor (SOX) | −0,78% dari penutupan sebelumnya (9.667,64) | −0,78 | 10% | −0,39 |
+| Yield obligasi 10 tahun | 5,024% (−0,4 bp dari sesi sebelumnya) | −0,40 | 10% | −0,20 |
+| VIX (volatilitas) | 16,18 (+9,2% dari sesi sebelumnya); VXN (Nasdaq-100) 21,96 | +0,50 | 10% | +0,25 |
+| Minyak Brent | $87,56 (−3,57% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
+| Indeks dolar | +0,32% dari penutupan sebelumnya (106,40) | +0,80 | 5% | +0,20 |
+| Tren Nasdaq 5 sesi | +0,38% dalam 5 sesi; 9,9% di bawah puncak 52 minggu | +0,25 | 5% | +0,06 |
 
 ## Level hari ini
 Pivot 25.185; resistensi 25.261 / 25.334; support 25.111 / 25.035.
-Perkiraan pembukaan dari futures: 24.950 (−0,94%).
-Rentang wajar 1σ (VXN): 24.838 sampai 25.536.
+Perkiraan pembukaan dari futures: 24.958 (−0,91%).
+Rentang wajar 1σ (VXN): 24.839 sampai 25.536.
 
 ## Berita paling berdampak
 - **−3,1** Trump Calls Taiwan Part Of China, Reportedly Warns US Chip Curbs Could Make a Beijing Invasion of Taipei 'Inevitable' (International Business Times). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
