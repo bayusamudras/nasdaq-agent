@@ -1,24 +1,24 @@
 # Bias Nasdaq: BEARISH
-_Diperbarui 2026-12-29T00:17:00+07:00 · sesi Senin 28 Des (berjalan)_
+_Diperbarui 2026-12-29T00:18:00+07:00 · sesi Senin 28 Des (berjalan)_
 
-Peluang indeks naik **34%**, turun **66%** (skor −5,1 dari ±10, keyakinan 80%, 75% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **34%**, turun **66%** (skor −5,2 dari ±10, keyakinan 80%, 75% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
-- **Berita berbobot** (−2,37): Skor rata-rata −1,90 dari 33 kejadian bernilai; 18% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Futures Nasdaq-100** (−1,36): −0,68% dari penutupan sebelumnya (28.081,50). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
-- **Minyak Brent** (+0,38): $87,50 (−3,63% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
-- **Semikonduktor (SOX)** (−0,34): −0,68% dari penutupan sebelumnya (9.676,78). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
+- **Berita berbobot** (−2,37): Skor rata-rata −1,89 dari 32 kejadian bernilai; 18% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Futures Nasdaq-100** (−1,36): −0,68% dari penutupan sebelumnya (28.081,00). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
+- **Minyak Brent** (+0,38): $87,53 (−3,60% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
+- **Semikonduktor (SOX)** (−0,35): −0,70% dari penutupan sebelumnya (9.674,82). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −1,90 dari 33 kejadian bernilai; 18% bobot bullish | −1,58 | 30% | −2,37 |
-| Futures Nasdaq-100 | −0,68% dari penutupan sebelumnya (28.081,50) | −1,36 | 20% | −1,36 |
-| Futures S&P 500 | −0,36% dari penutupan sebelumnya (7.467,00) | −0,90 | 5% | −0,22 |
-| Semikonduktor (SOX) | −0,68% dari penutupan sebelumnya (9.676,78) | −0,68 | 10% | −0,34 |
-| Yield obligasi 10 tahun | 5,028% (0,0 bp dari sesi sebelumnya) | −0,50 | 10% | −0,25 |
+| Berita berbobot | skor rata-rata −1,89 dari 32 kejadian bernilai; 18% bobot bullish | −1,58 | 30% | −2,37 |
+| Futures Nasdaq-100 | −0,68% dari penutupan sebelumnya (28.081,00) | −1,36 | 20% | −1,36 |
+| Futures S&P 500 | −0,37% dari penutupan sebelumnya (7.466,75) | −0,92 | 5% | −0,23 |
+| Semikonduktor (SOX) | −0,70% dari penutupan sebelumnya (9.674,82) | −0,70 | 10% | −0,35 |
+| Yield obligasi 10 tahun | 5,030% (+0,2 bp dari sesi sebelumnya) | −0,55 | 10% | −0,28 |
 | VIX (volatilitas) | 16,03 (+8,2% dari sesi sebelumnya); VXN (Nasdaq-100) 21,91 | +0,50 | 10% | +0,25 |
-| Minyak Brent | $87,50 (−3,63% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
+| Minyak Brent | $87,53 (−3,60% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
 | Indeks dolar | +0,37% dari penutupan sebelumnya (106,45) | +0,92 | 5% | +0,23 |
 | Tren Nasdaq 5 sesi | +0,53% dalam 5 sesi; 9,7% di bawah puncak 52 minggu | +0,35 | 5% | +0,09 |
 
@@ -29,7 +29,7 @@ Rentang wajar 1σ (VXN): 24.840 sampai 25.535.
 
 ## Berita paling berdampak
 - **−3,5** Stocks Retreat on China Chip Curbs and Cuba Airstrike (Nasdaq). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
-- **−3,0** Trump Calls Taiwan Part Of China, Reportedly Warns US Chip Curbs Could Make a Beijing Invasion of Taipei 'Inevitable' (International Business Times). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
+- **−2,9** Trump Calls Taiwan Part Of China, Reportedly Warns US Chip Curbs Could Make a Beijing Invasion of Taipei 'Inevitable' (International Business Times). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−2,5** Stock market sinks after U.S. airstrikes against Cuba (CBS News). Eskalasi militer mendorong harga minyak dan memicu lari ke aset aman, sehingga saham bervaluasi tinggi tertekan.
 - **−1,9** Treasury yields hold above 5% as dollar draws demand from chip curbs, Cuba strikes (Investing.com). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,8** Stock Market Today: S&P 500 SPX (7,393) 7,500 Target, Nasdaq IXIC -0.9%, Dow DJI -0.3% on China Chip Curbs (TradingNEWS). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
