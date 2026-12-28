@@ -1,12 +1,12 @@
 # Bias Nasdaq: BULLISH TIPIS
-_Diperbarui 2026-12-28T12:08:59+07:00 · sesi Senin 28 Des (pra-buka)_
+_Diperbarui 2026-12-28T12:09:59+07:00 · sesi Senin 28 Des (pra-buka)_
 
 Peluang indeks naik **62%**, turun **38%** (skor +1,9 dari ±10, keyakinan 52%, 26% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
 - **Berita berbobot** (−1,74): Skor rata-rata −1,39 dari 23 kejadian bernilai; 23% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
 - **Semikonduktor (SOX)** (−0,45): −0,90% dari penutupan sebelumnya (9.743,25). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
-- **Futures Nasdaq-100** (−0,40): −0,20% dari penutupan sebelumnya (28.087,50). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
+- **Futures Nasdaq-100** (−0,40): −0,20% dari penutupan sebelumnya (28.086,25). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
 - **Tren Nasdaq 5 sesi** (+0,38): +3,14% dalam 5 sesi; 9,1% di bawah puncak 52 minggu. Indeks menguat selama lima sesi terakhir, dan momentum beli cenderung berlanjut.
 - **Minyak Brent** (+0,34): $88,21 (−2,69% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
 
@@ -14,7 +14,7 @@ Peluang indeks naik **62%**, turun **38%** (skor +1,9 dari ±10, keyakinan 52%, 
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −1,39 dari 23 kejadian bernilai; 23% bobot bullish | −1,16 | 30% | −1,74 |
-| Futures Nasdaq-100 | −0,20% dari penutupan sebelumnya (28.087,50) | −0,40 | 20% | −0,40 |
+| Futures Nasdaq-100 | −0,20% dari penutupan sebelumnya (28.086,25) | −0,40 | 20% | −0,40 |
 | Futures S&P 500 | +0,39% dari penutupan sebelumnya (7.470,50) | +0,97 | 5% | +0,24 |
 | Semikonduktor (SOX) | −0,90% dari penutupan sebelumnya (9.743,25) | −0,90 | 10% | −0,45 |
 | Yield obligasi 10 tahun | 5,028% (0,0 bp dari sesi sebelumnya) | −0,50 | 10% | −0,25 |
