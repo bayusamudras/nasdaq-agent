@@ -1,35 +1,35 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-28T22:21:03+07:00 · sesi Senin 28 Des (berjalan)_
+_Diperbarui 2026-12-28T22:22:04+07:00 · sesi Senin 28 Des (berjalan)_
 
-Peluang indeks naik **37%**, turun **63%** (skor −4,3 dari ±10, keyakinan 80%, 83% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **38%**, turun **62%** (skor −4,1 dari ±10, keyakinan 80%, 83% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
-- **Berita berbobot** (−1,78): Skor rata-rata −1,43 dari 32 kejadian bernilai; 27% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Futures Nasdaq-100** (−1,32): −0,66% dari penutupan sebelumnya (28.084,75). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
+- **Berita berbobot** (−1,81): Skor rata-rata −1,46 dari 33 kejadian bernilai; 26% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Futures Nasdaq-100** (−1,14): −0,57% dari penutupan sebelumnya (28.111,50). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
 - **Minyak Brent** (+0,38): $87,55 (−3,58% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −1,43 dari 32 kejadian bernilai; 27% bobot bullish | −1,19 | 30% | −1,78 |
-| Futures Nasdaq-100 | −0,66% dari penutupan sebelumnya (28.084,75) | −1,32 | 20% | −1,32 |
-| Futures S&P 500 | −0,44% dari penutupan sebelumnya (7.461,25) | −1,10 | 5% | −0,28 |
-| Semikonduktor (SOX) | −0,29% dari penutupan sebelumnya (9.715,41) | −0,29 | 10% | −0,14 |
-| Yield obligasi 10 tahun | 5,030% (+0,2 bp dari sesi sebelumnya) | −0,55 | 10% | −0,28 |
-| VIX (volatilitas) | 16,63 (+12,2% dari sesi sebelumnya); VXN (Nasdaq-100) 22,51 | 0,00 | 10% | 0,00 |
+| Berita berbobot | skor rata-rata −1,46 dari 33 kejadian bernilai; 26% bobot bullish | −1,21 | 30% | −1,81 |
+| Futures Nasdaq-100 | −0,57% dari penutupan sebelumnya (28.111,50) | −1,14 | 20% | −1,14 |
+| Futures S&P 500 | −0,36% dari penutupan sebelumnya (7.467,25) | −0,90 | 5% | −0,22 |
+| Semikonduktor (SOX) | −0,39% dari penutupan sebelumnya (9.705,52) | −0,39 | 10% | −0,20 |
+| Yield obligasi 10 tahun | 5,028% (0,0 bp dari sesi sebelumnya) | −0,50 | 10% | −0,25 |
+| VIX (volatilitas) | 16,58 (+11,9% dari sesi sebelumnya); VXN (Nasdaq-100) 22,49 | 0,00 | 10% | 0,00 |
 | Minyak Brent | $87,55 (−3,58% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
-| Indeks dolar | +0,33% dari penutupan sebelumnya (106,41) | +0,82 | 5% | +0,20 |
-| Tren Nasdaq 5 sesi | +0,59% dalam 5 sesi; 9,7% di bawah puncak 52 minggu | +0,39 | 5% | +0,10 |
+| Indeks dolar | +0,32% dari penutupan sebelumnya (106,40) | +0,80 | 5% | +0,20 |
+| Tren Nasdaq 5 sesi | +0,55% dalam 5 sesi; 9,7% di bawah puncak 52 minggu | +0,37 | 5% | +0,09 |
 
 ## Level hari ini
 Pivot 25.185; resistensi 25.261 / 25.334; support 25.111 / 25.035.
-Perkiraan pembukaan dari futures: 25.021 (−0,66%).
+Perkiraan pembukaan dari futures: 25.044 (−0,57%).
 Rentang wajar 1σ (VXN): 24.830 sampai 25.544.
 
 ## Berita paling berdampak
 - **−3,4** Trump Calls Taiwan Part Of China, Reportedly Warns US Chip Curbs Could Make a Beijing Invasion of Taipei 'Inevitable' (International Business Times). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−2,3** Stock market sinks after U.S. airstrikes against Cuba (CBS News). Eskalasi militer mendorong harga minyak dan memicu lari ke aset aman, sehingga saham bervaluasi tinggi tertekan.
-- **−2,1** Treasury yields hold above 5% as dollar draws demand from chip curbs, Cuba strikes (Investing.com India). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
+- **−2,1** Treasury yields hold above 5% as dollar draws demand from chip curbs, Cuba strikes (Investing.com Nigeria). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,8** What to know about how new US chip export curbs would impact China and the world (ABC News - Breaking News, Latest News and Videos). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,7** US Stock Market Today: S&P 500, Dow In Red Amid Cuba Tensions, Nasdaq Slides On Chip Rout (NDTV Profit). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,7** US Chip Stocks Fall: Nvidia, AMD, Micron and Intel Slide as Trump Allows China Export Curbs to Become Law (Kotak Neo). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
