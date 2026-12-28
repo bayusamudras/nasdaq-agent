@@ -1,7 +1,7 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-29T05:34:36+07:00 · sesi Selasa 29 Des (pra-buka)_
+_Diperbarui 2026-12-29T05:35:51+07:00 · sesi Selasa 29 Des (pra-buka)_
 
-Peluang indeks naik **41%**, turun **59%** (skor −3,2 dari ±10, keyakinan 72%, 65% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **35%**, turun **65%** (skor −4,8 dari ±10, keyakinan 76%, 65% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
 - **Berita berbobot** (−2,16): Skor rata-rata −1,73 dari 31 kejadian bernilai; 21% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
@@ -20,7 +20,7 @@ Peluang indeks naik **41%**, turun **59%** (skor −3,2 dari ±10, keyakinan 72%
 | Yield obligasi 10 tahun | 5,036% (+0,8 bp dari sesi sebelumnya) | −0,70 | 10% | −0,35 |
 | VIX (volatilitas) | 15,43 (+4,1% dari sesi sebelumnya); VXN (Nasdaq-100) 21,02 | +0,50 | 10% | +0,25 |
 | Minyak Brent | $88,07 (−3,01% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
-| Indeks dolar | +0,33% dari penutupan sebelumnya (106,41) | +0,82 | 5% | +0,20 |
+| Indeks dolar | +0,34% dari penutupan sebelumnya (106,42) | +0,85 | 5% | +0,21 |
 | Tren Nasdaq 5 sesi | +0,81% dalam 5 sesi; 9,5% di bawah puncak 52 minggu | +0,54 | 5% | +0,14 |
 
 ## Level hari ini
@@ -33,6 +33,7 @@ Rentang wajar 1σ (VXN): 24.758 sampai 25.423.
 - **−2,6** Trump to Let China Chip Curbs Become Law, Testing Trade Truce (Bloomberg.com). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **+2,4** How Apple Beat Its Rivals During a Turbulent Year in Tech (WSJ). Laba dan panduan di atas perkiraan menaikkan estimasi laba dan sering memicu pembelian institusi. Dampak ke indeks besar bila emitennya mega-cap.
 - **−2,4** Stock market sinks after U.S. airstrikes against Cuba (CBS News). Eskalasi militer mendorong harga minyak dan memicu lari ke aset aman, sehingga saham bervaluasi tinggi tertekan.
+- **−2,3** Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes. (MarketWatch). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−2,1** How the U.S.-China trade truce grew out of tariff escalation (qz.com). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,7** Stock Market Today, Dec. 28: Stocks Slip as Tensions with Cuba and New AI Chip Export Curbs Weigh on Tech (The Motley Fool). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,4** Trump Says He Will Sign Chip Export Controls Bill, Ending Veto Uncertainty (immigration-analytics.com). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
@@ -40,9 +41,15 @@ Rentang wajar 1σ (VXN): 24.758 sampai 25.423.
 - **−1,2** Dow Jones Futures: Trump's Cuba Airstrikes Spark Stock Market Losses (Investor's Business Daily). Eskalasi militer mendorong harga minyak dan memicu lari ke aset aman, sehingga saham bervaluasi tinggi tertekan.
 - **−1,2** Meta, Amazon, Google AI Trade: $1.2T Capex Test in 2027 (shattered.io). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
 - **−1,1** What to know about how new US chip export curbs would impact China and the world (ABC News - Breaking News, Latest News and Videos). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
-- **−1,1** US Chip Stocks Fall: Nvidia, AMD, Micron and Intel Slide as Trump Allows China Export Curbs to Become Law (Kotak Neo). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 
 ## Kalender risiko
+- 2027-01-27: Laporan laba Microsoft (MSFT) (tinggi)
+- 2027-01-27: Laporan laba Meta (META) (tinggi)
+- 2027-01-27: Laporan laba Tesla (TSLA) (tinggi)
+- 2027-01-28: Laporan laba Apple (AAPL) (tinggi)
+- 2027-02-03: Laporan laba Alphabet (GOOGL) (tinggi)
+- 2027-02-04: Laporan laba Amazon (AMZN) (tinggi)
+- 2027-02-24: Laporan laba Nvidia (NVDA) (tinggi)
 
 ## Rekam jejak
 21 benar dari 34 prediksi terevaluasi.
