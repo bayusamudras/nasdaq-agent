@@ -1,29 +1,29 @@
 # Bias Nasdaq: BEARISH
-_Diperbarui 2026-12-28T23:57:44+07:00 · sesi Senin 28 Des (berjalan)_
+_Diperbarui 2026-12-28T23:58:45+07:00 · sesi Senin 28 Des (berjalan)_
 
-Peluang indeks naik **34%**, turun **66%** (skor −5,2 dari ±10, keyakinan 80%, 75% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **34%**, turun **66%** (skor −5,1 dari ±10, keyakinan 80%, 75% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
 - **Berita berbobot** (−2,33): Skor rata-rata −1,85 dari 32 kejadian bernilai; 19% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Futures Nasdaq-100** (−1,50): −0,75% dari penutupan sebelumnya (28.061,25). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
-- **Minyak Brent** (+0,38): $87,60 (−3,52% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
+- **Futures Nasdaq-100** (−1,40): −0,70% dari penutupan sebelumnya (28.075,50). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
+- **Minyak Brent** (+0,38): $87,62 (−3,50% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −1,85 dari 32 kejadian bernilai; 19% bobot bullish | −1,55 | 30% | −2,33 |
-| Futures Nasdaq-100 | −0,75% dari penutupan sebelumnya (28.061,25) | −1,50 | 20% | −1,50 |
-| Futures S&P 500 | −0,42% dari penutupan sebelumnya (7.463,00) | −1,05 | 5% | −0,26 |
-| Semikonduktor (SOX) | −0,53% dari penutupan sebelumnya (9.691,57) | −0,53 | 10% | −0,27 |
+| Futures Nasdaq-100 | −0,70% dari penutupan sebelumnya (28.075,50) | −1,40 | 20% | −1,40 |
+| Futures S&P 500 | −0,38% dari penutupan sebelumnya (7.465,75) | −0,95 | 5% | −0,24 |
+| Semikonduktor (SOX) | −0,46% dari penutupan sebelumnya (9.698,77) | −0,46 | 10% | −0,23 |
 | Yield obligasi 10 tahun | 5,030% (+0,2 bp dari sesi sebelumnya) | −0,55 | 10% | −0,28 |
-| VIX (volatilitas) | 16,14 (+8,9% dari sesi sebelumnya); VXN (Nasdaq-100) 22,01 | +0,50 | 10% | +0,25 |
-| Minyak Brent | $87,60 (−3,52% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
+| VIX (volatilitas) | 16,13 (+8,8% dari sesi sebelumnya); VXN (Nasdaq-100) 22,01 | +0,50 | 10% | +0,25 |
+| Minyak Brent | $87,62 (−3,50% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
 | Indeks dolar | +0,34% dari penutupan sebelumnya (106,42) | +0,85 | 5% | +0,21 |
-| Tren Nasdaq 5 sesi | +0,51% dalam 5 sesi; 9,8% di bawah puncak 52 minggu | +0,34 | 5% | +0,09 |
+| Tren Nasdaq 5 sesi | +0,53% dalam 5 sesi; 9,8% di bawah puncak 52 minggu | +0,35 | 5% | +0,09 |
 
 ## Level hari ini
 Pivot 25.185; resistensi 25.261 / 25.334; support 25.111 / 25.035.
-Perkiraan pembukaan dari futures: 24.998 (−0,75%).
+Perkiraan pembukaan dari futures: 25.011 (−0,70%).
 Rentang wajar 1σ (VXN): 24.838 sampai 25.536.
 
 ## Berita paling berdampak
@@ -36,7 +36,7 @@ Rentang wajar 1σ (VXN): 24.838 sampai 25.536.
 - **−1,6** US Stock Market Today: S&P 500, Dow In Red Amid Cuba Tensions, Nasdaq Slides On Chip Rout (NDTV Profit). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,6** US Chip Stocks Fall: Nvidia, AMD, Micron and Intel Slide as Trump Allows China Export Curbs to Become Law (Kotak Neo). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,5** Trump to Let China Chip Curbs Become Law, Testing Trade Truce (Bloomberg.com). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
-- **−1,5** Meta, Amazon, Google AI Trade: $1.2T Capex Test in 2027 (shattered.io). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
+- **−1,4** Meta, Amazon, Google AI Trade: $1.2T Capex Test in 2027 (shattered.io). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
 - **−1,4** Why did Trump call the Fed America's biggest enemy? He is furious about the December rate hike (Nacionale). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **+1,3** US Treasury yields slip as 10-year yield stays above 5%, Fed meeting minutes in focus | Hindustan Times (Hindustan Times). Yield turun mengurangi tekanan diskonto pada saham growth. Jika turunnya karena lari ke aset aman saat saham jatuh, efek positifnya hanya sebagian.
 
