@@ -1,12 +1,12 @@
 # Bias Nasdaq: BEARISH
-_Diperbarui 2026-12-29T00:52:13+07:00 · sesi Senin 28 Des (berjalan)_
+_Diperbarui 2026-12-29T00:53:13+07:00 · sesi Senin 28 Des (berjalan)_
 
 Peluang indeks naik **23%**, turun **77%** (skor −8,7 dari ±10, keyakinan 80%, 75% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
 - **Berita berbobot** (−2,60): Skor rata-rata −2,08 dari 35 kejadian bernilai; 16% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Futures Nasdaq-100** (−1,46): −0,73% dari penutupan sebelumnya (28.066,50). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
-- **Semikonduktor (SOX)** (−0,49): −0,99% dari penutupan sebelumnya (9.646,37). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
+- **Futures Nasdaq-100** (−1,46): −0,73% dari penutupan sebelumnya (28.066,00). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
+- **Semikonduktor (SOX)** (−0,50): −1,00% dari penutupan sebelumnya (9.646,23). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
 - **Yield obligasi 10 tahun** (−0,40): 5,040% (+1,2 bp dari sesi sebelumnya). Yield naik atau berada di level tinggi, sehingga nilai kini laba teknologi tertekan.
 - **Minyak Brent** (+0,38): $87,58 (−3,55% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
 
@@ -14,13 +14,13 @@ Peluang indeks naik **23%**, turun **77%** (skor −8,7 dari ±10, keyakinan 80%
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −2,08 dari 35 kejadian bernilai; 16% bobot bullish | −1,73 | 30% | −2,60 |
-| Futures Nasdaq-100 | −0,73% dari penutupan sebelumnya (28.066,50) | −1,46 | 20% | −1,46 |
-| Futures S&P 500 | −0,37% dari penutupan sebelumnya (7.466,25) | −0,92 | 5% | −0,23 |
-| Semikonduktor (SOX) | −0,99% dari penutupan sebelumnya (9.646,37) | −0,99 | 10% | −0,49 |
+| Futures Nasdaq-100 | −0,73% dari penutupan sebelumnya (28.066,00) | −1,46 | 20% | −1,46 |
+| Futures S&P 500 | −0,37% dari penutupan sebelumnya (7.466,75) | −0,92 | 5% | −0,23 |
+| Semikonduktor (SOX) | −1,00% dari penutupan sebelumnya (9.646,23) | −1,00 | 10% | −0,50 |
 | Yield obligasi 10 tahun | 5,040% (+1,2 bp dari sesi sebelumnya) | −0,80 | 10% | −0,40 |
-| VIX (volatilitas) | 15,91 (+7,3% dari sesi sebelumnya); VXN (Nasdaq-100) 21,82 | +0,50 | 10% | +0,25 |
+| VIX (volatilitas) | 15,92 (+7,4% dari sesi sebelumnya); VXN (Nasdaq-100) 21,82 | +0,50 | 10% | +0,25 |
 | Minyak Brent | $87,58 (−3,55% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
-| Indeks dolar | +0,38% dari penutupan sebelumnya (106,47) | +0,95 | 5% | +0,24 |
+| Indeks dolar | +0,39% dari penutupan sebelumnya (106,47) | +0,97 | 5% | +0,24 |
 | Tren Nasdaq 5 sesi | +0,41% dalam 5 sesi; 9,9% di bawah puncak 52 minggu | +0,27 | 5% | +0,07 |
 
 ## Level hari ini
@@ -30,7 +30,7 @@ Rentang wajar 1σ (VXN): 24.841 sampai 25.533.
 
 ## Berita paling berdampak
 - **−3,6** Nvidia, AMD and Micron Stocks in Focus as OpenAI Revenue Shortfall Fuels AI Spending Concerns (Stocks Down Under). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
-- **−3,4** Stocks Retreat on China Chip Curbs and Cuba Airstrike (Nasdaq). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
+- **−3,3** Stocks Retreat on China Chip Curbs and Cuba Airstrike (Nasdaq). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−2,8** Trump Calls Taiwan Part Of China, Reportedly Warns US Chip Curbs Could Make a Beijing Invasion of Taipei 'Inevitable' (International Business Times). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−2,5** Trump to Let China Chip Curbs Become Law, Testing Trade Truce (Bloomberg.com). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−2,4** Stock market sinks after U.S. airstrikes against Cuba (CBS News). Eskalasi militer mendorong harga minyak dan memicu lari ke aset aman, sehingga saham bervaluasi tinggi tertekan.
@@ -39,8 +39,8 @@ Rentang wajar 1σ (VXN): 24.841 sampai 25.533.
 - **−1,5** Meta, Amazon, Google AI Trade: $1.2T Capex Test in 2027 (shattered.io). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
 - **−1,5** Nvidia, Chip Stocks Fall Amid U.S.-China Trade Tensions Over Export Curbs, Cuba Attack (Investor's Business Daily). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,5** What to know about how new US chip export curbs would impact China and the world (ABC News - Breaking News, Latest News and Videos). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
-- **−1,5** US Stock Market Today: S&P 500, Dow In Red Amid Cuba Tensions, Nasdaq Slides On Chip Rout (NDTV Profit). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
-- **−1,5** US Chip Stocks Fall: Nvidia, AMD, Micron and Intel Slide as Trump Allows China Export Curbs to Become Law (Kotak Neo). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
+- **−1,4** US Stock Market Today: S&P 500, Dow In Red Amid Cuba Tensions, Nasdaq Slides On Chip Rout (NDTV Profit). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
+- **−1,4** US Chip Stocks Fall: Nvidia, AMD, Micron and Intel Slide as Trump Allows China Export Curbs to Become Law (Kotak Neo). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 
 ## Kalender risiko
 - 2027-01-27: Laporan laba Microsoft (MSFT) (tinggi)
