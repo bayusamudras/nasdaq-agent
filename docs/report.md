@@ -1,11 +1,11 @@
-# Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-28T11:33:46+07:00 · sesi Senin 28 Des (pra-buka)_
+# Bias Nasdaq: NETRAL
+_Diperbarui 2026-12-28T11:34:46+07:00 · sesi Senin 28 Des (pra-buka)_
 
-Peluang indeks naik **47%**, turun **53%** (skor −1,8 dari ±10, keyakinan 73%, 75% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **58%**, turun **42%** (skor +0,9 dari ±10, keyakinan 49%, 25% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
 - **Berita berbobot** (−1,71): Skor rata-rata −1,36 dari 25 kejadian bernilai; 24% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Futures Nasdaq-100** (−1,32): −0,66% dari penutupan sebelumnya (28.086,50). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
+- **Futures Nasdaq-100** (−1,38): −0,69% dari penutupan sebelumnya (28.077,75). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
 - **Semikonduktor (SOX)** (−0,45): −0,90% dari penutupan sebelumnya (9.743,25). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
 - **Tren Nasdaq 5 sesi** (+0,38): +3,14% dalam 5 sesi; 9,1% di bawah puncak 52 minggu. Indeks menguat selama lima sesi terakhir, dan momentum beli cenderung berlanjut.
 - **Minyak Brent** (+0,35): $88,22 (−2,84% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
@@ -14,8 +14,8 @@ Peluang indeks naik **47%**, turun **53%** (skor −1,8 dari ±10, keyakinan 73%
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −1,36 dari 25 kejadian bernilai; 24% bobot bullish | −1,14 | 30% | −1,71 |
-| Futures Nasdaq-100 | −0,66% dari penutupan sebelumnya (28.086,50) | −1,32 | 20% | −1,32 |
-| Futures S&P 500 | −0,33% dari penutupan sebelumnya (7.469,50) | −0,82 | 5% | −0,20 |
+| Futures Nasdaq-100 | −0,69% dari penutupan sebelumnya (28.077,75) | −1,38 | 20% | −1,38 |
+| Futures S&P 500 | −0,34% dari penutupan sebelumnya (7.469,00) | −0,85 | 5% | −0,21 |
 | Semikonduktor (SOX) | −0,90% dari penutupan sebelumnya (9.743,25) | −0,90 | 10% | −0,45 |
 | Yield obligasi 10 tahun | 5,028% (0,0 bp dari sesi sebelumnya) | −0,50 | 10% | −0,25 |
 | VIX (volatilitas) | 14,82 (−5,5% dari sesi sebelumnya); VXN (Nasdaq-100) 20,14 | +0,50 | 10% | +0,25 |
@@ -25,7 +25,7 @@ Peluang indeks naik **47%**, turun **53%** (skor −1,8 dari ±10, keyakinan 73%
 
 ## Level hari ini
 Pivot 25.185; resistensi 25.261 / 25.334; support 25.111 / 25.035.
-Perkiraan pembukaan dari futures: 25.021 (−0,66%).
+Perkiraan pembukaan dari futures: 25.013 (−0,69%).
 Rentang wajar 1σ (VXN): 24.868 sampai 25.507.
 
 ## Berita paling berdampak
@@ -36,11 +36,11 @@ Rentang wajar 1σ (VXN): 24.868 sampai 25.507.
 - **−1,3** Brent Crude Oil Price Jumps After Attack on Iran’s South Pars Field (EnergyNow.com). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
 - **−1,3** Trump warns new chip export restrictions could spur China to invade Taiwan, trigger World War III — says Taiwan 'is China,' demands emergency meeting with Congress (Tom's Hardware). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,2** Citing pressure of ‘damaging ties with China’, Trump refuses to sign AI Chip export control bill, allows it to take effect (ANI News). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
+- **+1,1** Trump calls Federal Reserve 'most dangerous enemy' of the U.S. in renewed push for rate cuts (MLQ.ai). Peluang pelonggaran menurunkan biaya modal dan menopang valuasi saham growth.
 - **−1,1** Tariff Turbulence Tests U.S.–Taiwan Trade Momentum (Taiwan Business TOPICS). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **+1,1** Brent Crude Falls Below $90 Despite Strait of Hormuz Tensions; Iran Says "No Negotiations," Supply Glut Fears Weigh (BigGo Finance). Minyak lebih murah dan risiko Timur Tengah yang mereda meredakan inflasi, membuka ruang bagi Fed, dan menaikkan selera risiko.
 - **−1,0** Microsoft Is Down 1.3% in 2026 Despite 48% Azure Growth. January’s Report Must Show Capex Pays (TIKR.com). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
 - **−0,8** ‘Highly combustible moment’: Will the Fed burst the AI bubble? (SMH.com.au). Kekhawatiran valuasi membuat investor lebih cepat menjual saat ada kabar buruk dan menahan pembelian saat kabar baik.
-- **−0,8** US markets today: Why Nvidia, AMD, Intel and other AI chip stocks will remain in focus amid AI-related cyberattacks buzz (Livemint). Peretasan besar mengguncang kepercayaan pada aset digital dan menurunkan selera risiko, terutama di kripto dan saham terkait. Dampak ke Nasdaq biasanya terbatas kecuali menyangkut perusahaan besar.
 
 ## Kalender risiko
 - 2027-01-27: Laporan laba Microsoft (MSFT) (tinggi)
