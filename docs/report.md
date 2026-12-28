@@ -1,32 +1,32 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-28T22:02:50+07:00 · sesi Senin 28 Des (berjalan)_
+_Diperbarui 2026-12-28T22:03:50+07:00 · sesi Senin 28 Des (berjalan)_
 
-Peluang indeks naik **35%**, turun **65%** (skor −4,8 dari ±10, keyakinan 80%, 88% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **37%**, turun **63%** (skor −4,3 dari ±10, keyakinan 80%, 88% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
-- **Futures Nasdaq-100** (−2,00): −1,01% dari penutupan sebelumnya (27.987,25). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
-- **Berita berbobot** (−1,38): Skor rata-rata −1,11 dari 30 kejadian bernilai; 31% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Futures S&P 500** (−0,38): −0,60% dari penutupan sebelumnya (7.449,25). S&P 500 ikut melemah, jadi tekanan meluas melampaui teknologi.
-- **Minyak Brent** (+0,38): $88,06 (−3,02% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
-- **Semikonduktor (SOX)** (−0,33): −0,65% dari penutupan sebelumnya (9.680,18). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
+- **Futures Nasdaq-100** (−1,74): −0,87% dari penutupan sebelumnya (28.026,25). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
+- **Berita berbobot** (−1,17): Skor rata-rata −0,94 dari 33 kejadian bernilai; 35% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Minyak Brent** (+0,37): $88,14 (−2,93% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
+- **Futures S&P 500** (−0,34): −0,55% dari penutupan sebelumnya (7.453,25). S&P 500 ikut melemah, jadi tekanan meluas melampaui teknologi.
+- **Semikonduktor (SOX)** (−0,34): −0,67% dari penutupan sebelumnya (9.677,76). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −1,11 dari 30 kejadian bernilai; 31% bobot bullish | −0,92 | 30% | −1,38 |
-| Futures Nasdaq-100 | −1,01% dari penutupan sebelumnya (27.987,25) | −2,00 | 20% | −2,00 |
-| Futures S&P 500 | −0,60% dari penutupan sebelumnya (7.449,25) | −1,50 | 5% | −0,38 |
-| Semikonduktor (SOX) | −0,65% dari penutupan sebelumnya (9.680,18) | −0,65 | 10% | −0,33 |
-| Yield obligasi 10 tahun | 5,019% (−0,9 bp dari sesi sebelumnya) | −0,28 | 10% | −0,14 |
-| VIX (volatilitas) | 16,91 (+14,1% dari sesi sebelumnya); VXN (Nasdaq-100) 22,83 | 0,00 | 10% | 0,00 |
-| Minyak Brent | $88,06 (−3,02% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
-| Indeks dolar | +0,34% dari penutupan sebelumnya (106,42) | +0,85 | 5% | +0,21 |
-| Tren Nasdaq 5 sesi | +0,33% dalam 5 sesi; 9,9% di bawah puncak 52 minggu | +0,22 | 5% | +0,06 |
+| Berita berbobot | skor rata-rata −0,94 dari 33 kejadian bernilai; 35% bobot bullish | −0,78 | 30% | −1,17 |
+| Futures Nasdaq-100 | −0,87% dari penutupan sebelumnya (28.026,25) | −1,74 | 20% | −1,74 |
+| Futures S&P 500 | −0,55% dari penutupan sebelumnya (7.453,25) | −1,38 | 5% | −0,34 |
+| Semikonduktor (SOX) | −0,67% dari penutupan sebelumnya (9.677,76) | −0,67 | 10% | −0,34 |
+| Yield obligasi 10 tahun | 5,024% (−0,4 bp dari sesi sebelumnya) | −0,40 | 10% | −0,20 |
+| VIX (volatilitas) | 16,80 (+13,4% dari sesi sebelumnya); VXN (Nasdaq-100) 22,92 | 0,00 | 10% | 0,00 |
+| Minyak Brent | $88,14 (−2,93% dari sesi sebelumnya) | +1,47 | 5% | +0,37 |
+| Indeks dolar | +0,35% dari penutupan sebelumnya (106,44) | +0,87 | 5% | +0,22 |
+| Tren Nasdaq 5 sesi | +0,29% dalam 5 sesi; 10,0% di bawah puncak 52 minggu | +0,19 | 5% | +0,05 |
 
 ## Level hari ini
 Pivot 25.185; resistensi 25.261 / 25.334; support 25.111 / 25.035.
-Perkiraan pembukaan dari futures: 24.933 (−1,01%).
-Rentang wajar 1σ (VXN): 24.825 sampai 25.549.
+Perkiraan pembukaan dari futures: 24.968 (−0,87%).
+Rentang wajar 1σ (VXN): 24.823 sampai 25.551.
 
 ## Berita paling berdampak
 - **−3,4** Trump Calls Taiwan Part Of China, Reportedly Warns US Chip Curbs Could Make a Beijing Invasion of Taipei 'Inevitable' (International Business Times). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
