@@ -1,5 +1,5 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-29T15:19:47+07:00 · sesi Selasa 29 Des (pra-buka)_
+_Diperbarui 2026-12-29T15:20:47+07:00 · sesi Selasa 29 Des (pra-buka)_
 
 Peluang indeks naik **43%**, turun **57%** (skor −2,7 dari ±10, keyakinan 68%, 57% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
@@ -12,22 +12,22 @@ Peluang indeks naik **43%**, turun **57%** (skor −2,7 dari ±10, keyakinan 68%
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −1,98 dari 34 kejadian bernilai; 12% bobot bullish | −1,65 | 30% | −2,48 |
-| Futures Nasdaq-100 | +0,12% dari penutupan sebelumnya (28.218,00) | +0,24 | 20% | +0,24 |
-| Futures S&P 500 | +0,02% dari penutupan sebelumnya (7.481,75) | +0,05 | 5% | +0,01 |
+| Futures Nasdaq-100 | +0,11% dari penutupan sebelumnya (28.215,50) | +0,22 | 20% | +0,22 |
+| Futures S&P 500 | +0,01% dari penutupan sebelumnya (7.481,25) | +0,02 | 5% | +0,01 |
 | Semikonduktor (SOX) | +0,84% dari penutupan sebelumnya (9.825,07) | +0,84 | 10% | +0,42 |
 | Yield obligasi 10 tahun | 5,036% (+0,8 bp dari sesi sebelumnya) | −0,70 | 10% | −0,35 |
 | VIX (volatilitas) | 15,43 (+4,1% dari sesi sebelumnya); VXN (Nasdaq-100) 21,02 | +0,50 | 10% | +0,25 |
-| Minyak Brent | $88,33 (−2,02% dari sesi sebelumnya) | +1,01 | 5% | +0,25 |
-| Indeks dolar | +0,04% dari penutupan sebelumnya (106,45) | +0,10 | 5% | +0,03 |
+| Minyak Brent | $88,36 (−1,99% dari sesi sebelumnya) | +0,99 | 5% | +0,25 |
+| Indeks dolar | +0,04% dari penutupan sebelumnya (106,44) | +0,10 | 5% | +0,03 |
 | Tren Nasdaq 5 sesi | +0,81% dalam 5 sesi; 9,5% di bawah puncak 52 minggu | +0,54 | 5% | +0,14 |
 
 ## Level hari ini
 Pivot 25.026; resistensi 25.172 / 25.253; support 24.944 / 24.798.
-Perkiraan pembukaan dari futures: 25.121 (+0,12%).
+Perkiraan pembukaan dari futures: 25.118 (+0,11%).
 Rentang wajar 1σ (VXN): 24.758 sampai 25.423.
 
 ## Berita paling berdampak
-- **−2,5** Oil prices rise as Hormuz tanker attacks revive supply concerns (Reuters). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
+- **−2,4** Oil prices rise as Hormuz tanker attacks revive supply concerns (Reuters). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
 - **−2,2** US Treasury Yields Rise as Airstrike on Cuba Spurs Fiscal, Inflation Concerns (bloomingbit). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
 - **−1,8** Stocks Retreat on China Chip Curbs and Cuba Airstrike (Nasdaq). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,7** Trump Chip Curbs Test China Truce and Raise Taiwan Concerns (cwibc.co.id). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
