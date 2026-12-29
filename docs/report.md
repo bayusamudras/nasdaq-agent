@@ -1,7 +1,7 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-29T09:25:24+07:00 · sesi Selasa 29 Des (pra-buka)_
+_Diperbarui 2026-12-29T09:26:24+07:00 · sesi Selasa 29 Des (pra-buka)_
 
-Peluang indeks naik **41%**, turun **59%** (skor −3,4 dari ±10, keyakinan 69%, 56% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **41%**, turun **59%** (skor −3,3 dari ±10, keyakinan 67%, 53% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
 - **Berita berbobot** (−2,62): Skor rata-rata −2,10 dari 33 kejadian bernilai; 12% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
@@ -12,25 +12,25 @@ Peluang indeks naik **41%**, turun **59%** (skor −3,4 dari ±10, keyakinan 69%
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −2,10 dari 33 kejadian bernilai; 12% bobot bullish | −1,75 | 30% | −2,62 |
-| Futures Nasdaq-100 | −0,08% dari penutupan sebelumnya (28.161,75) | −0,16 | 20% | −0,16 |
-| Futures S&P 500 | −0,10% dari penutupan sebelumnya (7.473,00) | −0,25 | 5% | −0,06 |
+| Futures Nasdaq-100 | −0,06% dari penutupan sebelumnya (28.166,50) | −0,12 | 20% | −0,12 |
+| Futures S&P 500 | −0,09% dari penutupan sebelumnya (7.473,50) | −0,22 | 5% | −0,06 |
 | Semikonduktor (SOX) | +0,84% dari penutupan sebelumnya (9.825,07) | +0,84 | 10% | +0,42 |
 | Yield obligasi 10 tahun | 5,036% (+0,8 bp dari sesi sebelumnya) | −0,70 | 10% | −0,35 |
 | VIX (volatilitas) | 15,43 (+4,1% dari sesi sebelumnya); VXN (Nasdaq-100) 21,02 | +0,50 | 10% | +0,25 |
-| Minyak Brent | $88,56 (−1,76% dari sesi sebelumnya) | +0,88 | 5% | +0,22 |
-| Indeks dolar | +0,32% dari penutupan sebelumnya (106,40) | +0,80 | 5% | +0,20 |
+| Minyak Brent | $88,53 (−1,80% dari sesi sebelumnya) | +0,90 | 5% | +0,22 |
+| Indeks dolar | +0,31% dari penutupan sebelumnya (106,39) | +0,77 | 5% | +0,19 |
 | Tren Nasdaq 5 sesi | +0,81% dalam 5 sesi; 9,5% di bawah puncak 52 minggu | +0,54 | 5% | +0,14 |
 
 ## Level hari ini
 Pivot 25.026; resistensi 25.172 / 25.253; support 24.944 / 24.798.
-Perkiraan pembukaan dari futures: 25.071 (−0,08%).
+Perkiraan pembukaan dari futures: 25.076 (−0,06%).
 Rentang wajar 1σ (VXN): 24.758 sampai 25.423.
 
 ## Berita paling berdampak
 - **−2,5** Stocks Retreat on China Chip Curbs and Cuba Airstrike (Nasdaq). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−2,0** Trump to Let China Chip Curbs Become Law, Testing Trade Truce (Bloomberg). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,8** Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes. (MarketWatch). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
-- **−1,7** Trump Declines Veto on Chip Export Controls; Law Takes Effect Jan. 1 (Seoul Economic Daily). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
+- **−1,6** Trump Declines Veto on Chip Export Controls; Law Takes Effect Jan. 1 (Seoul Economic Daily). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,6** How the U.S.-China trade truce grew out of tariff escalation (qz.com). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,6** Trump Calls Taiwan Part Of China, Reportedly Warns US Chip Curbs Could Make a Beijing Invasion of Taipei 'Inevitable' (International Business Times). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,5** How China can hit back at US over new AI chip curbs (The Business Times). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
