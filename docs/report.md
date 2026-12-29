@@ -1,7 +1,7 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-29T14:00:50+07:00 · sesi Selasa 29 Des (pra-buka)_
+_Diperbarui 2026-12-29T14:01:50+07:00 · sesi Selasa 29 Des (pra-buka)_
 
-Peluang indeks naik **36%**, turun **64%** (skor −4,5 dari ±10, keyakinan 66%, 44% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **36%**, turun **64%** (skor −4,6 dari ±10, keyakinan 66%, 44% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
 - **Berita berbobot** (−2,75): Skor rata-rata −2,19 dari 31 kejadian bernilai; 8% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
@@ -12,12 +12,12 @@ Peluang indeks naik **36%**, turun **64%** (skor −4,5 dari ±10, keyakinan 66%
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −2,19 dari 31 kejadian bernilai; 8% bobot bullish | −1,83 | 30% | −2,75 |
-| Futures Nasdaq-100 | +0,13% dari penutupan sebelumnya (28.222,50) | +0,26 | 20% | +0,26 |
-| Futures S&P 500 | +0,04% dari penutupan sebelumnya (7.483,25) | +0,10 | 5% | +0,03 |
+| Futures Nasdaq-100 | +0,13% dari penutupan sebelumnya (28.220,50) | +0,26 | 20% | +0,26 |
+| Futures S&P 500 | +0,04% dari penutupan sebelumnya (7.483,00) | +0,10 | 5% | +0,03 |
 | Semikonduktor (SOX) | +0,84% dari penutupan sebelumnya (9.825,07) | +0,84 | 10% | +0,42 |
 | Yield obligasi 10 tahun | 5,036% (+0,8 bp dari sesi sebelumnya) | −0,70 | 10% | −0,35 |
 | VIX (volatilitas) | 15,43 (+4,1% dari sesi sebelumnya); VXN (Nasdaq-100) 21,02 | +0,50 | 10% | +0,25 |
-| Minyak Brent | $88,58 (−1,74% dari sesi sebelumnya) | +0,87 | 5% | +0,22 |
+| Minyak Brent | $88,60 (−1,72% dari sesi sebelumnya) | +0,86 | 5% | +0,21 |
 | Indeks dolar | +0,06% dari penutupan sebelumnya (106,46) | +0,15 | 5% | +0,04 |
 | Tren Nasdaq 5 sesi | +0,81% dalam 5 sesi; 9,5% di bawah puncak 52 minggu | +0,54 | 5% | +0,14 |
 
