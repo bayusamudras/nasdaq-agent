@@ -1,18 +1,18 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-29T12:32:53+07:00 · sesi Selasa 29 Des (pra-buka)_
+_Diperbarui 2026-12-29T12:33:53+07:00 · sesi Selasa 29 Des (pra-buka)_
 
 Peluang indeks naik **43%**, turun **57%** (skor −2,7 dari ±10, keyakinan 62%, 44% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
-- **Berita berbobot** (−2,26): Skor rata-rata −1,81 dari 36 kejadian bernilai; 17% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Berita berbobot** (−2,25): Skor rata-rata −1,80 dari 36 kejadian bernilai; 17% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
 - **Semikonduktor (SOX)** (+0,42): +0,84% dari penutupan sebelumnya (9.825,07). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
 - **Yield obligasi 10 tahun** (−0,35): 5,036% (+0,8 bp dari sesi sebelumnya). Yield naik atau berada di level tinggi, sehingga nilai kini laba teknologi tertekan.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −1,81 dari 36 kejadian bernilai; 17% bobot bullish | −1,51 | 30% | −2,26 |
-| Futures Nasdaq-100 | +0,14% dari penutupan sebelumnya (28.223,25) | +0,28 | 20% | +0,28 |
+| Berita berbobot | skor rata-rata −1,80 dari 36 kejadian bernilai; 17% bobot bullish | −1,50 | 30% | −2,25 |
+| Futures Nasdaq-100 | +0,13% dari penutupan sebelumnya (28.222,50) | +0,26 | 20% | +0,26 |
 | Futures S&P 500 | 0,00% dari penutupan sebelumnya (7.480,50) | 0,00 | 5% | 0,00 |
 | Semikonduktor (SOX) | +0,84% dari penutupan sebelumnya (9.825,07) | +0,84 | 10% | +0,42 |
 | Yield obligasi 10 tahun | 5,036% (+0,8 bp dari sesi sebelumnya) | −0,70 | 10% | −0,35 |
@@ -23,7 +23,7 @@ Peluang indeks naik **43%**, turun **57%** (skor −2,7 dari ±10, keyakinan 62%
 
 ## Level hari ini
 Pivot 25.026; resistensi 25.172 / 25.253; support 24.944 / 24.798.
-Perkiraan pembukaan dari futures: 25.126 (+0,14%).
+Perkiraan pembukaan dari futures: 25.123 (+0,13%).
 Rentang wajar 1σ (VXN): 24.758 sampai 25.423.
 
 ## Berita paling berdampak
