@@ -1,29 +1,29 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-29T16:31:30+07:00 · sesi Selasa 29 Des (pra-buka)_
+_Diperbarui 2026-12-29T16:32:30+07:00 · sesi Selasa 29 Des (pra-buka)_
 
-Peluang indeks naik **35%**, turun **65%** (skor −4,8 dari ±10, keyakinan 77%, 67% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **36%**, turun **64%** (skor −4,7 dari ±10, keyakinan 72%, 57% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
-- **Berita berbobot** (−2,31): Skor rata-rata −1,85 dari 29 kejadian bernilai; 17% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Berita berbobot** (−2,26): Skor rata-rata −1,81 dari 34 kejadian bernilai; 14% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
 - **Semikonduktor (SOX)** (+0,42): +0,84% dari penutupan sebelumnya (9.825,07). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
 - **Yield obligasi 10 tahun** (−0,35): 5,036% (+0,8 bp dari sesi sebelumnya). Yield naik atau berada di level tinggi, sehingga nilai kini laba teknologi tertekan.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −1,85 dari 29 kejadian bernilai; 17% bobot bullish | −1,54 | 30% | −2,31 |
-| Futures Nasdaq-100 | −0,13% dari penutupan sebelumnya (28.149,50) | −0,26 | 20% | −0,26 |
-| Futures S&P 500 | −0,09% dari penutupan sebelumnya (7.473,50) | −0,22 | 5% | −0,06 |
+| Berita berbobot | skor rata-rata −1,81 dari 34 kejadian bernilai; 14% bobot bullish | −1,51 | 30% | −2,26 |
+| Futures Nasdaq-100 | −0,09% dari penutupan sebelumnya (28.160,00) | −0,18 | 20% | −0,18 |
+| Futures S&P 500 | −0,08% dari penutupan sebelumnya (7.474,50) | −0,20 | 5% | −0,05 |
 | Semikonduktor (SOX) | +0,84% dari penutupan sebelumnya (9.825,07) | +0,84 | 10% | +0,42 |
 | Yield obligasi 10 tahun | 5,036% (+0,8 bp dari sesi sebelumnya) | −0,70 | 10% | −0,35 |
-| VIX (volatilitas) | 15,80 (+2,4% dari sesi sebelumnya); VXN (Nasdaq-100) 21,02 | +0,50 | 10% | +0,25 |
+| VIX (volatilitas) | 15,78 (+2,3% dari sesi sebelumnya); VXN (Nasdaq-100) 21,02 | +0,50 | 10% | +0,25 |
 | Minyak Brent | $88,79 (−1,51% dari sesi sebelumnya) | +0,76 | 5% | +0,19 |
 | Indeks dolar | −0,04% dari penutupan sebelumnya (106,36) | −0,10 | 5% | −0,03 |
 | Tren Nasdaq 5 sesi | +0,81% dalam 5 sesi; 9,5% di bawah puncak 52 minggu | +0,54 | 5% | +0,14 |
 
 ## Level hari ini
 Pivot 25.026; resistensi 25.172 / 25.253; support 24.944 / 24.798.
-Perkiraan pembukaan dari futures: 25.058 (−0,13%).
+Perkiraan pembukaan dari futures: 25.068 (−0,09%).
 Rentang wajar 1σ (VXN): 24.758 sampai 25.423.
 
 ## Berita paling berdampak
@@ -36,9 +36,9 @@ Rentang wajar 1σ (VXN): 24.758 sampai 25.423.
 - **−1,2** Oil prices rise as Hormuz risks, US strikes on Cuba stoke supply concerns (Anadolu Ajansı). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
 - **−1,2** Trump to Let China Chip Curbs Become Law, Testing Trade Truce (Bloomberg.com). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,1** China warns US against advancing chip export control bill (Howl.Link). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
+- **−1,1** Michael Burry says AI bubble is busted, questions Nvidia's reliance on Jensen Huang (NVDA) (Seeking Alpha). Kekhawatiran valuasi membuat investor lebih cepat menjual saat ada kabar buruk dan menahan pembelian saat kabar baik.
 - **−1,1** Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes. (MarketWatch). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−1,0** Trump Declines Veto on Chip Export Controls; Law Takes Effect Jan. 1 (Seoul Economic Daily). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
-- **−1,0** How the U.S.-China trade truce grew out of tariff escalation (qz.com). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 
 ## Kalender risiko
 - 2027-01-27: Laporan laba Microsoft (MSFT) (tinggi)
