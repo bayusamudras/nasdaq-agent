@@ -1,5 +1,5 @@
 # Bias Nasdaq: BEARISH
-_Diperbarui 2026-12-30T05:55:53+07:00 · sesi Rabu 30 Des (pra-buka)_
+_Diperbarui 2026-12-30T05:56:52+07:00 · sesi Rabu 30 Des (pra-buka)_
 
 Peluang indeks naik **31%**, turun **69%** (skor −6,1 dari ±10, keyakinan 80%, 80% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
@@ -38,7 +38,7 @@ Rentang wajar 1σ (VXN): 24.595 sampai 25.277.
 - **−1,2** E-mini S&P 500 futures slip as 10-Year yield tops 5.05%. (CME Group). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
 - **−1,2** 10-year Treasury yield tops 5.06% as investors look ahead to Fed minutes (CNBC). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
 - **−1,2** Mortgage Rates May Edge Up as 10-Year Treasury Yield Rises | Today, December 29, 2026 (The Mortgage Reports). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
-- **−1,1** Trump Sparks Fresh Alarm in Taiwan After Calling It Part of China While Opposing US Chip Export Restrictions (International Business Times UK). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
+- **−1,0** Trump Sparks Fresh Alarm in Taiwan After Calling It Part of China While Opposing US Chip Export Restrictions (International Business Times UK). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,0** Trump snubs AI chip curbs, calls Taiwan part of China: What’s behind it? (Al Jazeera). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−0,9** Chip stocks stumble, but semiconductor ETFs deliver up to 41% returns (The Financial Express). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 
