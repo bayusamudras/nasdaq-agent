@@ -1,5 +1,5 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-29T16:03:19+07:00 · sesi Selasa 29 Des (pra-buka)_
+_Diperbarui 2026-12-29T16:04:18+07:00 · sesi Selasa 29 Des (pra-buka)_
 
 Peluang indeks naik **44%**, turun **56%** (skor −2,5 dari ±10, keyakinan 67%, 57% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
@@ -12,18 +12,18 @@ Peluang indeks naik **44%**, turun **56%** (skor −2,5 dari ±10, keyakinan 67%
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −1,73 dari 35 kejadian bernilai; 18% bobot bullish | −1,45 | 30% | −2,17 |
-| Futures Nasdaq-100 | +0,11% dari penutupan sebelumnya (28.216,00) | +0,22 | 20% | +0,22 |
-| Futures S&P 500 | 0,00% dari penutupan sebelumnya (7.480,25) | 0,00 | 5% | 0,00 |
+| Futures Nasdaq-100 | +0,12% dari penutupan sebelumnya (28.218,25) | +0,24 | 20% | +0,24 |
+| Futures S&P 500 | +0,01% dari penutupan sebelumnya (7.480,75) | +0,02 | 5% | +0,01 |
 | Semikonduktor (SOX) | +0,84% dari penutupan sebelumnya (9.825,07) | +0,84 | 10% | +0,42 |
 | Yield obligasi 10 tahun | 5,036% (+0,8 bp dari sesi sebelumnya) | −0,70 | 10% | −0,35 |
-| VIX (volatilitas) | 15,65 (+1,4% dari sesi sebelumnya); VXN (Nasdaq-100) 21,02 | +0,50 | 10% | +0,25 |
-| Minyak Brent | $88,77 (−1,53% dari sesi sebelumnya) | +0,77 | 5% | +0,19 |
+| VIX (volatilitas) | 15,66 (+1,5% dari sesi sebelumnya); VXN (Nasdaq-100) 21,02 | +0,50 | 10% | +0,25 |
+| Minyak Brent | $88,71 (−1,60% dari sesi sebelumnya) | +0,80 | 5% | +0,20 |
 | Indeks dolar | −0,05% dari penutupan sebelumnya (106,35) | −0,12 | 5% | −0,03 |
 | Tren Nasdaq 5 sesi | +0,81% dalam 5 sesi; 9,5% di bawah puncak 52 minggu | +0,54 | 5% | +0,14 |
 
 ## Level hari ini
 Pivot 25.026; resistensi 25.172 / 25.253; support 24.944 / 24.798.
-Perkiraan pembukaan dari futures: 25.118 (+0,11%).
+Perkiraan pembukaan dari futures: 25.121 (+0,12%).
 Rentang wajar 1σ (VXN): 24.758 sampai 25.423.
 
 ## Berita paling berdampak
@@ -38,7 +38,7 @@ Rentang wajar 1σ (VXN): 24.758 sampai 25.423.
 - **−1,2** Trump to Let China Chip Curbs Become Law, Testing Trade Truce (Bloomberg.com). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,2** China warns US against advancing chip export control bill (Howl.Link). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,1** Michael Burry says AI bubble is busted, questions Nvidia's reliance on Jensen Huang (NVDA) (Seeking Alpha). Kekhawatiran valuasi membuat investor lebih cepat menjual saat ada kabar buruk dan menahan pembelian saat kabar baik.
-- **−1,1** Trump Declines Veto on Chip Export Controls; Law Takes Effect Jan. 1 (Seoul Economic Daily). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
+- **−1,0** Trump Declines Veto on Chip Export Controls; Law Takes Effect Jan. 1 (Seoul Economic Daily). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 
 ## Kalender risiko
 - 2027-01-27: Laporan laba Microsoft (MSFT) (tinggi)
