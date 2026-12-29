@@ -1,5 +1,5 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-29T16:13:18+07:00 · sesi Selasa 29 Des (pra-buka)_
+_Diperbarui 2026-12-29T16:14:18+07:00 · sesi Selasa 29 Des (pra-buka)_
 
 Peluang indeks naik **44%**, turun **56%** (skor −2,6 dari ±10, keyakinan 67%, 57% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
@@ -12,18 +12,18 @@ Peluang indeks naik **44%**, turun **56%** (skor −2,6 dari ±10, keyakinan 67%
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −1,83 dari 35 kejadian bernilai; 14% bobot bullish | −1,53 | 30% | −2,29 |
-| Futures Nasdaq-100 | +0,09% dari penutupan sebelumnya (28.209,75) | +0,18 | 20% | +0,18 |
-| Futures S&P 500 | +0,01% dari penutupan sebelumnya (7.480,75) | +0,02 | 5% | +0,01 |
+| Futures Nasdaq-100 | +0,10% dari penutupan sebelumnya (28.212,00) | +0,20 | 20% | +0,20 |
+| Futures S&P 500 | 0,00% dari penutupan sebelumnya (7.480,25) | 0,00 | 5% | 0,00 |
 | Semikonduktor (SOX) | +0,84% dari penutupan sebelumnya (9.825,07) | +0,84 | 10% | +0,42 |
 | Yield obligasi 10 tahun | 5,036% (+0,8 bp dari sesi sebelumnya) | −0,70 | 10% | −0,35 |
-| VIX (volatilitas) | 15,64 (+1,4% dari sesi sebelumnya); VXN (Nasdaq-100) 21,02 | +0,50 | 10% | +0,25 |
-| Minyak Brent | $88,73 (−1,58% dari sesi sebelumnya) | +0,79 | 5% | +0,20 |
-| Indeks dolar | −0,05% dari penutupan sebelumnya (106,35) | −0,12 | 5% | −0,03 |
+| VIX (volatilitas) | 15,62 (+1,2% dari sesi sebelumnya); VXN (Nasdaq-100) 21,02 | +0,50 | 10% | +0,25 |
+| Minyak Brent | $88,80 (−1,50% dari sesi sebelumnya) | +0,75 | 5% | +0,19 |
+| Indeks dolar | −0,06% dari penutupan sebelumnya (106,34) | −0,15 | 5% | −0,04 |
 | Tren Nasdaq 5 sesi | +0,81% dalam 5 sesi; 9,5% di bawah puncak 52 minggu | +0,54 | 5% | +0,14 |
 
 ## Level hari ini
 Pivot 25.026; resistensi 25.172 / 25.253; support 24.944 / 24.798.
-Perkiraan pembukaan dari futures: 25.113 (+0,09%).
+Perkiraan pembukaan dari futures: 25.116 (+0,10%).
 Rentang wajar 1σ (VXN): 24.758 sampai 25.423.
 
 ## Berita paling berdampak
