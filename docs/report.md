@@ -1,32 +1,32 @@
 # Bias Nasdaq: BEARISH
-_Diperbarui 2026-12-29T23:48:36+07:00 · sesi Selasa 29 Des (berjalan)_
+_Diperbarui 2026-12-29T23:49:36+07:00 · sesi Selasa 29 Des (berjalan)_
 
-Peluang indeks naik **31%**, turun **69%** (skor −6,1 dari ±10, keyakinan 80%, 79% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **30%**, turun **70%** (skor −6,2 dari ±10, keyakinan 80%, 79% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
-- **Berita berbobot** (−1,80): Skor rata-rata −1,45 dari 40 kejadian bernilai; 26% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Semikonduktor (SOX)** (−0,62): −1,23% dari penutupan sebelumnya (9.704,16). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
+- **Berita berbobot** (−2,00): Skor rata-rata −1,59 dari 39 kejadian bernilai; 22% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Semikonduktor (SOX)** (−0,62): −1,25% dari penutupan sebelumnya (9.701,80). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
 - **Yield obligasi 10 tahun** (−0,50): 5,056% (+2,0 bp dari sesi sebelumnya). Yield naik atau berada di level tinggi, sehingga nilai kini laba teknologi tertekan.
-- **Futures Nasdaq-100** (−0,38): −0,19% dari penutupan sebelumnya (28.132,25). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
-- **Minyak Brent** (+0,32): $87,86 (−2,54% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
+- **Futures Nasdaq-100** (−0,36): −0,18% dari penutupan sebelumnya (28.132,75). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
+- **Minyak Brent** (+0,32): $87,87 (−2,53% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −1,45 dari 40 kejadian bernilai; 26% bobot bullish | −1,20 | 30% | −1,80 |
-| Futures Nasdaq-100 | −0,19% dari penutupan sebelumnya (28.132,25) | −0,38 | 20% | −0,38 |
-| Futures S&P 500 | −0,30% dari penutupan sebelumnya (7.458,00) | −0,75 | 5% | −0,19 |
-| Semikonduktor (SOX) | −1,23% dari penutupan sebelumnya (9.704,16) | −1,23 | 10% | −0,62 |
+| Berita berbobot | skor rata-rata −1,59 dari 39 kejadian bernilai; 22% bobot bullish | −1,33 | 30% | −2,00 |
+| Futures Nasdaq-100 | −0,18% dari penutupan sebelumnya (28.132,75) | −0,36 | 20% | −0,36 |
+| Futures S&P 500 | −0,30% dari penutupan sebelumnya (7.457,75) | −0,75 | 5% | −0,19 |
+| Semikonduktor (SOX) | −1,25% dari penutupan sebelumnya (9.701,80) | −1,25 | 10% | −0,62 |
 | Yield obligasi 10 tahun | 5,056% (+2,0 bp dari sesi sebelumnya) | −1,00 | 10% | −0,50 |
-| VIX (volatilitas) | 15,63 (+1,3% dari sesi sebelumnya); VXN (Nasdaq-100) 21,19 | +0,50 | 10% | +0,25 |
-| Minyak Brent | $87,86 (−2,54% dari sesi sebelumnya) | +1,27 | 5% | +0,32 |
-| Indeks dolar | +0,23% dari penutupan sebelumnya (106,64) | +0,57 | 5% | +0,14 |
-| Tren Nasdaq 5 sesi | +0,08% dalam 5 sesi; 9,7% di bawah puncak 52 minggu | +0,05 | 5% | +0,01 |
+| VIX (volatilitas) | 15,69 (+1,7% dari sesi sebelumnya); VXN (Nasdaq-100) 21,21 | +0,50 | 10% | +0,25 |
+| Minyak Brent | $87,87 (−2,53% dari sesi sebelumnya) | +1,26 | 5% | +0,32 |
+| Indeks dolar | +0,24% dari penutupan sebelumnya (106,65) | +0,60 | 5% | +0,15 |
+| Tren Nasdaq 5 sesi | +0,07% dalam 5 sesi; 9,7% di bawah puncak 52 minggu | +0,05 | 5% | +0,01 |
 
 ## Level hari ini
 Pivot 25.026; resistensi 25.172 / 25.253; support 24.944 / 24.798.
-Perkiraan pembukaan dari futures: 25.043 (−0,19%).
-Rentang wajar 1σ (VXN): 24.756 sampai 25.426.
+Perkiraan pembukaan dari futures: 25.045 (−0,18%).
+Rentang wajar 1σ (VXN): 24.755 sampai 25.426.
 
 ## Berita paling berdampak
 - **+2,4** How Apple Beat Its Rivals During a Turbulent Year in Tech (WSJ). Laba dan panduan di atas perkiraan menaikkan estimasi laba dan sering memicu pembelian institusi. Dampak ke indeks besar bila emitennya mega-cap.
