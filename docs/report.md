@@ -1,7 +1,7 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-29T14:02:51+07:00 · sesi Selasa 29 Des (pra-buka)_
+_Diperbarui 2026-12-29T14:03:50+07:00 · sesi Selasa 29 Des (pra-buka)_
 
-Peluang indeks naik **36%**, turun **64%** (skor −4,6 dari ±10, keyakinan 72%, 57% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **36%**, turun **64%** (skor −4,5 dari ±10, keyakinan 66%, 44% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
 - **Berita berbobot** (−2,75): Skor rata-rata −2,19 dari 31 kejadian bernilai; 8% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
@@ -12,18 +12,18 @@ Peluang indeks naik **36%**, turun **64%** (skor −4,6 dari ±10, keyakinan 72%
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −2,19 dari 31 kejadian bernilai; 8% bobot bullish | −1,83 | 30% | −2,75 |
-| Futures Nasdaq-100 | +0,12% dari penutupan sebelumnya (28.219,50) | +0,24 | 20% | +0,24 |
-| Futures S&P 500 | +0,04% dari penutupan sebelumnya (7.483,25) | +0,10 | 5% | +0,03 |
+| Futures Nasdaq-100 | +0,13% dari penutupan sebelumnya (28.221,25) | +0,26 | 20% | +0,26 |
+| Futures S&P 500 | +0,04% dari penutupan sebelumnya (7.483,50) | +0,10 | 5% | +0,03 |
 | Semikonduktor (SOX) | +0,84% dari penutupan sebelumnya (9.825,07) | +0,84 | 10% | +0,42 |
 | Yield obligasi 10 tahun | 5,036% (+0,8 bp dari sesi sebelumnya) | −0,70 | 10% | −0,35 |
 | VIX (volatilitas) | 15,43 (+4,1% dari sesi sebelumnya); VXN (Nasdaq-100) 21,02 | +0,50 | 10% | +0,25 |
-| Minyak Brent | $88,61 (−1,71% dari sesi sebelumnya) | +0,85 | 5% | +0,21 |
-| Indeks dolar | +0,06% dari penutupan sebelumnya (106,47) | +0,15 | 5% | +0,04 |
+| Minyak Brent | $88,43 (−1,91% dari sesi sebelumnya) | +0,95 | 5% | +0,24 |
+| Indeks dolar | +0,06% dari penutupan sebelumnya (106,46) | +0,15 | 5% | +0,04 |
 | Tren Nasdaq 5 sesi | +0,81% dalam 5 sesi; 9,5% di bawah puncak 52 minggu | +0,54 | 5% | +0,14 |
 
 ## Level hari ini
 Pivot 25.026; resistensi 25.172 / 25.253; support 24.944 / 24.798.
-Perkiraan pembukaan dari futures: 25.121 (+0,12%).
+Perkiraan pembukaan dari futures: 25.123 (+0,13%).
 Rentang wajar 1σ (VXN): 24.758 sampai 25.423.
 
 ## Berita paling berdampak
