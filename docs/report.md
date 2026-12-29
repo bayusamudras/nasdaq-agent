@@ -1,23 +1,23 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-29T11:30:28+07:00 · sesi Selasa 29 Des (pra-buka)_
+_Diperbarui 2026-12-29T11:31:28+07:00 · sesi Selasa 29 Des (pra-buka)_
 
-Peluang indeks naik **42%**, turun **58%** (skor −2,9 dari ±10, keyakinan 68%, 57% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **43%**, turun **57%** (skor −2,7 dari ±10, keyakinan 67%, 57% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
-- **Berita berbobot** (−2,26): Skor rata-rata −1,81 dari 32 kejadian bernilai; 18% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Berita berbobot** (−2,00): Skor rata-rata −1,59 dari 27 kejadian bernilai; 22% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
 - **Semikonduktor (SOX)** (+0,42): +0,84% dari penutupan sebelumnya (9.825,07). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
 - **Yield obligasi 10 tahun** (−0,35): 5,036% (+0,8 bp dari sesi sebelumnya). Yield naik atau berada di level tinggi, sehingga nilai kini laba teknologi tertekan.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −1,81 dari 32 kejadian bernilai; 18% bobot bullish | −1,51 | 30% | −2,26 |
-| Futures Nasdaq-100 | +0,05% dari penutupan sebelumnya (28.200,00) | +0,10 | 20% | +0,10 |
-| Futures S&P 500 | −0,01% dari penutupan sebelumnya (7.479,25) | −0,02 | 5% | −0,01 |
+| Berita berbobot | skor rata-rata −1,59 dari 27 kejadian bernilai; 22% bobot bullish | −1,33 | 30% | −2,00 |
+| Futures Nasdaq-100 | +0,05% dari penutupan sebelumnya (28.200,25) | +0,10 | 20% | +0,10 |
+| Futures S&P 500 | −0,01% dari penutupan sebelumnya (7.479,50) | −0,02 | 5% | −0,01 |
 | Semikonduktor (SOX) | +0,84% dari penutupan sebelumnya (9.825,07) | +0,84 | 10% | +0,42 |
 | Yield obligasi 10 tahun | 5,036% (+0,8 bp dari sesi sebelumnya) | −0,70 | 10% | −0,35 |
 | VIX (volatilitas) | 15,43 (+4,1% dari sesi sebelumnya); VXN (Nasdaq-100) 21,02 | +0,50 | 10% | +0,25 |
-| Minyak Brent | $89,08 (−1,19% dari sesi sebelumnya) | +0,59 | 5% | +0,15 |
+| Minyak Brent | $89,07 (−1,20% dari sesi sebelumnya) | +0,60 | 5% | +0,15 |
 | Indeks dolar | +0,04% dari penutupan sebelumnya (106,44) | +0,10 | 5% | +0,03 |
 | Tren Nasdaq 5 sesi | +0,81% dalam 5 sesi; 9,5% di bawah puncak 52 minggu | +0,54 | 5% | +0,14 |
 
@@ -28,7 +28,6 @@ Rentang wajar 1σ (VXN): 24.758 sampai 25.423.
 
 ## Berita paling berdampak
 - **+2,4** How Apple Beat Its Rivals During a Turbulent Year in Tech (WSJ). Laba dan panduan di atas perkiraan menaikkan estimasi laba dan sering memicu pembelian institusi. Dampak ke indeks besar bila emitennya mega-cap.
-- **−2,3** Stocks Retreat on China Chip Curbs and Cuba Airstrike (Nasdaq). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,7** Trump to Let China Chip Curbs Become Law, Testing Trade Truce (Bloomberg.com). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,7** Japanese Bond Yields Rise As Stocks And US Yields Climb (Finimize). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
 - **−1,6** China warns US against advancing chip export control bill (Howl.Link). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
@@ -39,6 +38,7 @@ Rentang wajar 1σ (VXN): 24.758 sampai 25.423.
 - **−1,3** How China can hit back at US over new AI chip curbs (The Business Times). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,2** Dow Jones Futures: Trump's Cuba Airstrikes Spark Stock Market Losses (Investor's Business Daily). Eskalasi militer mendorong harga minyak dan memicu lari ke aset aman, sehingga saham bervaluasi tinggi tertekan.
 - **+1,2** Trump Calls the Fed His Worst Enemy, Demands Rate Cuts (Cointribune). Peluang pelonggaran menurunkan biaya modal dan menopang valuasi saham growth.
+- **−1,1** WTI climbs to near $80.50 on Strait of Hormuz strikes, stalled US-Iran talks (FXStreet). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
 
 ## Kalender risiko
 - 2027-01-27: Laporan laba Microsoft (MSFT) (tinggi)
