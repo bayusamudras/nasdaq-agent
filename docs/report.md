@@ -1,35 +1,35 @@
 # Bias Nasdaq: BEARISH
-_Diperbarui 2026-12-30T01:51:56+07:00 · sesi Selasa 29 Des (berjalan)_
+_Diperbarui 2026-12-30T01:52:56+07:00 · sesi Selasa 29 Des (berjalan)_
 
 Peluang indeks naik **30%**, turun **70%** (skor −6,4 dari ±10, keyakinan 80%, 80% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
-- **Berita berbobot** (−1,86): Skor rata-rata −1,49 dari 39 kejadian bernilai; 26% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Futures Nasdaq-100** (−1,18): −0,59% dari penutupan sebelumnya (28.019,75). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
-- **Semikonduktor (SOX)** (−0,94): −1,88% dari penutupan sebelumnya (9.640,50). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
-- **Yield obligasi 10 tahun** (−0,55): 5,060% (+2,4 bp dari sesi sebelumnya). Yield naik atau berada di level tinggi, sehingga nilai kini laba teknologi tertekan.
-- **Minyak Brent** (+0,38): $87,11 (−3,37% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
+- **Berita berbobot** (−1,80): Skor rata-rata −1,43 dari 40 kejadian bernilai; 28% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Futures Nasdaq-100** (−1,26): −0,63% dari penutupan sebelumnya (28.006,00). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
+- **Semikonduktor (SOX)** (−0,91): −1,82% dari penutupan sebelumnya (9.646,51). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
+- **Yield obligasi 10 tahun** (−0,53): 5,058% (+2,2 bp dari sesi sebelumnya). Yield naik atau berada di level tinggi, sehingga nilai kini laba teknologi tertekan.
+- **Minyak Brent** (+0,38): $87,18 (−3,29% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −1,49 dari 39 kejadian bernilai; 26% bobot bullish | −1,24 | 30% | −1,86 |
-| Futures Nasdaq-100 | −0,59% dari penutupan sebelumnya (28.019,75) | −1,18 | 20% | −1,18 |
-| Futures S&P 500 | −0,50% dari penutupan sebelumnya (7.442,50) | −1,25 | 5% | −0,31 |
-| Semikonduktor (SOX) | −1,88% dari penutupan sebelumnya (9.640,50) | −1,88 | 10% | −0,94 |
-| Yield obligasi 10 tahun | 5,060% (+2,4 bp dari sesi sebelumnya) | −1,10 | 10% | −0,55 |
+| Berita berbobot | skor rata-rata −1,43 dari 40 kejadian bernilai; 28% bobot bullish | −1,20 | 30% | −1,80 |
+| Futures Nasdaq-100 | −0,63% dari penutupan sebelumnya (28.006,00) | −1,26 | 20% | −1,26 |
+| Futures S&P 500 | −0,54% dari penutupan sebelumnya (7.439,50) | −1,35 | 5% | −0,34 |
+| Semikonduktor (SOX) | −1,82% dari penutupan sebelumnya (9.646,51) | −1,82 | 10% | −0,91 |
+| Yield obligasi 10 tahun | 5,058% (+2,2 bp dari sesi sebelumnya) | −1,05 | 10% | −0,53 |
 | VIX (volatilitas) | 16,04 (+4,0% dari sesi sebelumnya); VXN (Nasdaq-100) 21,72 | +0,50 | 10% | +0,25 |
-| Minyak Brent | $87,11 (−3,37% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
+| Minyak Brent | $87,18 (−3,29% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
 | Indeks dolar | +0,35% dari penutupan sebelumnya (106,78) | +0,87 | 5% | +0,22 |
-| Tren Nasdaq 5 sesi | −0,39% dalam 5 sesi; 10,1% di bawah puncak 52 minggu | −0,76 | 5% | −0,19 |
+| Tren Nasdaq 5 sesi | −0,35% dalam 5 sesi; 10,1% di bawah puncak 52 minggu | −0,73 | 5% | −0,18 |
 
 ## Level hari ini
 Pivot 25.026; resistensi 25.172 / 25.253; support 24.944 / 24.798.
-Perkiraan pembukaan dari futures: 24.943 (−0,59%).
+Perkiraan pembukaan dari futures: 24.933 (−0,63%).
 Rentang wajar 1σ (VXN): 24.747 sampai 25.434.
 
 ## Berita paling berdampak
-- **−1,8** Treasury and European Bond Yields Climb Due to Geopolitical Concerns (WSJ). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
+- **−1,7** Treasury and European Bond Yields Climb Due to Geopolitical Concerns (WSJ). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
 - **−1,7** Opinion: Expect “a Trillion and a Half of Capex Spending Next Year.” Nvidia’s Bears Are Fighting the Budget (TIKR.com). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
 - **−1,7** Stocks Fall as Chipmakers Slide and Bond Yields Climb (Nasdaq). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
 - **−1,7** Burry Says AI Bubble Is Busted, Capex Peaks in 1 Year (shattered.io). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
