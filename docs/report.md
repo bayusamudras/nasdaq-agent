@@ -1,24 +1,24 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-29T16:34:30+07:00 · sesi Selasa 29 Des (pra-buka)_
+_Diperbarui 2026-12-29T16:35:30+07:00 · sesi Selasa 29 Des (pra-buka)_
 
 Peluang indeks naik **35%**, turun **65%** (skor −4,8 dari ±10, keyakinan 73%, 57% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
-- **Berita berbobot** (−2,34): Skor rata-rata −1,87 dari 34 kejadian bernilai; 14% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Berita berbobot** (−2,37): Skor rata-rata −1,90 dari 35 kejadian bernilai; 13% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
 - **Semikonduktor (SOX)** (+0,42): +0,84% dari penutupan sebelumnya (9.825,07). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
 - **Yield obligasi 10 tahun** (−0,35): 5,036% (+0,8 bp dari sesi sebelumnya). Yield naik atau berada di level tinggi, sehingga nilai kini laba teknologi tertekan.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −1,87 dari 34 kejadian bernilai; 14% bobot bullish | −1,56 | 30% | −2,34 |
-| Futures Nasdaq-100 | −0,12% dari penutupan sebelumnya (28.152,25) | −0,24 | 20% | −0,24 |
-| Futures S&P 500 | −0,07% dari penutupan sebelumnya (7.475,25) | −0,18 | 5% | −0,04 |
+| Berita berbobot | skor rata-rata −1,90 dari 35 kejadian bernilai; 13% bobot bullish | −1,58 | 30% | −2,37 |
+| Futures Nasdaq-100 | −0,12% dari penutupan sebelumnya (28.151,25) | −0,24 | 20% | −0,24 |
+| Futures S&P 500 | −0,07% dari penutupan sebelumnya (7.474,75) | −0,18 | 5% | −0,04 |
 | Semikonduktor (SOX) | +0,84% dari penutupan sebelumnya (9.825,07) | +0,84 | 10% | +0,42 |
 | Yield obligasi 10 tahun | 5,036% (+0,8 bp dari sesi sebelumnya) | −0,70 | 10% | −0,35 |
 | VIX (volatilitas) | 15,79 (+2,3% dari sesi sebelumnya); VXN (Nasdaq-100) 21,02 | +0,50 | 10% | +0,25 |
 | Minyak Brent | $88,83 (−1,46% dari sesi sebelumnya) | +0,73 | 5% | +0,18 |
-| Indeks dolar | −0,06% dari penutupan sebelumnya (106,34) | −0,15 | 5% | −0,04 |
+| Indeks dolar | −0,07% dari penutupan sebelumnya (106,32) | −0,18 | 5% | −0,04 |
 | Tren Nasdaq 5 sesi | +0,81% dalam 5 sesi; 9,5% di bawah puncak 52 minggu | +0,54 | 5% | +0,14 |
 
 ## Level hari ini
@@ -36,9 +36,9 @@ Rentang wajar 1σ (VXN): 24.758 sampai 25.423.
 - **−1,2** Congress Passes AI Chip Export Controls Bill, Sending It to Trump (immigration-analytics.com). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,2** Oil prices rise as Hormuz risks, US strikes on Cuba stoke supply concerns (Anadolu Ajansı). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
 - **−1,2** Trump to Let China Chip Curbs Become Law, Testing Trade Truce (Bloomberg.com). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
+- **−1,2** Japanese Bond Yields Rise As Stocks And US Yields Climb (Finimize). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
 - **−1,1** China warns US against advancing chip export control bill (Howl.Link). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,1** Michael Burry says AI bubble is busted, questions Nvidia's reliance on Jensen Huang (NVDA) (Seeking Alpha). Kekhawatiran valuasi membuat investor lebih cepat menjual saat ada kabar buruk dan menahan pembelian saat kabar baik.
-- **−1,1** Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes. (MarketWatch). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 
 ## Kalender risiko
 - 2027-01-27: Laporan laba Microsoft (MSFT) (tinggi)
