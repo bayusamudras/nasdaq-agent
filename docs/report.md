@@ -1,34 +1,34 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-30T03:04:33+07:00 · sesi Selasa 29 Des (berjalan)_
+_Diperbarui 2026-12-30T03:05:33+07:00 · sesi Selasa 29 Des (berjalan)_
 
 Peluang indeks naik **46%**, turun **54%** (skor −2,0 dari ±10, keyakinan 76%, 80% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 **Catatan:** Bias bearish kuat, tetapi struktur harga NQ berbalik: Harga tertolak di bearish FVG 28,137–28,203. Liquidity sweep di bawah 27,989 lalu ditolak (1 jam lalu). Skor dipangkas dari -7.0 menjadi -2.0.
 
 ## Alasan utama
-- **Berita berbobot** (−1,89): Skor rata-rata −1,51 dari 37 kejadian bernilai; 24% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Futures Nasdaq-100** (−1,30): −0,65% dari penutupan sebelumnya (28.001,00). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
-- **Semikonduktor (SOX)** (−1,00): −2,00% dari penutupan sebelumnya (9.629,00). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
-- **Yield obligasi 10 tahun** (−0,62): 5,066% (+3,0 bp dari sesi sebelumnya). Yield naik atau berada di level tinggi, sehingga nilai kini laba teknologi tertekan.
+- **Berita berbobot** (−1,91): Skor rata-rata −1,53 dari 38 kejadian bernilai; 24% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Futures Nasdaq-100** (−1,28): −0,64% dari penutupan sebelumnya (28.003,00). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
+- **Semikonduktor (SOX)** (−0,99): −1,99% dari penutupan sebelumnya (9.629,17). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
+- **Yield obligasi 10 tahun** (−0,60): 5,064% (+2,8 bp dari sesi sebelumnya). Yield naik atau berada di level tinggi, sehingga nilai kini laba teknologi tertekan.
 - **Minyak Brent** (+0,38): $87,10 (−3,38% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −1,51 dari 37 kejadian bernilai; 24% bobot bullish | −1,26 | 30% | −1,89 |
-| Futures Nasdaq-100 | −0,65% dari penutupan sebelumnya (28.001,00) | −1,30 | 20% | −1,30 |
-| Futures S&P 500 | −0,40% dari penutupan sebelumnya (7.450,50) | −1,00 | 5% | −0,25 |
-| Semikonduktor (SOX) | −2,00% dari penutupan sebelumnya (9.629,00) | −2,00 | 10% | −1,00 |
-| Yield obligasi 10 tahun | 5,066% (+3,0 bp dari sesi sebelumnya) | −1,25 | 10% | −0,62 |
-| VIX (volatilitas) | 15,63 (+1,3% dari sesi sebelumnya); VXN (Nasdaq-100) 21,54 | +0,50 | 10% | +0,25 |
+| Berita berbobot | skor rata-rata −1,53 dari 38 kejadian bernilai; 24% bobot bullish | −1,27 | 30% | −1,91 |
+| Futures Nasdaq-100 | −0,64% dari penutupan sebelumnya (28.003,00) | −1,28 | 20% | −1,28 |
+| Futures S&P 500 | −0,39% dari penutupan sebelumnya (7.451,00) | −0,97 | 5% | −0,24 |
+| Semikonduktor (SOX) | −1,99% dari penutupan sebelumnya (9.629,17) | −1,99 | 10% | −0,99 |
+| Yield obligasi 10 tahun | 5,064% (+2,8 bp dari sesi sebelumnya) | −1,20 | 10% | −0,60 |
+| VIX (volatilitas) | 15,63 (+1,3% dari sesi sebelumnya); VXN (Nasdaq-100) 21,29 | +0,50 | 10% | +0,25 |
 | Minyak Brent | $87,10 (−3,38% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
 | Indeks dolar | +0,38% dari penutupan sebelumnya (106,80) | +0,95 | 5% | +0,24 |
 | Tren Nasdaq 5 sesi | −0,41% dalam 5 sesi; 10,1% di bawah puncak 52 minggu | −0,77 | 5% | −0,19 |
 
 ## Level hari ini
 Pivot 25.026; resistensi 25.172 / 25.253; support 24.944 / 24.798.
-Perkiraan pembukaan dari futures: 24.928 (−0,65%).
-Rentang wajar 1σ (VXN): 24.750 sampai 25.431.
+Perkiraan pembukaan dari futures: 24.930 (−0,64%).
+Rentang wajar 1σ (VXN): 24.754 sampai 25.427.
 
 ## Berita paling berdampak
 - **−1,9** U.S. Stocks Slip as Treasury Yields Climb (WSJ). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
@@ -41,7 +41,7 @@ Rentang wajar 1σ (VXN): 24.750 sampai 25.431.
 - **−1,2** US Treasury Yields Climb As Investors Weigh Rate Outlook (Finimize). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
 - **−1,1** Chip stocks stumble, but semiconductor ETFs deliver up to 41% returns (The Financial Express). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,0** 10-year Treasury yield tops 5% for first time since 2001 | CoinDesk Videos (CoinDesk). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
-- **−1,0** Mortgage Rates May Edge Up as 10-Year Treasury Yield Rises | Today, December 29, 2026 (The Mortgage Reports). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
+- **−0,9** Mortgage Rates May Edge Up as 10-Year Treasury Yield Rises | Today, December 29, 2026 (The Mortgage Reports). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
 - **−0,8** Trump Refuses to Sign China AI Chip Export Restrictions Bill, Warns of Damage to US-China Relations (Tekedia). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 
 ## Kalender risiko
