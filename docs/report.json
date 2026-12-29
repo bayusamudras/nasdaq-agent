@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated_at": "2026-12-29T17:02:39+07:00",
+ "generated_at": "2026-12-29T17:07:06+07:00",
  "session": {
   "date": "2026-12-29",
   "phase": "pra-buka",
@@ -9,9 +9,9 @@
  },
  "verdict": {
   "bias": "NETRAL",
-  "score10": 0.11,
-  "p_up": 0.544,
-  "p_down": 0.456,
+  "score10": 0.14,
+  "p_up": 0.545,
+  "p_down": 0.455,
   "confidence_pct": 56,
   "agreement_pct": 46,
   "factors_available": 9,
@@ -20,15 +20,15 @@
   "breaker": {
    "active": false
   },
-  "base_score": 0.11,
+  "base_score": 0.14,
   "fed_overlay": 0.0,
-  "pre_gate_score": 0.11,
+  "pre_gate_score": 0.14,
   "gates": [
    {
     "key": "validator",
     "name": "Validator makro (yield dan dolar)",
     "active": false,
-    "detail": "Yield 10 tahun +0,16%, DXY +0,01%",
+    "detail": "Yield 10 tahun +0,16%, DXY +0,04%",
     "effect": null
    },
    {
@@ -73,13 +73,13 @@
    "key": "es_fut",
    "name": "Futures S&P 500",
    "weight": 5,
-   "signal": -0.3,
-   "detail": "−0,12% dari penutupan sebelumnya (7.471,25)",
+   "signal": -0.33,
+   "detail": "−0,13% dari penutupan sebelumnya (7.470,75)",
    "what": "Pembanding luas. Jika S&P ikut turun, tekanan bukan hanya di teknologi.",
    "why_bear": "S&P 500 ikut melemah, jadi tekanan meluas melampaui teknologi.",
    "why_bull": "S&P 500 ikut menguat, jadi kenaikan didukung pasar yang lebih luas.",
    "note": null,
-   "contribution": -0.07
+   "contribution": -0.08
   },
   {
    "key": "sox",
@@ -121,25 +121,25 @@
    "key": "oil",
    "name": "Minyak Brent",
    "weight": 5,
-   "signal": 0.69,
-   "detail": "$88,91 (−1,38% dari sesi sebelumnya)",
+   "signal": 0.75,
+   "detail": "$88,80 (−1,50% dari sesi sebelumnya)",
    "what": "Minyak mahal menaikkan inflasi dan menahan Fed melonggarkan. Minyak turun meredakan tekanan itu.",
    "why_bear": "Minyak tinggi atau naik, memperbesar tekanan inflasi dan suku bunga.",
    "why_bull": "Minyak turun, meredakan tekanan inflasi dan suku bunga.",
    "note": null,
-   "contribution": 0.17
+   "contribution": 0.19
   },
   {
    "key": "dxy",
    "name": "Indeks dolar",
    "weight": 5,
-   "signal": 0.02,
-   "detail": "+0,01% dari penutupan sebelumnya (106,41)",
+   "signal": 0.1,
+   "detail": "+0,04% dari penutupan sebelumnya (106,44)",
    "what": "Dolar kuat mengetatkan kondisi keuangan global dan menekan laba perusahaan multinasional.",
    "why_bear": "Dolar menguat, mengetatkan kondisi keuangan dan menekan laba multinasional.",
    "why_bull": "Dolar melemah, melonggarkan kondisi keuangan global.",
    "note": null,
-   "contribution": 0.01
+   "contribution": 0.03
   },
   {
    "key": "trend",
@@ -256,7 +256,7 @@
     "when": "now",
     "sev": "waspada",
     "cat": "Struktur harga",
-    "title": "Liquidity sweep di atas 28,258 lalu ditolak (3 jam lalu).",
+    "title": "Liquidity sweep di atas 28,258 lalu ditolak (4 jam lalu).",
     "text": "Sweep dan penolakan FVG sering mendahului pembalikan.",
     "action": null
    },
@@ -296,7 +296,7 @@
     "when": "next",
     "sev": "info",
     "cat": "Sesi",
-    "title": "Bursa AS buka 21:30 WIB (dalam 4.5 jam)",
+    "title": "Bursa AS buka 21:30 WIB (dalam 4.4 jam)",
     "text": "Pembukaan membawa lonjakan volume dan arah awal sesi.",
     "action": null
    }
@@ -309,7 +309,7 @@
     "key": "dxy",
     "tone": "neutral",
     "label": "DXY netral",
-    "text": "Dolar +0.01%, tidak memberi arah."
+    "text": "Dolar +0.04%, tidak memberi arah."
    },
    {
     "key": "us10y",
@@ -327,7 +327,7 @@
     "key": "esnq",
     "tone": "neutral",
     "label": "ES dan NQ selaras",
-    "text": "NQ -0.23% vs ES -0.12%."
+    "text": "NQ -0.23% vs ES -0.13%."
    }
   ],
   "matrix": [
@@ -340,7 +340,7 @@
    },
    {
     "pair": "NQ vs DXY",
-    "corr": -0.44,
+    "corr": -0.45,
     "expected": "negatif",
     "n": 48,
     "state": "normal"
@@ -360,7 +360,7 @@
   "sweep_high": {
    "level": 28258.5,
    "high": 28262.25,
-   "bars_ago": 3
+   "bars_ago": 4
   },
   "sweep_low": null,
   "bear_fvg": null,
@@ -368,7 +368,7 @@
   "bearish": true,
   "bullish": false,
   "notes": [
-   "Liquidity sweep di atas 28,258 lalu ditolak (3 jam lalu)."
+   "Liquidity sweep di atas 28,258 lalu ditolak (4 jam lalu)."
   ]
  },
  "fed_radar": {
@@ -678,11 +678,11 @@
   "note": "Perkiraan dari open interest dan IV opsi QQQ (Yahoo), dipetakan ke NQ dengan rasio harga. Bukan data posisi dealer sebenarnya."
  },
  "volume": {
-  "z": -0.5,
-  "last_volume": 8469,
-  "avg_volume": 17062,
+  "z": -1.03,
+  "last_volume": 83,
+  "avg_volume": 15750,
   "spike": false,
-  "direction": "turun",
+  "direction": "naik",
   "note": "Volume normal, tidak ada jejak blok besar yang menonjol.",
   "caveat": "Data dark pool/blok asli berbayar. Ini proksi dari volume futures."
  },
@@ -692,15 +692,15 @@
   "val": 27895.2,
   "range_low": 27648.0,
   "range_high": 28389.5,
-  "bars": 58
+  "bars": 59
  },
  "smc": {
   "gaps": [
    {
     "kind": "bearish",
     "top": 28203.0,
-    "bottom": 28119.0,
-    "bars_ago": 0
+    "bottom": 28122.5,
+    "bars_ago": 1
    }
   ],
   "range_high": 28389.5,
@@ -912,121 +912,121 @@
    "sent": true
   }
  ],
- "fetched_at": "2026-12-29T17:02:39+07:00",
+ "fetched_at": "2026-12-29T17:07:06+07:00",
  "feeds": {
   "nasdaq": {
    "ok": true,
-   "at": "2026-12-29T17:06:59+07:00",
+   "at": "2026-12-29T17:11:38+07:00",
    "err": null
   },
   "nq_fut": {
    "ok": true,
-   "at": "2026-12-29T17:06:59+07:00",
+   "at": "2026-12-29T17:11:38+07:00",
    "err": null
   },
   "es_fut": {
    "ok": true,
-   "at": "2026-12-29T17:06:59+07:00",
+   "at": "2026-12-29T17:11:38+07:00",
    "err": null
   },
   "sox": {
    "ok": true,
-   "at": "2026-12-29T17:06:59+07:00",
+   "at": "2026-12-29T17:11:38+07:00",
    "err": null
   },
   "vix": {
    "ok": true,
-   "at": "2026-12-29T17:06:59+07:00",
+   "at": "2026-12-29T17:11:38+07:00",
    "err": null
   },
   "vxn": {
    "ok": true,
-   "at": "2026-12-29T17:06:59+07:00",
+   "at": "2026-12-29T17:11:38+07:00",
    "err": null
   },
   "yield10": {
    "ok": true,
-   "at": "2026-12-29T17:07:00+07:00",
+   "at": "2026-12-29T17:11:38+07:00",
    "err": null
   },
   "brent": {
    "ok": true,
-   "at": "2026-12-29T17:07:00+07:00",
+   "at": "2026-12-29T17:11:38+07:00",
    "err": null
   },
   "dxy": {
    "ok": true,
-   "at": "2026-12-29T17:07:00+07:00",
+   "at": "2026-12-29T17:11:38+07:00",
    "err": null
   },
   "nvda": {
    "ok": true,
-   "at": "2026-12-29T17:07:00+07:00",
+   "at": "2026-12-29T17:11:39+07:00",
    "err": null
   },
   "irx": {
    "ok": true,
-   "at": "2026-12-29T17:07:00+07:00",
+   "at": "2026-12-29T17:11:39+07:00",
    "err": null
   },
   "fvx": {
    "ok": true,
-   "at": "2026-12-29T17:07:00+07:00",
+   "at": "2026-12-29T17:11:39+07:00",
    "err": null
   },
   "vix3m": {
    "ok": true,
-   "at": "2026-12-29T17:07:00+07:00",
+   "at": "2026-12-29T17:11:39+07:00",
    "err": null
   },
   "vix9d": {
    "ok": true,
-   "at": "2026-12-29T17:07:00+07:00",
+   "at": "2026-12-29T17:11:39+07:00",
    "err": null
   },
   "skew": {
    "ok": true,
-   "at": "2026-12-29T17:07:00+07:00",
+   "at": "2026-12-29T17:11:39+07:00",
    "err": null
   },
   "qqqe": {
    "ok": true,
-   "at": "2026-12-29T17:07:00+07:00",
+   "at": "2026-12-29T17:11:39+07:00",
    "err": null
   },
   "soxx": {
    "ok": true,
-   "at": "2026-12-29T17:07:00+07:00",
+   "at": "2026-12-29T17:11:39+07:00",
    "err": null
   },
   "qqq_y": {
    "ok": true,
-   "at": "2026-12-29T17:07:00+07:00",
+   "at": "2026-12-29T17:11:39+07:00",
    "err": null
   },
   "nq_hourly": {
    "ok": true,
-   "at": "2026-12-29T17:07:00+07:00",
+   "at": "2026-12-29T17:11:39+07:00",
    "err": null
   },
   "alpaca": {
    "ok": true,
-   "at": "2026-12-29T17:07:01+07:00",
+   "at": "2026-12-29T17:11:40+07:00",
    "err": null
   },
   "fred": {
    "ok": true,
-   "at": "2026-12-29T17:07:03+07:00",
+   "at": "2026-12-29T17:11:42+07:00",
    "err": null
   },
   "mag7_earnings": {
    "ok": true,
-   "at": "2026-12-29T17:07:03+07:00",
+   "at": "2026-12-29T17:11:42+07:00",
    "err": null
   },
   "options": {
    "ok": true,
-   "at": "2026-12-29T17:07:04+07:00",
+   "at": "2026-12-29T17:11:43+07:00",
    "err": null
   }
  },
@@ -1052,26 +1052,26 @@
   "ref": 28119.0,
   "ref_name": "NQ=F (MNQH2027)",
   "sigma_pct": 1.32,
-  "p_up": 0.544,
+  "p_up": 0.545,
   "news_pts": 0.0,
-  "total_pts": 3.3,
+  "total_pts": 4.2,
   "horizons": [
    {
     "label": "Sisa sesi / 1 hari",
-    "exp_pts": 3.3,
+    "exp_pts": 4.2,
     "exp_pct": 0.01,
-    "target": 28122.3,
-    "low": 27751.1,
-    "high": 28493.4,
+    "target": 28123.2,
+    "low": 27752.0,
+    "high": 28494.3,
     "sigma_pct": 1.32
    },
    {
     "label": "5 sesi ke depan",
-    "exp_pts": 6.5,
-    "exp_pct": 0.02,
-    "target": 28125.5,
-    "low": 27295.6,
-    "high": 28955.5,
+    "exp_pts": 8.3,
+    "exp_pct": 0.03,
+    "target": 28127.3,
+    "low": 27297.4,
+    "high": 28957.3,
     "sigma_pct": 2.95
    }
   ],
@@ -1104,7 +1104,7 @@
    "confirmed": true,
    "mag7": true,
    "why": "Microsoft termasuk 7 saham yang memegang lebih dari 40% bobot Nasdaq-100. Selama pekan laporan, hasil perusahaan lebih menggerakkan indeks daripada data makro, sehingga bobot berita makro dikurangi 50%.",
-   "hours_until": 707.0
+   "hours_until": 706.9
   },
   {
    "date": "2027-01-27",
@@ -1115,7 +1115,7 @@
    "confirmed": true,
    "mag7": true,
    "why": "Meta termasuk 7 saham yang memegang lebih dari 40% bobot Nasdaq-100. Selama pekan laporan, hasil perusahaan lebih menggerakkan indeks daripada data makro, sehingga bobot berita makro dikurangi 50%.",
-   "hours_until": 707.0
+   "hours_until": 706.9
   },
   {
    "date": "2027-01-27",
@@ -1126,7 +1126,7 @@
    "confirmed": true,
    "mag7": true,
    "why": "Tesla termasuk 7 saham yang memegang lebih dari 40% bobot Nasdaq-100. Selama pekan laporan, hasil perusahaan lebih menggerakkan indeks daripada data makro, sehingga bobot berita makro dikurangi 50%.",
-   "hours_until": 707.0
+   "hours_until": 706.9
   },
   {
    "date": "2027-01-28",
@@ -1137,7 +1137,7 @@
    "confirmed": true,
    "mag7": true,
    "why": "Apple termasuk 7 saham yang memegang lebih dari 40% bobot Nasdaq-100. Selama pekan laporan, hasil perusahaan lebih menggerakkan indeks daripada data makro, sehingga bobot berita makro dikurangi 50%.",
-   "hours_until": 731.0
+   "hours_until": 730.9
   },
   {
    "date": "2027-02-03",
@@ -1148,7 +1148,7 @@
    "confirmed": true,
    "mag7": true,
    "why": "Alphabet termasuk 7 saham yang memegang lebih dari 40% bobot Nasdaq-100. Selama pekan laporan, hasil perusahaan lebih menggerakkan indeks daripada data makro, sehingga bobot berita makro dikurangi 50%.",
-   "hours_until": 875.0
+   "hours_until": 874.9
   },
   {
    "date": "2027-02-04",
@@ -1159,7 +1159,7 @@
    "confirmed": true,
    "mag7": true,
    "why": "Amazon termasuk 7 saham yang memegang lebih dari 40% bobot Nasdaq-100. Selama pekan laporan, hasil perusahaan lebih menggerakkan indeks daripada data makro, sehingga bobot berita makro dikurangi 50%.",
-   "hours_until": 899.0
+   "hours_until": 898.9
   },
   {
    "date": "2027-02-24",
@@ -1170,7 +1170,7 @@
    "confirmed": true,
    "mag7": true,
    "why": "Nvidia termasuk 7 saham yang memegang lebih dari 40% bobot Nasdaq-100. Selama pekan laporan, hasil perusahaan lebih menggerakkan indeks daripada data makro, sehingga bobot berita makro dikurangi 50%.",
-   "hours_until": 1379.0
+   "hours_until": 1378.9
   }
  ],
  "track_record": {
@@ -1263,7 +1263,7 @@
   "pending": {
    "date": "2026-12-29",
    "bias": "NETRAL",
-   "p_up": 0.544
+   "p_up": 0.545
   },
   "metrics": {
    "n_trades": 34,
@@ -1608,7 +1608,7 @@
      "brier_naive": 0.2498
     }
    ],
-   "updated_at": "2026-12-29T17:02+07:00"
+   "updated_at": "2026-12-29T17:07+07:00"
   }
  },
  "market": {
@@ -1871,9 +1871,9 @@
    "expiry": "2027-03-19"
   },
   "es_fut": {
-   "last": 7471.25,
+   "last": 7470.75,
    "prev": 7480.25,
-   "change_pct": -0.12,
+   "change_pct": -0.13,
    "change5_pct": 0.76
   },
   "sox": {
@@ -1903,16 +1903,16 @@
    "change5_bps": 5.7
   },
   "brent": {
-   "last": 88.91,
+   "last": 88.8,
    "prev": 90.15,
-   "change_pct": -1.38,
-   "change5_pct": -1.88
+   "change_pct": -1.5,
+   "change5_pct": -2.0
   },
   "dxy": {
-   "last": 106.414,
+   "last": 106.439,
    "prev": 106.4,
-   "change_pct": 0.01,
-   "change5_pct": 0.24
+   "change_pct": 0.04,
+   "change5_pct": 0.26
   },
   "nvda": {
    "last": 141.85,
