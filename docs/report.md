@@ -1,24 +1,24 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-29T15:10:47+07:00 · sesi Selasa 29 Des (pra-buka)_
+_Diperbarui 2026-12-29T15:11:47+07:00 · sesi Selasa 29 Des (pra-buka)_
 
-Peluang indeks naik **43%**, turun **57%** (skor −2,7 dari ±10, keyakinan 62%, 44% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **40%**, turun **60%** (skor −3,7 dari ±10, keyakinan 64%, 44% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
-- **Berita berbobot** (−2,44): Skor rata-rata −1,96 dari 34 kejadian bernilai; 12% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Berita berbobot** (−2,40): Skor rata-rata −1,92 dari 34 kejadian bernilai; 12% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
 - **Semikonduktor (SOX)** (+0,42): +0,84% dari penutupan sebelumnya (9.825,07). Indeks semikonduktor naik, dan sektor ini berbobot besar di Nasdaq.
 - **Yield obligasi 10 tahun** (−0,35): 5,036% (+0,8 bp dari sesi sebelumnya). Yield naik atau berada di level tinggi, sehingga nilai kini laba teknologi tertekan.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −1,96 dari 34 kejadian bernilai; 12% bobot bullish | −1,63 | 30% | −2,44 |
-| Futures Nasdaq-100 | +0,13% dari penutupan sebelumnya (28.220,00) | +0,26 | 20% | +0,26 |
-| Futures S&P 500 | +0,01% dari penutupan sebelumnya (7.481,25) | +0,02 | 5% | +0,01 |
+| Berita berbobot | skor rata-rata −1,92 dari 34 kejadian bernilai; 12% bobot bullish | −1,60 | 30% | −2,40 |
+| Futures Nasdaq-100 | +0,13% dari penutupan sebelumnya (28.221,75) | +0,26 | 20% | +0,26 |
+| Futures S&P 500 | +0,02% dari penutupan sebelumnya (7.482,00) | +0,05 | 5% | +0,01 |
 | Semikonduktor (SOX) | +0,84% dari penutupan sebelumnya (9.825,07) | +0,84 | 10% | +0,42 |
 | Yield obligasi 10 tahun | 5,036% (+0,8 bp dari sesi sebelumnya) | −0,70 | 10% | −0,35 |
 | VIX (volatilitas) | 15,43 (+4,1% dari sesi sebelumnya); VXN (Nasdaq-100) 21,02 | +0,50 | 10% | +0,25 |
-| Minyak Brent | $88,41 (−1,93% dari sesi sebelumnya) | +0,96 | 5% | +0,24 |
-| Indeks dolar | +0,08% dari penutupan sebelumnya (106,49) | +0,20 | 5% | +0,05 |
+| Minyak Brent | $88,43 (−1,91% dari sesi sebelumnya) | +0,95 | 5% | +0,24 |
+| Indeks dolar | +0,09% dari penutupan sebelumnya (106,49) | +0,22 | 5% | +0,06 |
 | Tren Nasdaq 5 sesi | +0,81% dalam 5 sesi; 9,5% di bawah puncak 52 minggu | +0,54 | 5% | +0,14 |
 
 ## Level hari ini
@@ -38,7 +38,7 @@ Rentang wajar 1σ (VXN): 24.758 sampai 25.423.
 - **−1,1** SoftBank Group CDS Premiums Hit About 6%, Highest Since 2009, as AI-Related Debt Swells and Credit Risk Fears Intensify (BigGo Finance). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
 - **−1,0** Dow Jones Futures: Trump's Cuba Airstrikes Spark Stock Market Losses (Investor's Business Daily). Eskalasi militer mendorong harga minyak dan memicu lari ke aset aman, sehingga saham bervaluasi tinggi tertekan.
 - **+0,9** Trump Calls the Fed His Worst Enemy, Demands Rate Cuts (Cointribune). Peluang pelonggaran menurunkan biaya modal dan menopang valuasi saham growth.
-- **−0,9** Stock Market Today, Dec. 28: Stocks Slip as Tensions with Cuba and New AI Chip Export Curbs Weigh on Tech (The Motley Fool). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
+- **−0,9** NVDA: Michael Burry Says AI Bubble Has Burst (GuruFocus). Kekhawatiran valuasi membuat investor lebih cepat menjual saat ada kabar buruk dan menahan pembelian saat kabar baik.
 
 ## Kalender risiko
 - 2027-01-27: Laporan laba Microsoft (MSFT) (tinggi)
