@@ -1,35 +1,36 @@
 # Bias Nasdaq: BEARISH
-_Diperbarui 2026-12-30T00:49:28+07:00 · sesi Selasa 29 Des (berjalan)_
+_Diperbarui 2026-12-30T00:50:28+07:00 · sesi Selasa 29 Des (berjalan)_
 
-Peluang indeks naik **30%**, turun **70%** (skor −6,5 dari ±10, keyakinan 80%, 79% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **29%**, turun **71%** (skor −6,5 dari ±10, keyakinan 80%, 79% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
-- **Berita berbobot** (−1,89): Skor rata-rata −1,51 dari 38 kejadian bernilai; 26% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Futures Nasdaq-100** (−0,82): −0,41% dari penutupan sebelumnya (28.069,50). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
-- **Semikonduktor (SOX)** (−0,67): −1,33% dari penutupan sebelumnya (9.694,22). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
-- **Yield obligasi 10 tahun** (−0,53): 5,058% (+2,2 bp dari sesi sebelumnya). Yield naik atau berada di level tinggi, sehingga nilai kini laba teknologi tertekan.
-- **Minyak Brent** (+0,34): $87,67 (−2,75% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
+- **Berita berbobot** (−1,97): Skor rata-rata −1,57 dari 39 kejadian bernilai; 24% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Futures Nasdaq-100** (−0,78): −0,39% dari penutupan sebelumnya (28.074,75). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
+- **Semikonduktor (SOX)** (−0,68): −1,35% dari penutupan sebelumnya (9.692,27). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
+- **Yield obligasi 10 tahun** (−0,55): 5,060% (+2,4 bp dari sesi sebelumnya). Yield naik atau berada di level tinggi, sehingga nilai kini laba teknologi tertekan.
+- **Minyak Brent** (+0,35): $87,65 (−2,77% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −1,51 dari 38 kejadian bernilai; 26% bobot bullish | −1,26 | 30% | −1,89 |
-| Futures Nasdaq-100 | −0,41% dari penutupan sebelumnya (28.069,50) | −0,82 | 20% | −0,82 |
-| Futures S&P 500 | −0,39% dari penutupan sebelumnya (7.451,25) | −0,97 | 5% | −0,24 |
-| Semikonduktor (SOX) | −1,33% dari penutupan sebelumnya (9.694,22) | −1,33 | 10% | −0,67 |
-| Yield obligasi 10 tahun | 5,058% (+2,2 bp dari sesi sebelumnya) | −1,05 | 10% | −0,53 |
-| VIX (volatilitas) | 15,86 (+2,8% dari sesi sebelumnya); VXN (Nasdaq-100) 21,41 | +0,50 | 10% | +0,25 |
-| Minyak Brent | $87,67 (−2,75% dari sesi sebelumnya) | +1,38 | 5% | +0,34 |
+| Berita berbobot | skor rata-rata −1,57 dari 39 kejadian bernilai; 24% bobot bullish | −1,31 | 30% | −1,97 |
+| Futures Nasdaq-100 | −0,39% dari penutupan sebelumnya (28.074,75) | −0,78 | 20% | −0,78 |
+| Futures S&P 500 | −0,39% dari penutupan sebelumnya (7.451,00) | −0,97 | 5% | −0,24 |
+| Semikonduktor (SOX) | −1,35% dari penutupan sebelumnya (9.692,27) | −1,35 | 10% | −0,68 |
+| Yield obligasi 10 tahun | 5,060% (+2,4 bp dari sesi sebelumnya) | −1,10 | 10% | −0,55 |
+| VIX (volatilitas) | 15,85 (+2,7% dari sesi sebelumnya); VXN (Nasdaq-100) 21,41 | +0,50 | 10% | +0,25 |
+| Minyak Brent | $87,65 (−2,77% dari sesi sebelumnya) | +1,39 | 5% | +0,35 |
 | Indeks dolar | +0,28% dari penutupan sebelumnya (106,70) | +0,70 | 5% | +0,18 |
-| Tren Nasdaq 5 sesi | −0,14% dalam 5 sesi; 9,9% di bawah puncak 52 minggu | −0,09 | 5% | −0,02 |
+| Tren Nasdaq 5 sesi | −0,15% dalam 5 sesi; 9,9% di bawah puncak 52 minggu | −0,10 | 5% | −0,03 |
 
 ## Level hari ini
 Pivot 25.026; resistensi 25.172 / 25.253; support 24.944 / 24.798.
-Perkiraan pembukaan dari futures: 24.988 (−0,41%).
+Perkiraan pembukaan dari futures: 24.993 (−0,39%).
 Rentang wajar 1σ (VXN): 24.752 sampai 25.429.
 
 ## Berita paling berdampak
 - **−1,9** Treasury and European Bond Yields Climb Due to Geopolitical Concerns (WSJ). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
+- **−1,8** Stocks Fall as Chipmakers Slide and Bond Yields Climb (Nasdaq). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
 - **−1,8** Burry Says AI Bubble Is Busted, Capex Peaks in 1 Year (shattered.io). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
 - **−1,8** 10-year Treasury yield tops 5% for first time since 2001 (Yahoo Finance). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
 - **−1,7** Treasury yields rise, leaving 10-year yield above 5%, as investors look ahead to Fed minutes (CNBC). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
@@ -40,7 +41,6 @@ Rentang wajar 1σ (VXN): 24.752 sampai 25.429.
 - **−1,2** Bitcoin faces $45K downside risk as US Treasury yields climb (TradingView). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
 - **−1,0** Trump Refuses to Sign China AI Chip Export Restrictions Bill, Warns of Damage to US-China Relations (Tekedia). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−0,9** Sam Altman's bumpy 2026: Delayed IPO plans, lawsuits, and cash burn (The Economic Times). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
-- **−0,9** Stocks Retreat on China Chip Curbs and Cuba Airstrike (Nasdaq). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 
 ## Kalender risiko
 
