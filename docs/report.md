@@ -1,35 +1,34 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-30T21:38:44+07:00 · sesi Rabu 30 Des (berjalan)_
+_Diperbarui 2026-12-30T21:39:45+07:00 · sesi Rabu 30 Des (berjalan)_
 
 Peluang indeks naik **38%**, turun **62%** (skor −4,0 dari ±10, keyakinan 69%, 53% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
-- **Berita berbobot** (−2,42): Skor rata-rata −1,93 dari 43 kejadian bernilai; 12% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Futures Nasdaq-100** (+0,52): +0,26% dari penutupan sebelumnya (28.093,25). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
-- **Yield obligasi 10 tahun** (−0,45): 5,080% (+1,6 bp dari sesi sebelumnya). Yield naik atau berada di level tinggi, sehingga nilai kini laba teknologi tertekan.
-- **Minyak Brent** (+0,38): $85,51 (−4,32% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
+- **Berita berbobot** (−2,37): Skor rata-rata −1,90 dari 42 kejadian bernilai; 12% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Futures Nasdaq-100** (+0,48): +0,24% dari penutupan sebelumnya (28.088,75). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Yield obligasi 10 tahun** (−0,48): 5,083% (+1,9 bp dari sesi sebelumnya). Yield naik atau berada di level tinggi, sehingga nilai kini laba teknologi tertekan.
+- **Minyak Brent** (+0,38): $85,52 (−4,31% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −1,93 dari 43 kejadian bernilai; 12% bobot bullish | −1,61 | 30% | −2,42 |
-| Futures Nasdaq-100 | +0,26% dari penutupan sebelumnya (28.093,25) | +0,52 | 20% | +0,52 |
-| Futures S&P 500 | +0,01% dari penutupan sebelumnya (7.455,50) | +0,02 | 5% | +0,01 |
-| Semikonduktor (SOX) | −0,16% dari penutupan sebelumnya (9.619,70) | −0,16 | 10% | −0,08 |
-| Yield obligasi 10 tahun | 5,080% (+1,6 bp dari sesi sebelumnya) | −0,90 | 10% | −0,45 |
-| VIX (volatilitas) | 15,63 (+0,5% dari sesi sebelumnya); VXN (Nasdaq-100) 21,71 | +0,50 | 10% | +0,25 |
-| Minyak Brent | $85,51 (−4,32% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
-| Indeks dolar | +0,07% dari penutupan sebelumnya (106,89) | +0,18 | 5% | +0,04 |
-| Tren Nasdaq 5 sesi | +0,79% dalam 5 sesi; 10,0% di bawah puncak 52 minggu | +0,03 | 5% | +0,01 |
+| Berita berbobot | skor rata-rata −1,90 dari 42 kejadian bernilai; 12% bobot bullish | −1,58 | 30% | −2,37 |
+| Futures Nasdaq-100 | +0,24% dari penutupan sebelumnya (28.088,75) | +0,48 | 20% | +0,48 |
+| Futures S&P 500 | 0,00% dari penutupan sebelumnya (7.454,75) | 0,00 | 5% | 0,00 |
+| Semikonduktor (SOX) | −0,15% dari penutupan sebelumnya (9.620,41) | −0,15 | 10% | −0,07 |
+| Yield obligasi 10 tahun | 5,083% (+1,9 bp dari sesi sebelumnya) | −0,97 | 10% | −0,48 |
+| VIX (volatilitas) | 15,62 (+0,5% dari sesi sebelumnya); VXN (Nasdaq-100) 21,71 | +0,50 | 10% | +0,25 |
+| Minyak Brent | $85,52 (−4,31% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
+| Indeks dolar | +0,06% dari penutupan sebelumnya (106,87) | +0,15 | 5% | +0,04 |
+| Tren Nasdaq 5 sesi | +0,73% dalam 5 sesi; 10,1% di bawah puncak 52 minggu | −0,01 | 5% | 0,00 |
 
 ## Level hari ini
 Pivot 24.978; resistensi 25.073 / 25.210; support 24.841 / 24.745.
-Perkiraan pembukaan dari futures: 25.001 (+0,26%).
+Perkiraan pembukaan dari futures: 24.996 (+0,24%).
 Rentang wajar 1σ (VXN): 24.595 sampai 25.277.
 
 ## Berita paling berdampak
 - **−2,3** China Set to Start With Measured Retaliation Over US Chip Curbs (Bloomberg.com). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
-- **−1,7** One of China’s budding Nvidia challengers debuts a new AI training chip just days before new U.S. export controls take effect (Yahoo Finance). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,6** 10-year Treasury yield tops 5.1%, stocks fall for second day ahead of Fed minutes (CEO Economy). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
 - **−1,6** Analysts Expect Tesla Will Snap Two-Year Delivery Slump; Shares Inch Up (Investor's Business Daily). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,5** No panic over US chip ban as it may spur China’s breakthrough: state media (South China Morning Post). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
@@ -40,6 +39,7 @@ Rentang wajar 1σ (VXN): 24.595 sampai 25.277.
 - **−1,3** Buckle Up! Here's How Many Fed Rate Hikes the FOMC, Investors, and Polymarket Are Forecasting in 2027. (The Motley Fool). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−1,3** China says U.S. chip curbs threaten Taiwan’s semiconductor supply chain (Investing.com). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,3** Stock Market Today, Dec. 29: Nasdaq Slides as Micron Leads Tech Sell-Off and Treasury Yields Rise (The Motley Fool). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
+- **−1,2** 10-year Treasury yield hits rare year-end milestone (TheStreet). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
 
 ## Kalender risiko
 - 2027-01-27: Laporan laba Microsoft (MSFT) (tinggi)
