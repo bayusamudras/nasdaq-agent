@@ -1,32 +1,32 @@
 # Bias Nasdaq: BEARISH
-_Diperbarui 2026-12-31T01:06:00+07:00 · sesi Rabu 30 Des (berjalan)_
+_Diperbarui 2026-12-31T01:07:00+07:00 · sesi Rabu 30 Des (berjalan)_
 
 Peluang indeks naik **32%**, turun **68%** (skor −5,6 dari ±10, keyakinan 80%, 80% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
-- **Berita berbobot** (−1,88): Skor rata-rata −1,50 dari 41 kejadian bernilai; 18% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Berita berbobot** (−1,91): Skor rata-rata −1,52 dari 40 kejadian bernilai; 19% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
 - **Futures Nasdaq-100** (−1,12): −0,56% dari penutupan sebelumnya (27.864,25). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
-- **Semikonduktor (SOX)** (−0,76): −1,52% dari penutupan sebelumnya (9.488,00). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
+- **Semikonduktor (SOX)** (−0,75): −1,50% dari penutupan sebelumnya (9.490,66). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
 - **Futures S&P 500** (−0,41): −0,66% dari penutupan sebelumnya (7.406,00). S&P 500 ikut melemah, jadi tekanan meluas melampaui teknologi.
 - **Minyak Brent** (+0,38): $84,94 (−4,96% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −1,50 dari 41 kejadian bernilai; 18% bobot bullish | −1,25 | 30% | −1,88 |
+| Berita berbobot | skor rata-rata −1,52 dari 40 kejadian bernilai; 19% bobot bullish | −1,27 | 30% | −1,91 |
 | Futures Nasdaq-100 | −0,56% dari penutupan sebelumnya (27.864,25) | −1,12 | 20% | −1,12 |
 | Futures S&P 500 | −0,66% dari penutupan sebelumnya (7.406,00) | −1,65 | 5% | −0,41 |
-| Semikonduktor (SOX) | −1,52% dari penutupan sebelumnya (9.488,00) | −1,52 | 10% | −0,76 |
+| Semikonduktor (SOX) | −1,50% dari penutupan sebelumnya (9.490,66) | −1,50 | 10% | −0,75 |
 | Yield obligasi 10 tahun | 5,060% (−0,4 bp dari sesi sebelumnya) | −0,40 | 10% | −0,20 |
-| VIX (volatilitas) | 16,85 (+8,4% dari sesi sebelumnya); VXN (Nasdaq-100) 23,05 | +0,50 | 10% | +0,25 |
+| VIX (volatilitas) | 16,94 (+8,9% dari sesi sebelumnya); VXN (Nasdaq-100) 23,40 | +0,50 | 10% | +0,25 |
 | Minyak Brent | $84,94 (−4,96% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
-| Indeks dolar | +0,11% dari penutupan sebelumnya (106,93) | +0,27 | 5% | +0,07 |
-| Tren Nasdaq 5 sesi | −0,19% dalam 5 sesi; 10,9% di bawah puncak 52 minggu | −0,63 | 5% | −0,16 |
+| Indeks dolar | +0,12% dari penutupan sebelumnya (106,94) | +0,30 | 5% | +0,07 |
+| Tren Nasdaq 5 sesi | −0,16% dalam 5 sesi; 10,9% di bawah puncak 52 minggu | −0,61 | 5% | −0,15 |
 
 ## Level hari ini
 Pivot 24.978; resistensi 25.073 / 25.210; support 24.841 / 24.745.
 Perkiraan pembukaan dari futures: 24.797 (−0,56%).
-Rentang wajar 1σ (VXN): 24.574 sampai 25.298.
+Rentang wajar 1σ (VXN): 24.569 sampai 25.304.
 
 ## Berita paling berdampak
 - **−1,8** China Set to Start With Measured Retaliation Over US Chip Curbs (Bloomberg.com). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
@@ -36,7 +36,7 @@ Rentang wajar 1σ (VXN): 24.574 sampai 25.298.
 - **−1,2** 10-year Treasury yield tops 5.1%, stocks fall for second day ahead of Fed minutes (CEO Economy). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
 - **−1,2** No panic over US chip ban as it may spur China’s breakthrough: state media (South China Morning Post). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,2** Stock Market Crash: What led to a sharp fall in Sensex and Nifty on Wednesday (CNBC TV18). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
-- **−1,2** China Says US Chip Curbs Could Hurt Taiwan’s Chip Supply Chain — TSM, NVDA Gain Overnight In Relief Pump (Yahoo Finance). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
+- **−1,1** China Says US Chip Curbs Could Hurt Taiwan’s Chip Supply Chain — TSM, NVDA Gain Overnight In Relief Pump (Yahoo Finance). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,1** Korean Memory-chip Selloff Pushes Samsung Toward Its Weakest Quarter Since 2000 (Briefs Finance). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,1** A 23-year-old from Liverpool says she still feels safer living in Dubai than she would back in the UK, even after missiles hit the city earlier this year. Kerris Ware was still selling and renting houses in Dubai while the US-Iran war was going on.
 
@@ -53,8 +53,8 @@ Yet Kerris insists there is nowhere else she would rather be.
 "I was lucky enough that I actually didn't see anything. Obviously you did hear some things, but I was very lucky to not really be so much involved."
 
 "It was a difficult period, but me and the other agents within my (Facebook). Eskalasi militer mendorong harga minyak dan memicu lari ke aset aman, sehingga saham bervaluasi tinggi tertekan.
-- **−1,1** From Venezuela To Cuba: Trump’s Year Of Military Strikes Across Four Continents (Sada Elbalad English). Eskalasi militer mendorong harga minyak dan memicu lari ke aset aman, sehingga saham bervaluasi tinggi tertekan.
 - **−1,1** Houthi ballistic missile attack kills, injures civilians in Taiz, Yemeni military says (Al Arabiya English). Eskalasi militer mendorong harga minyak dan memicu lari ke aset aman, sehingga saham bervaluasi tinggi tertekan.
+- **−1,1** AI Chip Stocks Fall as Google Cyberattack, US-China Export Curbs and Rising Treasury Yields Weigh on Semiconductor Shares (Kotak Neo). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 
 ## Kalender risiko
 - 2027-01-27: Laporan laba Microsoft (MSFT) (tinggi)
