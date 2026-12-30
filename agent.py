@@ -28,6 +28,7 @@ Bukan nasihat investasi.
 import argparse
 import datetime as dt
 import difflib
+import hashlib
 import json
 import math
 import os
@@ -68,6 +69,11 @@ QUERIES = [
     "Microsoft Alphabet Amazon Meta Apple earnings",
     "CoreWeave Oracle debt data center bonds",
     "SpaceX Tesla stock",
+    "war escalation missile strike Middle East",
+    "OPEC oil supply cut output",
+    "stock market selloff crash",
+    "bank failure credit crisis default",
+    "tariff announcement trade war",
 ]
 
 # Kalender risiko. PERBARUI tiap bulan. Waktu dalam ET (None = jam belum diketahui).
@@ -1985,11 +1991,15 @@ def check_alert(state, verdict, now, top_title=None):
 
 
 def send_webhook(alert):
+    text = (f"Peringatan bias Nasdaq ({alert['kind']}): {alert['from']} ({alert['from_score']:+.1f}) -> "
+            f"{alert['to']} ({alert['to_score']:+.1f})" + (f". Pemicu berita: {alert['trigger']}" if alert.get("trigger") else ""))
+    return post_webhook(text)
+
+
+def post_webhook(text):
     url = os.environ.get("ALERT_WEBHOOK_URL")
     if not url:
         return False
-    text = (f"Peringatan bias Nasdaq ({alert['kind']}): {alert['from']} ({alert['from_score']:+.1f}) -> "
-            f"{alert['to']} ({alert['to_score']:+.1f})" + (f". Pemicu berita: {alert['trigger']}" if alert.get("trigger") else ""))
     body = json.dumps({"content": text, "text": text}).encode()  # cocok untuk Discord dan Slack
     req = urllib.request.Request(url, data=body, headers={"Content-Type": "application/json", "User-Agent": "nasdaq-agent/2.0"})
     try:
@@ -2084,7 +2094,160 @@ def analyze_intermarket(market):
             "note": "Korelasi dihitung dari return per jam 24 jam terakhir; ambang 'terbalik' = berlawanan dengan hubungan normal pada |r| > 0,3."}
 
 
-def build_entry_warnings(now, verdict, market, levels, structure, smc, vp, options, volume, regime, brd, events, radar, ew, feeds, items, inter=None, vol=None, b100=None):
+# ---------------------------------------------------------------------------
+# Peringatan berita besar: perang/eskalasi, minyak, tarif, krisis keuangan, kejutan Fed
+# ---------------------------------------------------------------------------
+GEO_RX = re.compile(r"iran|israel|russia|ukrain|china|taiwan|north korea|saudi|hormuz|gulf|middle east|red sea|houthi|hezbollah|"
+                    r"gaza|lebanon|yemen|syria|iraq|opec|nato|kremlin|tehran|moscow|pakistan|india")
+DENY_RX = re.compile(r"\b(denies|denied|rules? out|ruled out|averted|debunk|false report|rumou?rs?)\b")
+# id, kategori, pola (semua harus cocok), arah NQ, arah minyak, emas, tingkat dasar, penjelasan
+HEADLINE_RULES = [
+    ("war", "Perang atau eskalasi", [r"missile|air ?strikes?|drone (attack|strike)|invad|invasion|declares? war|war (breaks?|erupts?|widens?)|"
+      r"attacks? on|(tanker|ship|vessel)s? (attack|seized|hit|struck)|hormuz (closure|closed|shut|blockade)|military (strike|action|buildup)|"
+      r"escalat|retaliat|bombing|nuclear (threat|test)", None], "SHORT", "LONG", "LONG", "waspada",
+     "Eskalasi militer membuat investor menghindari risiko dan memicu lonjakan harga minyak karena risiko pasokan."),
+    ("peace", "De-eskalasi atau gencatan senjata", [r"ceasefire|cease-fire|peace (deal|talks|agreement)|truce|de-?escalat|talks resume|hostages? (freed|released)", None],
+     "LONG", "SHORT", "SHORT", "waspada",
+     "Meredanya konflik mengurangi premi risiko: minyak cenderung turun dan saham teknologi lega."),
+    ("oilsupply", "Gangguan pasokan minyak", [r"opec\+?.{0,30}(cut|cuts|slash|reduc)|pipeline (blast|attack|shut|explo)|refinery (fire|attack|outage|strike)|"
+      r"(oil|crude) (output|supply|exports?) (cut|disrupt|halt|fall)|sanctions? on (russian|iranian|venezuelan) (oil|crude)|oil field (attack|shut)", None],
+     "SHORT", "LONG", None, "waspada", "Pasokan minyak berkurang mendorong harga naik, menambah tekanan inflasi dan suku bunga."),
+    ("oilglut", "Pasokan minyak melimpah", [r"opec\+?.{0,30}(rais|hike|boost|increas)|(spr|strategic reserve) release|oil (glut|oversupply)|"
+      r"(output|production) (surge|hike|boost)", r"oil|crude|opec|brent"], "LONG", "SHORT", None, "waspada",
+     "Pasokan naik menekan harga minyak dan meredakan tekanan inflasi."),
+    ("fedhawk", "Kejutan hawkish Fed", [r"(fed|fomc|powell|warsh).{0,60}(surprise|unexpected|emergency|shock).{0,40}(hike|raise)|"
+      r"(surprise|unexpected|emergency) (rate )?hike|fed (signals?|warns?).{0,30}(more|further) (hikes?|tightening)", None], "SHORT", None, "SHORT", "kritis",
+     "Suku bunga lebih tinggi dari perkiraan menekan valuasi saham growth lewat kenaikan yield."),
+    ("feddove", "Kejutan dovish Fed", [r"(surprise|unexpected|emergency) (rate )?cut|fed (signals?|opens? door).{0,30}(rate )?cuts?", None], "LONG", None, "LONG", "waspada",
+     "Pelonggaran lebih cepat dari perkiraan biasanya mendorong saham growth."),
+    ("cpihot", "Inflasi lebih panas dari perkiraan", [r"(cpi|pce|ppi|inflation).{0,60}(hotter|higher than expected|above (expectations|forecasts?|estimates)|accelerat|surg)", None],
+     "SHORT", None, None, "waspada", "Inflasi tinggi memperkecil peluang pelonggaran dan mengangkat yield."),
+    ("cpicool", "Inflasi lebih dingin dari perkiraan", [r"(cpi|pce|ppi|inflation).{0,60}(cooler|lower than expected|below (expectations|forecasts?|estimates)|eas(es|ed)|slow(s|ed))", None],
+     "LONG", None, None, "waspada", "Inflasi lebih rendah membuka ruang pelonggaran dan menurunkan yield."),
+    ("tariff", "Tarif atau pembatasan ekspor chip", [r"tariffs? (hike|hikes|raise|imposed?|announce|of \d+%|on all|threat)|new tariffs?|export (ban|controls?|curbs?)|chip ban|"
+      r"trade war (escalat|worsen)|entity list|sanctions? on (chip|semiconductor|huawei|smic)", None], "SHORT", None, None, "waspada",
+     "Tarif dan pembatasan menekan rantai pasok dan laba perusahaan semikonduktor, bobot terbesar di Nasdaq."),
+    ("tariffeased", "Tarif dilonggarkan", [r"tariffs? (cut|cuts|pause|paused|delay|delayed|truce|deal|eased|lifted)|trade (deal|truce|agreement) (reached|signed|struck)", None],
+     "LONG", None, None, "waspada", "Pelonggaran perdagangan mengurangi risiko laba teknologi."),
+    ("stress", "Tekanan sistem keuangan", [r"bank (fail|failure|collapse|run|bankruptcy)|credit (crisis|crunch|downgrade)|(sovereign|us|u\.s\.) (default|downgrade)|"
+      r"liquidity (crunch|crisis)|contagion|bailout|margin calls?", None], "SHORT", None, "LONG", "kritis",
+     "Tekanan keuangan memicu penjualan luas dan pelarian ke aset aman."),
+    ("crash", "Penjualan tajam pasar", [r"(stocks?|nasdaq|wall street|s&p).{0,20}(plunge|crash|tumble|sink|rout|tank|nosedive)|circuit breaker|trading halt|flash crash|worst day", None],
+     "SHORT", None, None, "waspada", "Penjualan tajam sering berlanjut dan membuat spread melebar; likuiditas menipis."),
+    ("megacap", "Kejutan perusahaan besar", [r"\b(nvidia|apple|microsoft|alphabet|google|amazon|meta|tesla|broadcom|tsmc)\b.{0,50}(plunge|crash|antitrust|recall|probe|"
+      r"cuts? (guidance|forecast|outlook)|warns?|misses?|halts?)", None], "SHORT", None, None, "waspada",
+     "Mega-cap menyumbang bagian besar bobot Nasdaq, sehingga kejutan negatifnya menyeret indeks."),
+    ("shutdown", "Risiko fiskal AS", [r"government shutdown|debt ceiling|debt limit (talks|standoff|deadline)", None], "SHORT", None, None, "waspada",
+     "Kebuntuan fiskal meningkatkan ketidakpastian dan volatilitas."),
+]
+_MAJOR_SRC = MAJOR
+
+
+def _calls(rule_nq, rule_oil, rule_gold, market):
+    out = []
+    if rule_nq:
+        out.append({"asset": "Nasdaq (NQ)", "side": rule_nq})
+    if rule_oil:
+        out.append({"asset": "Minyak", "side": rule_oil})
+    if rule_gold:
+        out.append({"asset": "Emas", "side": rule_gold})
+    return out
+
+
+def build_headline_alerts(clusters, market, now, max_age_h=12, limit=6):
+    """Pindai berita segar untuk kejadian besar. Hasil: daftar peringatan dengan arah condong (LONG/SHORT)
+    dan cek apakah harga sudah bereaksi. Ini daftar periksa risiko, bukan saran beli atau jual."""
+    nq, brent = (market.get("nq_fut") or {}), (market.get("brent") or {})
+    hits_by = {}
+    for c in clusters:
+        rep_ = c["rep"]; tl = rep_["title"].lower()
+        age = rep_.get("age_h")
+        if age is None or age > max_age_h or DENY_RX.search(tl):
+            continue
+        srcs = {m.get("source") for m in c["members"] if m.get("source")} | ({rep_.get("source")} if rep_.get("source") else set())
+        major = any(k in (x or "").lower() for x in srcs for k in _MAJOR_SRC)
+        for rule in HEADLINE_RULES:
+            rid, pats = rule[0], rule[2]
+            if not all(re.search(p_, tl) for p_ in pats if p_):
+                continue
+            if rid in ("war", "peace") and not GEO_RX.search(tl):
+                continue
+            hits_by.setdefault(rid, []).append({"c": c, "age": age, "srcs": srcs, "major": major})
+    best = {}
+    for rule in HEADLINE_RULES:
+        rid, cat, _p, nqs, oils, golds, sev0, why = rule
+        hs = hits_by.get(rid)
+        if not hs:
+            continue
+        top = max(hs, key=lambda h: (h["major"], -h["age"], h["c"]["n"]))
+        srcs = set().union(*[h["srcs"] for h in hs])
+        n_total = max(len(srcs), sum(h["c"]["n"] for h in hs))
+        any_major = any(h["major"] for h in hs)
+        age = min(h["age"] for h in hs)
+        sev = sev0
+        if rid in ("war", "stress") and (n_total >= 3 or (n_total >= 2 and any_major)) and age <= 6:
+            sev = "kritis"
+        if sev == "waspada" and n_total == 1 and not any_major and age > 3:
+            continue  # sumber tunggal non-utama yang sudah lewat beberapa jam: terlalu lemah
+        rep_ = top["c"]["rep"]
+        best[rid] = {"id": rid, "sev": sev, "cat": cat, "title": rep_["title"], "source": rep_.get("source") or "",
+                     "link": rep_.get("link", ""), "age_h": round(age, 1), "sources": n_total, "why": why,
+                     "calls": _calls(nqs, oils, golds, market), "_nq": nqs, "_oil": oils}
+    out = list(best.values())
+    # konfirmasi harga
+    nqc, bc = nq.get("change_pct"), brent.get("change_pct")
+    for a in out:
+        conf = []
+        if a["_nq"] and nqc is not None:
+            ok = (nqc <= -0.4) if a["_nq"] == "SHORT" else (nqc >= 0.4)
+            conf.append(f"NQ {fnum(nqc, 2, True)}% ({'sudah bereaksi searah' if ok else 'belum bereaksi searah'})")
+        if a["_oil"] and bc is not None:
+            ok = (bc >= 1.5) if a["_oil"] == "LONG" else (bc <= -1.5)
+            conf.append(f"Brent {fnum(bc, 2, True)}% ({'sudah bereaksi searah' if ok else 'belum bereaksi searah'})")
+        a["confirm"] = " · ".join(conf) if conf else None
+        a["action"] = ("Condong sisi itu hanya sebagai peringatan risiko. Tunggu konfirmasi harga dan hindari entry berlawanan arah dengan ukuran besar."
+                       if a["sev"] == "kritis" else "Perhatikan reaksi harga sebelum entry; berita awal sering diikuti pembalikan.")
+        a.pop("_nq"); a.pop("_oil")
+    # alarm berbasis harga, tanpa menunggu berita
+    if bc is not None and abs(bc) >= 3 and not any(a["id"] in ("war", "peace", "oilsupply", "oilglut") for a in out):
+        up = bc > 0
+        out.append({"id": "oilpx", "sev": "kritis" if abs(bc) >= 5 else "waspada", "cat": "Gerak harga minyak", "title": f"Brent {fnum(bc, 2, True)}% dari sesi sebelumnya",
+                    "source": "Harga pasar", "link": "", "age_h": 0, "sources": 0, "why": "Gerak minyak sebesar ini biasanya dipicu berita pasokan atau geopolitik, dan menggeser ekspektasi inflasi.",
+                    "calls": [{"asset": "Minyak", "side": "LONG" if up else "SHORT"}, {"asset": "Nasdaq (NQ)", "side": "SHORT" if up else "LONG"}],
+                    "confirm": f"Brent ${fnum(brent.get('last'), 2)}", "action": "Cari pemicunya sebelum mengikuti arah; lonjakan satu hari bisa berbalik."})
+    if nqc is not None and nqc <= -2 and not any(a["id"] in ("crash", "stress") for a in out):
+        out.append({"id": "nqpx", "sev": "kritis" if nqc <= -3 else "waspada", "cat": "Gerak harga Nasdaq", "title": f"Futures Nasdaq {fnum(nqc, 2, True)}% dari sesi sebelumnya",
+                    "source": "Harga pasar", "link": "", "age_h": 0, "sources": 0, "why": "Penurunan tajam menandakan sesuatu sedang menekan pasar; spread dan slippage biasanya melebar.",
+                    "calls": [{"asset": "Nasdaq (NQ)", "side": "SHORT"}], "confirm": None, "action": "Kecilkan ukuran dan lebarkan stop, atau tunggu stabil."})
+    rank = {"kritis": 0, "waspada": 1}
+    out.sort(key=lambda a: (rank[a["sev"]], a["age_h"]))
+    seen, uniq = set(), []
+    for a_ in out:  # satu judul hanya tampil sekali, pada kategori terpenting
+        if a_["title"] in seen:
+            continue
+        seen.add(a_["title"]); uniq.append(a_)
+    return uniq[:limit]
+
+
+def push_headline_alerts(state, alerts):
+    """Kirim peringatan KRITIS baru lewat webhook, sekali per judul."""
+    sent = state.setdefault("sent_headlines", [])
+    n = 0
+    for a in alerts:
+        if a["sev"] != "kritis":
+            continue
+        key = hashlib.sha1((a["id"] + a["title"]).encode()).hexdigest()[:12]
+        if key in sent:
+            continue
+        sides = ", ".join(f"{c['asset']}: {c['side']}" for c in a["calls"])
+        if post_webhook(f"Peringatan berita kritis ({a['cat']}): {a['title']}. Condong: {sides}. Ini peringatan risiko, bukan saran."):
+            sent.append(key); n += 1
+    del sent[:-60]
+    return n
+
+
+
+def build_entry_warnings(now, verdict, market, levels, structure, smc, vp, options, volume, regime, brd, events, radar, ew, feeds, items, inter=None, vol=None, b100=None, halerts=None):
     """Daftar peringatan sebelum entry: apa yang SEDANG terjadi dan apa yang AKAN terjadi di pasar Nasdaq."""
     W = []
     def add(when, sev, cat, title, text, action=None):
@@ -2176,6 +2339,9 @@ def build_entry_warnings(now, verdict, market, levels, structure, smc, vp, optio
         if abs(it["score"]) >= 3 and (it.get("age_h") or 99) <= 2:
             add("now", "waspada", "Berita baru", it["title"], (it["impacts"][0]["why"] if it.get("impacts") else ""), "Berita segar yang kuat sering belum sepenuhnya tercermin di harga.")
             break
+    for a in (halerts or []):
+        sides = ", ".join(f"{c['asset']} {c['side']}" for c in a["calls"])
+        add("now", a["sev"], "Berita besar", a["title"], f"{a['why']} Condong: {sides}.", a["action"])
     # sesi
     if now.weekday() >= 5 and not (now.weekday() == 6 and et.hour >= 18):
         add("now", "kritis", "Sesi", "Pasar futures sedang tutup (akhir pekan)", "Harga tidak bergerak; pembukaan Minggu malam sering berselisih (gap).", "Tidak ada entry yang bisa dieksekusi sampai pasar buka.")
@@ -2271,12 +2437,14 @@ def build_report(raw, market, now, history_path=None, use_llm=True):
     extras = {"rates": rate_expectations(market), "breadth": breadth(market), "breadth100": b100, "volatility": vol, "backtest": bt, "fred": {k: v for k, v in (market.get("fred") or {}).items() if k != "events"} or None, "options": market.get("options"),
               "volume": volume_anomaly(hb), "volume_profile": volume_profile(hb), "smc": fvg_map(hb)}
     inter = analyze_intermarket(market)
+    halerts = build_headline_alerts(clusters, market, now)
     entry = build_entry_warnings(now, verdict, market, levels, structure, extras["smc"], extras["volume_profile"], market.get("options"),
-                                 extras["volume"], regime, extras["breadth"], events, radar, ew, market.get("_feeds") or {}, items, inter, vol, b100)
+                                 extras["volume"], regime, extras["breadth"], events, radar, ew, market.get("_feeds") or {}, items, inter, vol, b100, halerts)
     alerts = []
     if history_path:
         state = load_state(history_path)
         top = next((i["title"] for i in items if i["score"]), None)
+        push_headline_alerts(state, halerts)
         al = check_alert(state, verdict, now, top)
         if al:
             al["sent"] = send_webhook(al)
@@ -2315,7 +2483,7 @@ def build_report(raw, market, now, history_path=None, use_llm=True):
     report = {
         "version": VERSION, "generated_at": now.astimezone(WIB).isoformat(timespec="seconds"),
         "session": session_info(now), "verdict": verdict, "factors": factors, "reasons": make_reasons(factors),
-        "integrations": integrations(market.get("_feeds") or {}), "entry_warnings": entry, "intermarket": inter, "regime": regime, "structure": structure, "fed_radar": radar, "cot": cot_an, "earnings_week": ew, **extras, "alerts": alerts,
+        "integrations": integrations(market.get("_feeds") or {}), "entry_warnings": entry, "headline_alerts": halerts, "intermarket": inter, "regime": regime, "structure": structure, "fed_radar": radar, "cot": cot_an, "earnings_week": ew, **extras, "alerts": alerts,
         "fetched_at": now.astimezone(WIB).isoformat(timespec="seconds"),
         "feeds": market.get("_feeds") or {}, "levels": levels, "forecast": build_forecast(market, levels, verdict, factors, items), "scenarios": make_scenarios(market, levels, events, factors), "events": events,
         "track_record": tr, "market": {k: v for k, v in market.items() if k not in ("nq_hourly", "options", "_feeds", "mag7_earnings", "cot_rows", "hourly_x")}, "news_stats": ns, "items": items, "news_feed": news_feed_out(clusters), "llm_summary": None,

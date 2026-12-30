@@ -41,3 +41,7 @@ Bukan nasihat investasi.
 - `backtest.py`: backtest faktor harga (berita netral) 5 tahun terakhir, di-cache 24 jam di `docs/backtest.json`.
 - `tests/` dan `.github/workflows/ci.yml`: tes otomatis (unittest) tiap push.
 - Rekap trade pribadi disimpan di localStorage browser, bukan di repo publik.
+
+## Peringatan berita besar
+
+`headline_alerts` di `report.json` memindai berita 12 jam terakhir untuk perang atau eskalasi, de-eskalasi, gangguan pasokan minyak, kejutan Fed, inflasi di luar perkiraan, tarif dan pembatasan chip, tekanan keuangan, dan kejutan mega-cap. Tiap peringatan memberi sisi LONG atau SHORT untuk Nasdaq, minyak, dan emas, plus cek apakah harga NQ dan Brent sudah bereaksi searah. Gerak Brent 3% atau lebih dan futures Nasdaq turun 2% atau lebih juga memicu peringatan tanpa menunggu berita. Peringatan kritis baru dikirim ke `ALERT_WEBHOOK_URL` bila terisi. Ini daftar periksa risiko, bukan saran beli atau jual.

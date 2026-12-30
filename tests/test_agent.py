@@ -61,5 +61,46 @@ class CoreTests(unittest.TestCase):
         self.assertLess(abs(r["ic"]), 0.15)
 
 
+class HeadlineAlertTests(unittest.TestCase):
+    NOW = dt.datetime(2026, 12, 30, 6, 0, tzinfo=dt.timezone.utc)
+
+    def _alerts(self, titles, market=None):
+        raw = [{"title": t, "source": s, "link": "", "published": self.NOW.isoformat()} for t, s in titles]
+        cl = agent.analyze_news(raw, self.NOW)
+        return agent.build_headline_alerts(cl, market or {}, self.NOW)
+
+    def test_war_gives_oil_long_nasdaq_short(self):
+        a = self._alerts([("Iran fires missiles at tankers near Hormuz as escalation fears grow", "Reuters")])
+        w = next(x for x in a if x["id"] == "war")
+        sides = {c["asset"]: c["side"] for c in w["calls"]}
+        self.assertEqual(sides["Minyak"], "LONG")
+        self.assertEqual(sides["Nasdaq (NQ)"], "SHORT")
+
+    def test_ceasefire_reverses(self):
+        a = self._alerts([("Israel and Hamas agree ceasefire, peace talks to resume", "Reuters")])
+        w = next(x for x in a if x["id"] == "peace")
+        self.assertEqual({c["asset"]: c["side"] for c in w["calls"]}["Minyak"], "SHORT")
+
+    def test_denied_report_ignored(self):
+        a = self._alerts([("Iran denies missile attack on tankers near Hormuz", "Reuters")])
+        self.assertFalse([x for x in a if x["id"] == "war"])
+
+    def test_plain_tech_news_no_alert(self):
+        a = self._alerts([("Nvidia unveils new chip at developer conference", "CNBC")])
+        self.assertEqual(a, [])
+
+    def test_price_alarm_without_news(self):
+        a = self._alerts([], {"brent": {"last": 95.0, "change_pct": 6.1}})
+        self.assertEqual(a[0]["id"], "oilpx")
+        self.assertEqual(a[0]["sev"], "kritis")
+
+    def test_confirmation_text(self):
+        a = self._alerts([("Missile strike hits Saudi oil facility, attack on tankers reported", "Reuters")],
+                         {"brent": {"last": 90, "change_pct": 0.2}, "nq_fut": {"change_pct": -1.0}})
+        w = next(x for x in a if x["id"] == "war")
+        self.assertIn("belum bereaksi", w["confirm"])
+        self.assertIn("sudah bereaksi", w["confirm"])
+
+
 if __name__ == "__main__":
     unittest.main()
