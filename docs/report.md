@@ -1,32 +1,32 @@
 # Bias Nasdaq: BEARISH
-_Diperbarui 2026-12-31T01:03:48+07:00 · sesi Rabu 30 Des (berjalan)_
+_Diperbarui 2026-12-31T01:05:00+07:00 · sesi Rabu 30 Des (berjalan)_
 
-Peluang indeks naik **32%**, turun **68%** (skor −5,7 dari ±10, keyakinan 80%, 80% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **32%**, turun **68%** (skor −5,6 dari ±10, keyakinan 80%, 80% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
-- **Berita berbobot** (−2,00): Skor rata-rata −1,59 dari 39 kejadian bernilai; 16% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Berita berbobot** (−1,88): Skor rata-rata −1,50 dari 41 kejadian bernilai; 18% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
 - **Futures Nasdaq-100** (−1,12): −0,56% dari penutupan sebelumnya (27.864,25). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
-- **Semikonduktor (SOX)** (−0,72): −1,45% dari penutupan sebelumnya (9.495,00). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
+- **Semikonduktor (SOX)** (−0,76): −1,52% dari penutupan sebelumnya (9.488,83). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
 - **Futures S&P 500** (−0,41): −0,66% dari penutupan sebelumnya (7.406,00). S&P 500 ikut melemah, jadi tekanan meluas melampaui teknologi.
 - **Minyak Brent** (+0,38): $84,94 (−4,96% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −1,59 dari 39 kejadian bernilai; 16% bobot bullish | −1,33 | 30% | −2,00 |
+| Berita berbobot | skor rata-rata −1,50 dari 41 kejadian bernilai; 18% bobot bullish | −1,25 | 30% | −1,88 |
 | Futures Nasdaq-100 | −0,56% dari penutupan sebelumnya (27.864,25) | −1,12 | 20% | −1,12 |
 | Futures S&P 500 | −0,66% dari penutupan sebelumnya (7.406,00) | −1,65 | 5% | −0,41 |
-| Semikonduktor (SOX) | −1,45% dari penutupan sebelumnya (9.495,00) | −1,45 | 10% | −0,72 |
+| Semikonduktor (SOX) | −1,52% dari penutupan sebelumnya (9.488,83) | −1,52 | 10% | −0,76 |
 | Yield obligasi 10 tahun | 5,060% (−0,4 bp dari sesi sebelumnya) | −0,40 | 10% | −0,20 |
-| VIX (volatilitas) | 16,62 (+6,9% dari sesi sebelumnya); VXN (Nasdaq-100) 22,83 | +0,50 | 10% | +0,25 |
+| VIX (volatilitas) | 16,66 (+7,1% dari sesi sebelumnya); VXN (Nasdaq-100) 22,87 | +0,50 | 10% | +0,25 |
 | Minyak Brent | $84,94 (−4,96% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
 | Indeks dolar | +0,11% dari penutupan sebelumnya (106,93) | +0,27 | 5% | +0,07 |
-| Tren Nasdaq 5 sesi | −0,16% dalam 5 sesi; 10,9% di bawah puncak 52 minggu | −0,61 | 5% | −0,15 |
+| Tren Nasdaq 5 sesi | −0,19% dalam 5 sesi; 10,9% di bawah puncak 52 minggu | −0,63 | 5% | −0,16 |
 
 ## Level hari ini
 Pivot 24.978; resistensi 25.073 / 25.210; support 24.841 / 24.745.
 Perkiraan pembukaan dari futures: 24.797 (−0,56%).
-Rentang wajar 1σ (VXN): 24.578 sampai 25.295.
+Rentang wajar 1σ (VXN): 24.577 sampai 25.296.
 
 ## Berita paling berdampak
 - **−1,8** China Set to Start With Measured Retaliation Over US Chip Curbs (Bloomberg.com). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
@@ -53,8 +53,8 @@ Yet Kerris insists there is nowhere else she would rather be.
 "I was lucky enough that I actually didn't see anything. Obviously you did hear some things, but I was very lucky to not really be so much involved."
 
 "It was a difficult period, but me and the other agents within my (Facebook). Eskalasi militer mendorong harga minyak dan memicu lari ke aset aman, sehingga saham bervaluasi tinggi tertekan.
+- **−1,1** From Venezuela To Cuba: Trump’s Year Of Military Strikes Across Four Continents (Sada Elbalad English). Eskalasi militer mendorong harga minyak dan memicu lari ke aset aman, sehingga saham bervaluasi tinggi tertekan.
 - **−1,1** Houthi ballistic missile attack kills, injures civilians in Taiz, Yemeni military says (Al Arabiya English). Eskalasi militer mendorong harga minyak dan memicu lari ke aset aman, sehingga saham bervaluasi tinggi tertekan.
-- **−1,1** AI Chip Stocks Fall as Google Cyberattack, US-China Export Curbs and Rising Treasury Yields Weigh on Semiconductor Shares (Kotak Neo). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 
 ## Kalender risiko
 - 2027-01-27: Laporan laba Microsoft (MSFT) (tinggi)
