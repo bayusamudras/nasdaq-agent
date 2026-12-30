@@ -1,12 +1,12 @@
 # Bias Nasdaq: BEARISH
-_Diperbarui 2026-12-31T00:37:48+07:00 · sesi Rabu 30 Des (berjalan)_
+_Diperbarui 2026-12-31T00:38:48+07:00 · sesi Rabu 30 Des (berjalan)_
 
 Peluang indeks naik **33%**, turun **67%** (skor −5,4 dari ±10, keyakinan 80%, 80% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
 - **Berita berbobot** (−1,94): Skor rata-rata −1,55 dari 42 kejadian bernilai; 18% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
 - **Futures Nasdaq-100** (−1,12): −0,56% dari penutupan sebelumnya (27.864,25). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
-- **Semikonduktor (SOX)** (−0,52): −1,04% dari penutupan sebelumnya (9.534,22). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
+- **Semikonduktor (SOX)** (−0,53): −1,06% dari penutupan sebelumnya (9.533,05). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
 - **Futures S&P 500** (−0,41): −0,66% dari penutupan sebelumnya (7.406,00). S&P 500 ikut melemah, jadi tekanan meluas melampaui teknologi.
 - **Minyak Brent** (+0,38): $84,94 (−4,96% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
 
@@ -16,12 +16,12 @@ Peluang indeks naik **33%**, turun **67%** (skor −5,4 dari ±10, keyakinan 80%
 | Berita berbobot | skor rata-rata −1,55 dari 42 kejadian bernilai; 18% bobot bullish | −1,29 | 30% | −1,94 |
 | Futures Nasdaq-100 | −0,56% dari penutupan sebelumnya (27.864,25) | −1,12 | 20% | −1,12 |
 | Futures S&P 500 | −0,66% dari penutupan sebelumnya (7.406,00) | −1,65 | 5% | −0,41 |
-| Semikonduktor (SOX) | −1,04% dari penutupan sebelumnya (9.534,22) | −1,04 | 10% | −0,52 |
+| Semikonduktor (SOX) | −1,06% dari penutupan sebelumnya (9.533,05) | −1,06 | 10% | −0,53 |
 | Yield obligasi 10 tahun | 5,062% (−0,2 bp dari sesi sebelumnya) | −0,45 | 10% | −0,22 |
-| VIX (volatilitas) | 16,34 (+5,1% dari sesi sebelumnya); VXN (Nasdaq-100) 22,06 | +0,50 | 10% | +0,25 |
+| VIX (volatilitas) | 16,30 (+4,8% dari sesi sebelumnya); VXN (Nasdaq-100) 22,04 | +0,50 | 10% | +0,25 |
 | Minyak Brent | $84,94 (−4,96% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
 | Indeks dolar | +0,15% dari penutupan sebelumnya (106,97) | +0,37 | 5% | +0,09 |
-| Tren Nasdaq 5 sesi | +0,10% dalam 5 sesi; 10,6% di bawah puncak 52 minggu | −0,43 | 5% | −0,11 |
+| Tren Nasdaq 5 sesi | +0,09% dalam 5 sesi; 10,7% di bawah puncak 52 minggu | −0,44 | 5% | −0,11 |
 
 ## Level hari ini
 Pivot 24.978; resistensi 25.073 / 25.210; support 24.841 / 24.745.
@@ -54,7 +54,7 @@ Yet Kerris insists there is nowhere else she would rather be.
 "I was lucky enough that I actually didn't see anything. Obviously you did hear some things, but I was very lucky to not really be so much involved."
 
 "It was a difficult period, but me and the other agents within my (Facebook). Eskalasi militer mendorong harga minyak dan memicu lari ke aset aman, sehingga saham bervaluasi tinggi tertekan.
-- **−1,2** Houthi ballistic missile attack kills, injures civilians in Taiz, Yemeni military says (Al Arabiya English). Eskalasi militer mendorong harga minyak dan memicu lari ke aset aman, sehingga saham bervaluasi tinggi tertekan.
+- **−1,1** Houthi ballistic missile attack kills, injures civilians in Taiz, Yemeni military says (Al Arabiya English). Eskalasi militer mendorong harga minyak dan memicu lari ke aset aman, sehingga saham bervaluasi tinggi tertekan.
 
 ## Kalender risiko
 - 2027-01-27: Laporan laba Microsoft (MSFT) (tinggi)
