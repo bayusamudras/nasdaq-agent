@@ -1,27 +1,27 @@
 # Bias Nasdaq: BEARISH
-_Diperbarui 2026-12-31T00:50:48+07:00 · sesi Rabu 30 Des (berjalan)_
+_Diperbarui 2026-12-31T00:51:48+07:00 · sesi Rabu 30 Des (berjalan)_
 
-Peluang indeks naik **32%**, turun **68%** (skor −5,7 dari ±10, keyakinan 80%, 80% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **32%**, turun **68%** (skor −5,8 dari ±10, keyakinan 80%, 80% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
-- **Berita berbobot** (−1,95): Skor rata-rata −1,56 dari 40 kejadian bernilai; 18% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Berita berbobot** (−2,00): Skor rata-rata −1,60 dari 38 kejadian bernilai; 17% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
 - **Futures Nasdaq-100** (−1,12): −0,56% dari penutupan sebelumnya (27.864,25). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
-- **Semikonduktor (SOX)** (−0,77): −1,53% dari penutupan sebelumnya (9.487,35). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
+- **Semikonduktor (SOX)** (−0,81): −1,61% dari penutupan sebelumnya (9.479,34). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
 - **Futures S&P 500** (−0,41): −0,66% dari penutupan sebelumnya (7.406,00). S&P 500 ikut melemah, jadi tekanan meluas melampaui teknologi.
 - **Minyak Brent** (+0,38): $84,94 (−4,96% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −1,56 dari 40 kejadian bernilai; 18% bobot bullish | −1,30 | 30% | −1,95 |
+| Berita berbobot | skor rata-rata −1,60 dari 38 kejadian bernilai; 17% bobot bullish | −1,33 | 30% | −2,00 |
 | Futures Nasdaq-100 | −0,56% dari penutupan sebelumnya (27.864,25) | −1,12 | 20% | −1,12 |
 | Futures S&P 500 | −0,66% dari penutupan sebelumnya (7.406,00) | −1,65 | 5% | −0,41 |
-| Semikonduktor (SOX) | −1,53% dari penutupan sebelumnya (9.487,35) | −1,53 | 10% | −0,77 |
-| Yield obligasi 10 tahun | 5,060% (−0,4 bp dari sesi sebelumnya) | −0,40 | 10% | −0,20 |
-| VIX (volatilitas) | 16,41 (+5,5% dari sesi sebelumnya); VXN (Nasdaq-100) 22,55 | +0,50 | 10% | +0,25 |
+| Semikonduktor (SOX) | −1,61% dari penutupan sebelumnya (9.479,34) | −1,61 | 10% | −0,81 |
+| Yield obligasi 10 tahun | 5,062% (−0,2 bp dari sesi sebelumnya) | −0,45 | 10% | −0,22 |
+| VIX (volatilitas) | 16,42 (+5,6% dari sesi sebelumnya); VXN (Nasdaq-100) 22,55 | +0,50 | 10% | +0,25 |
 | Minyak Brent | $84,94 (−4,96% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
 | Indeks dolar | +0,14% dari penutupan sebelumnya (106,96) | +0,35 | 5% | +0,09 |
-| Tren Nasdaq 5 sesi | −0,19% dalam 5 sesi; 10,9% di bawah puncak 52 minggu | −0,63 | 5% | −0,16 |
+| Tren Nasdaq 5 sesi | −0,25% dalam 5 sesi; 11,0% di bawah puncak 52 minggu | −0,67 | 5% | −0,17 |
 
 ## Level hari ini
 Pivot 24.978; resistensi 25.073 / 25.210; support 24.841 / 24.745.
@@ -34,7 +34,7 @@ Rentang wajar 1σ (VXN): 24.582 sampai 25.291.
 - **−1,4** U.S. chip ban: China says Taiwan's support threatens chip industry (Awani International). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,4** Riot Extends Maturity Of $573M Morgan Stanley Financing For Texas Data Center – Reiterates Project Capex Of Up To $2.3B (Yahoo Finance). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
 - **−1,3** 10-year Treasury yield tops 5.1%, stocks fall for second day ahead of Fed minutes (CEO Economy). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
-- **−1,3** Analysts Expect Tesla Will Snap Two-Year Delivery Slump; Shares Inch Up (Investor's Business Daily). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
+- **−1,2** Analysts Expect Tesla Will Snap Two-Year Delivery Slump; Shares Inch Up (Investor's Business Daily). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,2** No panic over US chip ban as it may spur China’s breakthrough: state media (South China Morning Post). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,2** Stock Market Crash: What led to a sharp fall in Sensex and Nifty on Wednesday (CNBC TV18). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,2** China Says US Chip Curbs Could Hurt Taiwan’s Chip Supply Chain — TSM, NVDA Gain Overnight In Relief Pump (Yahoo Finance). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
