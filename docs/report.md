@@ -1,32 +1,32 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-30T23:01:22+07:00 · sesi Rabu 30 Des (berjalan)_
+_Diperbarui 2026-12-30T23:02:23+07:00 · sesi Rabu 30 Des (berjalan)_
 
-Peluang indeks naik **35%**, turun **65%** (skor −5,0 dari ±10, keyakinan 80%, 84% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **35%**, turun **65%** (skor −4,9 dari ±10, keyakinan 80%, 84% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
-- **Berita berbobot** (−2,17): Skor rata-rata −1,74 dari 38 kejadian bernilai; 14% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Semikonduktor (SOX)** (−0,42): −0,84% dari penutupan sebelumnya (9.553,45). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
-- **Futures Nasdaq-100** (−0,40): −0,20% dari penutupan sebelumnya (27.964,00). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
-- **Minyak Brent** (+0,38): $84,95 (−4,95% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
+- **Berita berbobot** (−2,21): Skor rata-rata −1,77 dari 39 kejadian bernilai; 14% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Semikonduktor (SOX)** (−0,42): −0,84% dari penutupan sebelumnya (9.553,55). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
+- **Minyak Brent** (+0,38): $84,99 (−4,90% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
+- **Futures Nasdaq-100** (−0,30): −0,15% dari penutupan sebelumnya (27.978,75). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
 - **Yield obligasi 10 tahun** (−0,30): 5,068% (+0,4 bp dari sesi sebelumnya). Yield naik atau berada di level tinggi, sehingga nilai kini laba teknologi tertekan.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −1,74 dari 38 kejadian bernilai; 14% bobot bullish | −1,45 | 30% | −2,17 |
-| Futures Nasdaq-100 | −0,20% dari penutupan sebelumnya (27.964,00) | −0,40 | 20% | −0,40 |
-| Futures S&P 500 | −0,35% dari penutupan sebelumnya (7.428,75) | −0,87 | 5% | −0,22 |
-| Semikonduktor (SOX) | −0,84% dari penutupan sebelumnya (9.553,45) | −0,84 | 10% | −0,42 |
+| Berita berbobot | skor rata-rata −1,77 dari 39 kejadian bernilai; 14% bobot bullish | −1,47 | 30% | −2,21 |
+| Futures Nasdaq-100 | −0,15% dari penutupan sebelumnya (27.978,75) | −0,30 | 20% | −0,30 |
+| Futures S&P 500 | −0,33% dari penutupan sebelumnya (7.430,25) | −0,82 | 5% | −0,20 |
+| Semikonduktor (SOX) | −0,84% dari penutupan sebelumnya (9.553,55) | −0,84 | 10% | −0,42 |
 | Yield obligasi 10 tahun | 5,068% (+0,4 bp dari sesi sebelumnya) | −0,60 | 10% | −0,30 |
-| VIX (volatilitas) | 16,09 (+3,5% dari sesi sebelumnya); VXN (Nasdaq-100) 22,19 | +0,50 | 10% | +0,25 |
-| Minyak Brent | $84,95 (−4,95% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
-| Indeks dolar | −0,02% dari penutupan sebelumnya (106,79) | −0,05 | 5% | −0,01 |
-| Tren Nasdaq 5 sesi | +0,31% dalam 5 sesi; 10,5% di bawah puncak 52 minggu | −0,29 | 5% | −0,07 |
+| VIX (volatilitas) | 16,06 (+3,3% dari sesi sebelumnya); VXN (Nasdaq-100) 22,13 | +0,50 | 10% | +0,25 |
+| Minyak Brent | $84,99 (−4,90% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
+| Indeks dolar | 0,00% dari penutupan sebelumnya (106,81) | 0,00 | 5% | 0,00 |
+| Tren Nasdaq 5 sesi | +0,29% dalam 5 sesi; 10,5% di bawah puncak 52 minggu | −0,31 | 5% | −0,08 |
 
 ## Level hari ini
 Pivot 24.978; resistensi 25.073 / 25.210; support 24.841 / 24.745.
-Perkiraan pembukaan dari futures: 24.886 (−0,20%).
-Rentang wajar 1σ (VXN): 24.588 sampai 25.285.
+Perkiraan pembukaan dari futures: 24.899 (−0,15%).
+Rentang wajar 1σ (VXN): 24.589 sampai 25.284.
 
 ## Berita paling berdampak
 - **−2,1** China Set to Start With Measured Retaliation Over US Chip Curbs (Bloomberg.com). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
