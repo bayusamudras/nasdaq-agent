@@ -1,5 +1,5 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-30T09:54:23+07:00 · sesi Rabu 30 Des (pra-buka)_
+_Diperbarui 2026-12-30T09:55:23+07:00 · sesi Rabu 30 Des (pra-buka)_
 
 Peluang indeks naik **38%**, turun **62%** (skor −4,1 dari ±10, keyakinan 73%, 61% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
@@ -7,15 +7,15 @@ Peluang indeks naik **38%**, turun **62%** (skor −4,1 dari ±10, keyakinan 73%
 - **Berita berbobot** (−2,34): Skor rata-rata −1,87 dari 33 kejadian bernilai; 18% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
 - **Semikonduktor (SOX)** (−0,97): −1,94% dari penutupan sebelumnya (9.634,80). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
 - **Yield obligasi 10 tahun** (−0,60): 5,064% (+2,8 bp dari sesi sebelumnya). Yield naik atau berada di level tinggi, sehingga nilai kini laba teknologi tertekan.
-- **Futures Nasdaq-100** (+0,40): +0,20% dari penutupan sebelumnya (28.077,25). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Futures Nasdaq-100** (+0,40): +0,20% dari penutupan sebelumnya (28.075,50). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
 - **Minyak Brent** (+0,38): $86,40 (−3,32% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
 | Berita berbobot | skor rata-rata −1,87 dari 33 kejadian bernilai; 18% bobot bullish | −1,56 | 30% | −2,34 |
-| Futures Nasdaq-100 | +0,20% dari penutupan sebelumnya (28.077,25) | +0,40 | 20% | +0,40 |
-| Futures S&P 500 | +0,07% dari penutupan sebelumnya (7.460,00) | +0,18 | 5% | +0,04 |
+| Futures Nasdaq-100 | +0,20% dari penutupan sebelumnya (28.075,50) | +0,40 | 20% | +0,40 |
+| Futures S&P 500 | +0,07% dari penutupan sebelumnya (7.460,25) | +0,18 | 5% | +0,04 |
 | Semikonduktor (SOX) | −1,94% dari penutupan sebelumnya (9.634,80) | −1,94 | 10% | −0,97 |
 | Yield obligasi 10 tahun | 5,064% (+2,8 bp dari sesi sebelumnya) | −1,20 | 10% | −0,60 |
 | VIX (volatilitas) | 15,55 (+0,8% dari sesi sebelumnya); VXN (Nasdaq-100) 21,71 | +0,50 | 10% | +0,25 |
