@@ -1,12 +1,12 @@
 # Bias Nasdaq: BEARISH
-_Diperbarui 2026-12-31T03:29:04+07:00 · sesi Rabu 30 Des (berjalan)_
+_Diperbarui 2026-12-31T03:30:03+07:00 · sesi Rabu 30 Des (berjalan)_
 
 Peluang indeks naik **19%**, turun **81%** (skor −9,9 dari ±10, keyakinan 80%, 89% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
 - **Futures Nasdaq-100** (−2,00): −1,15% dari penutupan sebelumnya (27.698,25). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
 - **Berita berbobot** (−1,80): Skor rata-rata −1,44 dari 44 kejadian bernilai; 20% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Semikonduktor (SOX)** (−0,80): −1,59% dari penutupan sebelumnya (9.481,36). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
+- **Semikonduktor (SOX)** (−0,77): −1,53% dari penutupan sebelumnya (9.487,27). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
 - **Futures S&P 500** (−0,50): −1,16% dari penutupan sebelumnya (7.368,25). S&P 500 ikut melemah, jadi tekanan meluas melampaui teknologi.
 - **Minyak Brent** (+0,38): $84,39 (−5,57% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
 
@@ -16,12 +16,12 @@ Peluang indeks naik **19%**, turun **81%** (skor −9,9 dari ±10, keyakinan 80%
 | Berita berbobot | skor rata-rata −1,44 dari 44 kejadian bernilai; 20% bobot bullish | −1,20 | 30% | −1,80 |
 | Futures Nasdaq-100 | −1,15% dari penutupan sebelumnya (27.698,25) | −2,00 | 20% | −2,00 |
 | Futures S&P 500 | −1,16% dari penutupan sebelumnya (7.368,25) | −2,00 | 5% | −0,50 |
-| Semikonduktor (SOX) | −1,59% dari penutupan sebelumnya (9.481,36) | −1,59 | 10% | −0,80 |
+| Semikonduktor (SOX) | −1,53% dari penutupan sebelumnya (9.487,27) | −1,53 | 10% | −0,77 |
 | Yield obligasi 10 tahun | 5,056% (−0,8 bp dari sesi sebelumnya) | −0,30 | 10% | −0,15 |
-| VIX (volatilitas) | 17,43 (+12,1% dari sesi sebelumnya); VXN (Nasdaq-100) 23,72 | 0,00 | 10% | 0,00 |
+| VIX (volatilitas) | 17,42 (+12,0% dari sesi sebelumnya); VXN (Nasdaq-100) 23,70 | 0,00 | 10% | 0,00 |
 | Minyak Brent | $84,39 (−5,57% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
 | Indeks dolar | +0,14% dari penutupan sebelumnya (106,96) | +0,35 | 5% | +0,09 |
-| Tren Nasdaq 5 sesi | −0,27% dalam 5 sesi; 11,0% di bawah puncak 52 minggu | −0,68 | 5% | −0,17 |
+| Tren Nasdaq 5 sesi | −0,26% dalam 5 sesi; 11,0% di bawah puncak 52 minggu | −0,67 | 5% | −0,17 |
 
 ## Level hari ini
 Pivot 24.978; resistensi 25.073 / 25.210; support 24.841 / 24.745.
@@ -36,7 +36,7 @@ Rentang wajar 1σ (VXN): 24.564 sampai 25.309.
 - **−1,6** China Set to Start With Measured Retaliation Over US Chip Curbs (Bloomberg). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **+1,3** Upgraded Full-Year Guidance Signals Post-Destocking Rebound for Zebra Technologies (ZBRA) (Yahoo Finance). Pemulihan harga menandakan pembeli masuk. Rebound setelah aksi jual besar sering tidak berlanjut tanpa katalis baru.
 - **−1,3** Canadian carmakers ‘cautiously optimistic’ that Trump will hold off on threatened Jan. 1 hike to 50% tariffs (Toronto Star). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
-- **−1,3** EXCLUSIVE: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says (Reuters). Peretasan besar mengguncang kepercayaan pada aset digital dan menurunkan selera risiko, terutama di kripto dan saham terkait. Dampak ke Nasdaq biasanya terbatas kecuali menyangkut perusahaan besar.
+- **−1,2** EXCLUSIVE: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says (Reuters). Peretasan besar mengguncang kepercayaan pada aset digital dan menurunkan selera risiko, terutama di kripto dan saham terkait. Dampak ke Nasdaq biasanya terbatas kecuali menyangkut perusahaan besar.
 - **−1,2** Houthi siege, military escalation forced 34,000 families to flee Yemen’s Taiz: Yemeni gov’t (Anadolu Ajansı). Eskalasi militer mendorong harga minyak dan memicu lari ke aset aman, sehingga saham bervaluasi tinggi tertekan.
 - **−1,2** Oil prices rise as trouble returns to the Strait of Hormuz (TheStreet). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
 - **−1,2** U.S. chip ban: China says Taiwan's support threatens chip industry (Awani International). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
