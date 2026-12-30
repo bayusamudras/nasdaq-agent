@@ -1,12 +1,12 @@
 # Bias Nasdaq: BEARISH
-_Diperbarui 2026-12-31T01:49:14+07:00 · sesi Rabu 30 Des (berjalan)_
+_Diperbarui 2026-12-31T01:50:13+07:00 · sesi Rabu 30 Des (berjalan)_
 
 Peluang indeks naik **30%**, turun **70%** (skor −6,2 dari ±10, keyakinan 80%, 80% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
 - **Berita berbobot** (−1,98): Skor rata-rata −1,58 dari 40 kejadian bernilai; 16% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
 - **Futures Nasdaq-100** (−1,62): −0,81% dari penutupan sebelumnya (27.792,50). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
-- **Semikonduktor (SOX)** (−0,76): −1,52% dari penutupan sebelumnya (9.488,82). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
+- **Semikonduktor (SOX)** (−0,76): −1,51% dari penutupan sebelumnya (9.488,90). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
 - **Futures S&P 500** (−0,50): −0,84% dari penutupan sebelumnya (7.392,25). S&P 500 ikut melemah, jadi tekanan meluas melampaui teknologi.
 - **Minyak Brent** (+0,38): $84,98 (−4,91% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
 
@@ -16,9 +16,9 @@ Peluang indeks naik **30%**, turun **70%** (skor −6,2 dari ±10, keyakinan 80%
 | Berita berbobot | skor rata-rata −1,58 dari 40 kejadian bernilai; 16% bobot bullish | −1,32 | 30% | −1,98 |
 | Futures Nasdaq-100 | −0,81% dari penutupan sebelumnya (27.792,50) | −1,62 | 20% | −1,62 |
 | Futures S&P 500 | −0,84% dari penutupan sebelumnya (7.392,25) | −2,00 | 5% | −0,50 |
-| Semikonduktor (SOX) | −1,52% dari penutupan sebelumnya (9.488,82) | −1,52 | 10% | −0,76 |
+| Semikonduktor (SOX) | −1,51% dari penutupan sebelumnya (9.488,90) | −1,51 | 10% | −0,76 |
 | Yield obligasi 10 tahun | 5,064% (0,0 bp dari sesi sebelumnya) | −0,50 | 10% | −0,25 |
-| VIX (volatilitas) | 16,72 (+7,5% dari sesi sebelumnya); VXN (Nasdaq-100) 22,89 | +0,50 | 10% | +0,25 |
+| VIX (volatilitas) | 16,77 (+7,8% dari sesi sebelumnya); VXN (Nasdaq-100) 22,92 | +0,50 | 10% | +0,25 |
 | Minyak Brent | $84,98 (−4,91% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
 | Indeks dolar | +0,13% dari penutupan sebelumnya (106,95) | +0,33 | 5% | +0,08 |
 | Tren Nasdaq 5 sesi | −0,32% dalam 5 sesi; 11,0% di bawah puncak 52 minggu | −0,71 | 5% | −0,18 |
@@ -26,12 +26,12 @@ Peluang indeks naik **30%**, turun **70%** (skor −6,2 dari ±10, keyakinan 80%
 ## Level hari ini
 Pivot 24.978; resistensi 25.073 / 25.210; support 24.841 / 24.745.
 Perkiraan pembukaan dari futures: 24.734 (−0,81%).
-Rentang wajar 1σ (VXN): 24.577 sampai 25.296.
+Rentang wajar 1σ (VXN): 24.576 sampai 25.296.
 
 ## Berita paling berdampak
 - **−2,1** How new US chip export curbs could impact China and the world (mtairynews.com). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−2,0** Treasury yields rise for second day as investors brace for Fed minutes By Investing.com (Investing.com). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
-- **−1,8** China Set to Start With Measured Retaliation Over US Chip Curbs (Bloomberg). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
+- **−1,7** China Set to Start With Measured Retaliation Over US Chip Curbs (Bloomberg). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **+1,4** Upgraded Full-Year Guidance Signals Post-Destocking Rebound for Zebra Technologies (ZBRA) (Yahoo Finance). Pemulihan harga menandakan pembeli masuk. Rebound setelah aksi jual besar sering tidak berlanjut tanpa katalis baru.
 - **−1,3** U.S. chip ban: China says Taiwan's support threatens chip industry (Awani International). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,3** Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says (Reuters). Peretasan besar mengguncang kepercayaan pada aset digital dan menurunkan selera risiko, terutama di kripto dan saham terkait. Dampak ke Nasdaq biasanya terbatas kecuali menyangkut perusahaan besar.
