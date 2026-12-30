@@ -1,12 +1,12 @@
 # Bias Nasdaq: BEARISH
-_Diperbarui 2026-12-31T02:28:37+07:00 · sesi Rabu 30 Des (berjalan)_
+_Diperbarui 2026-12-31T02:29:37+07:00 · sesi Rabu 30 Des (berjalan)_
 
 Peluang indeks naik **19%**, turun **81%** (skor −9,9 dari ±10, keyakinan 80%, 84% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
 - **Futures Nasdaq-100** (−2,00): −1,04% dari penutupan sebelumnya (27.729,50). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
 - **Berita berbobot** (−1,94): Skor rata-rata −1,55 dari 42 kejadian bernilai; 17% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Semikonduktor (SOX)** (−0,98): −1,96% dari penutupan sebelumnya (9.445,71). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
+- **Semikonduktor (SOX)** (−1,00): −2,00% dari penutupan sebelumnya (9.442,28). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
 - **Futures S&P 500** (−0,50): −1,03% dari penutupan sebelumnya (7.378,00). S&P 500 ikut melemah, jadi tekanan meluas melampaui teknologi.
 - **Minyak Brent** (+0,38): $84,61 (−5,33% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
 
@@ -16,12 +16,12 @@ Peluang indeks naik **19%**, turun **81%** (skor −9,9 dari ±10, keyakinan 80%
 | Berita berbobot | skor rata-rata −1,55 dari 42 kejadian bernilai; 17% bobot bullish | −1,29 | 30% | −1,94 |
 | Futures Nasdaq-100 | −1,04% dari penutupan sebelumnya (27.729,50) | −2,00 | 20% | −2,00 |
 | Futures S&P 500 | −1,03% dari penutupan sebelumnya (7.378,00) | −2,00 | 5% | −0,50 |
-| Semikonduktor (SOX) | −1,96% dari penutupan sebelumnya (9.445,71) | −1,96 | 10% | −0,98 |
+| Semikonduktor (SOX) | −2,00% dari penutupan sebelumnya (9.442,28) | −2,00 | 10% | −1,00 |
 | Yield obligasi 10 tahun | 5,056% (−0,8 bp dari sesi sebelumnya) | −0,30 | 10% | −0,15 |
-| VIX (volatilitas) | 17,04 (+9,6% dari sesi sebelumnya); VXN (Nasdaq-100) 23,33 | +0,50 | 10% | +0,25 |
+| VIX (volatilitas) | 17,07 (+9,8% dari sesi sebelumnya); VXN (Nasdaq-100) 23,34 | +0,50 | 10% | +0,25 |
 | Minyak Brent | $84,61 (−5,33% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
-| Indeks dolar | +0,06% dari penutupan sebelumnya (106,87) | +0,15 | 5% | +0,04 |
-| Tren Nasdaq 5 sesi | −0,62% dalam 5 sesi; 11,3% di bawah puncak 52 minggu | −0,91 | 5% | −0,23 |
+| Indeks dolar | +0,05% dari penutupan sebelumnya (106,87) | +0,12 | 5% | +0,03 |
+| Tren Nasdaq 5 sesi | −0,65% dalam 5 sesi; 11,3% di bawah puncak 52 minggu | −0,93 | 5% | −0,23 |
 
 ## Level hari ini
 Pivot 24.978; resistensi 25.073 / 25.210; support 24.841 / 24.745.
@@ -39,7 +39,7 @@ Rentang wajar 1σ (VXN): 24.570 sampai 25.303.
 - **−1,2** Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says (Reuters). Peretasan besar mengguncang kepercayaan pada aset digital dan menurunkan selera risiko, terutama di kripto dan saham terkait. Dampak ke Nasdaq biasanya terbatas kecuali menyangkut perusahaan besar.
 - **−1,2** Riot Extends Maturity Of $573M Morgan Stanley Financing For Texas Data Center – Reiterates Project Capex Of Up To $2.3B (Yahoo Finance). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
 - **−1,2** Mortgage Rates Could Rise as 10-Year Treasury Yield Hits 5.087% | Today, December 30, 2026 (The Mortgage Reports). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
-- **−1,2** SpaceX Stock Sinks After Musk’s Engineers Get Caught Secretly Using Claude to Train Grok (Decrypt). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
+- **−1,1** SpaceX Stock Sinks After Musk’s Engineers Get Caught Secretly Using Claude to Train Grok (Decrypt). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,1** 10-year Treasury yield tops 5.1%, stocks fall for second day ahead of Fed minutes (CEO Economy). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
 
 ## Kalender risiko
