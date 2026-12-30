@@ -2099,14 +2099,15 @@ def analyze_intermarket(market):
 # ---------------------------------------------------------------------------
 GEO_RX = re.compile(r"iran|israel|russia|ukrain|china|taiwan|north korea|saudi|hormuz|gulf|middle east|red sea|houthi|hezbollah|"
                     r"gaza|lebanon|yemen|syria|iraq|opec|nato|kremlin|tehran|moscow|pakistan|india")
-DENY_RX = re.compile(r"\b(denies|denied|rules? out|ruled out|averted|debunk|false report|rumou?rs?)\b")
+MKT_GEO_RX = re.compile(r"iran|israel|hormuz|saudi|gulf|taiwan|red sea|houthi|opec|oil|tanker|north korea|china|nuclear")
+DENY_RX = re.compile(r"\b(denies|denied|rules? out|ruled out|averted|debunk|false report|rumou?rs?|despite|no (sign|evidence|risk)|sees no|unlikely)\b")
 # id, kategori, pola (semua harus cocok), arah NQ, arah minyak, emas, tingkat dasar, penjelasan
 HEADLINE_RULES = [
     ("war", "Perang atau eskalasi", [r"missile|air ?strikes?|drone (attack|strike)|invad|invasion|declares? war|war (breaks?|erupts?|widens?)|"
       r"attacks? on|(tanker|ship|vessel)s? (attack|seized|hit|struck)|hormuz (closure|closed|shut|blockade)|military (strike|action|buildup)|"
       r"escalat|retaliat|bombing|nuclear (threat|test)", None], "SHORT", "LONG", "LONG", "waspada",
      "Eskalasi militer membuat investor menghindari risiko dan memicu lonjakan harga minyak karena risiko pasokan."),
-    ("peace", "De-eskalasi atau gencatan senjata", [r"ceasefire|cease-fire|peace (deal|talks|agreement)|truce|de-?escalat|talks resume|hostages? (freed|released)", None],
+    ("peace", "De-eskalasi atau gencatan senjata", [r"ceasefire (agreed|holds|announced|takes effect|deal)|agre(e|es|ed) (to )?(a )?(cease-?fire|truce)|peace (deal|agreement) (reached|signed|struck)|talks resume|hostages? (freed|released)|de-?escalat", None],
      "LONG", "SHORT", "SHORT", "waspada",
      "Meredanya konflik mengurangi premi risiko: minyak cenderung turun dan saham teknologi lega."),
     ("oilsupply", "Gangguan pasokan minyak", [r"opec\+?.{0,30}(cut|cuts|slash|reduc)|pipeline (blast|attack|shut|explo)|refinery (fire|attack|outage|strike)|"
@@ -2130,9 +2131,9 @@ HEADLINE_RULES = [
     ("tariffeased", "Tarif dilonggarkan", [r"tariffs? (cut|cuts|pause|paused|delay|delayed|truce|deal|eased|lifted)|trade (deal|truce|agreement) (reached|signed|struck)", None],
      "LONG", None, None, "waspada", "Pelonggaran perdagangan mengurangi risiko laba teknologi."),
     ("stress", "Tekanan sistem keuangan", [r"bank (fail|failure|collapse|run|bankruptcy)|credit (crisis|crunch|downgrade)|(sovereign|us|u\.s\.) (default|downgrade)|"
-      r"liquidity (crunch|crisis)|contagion|bailout|margin calls?", None], "SHORT", None, "LONG", "kritis",
+      r"liquidity (crunch|crisis)|contagion (fears?|spreads?|worr)|bailout|margin calls?", None], "SHORT", None, "LONG", "waspada",
      "Tekanan keuangan memicu penjualan luas dan pelarian ke aset aman."),
-    ("crash", "Penjualan tajam pasar", [r"(stocks?|nasdaq|wall street|s&p).{0,20}(plunge|crash|tumble|sink|rout|tank|nosedive)|circuit breaker|trading halt|flash crash|worst day", None],
+    ("crash", "Penjualan tajam pasar", [r"(nasdaq|wall street|s&p|dow|u\.?s\. stocks|us stocks|tech stocks|stock market).{0,25}(plunge|crash|tumble|sink|rout|tank|nosedive)|circuit breaker|flash crash|worst day since", None],
      "SHORT", None, None, "waspada", "Penjualan tajam sering berlanjut dan membuat spread melebar; likuiditas menipis."),
     ("megacap", "Kejutan perusahaan besar", [r"\b(nvidia|apple|microsoft|alphabet|google|amazon|meta|tesla|broadcom|tsmc)\b.{0,50}(plunge|crash|antitrust|recall|probe|"
       r"cuts? (guidance|forecast|outlook)|warns?|misses?|halts?)", None], "SHORT", None, None, "waspada",
@@ -2172,6 +2173,8 @@ def build_headline_alerts(clusters, market, now, max_age_h=12, limit=6):
                 continue
             if rid in ("war", "peace") and not GEO_RX.search(tl):
                 continue
+            if rid == "peace" and re.search(r"missile|strike|attack|drone|bomb", tl):
+                continue  # judul yang memuat serangan bukan kabar damai
             hits_by.setdefault(rid, []).append({"c": c, "age": age, "srcs": srcs, "major": major})
     best = {}
     for rule in HEADLINE_RULES:
@@ -2184,6 +2187,8 @@ def build_headline_alerts(clusters, market, now, max_age_h=12, limit=6):
         n_total = max(len(srcs), sum(h["c"]["n"] for h in hs))
         any_major = any(h["major"] for h in hs)
         age = min(h["age"] for h in hs)
+        if rid == "war" and n_total < 2 and not any(MKT_GEO_RX.search(h["c"]["rep"]["title"].lower()) for h in hs):
+            continue  # serangan lokal di konflik yang sudah berjalan jarang menggerakkan Nasdaq
         sev = sev0
         if rid in ("war", "stress") and (n_total >= 3 or (n_total >= 2 and any_major)) and age <= 6:
             sev = "kritis"

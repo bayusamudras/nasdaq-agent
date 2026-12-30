@@ -101,6 +101,17 @@ class HeadlineAlertTests(unittest.TestCase):
         self.assertIn("belum bereaksi", w["confirm"])
         self.assertIn("sudah bereaksi", w["confirm"])
 
+    def test_live_false_positives(self):
+        for title in ["Private credit manager sees no AI bubble contagion risk",
+                      "Why Dixon Tech and other EMS stocks crashed up to 33% in 3 days",
+                      "Oil prices dip despite Gulf tanker attacks",
+                      "Russian Drone Strike Near Sumy Bus Stop Injures 2 Ahead of New Year Truce"]:
+            self.assertEqual(self._alerts([(title, "Reuters")]), [], title)
+
+    def test_stress_needs_corroboration_for_critical(self):
+        one = self._alerts([("Regional bank collapse triggers contagion fears", "Reuters")])
+        self.assertEqual(one[0]["sev"], "waspada")
+
 
 if __name__ == "__main__":
     unittest.main()
