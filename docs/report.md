@@ -1,5 +1,5 @@
 # Bias Nasdaq: BEARISH
-_Diperbarui 2026-12-31T05:06:42+07:00 · sesi Kamis 31 Des (pra-buka)_
+_Diperbarui 2026-12-31T05:07:42+07:00 · sesi Kamis 31 Des (pra-buka)_
 
 Peluang indeks naik **22%**, turun **78%** (skor −9,0 dari ±10, keyakinan 80%, 80% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
@@ -29,8 +29,8 @@ Perkiraan pembukaan dari futures: 24.530 (−0,81%).
 Rentang wajar 1σ (VXN): 24.371 sampai 25.089.
 
 ## Berita paling berdampak
-- **−2,8** Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern (Reuters). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
-- **−2,2** Fed officials backed more aggressive rate hikes in 2027 after inflation fight ‘stalled’ (MarketWatch). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
+- **−2,7** Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern (Reuters). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
+- **−2,1** Fed officials backed more aggressive rate hikes in 2027 after inflation fight ‘stalled’ (MarketWatch). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **+1,9** Treasury Yields Slip as Fed Minutes Signal Tightening (Briefs Finance). Yield turun mengurangi tekanan diskonto pada saham growth. Jika turunnya karena lari ke aset aman saat saham jatuh, efek positifnya hanya sebagian.
 - **−1,9** US stock market today: Dow Jones and S&P 500 declined as Fed signals more rate hikes in 2027 (Beinsure). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−1,9** New York Stocks Fall for Third Straight Day as Fed Signals More Rate Hikes; Nvidia Down 2.5% (파이낸셜뉴스). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
