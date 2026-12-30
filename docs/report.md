@@ -1,48 +1,48 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-30T18:00:26+07:00 · sesi Rabu 30 Des (pra-buka)_
+_Diperbarui 2026-12-30T18:01:26+07:00 · sesi Rabu 30 Des (pra-buka)_
 
 Peluang indeks naik **46%**, turun **54%** (skor −2,0 dari ±10, keyakinan 68%, 61% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
-**Catatan:** Bias bearish kuat, tetapi struktur harga NQ berbalik: Harga tertolak di bearish FVG 28,095–28,115. Harga tertahan di bullish FVG 28,064–28,115. Skor dipangkas dari -8.0 menjadi -2.0.
+**Catatan:** Bias bearish kuat, tetapi struktur harga NQ berbalik: Harga tertahan di bullish FVG 28,064–28,115. Skor dipangkas dari -7.8 menjadi -2.0.
 
 ## Alasan utama
-- **Berita berbobot** (−2,52): Skor rata-rata −2,02 dari 45 kejadian bernilai; 11% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Berita berbobot** (−2,42): Skor rata-rata −1,93 dari 32 kejadian bernilai; 19% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
 - **Semikonduktor (SOX)** (−0,97): −1,94% dari penutupan sebelumnya (9.634,80). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
+- **Futures Nasdaq-100** (+0,62): +0,31% dari penutupan sebelumnya (28.106,25). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
 - **Yield obligasi 10 tahun** (−0,60): 5,064% (+2,8 bp dari sesi sebelumnya). Yield naik atau berada di level tinggi, sehingga nilai kini laba teknologi tertekan.
-- **Futures Nasdaq-100** (+0,56): +0,28% dari penutupan sebelumnya (28.099,25). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
-- **Minyak Brent** (+0,38): $85,50 (−4,33% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
+- **Minyak Brent** (+0,38): $85,45 (−4,39% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −2,02 dari 45 kejadian bernilai; 11% bobot bullish | −1,68 | 30% | −2,52 |
-| Futures Nasdaq-100 | +0,28% dari penutupan sebelumnya (28.099,25) | +0,56 | 20% | +0,56 |
-| Futures S&P 500 | +0,01% dari penutupan sebelumnya (7.456,00) | +0,02 | 5% | +0,01 |
+| Berita berbobot | skor rata-rata −1,93 dari 32 kejadian bernilai; 19% bobot bullish | −1,61 | 30% | −2,42 |
+| Futures Nasdaq-100 | +0,31% dari penutupan sebelumnya (28.106,25) | +0,62 | 20% | +0,62 |
+| Futures S&P 500 | +0,02% dari penutupan sebelumnya (7.456,25) | +0,05 | 5% | +0,01 |
 | Semikonduktor (SOX) | −1,94% dari penutupan sebelumnya (9.634,80) | −1,94 | 10% | −0,97 |
 | Yield obligasi 10 tahun | 5,064% (+2,8 bp dari sesi sebelumnya) | −1,20 | 10% | −0,60 |
-| VIX (volatilitas) | 15,70 (+1,0% dari sesi sebelumnya); VXN (Nasdaq-100) 21,71 | +0,50 | 10% | +0,25 |
-| Minyak Brent | $85,50 (−4,33% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
+| VIX (volatilitas) | 15,71 (+1,0% dari sesi sebelumnya); VXN (Nasdaq-100) 21,71 | +0,50 | 10% | +0,25 |
+| Minyak Brent | $85,45 (−4,39% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
 | Indeks dolar | +0,09% dari penutupan sebelumnya (106,91) | +0,22 | 5% | +0,06 |
 | Tren Nasdaq 5 sesi | −0,32% dalam 5 sesi; 10,1% di bawah puncak 52 minggu | −0,71 | 5% | −0,18 |
 
 ## Level hari ini
 Pivot 24.978; resistensi 25.073 / 25.210; support 24.841 / 24.745.
-Perkiraan pembukaan dari futures: 25.006 (+0,28%).
+Perkiraan pembukaan dari futures: 25.014 (+0,31%).
 Rentang wajar 1σ (VXN): 24.595 sampai 25.277.
 
 ## Berita paling berdampak
 - **−3,7** US 10-year Treasury yield tops 5.07% as investors await Fed minutes for clues on January rate hike | Hindustan Times (Hindustan Times). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
-- **−1,9** Stock Market Crash: What led to a sharp fall in Sensex and Nifty on Wednesday (CNBC TV18). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,9** China Says US Chip Curbs Could Hurt Taiwan’s Chip Supply Chain — TSM, NVDA Gain Overnight In Relief Pump (Yahoo Finance). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,8** AI Chip Stocks Fall as Google Cyberattack, US-China Export Curbs and Rising Treasury Yields Weigh on Semiconductor Shares (Kotak Neo). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,7** Buckle Up! Here's How Many Fed Rate Hikes the FOMC, Investors, and Polymarket Are Forecasting in 2027. (The Motley Fool). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−1,6** China says U.S. chip curbs threaten Taiwan’s semiconductor supply chain (Investing.com). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,6** Stock Market Today, Dec. 29: Nasdaq Slides as Micron Leads Tech Sell-Off and Treasury Yields Rise (The Motley Fool). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
 - **−1,5** 'Big Short' Investor Burry: "The AI Bubble Has Already Burst… Capex to Peak Next Year, Then Contract for Years" (BigGo Finance). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
-- **−1,3** MU Risks Its Longest Losing Streak Of 2026 As China Deadline Looms — Analyst Downplays Memory Price Crash Fears (Yahoo Finance). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
-- **−1,3** One Point One Solutions Shares Crash Over 41% in Five Days; What Triggered This Massive Sell-Off (Equitypandit). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
-- **−1,2** Why Cupid shares crashed 26% after their F&O debut (Mathrubhumi English). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
-- **−1,1** Worst Fall In 2 Decades: What Triggered China's Stock Market Rout? (NDTV). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
+- **−1,2** Saudi-led coalition intercepts Houthi cruise missiles and drones, vows response (Al Arabiya English). Eskalasi militer mendorong harga minyak dan memicu lari ke aset aman, sehingga saham bervaluasi tinggi tertekan.
+- **−1,0** Trump Warns US Chip Export Curbs Could Spark World War III (Daily Tribune). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
+- **−0,9** AI Capex to Exceed Cash Flow for First Time, Putting $1 Trillion Pressure on Bond Market (BigGo Finance). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
+- **−0,9** Port of Long Beach eyes volume record as tariff fears shift shipments (Traders Union). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
+- **−0,8** Opinion: Expect “a Trillion and a Half of Capex Spending Next Year.” Nvidia’s Bears Are Fighting the Budget (TIKR.com). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
 
 ## Kalender risiko
 - 2027-01-27: Laporan laba Microsoft (MSFT) (tinggi)
