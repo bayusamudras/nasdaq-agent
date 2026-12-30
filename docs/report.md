@@ -1,11 +1,11 @@
 # Bias Nasdaq: BEARISH
-_Diperbarui 2026-12-31T06:40:43+07:00 · sesi Kamis 31 Des (pra-buka)_
+_Diperbarui 2026-12-31T06:41:43+07:00 · sesi Kamis 31 Des (pra-buka)_
 
-Peluang indeks naik **22%**, turun **78%** (skor −8,8 dari ±10, keyakinan 80%, 80% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **22%**, turun **78%** (skor −8,7 dari ±10, keyakinan 80%, 80% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
 - **Futures Nasdaq-100** (−1,52): −0,76% dari penutupan sebelumnya (27.807,25). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
-- **Berita berbobot** (−1,51): Skor rata-rata −1,21 dari 46 kejadian bernilai; 25% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Berita berbobot** (−1,42): Skor rata-rata −1,14 dari 50 kejadian bernilai; 27% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
 - **Semikonduktor (SOX)** (−0,74): −1,49% dari penutupan sebelumnya (9.491,35). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
 - **Futures S&P 500** (−0,50): −0,91% dari penutupan sebelumnya (7.387,50). S&P 500 ikut melemah, jadi tekanan meluas melampaui teknologi.
 - **Minyak Brent** (+0,38): $85,46 (−4,38% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
@@ -13,7 +13,7 @@ Peluang indeks naik **22%**, turun **78%** (skor −8,8 dari ±10, keyakinan 80%
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −1,21 dari 46 kejadian bernilai; 25% bobot bullish | −1,01 | 30% | −1,51 |
+| Berita berbobot | skor rata-rata −1,14 dari 50 kejadian bernilai; 27% bobot bullish | −0,95 | 30% | −1,42 |
 | Futures Nasdaq-100 | −0,76% dari penutupan sebelumnya (27.807,25) | −1,52 | 20% | −1,52 |
 | Futures S&P 500 | −0,91% dari penutupan sebelumnya (7.387,50) | −2,00 | 5% | −0,50 |
 | Semikonduktor (SOX) | −1,49% dari penutupan sebelumnya (9.491,35) | −1,49 | 10% | −0,74 |
