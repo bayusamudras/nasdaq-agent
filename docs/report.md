@@ -1,5 +1,5 @@
 # Bias Nasdaq: BEARISH
-_Diperbarui 2026-12-31T05:41:18+07:00 · sesi Kamis 31 Des (pra-buka)_
+_Diperbarui 2026-12-31T05:42:18+07:00 · sesi Kamis 31 Des (pra-buka)_
 
 Peluang indeks naik **22%**, turun **78%** (skor −8,9 dari ±10, keyakinan 80%, 80% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
@@ -43,13 +43,6 @@ Rentang wajar 1σ (VXN): 24.371 sampai 25.089.
 - **−1,1** Looking back: The lasting effects of Trump's tariff war with China (NPR). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 
 ## Kalender risiko
-- 2027-01-27: Laporan laba Microsoft (MSFT) (tinggi)
-- 2027-01-27: Laporan laba Meta (META) (tinggi)
-- 2027-01-27: Laporan laba Tesla (TSLA) (tinggi)
-- 2027-01-28: Laporan laba Apple (AAPL) (tinggi)
-- 2027-02-03: Laporan laba Alphabet (GOOGL) (tinggi)
-- 2027-02-04: Laporan laba Amazon (AMZN) (tinggi)
-- 2027-02-24: Laporan laba Nvidia (NVDA) (tinggi)
 
 ## Rekam jejak
 23 benar dari 36 prediksi terevaluasi.
