@@ -1,25 +1,25 @@
 # Bias Nasdaq: BEARISH
-_Diperbarui 2026-12-30T16:19:27+07:00 · sesi Rabu 30 Des (pra-buka)_
+_Diperbarui 2026-12-30T16:20:27+07:00 · sesi Rabu 30 Des (pra-buka)_
 
 Peluang indeks naik **29%**, turun **71%** (skor −6,6 dari ±10, keyakinan 78%, 61% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
-- **Berita berbobot** (−2,16): Skor rata-rata −1,73 dari 41 kejadian bernilai; 16% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Berita berbobot** (−2,10): Skor rata-rata −1,68 dari 39 kejadian bernilai; 17% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
 - **Semikonduktor (SOX)** (−0,97): −1,94% dari penutupan sebelumnya (9.634,80). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
 - **Yield obligasi 10 tahun** (−0,60): 5,064% (+2,8 bp dari sesi sebelumnya). Yield naik atau berada di level tinggi, sehingga nilai kini laba teknologi tertekan.
-- **Futures Nasdaq-100** (+0,48): +0,24% dari penutupan sebelumnya (28.087,00). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
-- **Minyak Brent** (+0,38): $86,11 (−3,65% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
+- **Futures Nasdaq-100** (+0,48): +0,24% dari penutupan sebelumnya (28.088,75). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
+- **Minyak Brent** (+0,38): $86,07 (−3,69% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −1,73 dari 41 kejadian bernilai; 16% bobot bullish | −1,44 | 30% | −2,16 |
-| Futures Nasdaq-100 | +0,24% dari penutupan sebelumnya (28.087,00) | +0,48 | 20% | +0,48 |
-| Futures S&P 500 | +0,02% dari penutupan sebelumnya (7.456,75) | +0,05 | 5% | +0,01 |
+| Berita berbobot | skor rata-rata −1,68 dari 39 kejadian bernilai; 17% bobot bullish | −1,40 | 30% | −2,10 |
+| Futures Nasdaq-100 | +0,24% dari penutupan sebelumnya (28.088,75) | +0,48 | 20% | +0,48 |
+| Futures S&P 500 | +0,03% dari penutupan sebelumnya (7.457,25) | +0,07 | 5% | +0,02 |
 | Semikonduktor (SOX) | −1,94% dari penutupan sebelumnya (9.634,80) | −1,94 | 10% | −0,97 |
 | Yield obligasi 10 tahun | 5,064% (+2,8 bp dari sesi sebelumnya) | −1,20 | 10% | −0,60 |
-| VIX (volatilitas) | 15,72 (+1,1% dari sesi sebelumnya); VXN (Nasdaq-100) 21,71 | +0,50 | 10% | +0,25 |
-| Minyak Brent | $86,11 (−3,65% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
+| VIX (volatilitas) | 15,73 (+1,2% dari sesi sebelumnya); VXN (Nasdaq-100) 21,71 | +0,50 | 10% | +0,25 |
+| Minyak Brent | $86,07 (−3,69% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
 | Indeks dolar | +0,09% dari penutupan sebelumnya (106,90) | +0,22 | 5% | +0,06 |
 | Tren Nasdaq 5 sesi | −0,32% dalam 5 sesi; 10,1% di bawah puncak 52 minggu | −0,71 | 5% | −0,18 |
 
