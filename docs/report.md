@@ -1,12 +1,12 @@
 # Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-31T00:10:37+07:00 · sesi Rabu 30 Des (berjalan)_
+_Diperbarui 2026-12-31T00:11:34+07:00 · sesi Rabu 30 Des (berjalan)_
 
-Peluang indeks naik **35%**, turun **65%** (skor −4,8 dari ±10, keyakinan 80%, 80% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **36%**, turun **64%** (skor −4,7 dari ±10, keyakinan 80%, 80% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
 - **Berita berbobot** (−1,84): Skor rata-rata −1,48 dari 41 kejadian bernilai; 20% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
 - **Futures Nasdaq-100** (−0,64): −0,32% dari penutupan sebelumnya (27.931,75). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
-- **Semikonduktor (SOX)** (−0,56): −1,12% dari penutupan sebelumnya (9.526,75). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
+- **Semikonduktor (SOX)** (−0,54): −1,08% dari penutupan sebelumnya (9.530,90). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
 - **Minyak Brent** (+0,38): $84,88 (−5,02% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
 
 ## Papan faktor
@@ -15,12 +15,12 @@ Peluang indeks naik **35%**, turun **65%** (skor −4,8 dari ±10, keyakinan 80%
 | Berita berbobot | skor rata-rata −1,48 dari 41 kejadian bernilai; 20% bobot bullish | −1,23 | 30% | −1,84 |
 | Futures Nasdaq-100 | −0,32% dari penutupan sebelumnya (27.931,75) | −0,64 | 20% | −0,64 |
 | Futures S&P 500 | −0,40% dari penutupan sebelumnya (7.425,00) | −1,00 | 5% | −0,25 |
-| Semikonduktor (SOX) | −1,12% dari penutupan sebelumnya (9.526,75) | −1,12 | 10% | −0,56 |
-| Yield obligasi 10 tahun | 5,064% (0,0 bp dari sesi sebelumnya) | −0,50 | 10% | −0,25 |
-| VIX (volatilitas) | 16,29 (+4,8% dari sesi sebelumnya); VXN (Nasdaq-100) 22,09 | +0,50 | 10% | +0,25 |
+| Semikonduktor (SOX) | −1,08% dari penutupan sebelumnya (9.530,90) | −1,08 | 10% | −0,54 |
+| Yield obligasi 10 tahun | 5,062% (−0,2 bp dari sesi sebelumnya) | −0,45 | 10% | −0,22 |
+| VIX (volatilitas) | 16,30 (+4,8% dari sesi sebelumnya); VXN (Nasdaq-100) 22,08 | +0,50 | 10% | +0,25 |
 | Minyak Brent | $84,88 (−5,02% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
 | Indeks dolar | +0,17% dari penutupan sebelumnya (106,99) | +0,42 | 5% | +0,11 |
-| Tren Nasdaq 5 sesi | +0,04% dalam 5 sesi; 10,7% di bawah puncak 52 minggu | −0,47 | 5% | −0,12 |
+| Tren Nasdaq 5 sesi | +0,07% dalam 5 sesi; 10,7% di bawah puncak 52 minggu | −0,45 | 5% | −0,11 |
 
 ## Level hari ini
 Pivot 24.978; resistensi 25.073 / 25.210; support 24.841 / 24.745.
@@ -28,7 +28,7 @@ Perkiraan pembukaan dari futures: 24.857 (−0,32%).
 Rentang wajar 1σ (VXN): 24.589 sampai 25.283.
 
 ## Berita paling berdampak
-- **−2,0** China Set to Start With Measured Retaliation Over US Chip Curbs (Bloomberg.com). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
+- **−1,9** China Set to Start With Measured Retaliation Over US Chip Curbs (Bloomberg.com). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **+1,6** Upgraded Full-Year Guidance Signals Post-Destocking Rebound for Zebra Technologies (ZBRA) (Yahoo Finance). Pemulihan harga menandakan pembeli masuk. Rebound setelah aksi jual besar sering tidak berlanjut tanpa katalis baru.
 - **−1,4** Riot Extends Maturity Of $573M Morgan Stanley Financing For Texas Data Center – Reiterates Project Capex Of Up To $2.3B (Yahoo Finance). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
 - **−1,3** 10-year Treasury yield tops 5.1%, stocks fall for second day ahead of Fed minutes (CEO Economy). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
