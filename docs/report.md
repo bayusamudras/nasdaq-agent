@@ -1,27 +1,27 @@
 # Bias Nasdaq: BEARISH
-_Diperbarui 2026-12-31T02:55:51+07:00 · sesi Rabu 30 Des (berjalan)_
+_Diperbarui 2026-12-31T02:56:51+07:00 · sesi Rabu 30 Des (berjalan)_
 
 Peluang indeks naik **19%**, turun **81%** (skor −10,0 dari ±10, keyakinan 80%, 89% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
 - **Futures Nasdaq-100** (−2,00): −1,04% dari penutupan sebelumnya (27.729,50). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
-- **Berita berbobot** (−1,91): Skor rata-rata −1,52 dari 47 kejadian bernilai; 19% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
-- **Semikonduktor (SOX)** (−0,91): −1,82% dari penutupan sebelumnya (9.459,80). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
+- **Berita berbobot** (−1,88): Skor rata-rata −1,50 dari 46 kejadian bernilai; 19% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Semikonduktor (SOX)** (−0,90): −1,80% dari penutupan sebelumnya (9.461,58). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
 - **Futures S&P 500** (−0,50): −1,03% dari penutupan sebelumnya (7.378,00). S&P 500 ikut melemah, jadi tekanan meluas melampaui teknologi.
 - **Minyak Brent** (+0,38): $84,61 (−5,33% dari sesi sebelumnya). Minyak turun, meredakan tekanan inflasi dan suku bunga.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −1,52 dari 47 kejadian bernilai; 19% bobot bullish | −1,27 | 30% | −1,91 |
+| Berita berbobot | skor rata-rata −1,50 dari 46 kejadian bernilai; 19% bobot bullish | −1,25 | 30% | −1,88 |
 | Futures Nasdaq-100 | −1,04% dari penutupan sebelumnya (27.729,50) | −2,00 | 20% | −2,00 |
 | Futures S&P 500 | −1,03% dari penutupan sebelumnya (7.378,00) | −2,00 | 5% | −0,50 |
-| Semikonduktor (SOX) | −1,82% dari penutupan sebelumnya (9.459,80) | −1,82 | 10% | −0,91 |
-| Yield obligasi 10 tahun | 5,058% (−0,6 bp dari sesi sebelumnya) | −0,35 | 10% | −0,18 |
-| VIX (volatilitas) | 17,42 (+12,0% dari sesi sebelumnya); VXN (Nasdaq-100) 23,76 | 0,00 | 10% | 0,00 |
+| Semikonduktor (SOX) | −1,80% dari penutupan sebelumnya (9.461,58) | −1,80 | 10% | −0,90 |
+| Yield obligasi 10 tahun | 5,056% (−0,8 bp dari sesi sebelumnya) | −0,30 | 10% | −0,15 |
+| VIX (volatilitas) | 17,44 (+12,2% dari sesi sebelumnya); VXN (Nasdaq-100) 23,77 | 0,00 | 10% | 0,00 |
 | Minyak Brent | $84,61 (−5,33% dari sesi sebelumnya) | +1,50 | 5% | +0,38 |
-| Indeks dolar | +0,13% dari penutupan sebelumnya (106,95) | +0,33 | 5% | +0,08 |
-| Tren Nasdaq 5 sesi | −0,46% dalam 5 sesi; 11,1% di bawah puncak 52 minggu | −0,81 | 5% | −0,20 |
+| Indeks dolar | +0,14% dari penutupan sebelumnya (106,96) | +0,35 | 5% | +0,09 |
+| Tren Nasdaq 5 sesi | −0,43% dalam 5 sesi; 11,1% di bawah puncak 52 minggu | −0,79 | 5% | −0,20 |
 
 ## Level hari ini
 Pivot 24.978; resistensi 25.073 / 25.210; support 24.841 / 24.745.
@@ -33,7 +33,7 @@ Rentang wajar 1σ (VXN): 24.563 sampai 25.310.
 - **−1,9** How new US chip export curbs could impact China and the world (mtairynews.com). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,9** FOMC minutes show Fed going full hawk; Nasdaq sinks to session low (CoinDesk). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,9** Fed minutes signal more rate hikes, heightened inflation concerns (The Korea Times). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
-- **−1,9** Treasury yields rise for second day as investors brace for Fed minutes By Investing.com (Investing.com). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
+- **−1,8** Treasury yields rise for second day as investors brace for Fed minutes By Investing.com (Investing.com). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
 - **−1,6** China Set to Start With Measured Retaliation Over US Chip Curbs (Bloomberg). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **+1,3** Upgraded Full-Year Guidance Signals Post-Destocking Rebound for Zebra Technologies (ZBRA) (Yahoo Finance). Pemulihan harga menandakan pembeli masuk. Rebound setelah aksi jual besar sering tidak berlanjut tanpa katalis baru.
 - **−1,3** Houthi siege, military escalation forced 34,000 families to flee Yemen’s Taiz: Yemeni gov’t (Anadolu Ajansı). Eskalasi militer mendorong harga minyak dan memicu lari ke aset aman, sehingga saham bervaluasi tinggi tertekan.
