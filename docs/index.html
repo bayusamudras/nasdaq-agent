@@ -41,6 +41,8 @@ b, strong { font-weight: 500; }
 /* Shell */
 .side { position: sticky; top: 0; height: 100vh; display: flex; flex-direction: column; gap: 4px; padding: 20px 12px 16px; background: var(--bg); border-right: 1px solid var(--line); z-index: 7; }
 .brand { display: flex; align-items: center; gap: 10px; padding: 0 8px 20px; font-weight: 500; font-size: 15px; color: var(--ink); }
+.bname { display: flex; flex-direction: column; line-height: 1.2; }
+.bname small { font-size: 11px; font-weight: 400; color: var(--faint); letter-spacing: .02em; margin-top: 2px; }
 .brand svg { width: 20px; height: 20px; flex: none; stroke: var(--blue); fill: none; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
 .navlbl { padding: 0 8px 8px; font-size: 12px; color: var(--faint); }
 .tabbar { display: flex; flex-direction: column; gap: 2px; }
@@ -309,7 +311,7 @@ tr.hl td { background: var(--card-2); }
 </head>
 <body>
 <aside class="side">
-  <div class="brand"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg><span>Nasdaq Desk</span></div>
+  <div class="brand"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg><span class="bname">Nasdaq Desk<small>Made by Sastra</small></span></div>
   <div class="navlbl">Bagian</div>
   <nav class="tabbar" id="tabbar" aria-label="Bagian dashboard"><button type="button" data-tab="berita"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h12v14H4zM16 9h4v10h-4M8 9h4M8 13h4"/></svg>Faktor &amp; berita</button><button type="button" data-tab="pasar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>Pasar &amp; level</button><button type="button" data-tab="eksekusi"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M12 9v4M12 16h.01"/></svg>Eksekusi &amp; risiko</button><button type="button" data-tab="kinerja"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17l5-5 4 4 8-9"/><path d="M15 7h5v5"/></svg>Kinerja &amp; status</button><button type="button" data-tab="akun"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h16a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2zM3 7l12-3v3M16 14h2"/></svg>Akun FundedNext</button><button type="button" data-tab="api"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3v5M15 3v5M6 8h12v4a6 6 0 0 1-12 0zM12 18v3"/></svg>API &amp; integrasi</button></nav>
   <a class="ext" href="news.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg>Berita terbaru</a>
