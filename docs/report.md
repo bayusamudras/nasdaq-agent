@@ -1,10 +1,10 @@
 # Bias Nasdaq: BEARISH
-_Diperbarui 2026-12-31T04:48:42+07:00 · sesi Kamis 31 Des (pra-buka)_
+_Diperbarui 2026-12-31T04:49:42+07:00 · sesi Kamis 31 Des (pra-buka)_
 
-Peluang indeks naik **21%**, turun **79%** (skor −9,3 dari ±10, keyakinan 80%, 80% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **21%**, turun **79%** (skor −9,4 dari ±10, keyakinan 80%, 80% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 ## Alasan utama
-- **Berita berbobot** (−1,84): Skor rata-rata −1,48 dari 46 kejadian bernilai; 18% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Berita berbobot** (−1,94): Skor rata-rata −1,55 dari 49 kejadian bernilai; 17% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
 - **Futures Nasdaq-100** (−1,62): −0,81% dari penutupan sebelumnya (27.793,00). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
 - **Semikonduktor (SOX)** (−0,74): −1,49% dari penutupan sebelumnya (9.491,35). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
 - **Futures S&P 500** (−0,50): −0,90% dari penutupan sebelumnya (7.388,25). S&P 500 ikut melemah, jadi tekanan meluas melampaui teknologi.
@@ -13,7 +13,7 @@ Peluang indeks naik **21%**, turun **79%** (skor −9,3 dari ±10, keyakinan 80%
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −1,48 dari 46 kejadian bernilai; 18% bobot bullish | −1,23 | 30% | −1,84 |
+| Berita berbobot | skor rata-rata −1,55 dari 49 kejadian bernilai; 17% bobot bullish | −1,29 | 30% | −1,94 |
 | Futures Nasdaq-100 | −0,81% dari penutupan sebelumnya (27.793,00) | −1,62 | 20% | −1,62 |
 | Futures S&P 500 | −0,90% dari penutupan sebelumnya (7.388,25) | −2,00 | 5% | −0,50 |
 | Semikonduktor (SOX) | −1,49% dari penutupan sebelumnya (9.491,35) | −1,49 | 10% | −0,74 |
@@ -35,7 +35,7 @@ Rentang wajar 1σ (VXN): 24.371 sampai 25.089.
 - **−1,7** How new US chip export curbs could impact China and the world (mtairynews.com). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,7** FOMC minutes show Fed going full hawk; Nasdaq sinks to session low (CoinDesk). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,4** China Set to Start With Measured Retaliation Over US Chip Curbs (Bloomberg). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
-- **−1,3** On the Brink: Regional Deterrence, Escalation Risks, and Lebanon’s Internal Fault Lines | Opinion | 360LiveNews (Howl.Link). Eskalasi militer mendorong harga minyak dan memicu lari ke aset aman, sehingga saham bervaluasi tinggi tertekan.
+- **−1,2** On the Brink: Regional Deterrence, Escalation Risks, and Lebanon’s Internal Fault Lines | Opinion | 360LiveNews (Howl.Link). Eskalasi militer mendorong harga minyak dan memicu lari ke aset aman, sehingga saham bervaluasi tinggi tertekan.
 - **−1,2** Looking back: The lasting effects of Trump's tariff war with China (NPR). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **+1,2** Upgraded Full-Year Guidance Signals Post-Destocking Rebound for Zebra Technologies (ZBRA) (Yahoo Finance). Pemulihan harga menandakan pembeli masuk. Rebound setelah aksi jual besar sering tidak berlanjut tanpa katalis baru.
 - **−1,1** Canadian carmakers ‘cautiously optimistic’ that Trump will hold off on threatened Jan. 1 hike to 50% tariffs (Toronto Star). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
