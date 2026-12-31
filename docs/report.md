@@ -1,5 +1,5 @@
 # Bias Nasdaq: BEARISH
-_Diperbarui 2026-12-31T19:53:32+07:00 · sesi Kamis 31 Des (pra-buka)_
+_Diperbarui 2026-12-31T19:54:32+07:00 · sesi Kamis 31 Des (pra-buka)_
 
 Peluang indeks naik **34%**, turun **66%** (skor −5,0 dari ±10, keyakinan 80%, 89% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
@@ -18,9 +18,9 @@ Peluang indeks naik **34%**, turun **66%** (skor −5,0 dari ±10, keyakinan 80%
 | Futures S&P 500 | −0,46% dari penutupan sebelumnya (7.357,50) | −1,15 | 5% | −0,29 |
 | Semikonduktor (SOX) | −1,49% dari penutupan sebelumnya (9.491,35) | −1,49 | 10% | −0,74 |
 | Yield obligasi 10 tahun | 5,056% (−0,8 bp dari sesi sebelumnya) | −0,30 | 10% | −0,15 |
-| VIX (volatilitas) | 17,82 (+6,0% dari sesi sebelumnya); VXN (Nasdaq-100) 23,05 | +0,50 | 10% | +0,25 |
+| VIX (volatilitas) | 17,83 (+6,0% dari sesi sebelumnya); VXN (Nasdaq-100) 23,05 | +0,50 | 10% | +0,25 |
 | Minyak Brent | $89,08 (+2,36% dari sesi sebelumnya) | −1,18 | 5% | −0,29 |
-| Indeks dolar | +0,06% dari penutupan sebelumnya (107,07) | +0,15 | 5% | +0,04 |
+| Indeks dolar | +0,07% dari penutupan sebelumnya (107,08) | +0,18 | 5% | +0,04 |
 | Tren Nasdaq 5 sesi | −0,07% dalam 5 sesi; 10,8% di bawah puncak 52 minggu | −0,55 | 5% | −0,14 |
 
 ## Level hari ini
@@ -29,7 +29,7 @@ Perkiraan pembukaan dari futures: 24.591 (−0,56%).
 Rentang wajar 1σ (VXN): 24.371 sampai 25.089.
 
 ## Berita paling berdampak
-- **−3,8** Oil Jumps on Iran Report, Copper Surges on Tariffs: Markets Wrap (Bloomberg.com). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
+- **−3,7** Oil Jumps on Iran Report, Copper Surges on Tariffs: Markets Wrap (Bloomberg.com). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−2,9** 10-year Treasury yield tops 5.1% as oil jumps on a report Trump is weighing Iran strikes (Quartz). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
 - **−2,3** China Set to Start With Measured Retaliation Over US Chip Curbs (Bloomberg.com). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−2,2** China's chipmakers remain reliant on foreign equipment as US export curbs loom: report (Seeking Alpha). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
