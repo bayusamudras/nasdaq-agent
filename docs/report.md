@@ -1,7 +1,7 @@
 # Bias Nasdaq: BEARISH
-_Diperbarui 2026-12-31T16:08:32+07:00 · sesi Kamis 31 Des (pra-buka)_
+_Diperbarui 2026-12-31T16:09:30+07:00 · sesi Kamis 31 Des (pra-buka)_
 
-Peluang indeks naik **34%**, turun **66%** (skor −5,0 dari ±10, keyakinan 80%, 85% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **34%**, turun **66%** (skor −5,0 dari ±10, keyakinan 80%, 89% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 **Catatan:** Asset manager menambah net long dua minggu berturut-turut: uang besar sedang akumulasi.
 
@@ -18,9 +18,9 @@ Peluang indeks naik **34%**, turun **66%** (skor −5,0 dari ±10, keyakinan 80%
 | Futures S&P 500 | −0,39% dari penutupan sebelumnya (7.362,75) | −0,97 | 5% | −0,24 |
 | Semikonduktor (SOX) | −1,49% dari penutupan sebelumnya (9.491,35) | −1,49 | 10% | −0,74 |
 | Yield obligasi 10 tahun | 5,056% (−0,8 bp dari sesi sebelumnya) | −0,30 | 10% | −0,15 |
-| VIX (volatilitas) | 17,82 (+6,0% dari sesi sebelumnya); VXN (Nasdaq-100) 23,05 | +0,50 | 10% | +0,25 |
+| VIX (volatilitas) | 17,78 (+5,7% dari sesi sebelumnya); VXN (Nasdaq-100) 23,05 | +0,50 | 10% | +0,25 |
 | Minyak Brent | $87,86 (+0,95% dari sesi sebelumnya) | −0,47 | 5% | −0,12 |
-| Indeks dolar | +0,10% dari penutupan sebelumnya (107,11) | +0,25 | 5% | +0,06 |
+| Indeks dolar | +0,09% dari penutupan sebelumnya (107,10) | +0,22 | 5% | +0,06 |
 | Tren Nasdaq 5 sesi | −0,07% dalam 5 sesi; 10,8% di bawah puncak 52 minggu | −0,55 | 5% | −0,14 |
 
 ## Level hari ini
@@ -29,7 +29,7 @@ Perkiraan pembukaan dari futures: 24.631 (−0,40%).
 Rentang wajar 1σ (VXN): 24.371 sampai 25.089.
 
 ## Berita paling berdampak
-- **−4,0** Oil Jumps on Iran Report, Copper Surges on Tariffs: Markets Wrap (Bloomberg.com). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
+- **−3,9** Oil Jumps on Iran Report, Copper Surges on Tariffs: Markets Wrap (Bloomberg.com). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−2,9** 10-year Treasury yield jumps above 5.1% as oil rallies on Iran report (CNBC). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
 - **−2,6** Oil prices spike after reports Trump considering new strikes on Iran (Al Jazeera). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
 - **−2,5** Oil Prices Jump as Trump Weighs Renewed Strikes on Iran: 16 outlets compared (NewsCord). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
