@@ -1,5 +1,5 @@
 # Bias Nasdaq: BEARISH
-_Diperbarui 2027-01-01T01:40:42+07:00 · sesi Kamis 31 Des (berjalan)_
+_Diperbarui 2027-01-01T01:41:42+07:00 · sesi Kamis 31 Des (berjalan)_
 
 Peluang indeks naik **34%**, turun **66%** (skor −5,0 dari ±10, keyakinan 80%, 95% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
@@ -8,8 +8,8 @@ Peluang indeks naik **34%**, turun **66%** (skor −5,0 dari ±10, keyakinan 80%
 ## Alasan utama
 - **Berita berbobot** (−2,82): Skor rata-rata −2,26 dari 52 kejadian bernilai; 1% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
 - **Futures Nasdaq-100** (−2,00): −1,76% dari penutupan sebelumnya (27.329,75). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
-- **Yield obligasi 10 tahun** (−1,00): 5,204% (+14,8 bp dari sesi sebelumnya). Yield naik atau berada di level tinggi, sehingga nilai kini laba teknologi tertekan.
-- **Semikonduktor (SOX)** (−0,99): −1,99% dari penutupan sebelumnya (9.302,15). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
+- **Yield obligasi 10 tahun** (−1,00): 5,208% (+15,2 bp dari sesi sebelumnya). Yield naik atau berada di level tinggi, sehingga nilai kini laba teknologi tertekan.
+- **Semikonduktor (SOX)** (−0,99): −1,98% dari penutupan sebelumnya (9.303,20). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
 - **Futures S&P 500** (−0,50): −1,44% dari penutupan sebelumnya (7.285,00). S&P 500 ikut melemah, jadi tekanan meluas melampaui teknologi.
 
 ## Papan faktor
@@ -18,17 +18,17 @@ Peluang indeks naik **34%**, turun **66%** (skor −5,0 dari ±10, keyakinan 80%
 | Berita berbobot | skor rata-rata −2,26 dari 52 kejadian bernilai; 1% bobot bullish | −1,88 | 30% | −2,82 |
 | Futures Nasdaq-100 | −1,76% dari penutupan sebelumnya (27.329,75) | −2,00 | 20% | −2,00 |
 | Futures S&P 500 | −1,44% dari penutupan sebelumnya (7.285,00) | −2,00 | 5% | −0,50 |
-| Semikonduktor (SOX) | −1,99% dari penutupan sebelumnya (9.302,15) | −1,99 | 10% | −0,99 |
-| Yield obligasi 10 tahun | 5,204% (+14,8 bp dari sesi sebelumnya) | −2,00 | 10% | −1,00 |
-| VIX (volatilitas) | 19,05 (+13,3% dari sesi sebelumnya); VXN (Nasdaq-100) 24,76 | −1,00 | 10% | −0,50 |
+| Semikonduktor (SOX) | −1,98% dari penutupan sebelumnya (9.303,20) | −1,98 | 10% | −0,99 |
+| Yield obligasi 10 tahun | 5,208% (+15,2 bp dari sesi sebelumnya) | −2,00 | 10% | −1,00 |
+| VIX (volatilitas) | 19,03 (+13,1% dari sesi sebelumnya); VXN (Nasdaq-100) 24,75 | −1,00 | 10% | −0,50 |
 | Minyak Brent | $89,49 (+2,83% dari sesi sebelumnya) | −1,42 | 5% | −0,35 |
-| Indeks dolar | +0,43% dari penutupan sebelumnya (107,47) | +1,07 | 5% | +0,27 |
+| Indeks dolar | +0,43% dari penutupan sebelumnya (107,46) | +1,07 | 5% | +0,27 |
 | Tren Nasdaq 5 sesi | −2,57% dalam 5 sesi; 12,0% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
 
 ## Level hari ini
 Pivot 24.765; resistensi 24.964 / 25.199; support 24.531 / 24.331.
 Perkiraan pembukaan dari futures: 24.295 (−1,76%).
-Rentang wajar 1σ (VXN): 24.344 sampai 25.116.
+Rentang wajar 1σ (VXN): 24.344 sampai 25.115.
 
 ## Berita paling berdampak
 - **−3,0** Oil price jumps after Trump said to be weighing up fresh strikes on Iran (The Guardian). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
@@ -42,7 +42,7 @@ Rentang wajar 1σ (VXN): 24.344 sampai 25.116.
 - **−1,5** China Set to Start With Measured Retaliation Over US Chip Curbs (Bloomberg.com). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,5** 10-year Treasury yield jumps above 5.1% as oil rallies on Iran report (CNBC). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
 - **−1,5** U.S. tariff uncertainty looms over Canadian auto, steel sectors (Yahoo News Canada). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
-- **−1,5** China's chipmakers remain reliant on foreign equipment as US export curbs loom: report (Seeking Alpha). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
+- **−1,4** China's chipmakers remain reliant on foreign equipment as US export curbs loom: report (Seeking Alpha). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 
 ## Kalender risiko
 - 2027-01-27: Laporan laba Microsoft (MSFT) (tinggi)
