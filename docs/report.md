@@ -1,5 +1,5 @@
 # Bias Nasdaq: BEARISH
-_Diperbarui 2026-12-31T18:56:08+07:00 · sesi Kamis 31 Des (pra-buka)_
+_Diperbarui 2026-12-31T18:57:06+07:00 · sesi Kamis 31 Des (pra-buka)_
 
 Peluang indeks naik **34%**, turun **66%** (skor −5,0 dari ±10, keyakinan 80%, 89% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
@@ -21,7 +21,7 @@ Peluang indeks naik **34%**, turun **66%** (skor −5,0 dari ±10, keyakinan 80%
 | Yield obligasi 10 tahun | 5,056% (−0,8 bp dari sesi sebelumnya) | −0,30 | 10% | −0,15 |
 | VIX (volatilitas) | 17,80 (+5,8% dari sesi sebelumnya); VXN (Nasdaq-100) 23,05 | +0,50 | 10% | +0,25 |
 | Minyak Brent | $89,42 (+2,75% dari sesi sebelumnya) | −1,38 | 5% | −0,34 |
-| Indeks dolar | +0,04% dari penutupan sebelumnya (107,04) | +0,10 | 5% | +0,03 |
+| Indeks dolar | +0,04% dari penutupan sebelumnya (107,05) | +0,10 | 5% | +0,03 |
 | Tren Nasdaq 5 sesi | −0,07% dalam 5 sesi; 10,8% di bawah puncak 52 minggu | −0,55 | 5% | −0,14 |
 
 ## Level hari ini
@@ -37,8 +37,8 @@ Rentang wajar 1σ (VXN): 24.371 sampai 25.089.
 - **−2,1** Oil prices spike after reports Trump considering new strikes on Iran (Al Jazeera). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
 - **−2,0** Copper surges on Trump’s tariffs, Oil prices rise by >2% amid US/Iran concerns (FXStreet). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,7** Fed Signals More Rate Hikes in 2027, Teeing Up Fresh Clashes With Trump (Realtor.com). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
-- **−1,7** $80.00; WTI Oil rallies on higher geopolitical risks, escalating Hormuz incidents (FXStreet). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
-- **−1,7** Aditya Halwasiya's individual stake in Cupid now worth less than ₹10,000 crore after stock crash (CNBC TV18). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
+- **−1,6** $80.00; WTI Oil rallies on higher geopolitical risks, escalating Hormuz incidents (FXStreet). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
+- **−1,6** Aditya Halwasiya's individual stake in Cupid now worth less than ₹10,000 crore after stock crash (CNBC TV18). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,4** If we get a stock market crash in January, I’m buying this brilliant FTSE 100 stock (Yahoo Finance UK). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,3** Beijing Signals Measured First Move as U.S. Chip Curbs Take Effect (Thailand Business News). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,2** Congress Passes AI Chip Export Controls Bill, Sending It to Trump (immigration-analytics.com). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
