@@ -1,5 +1,5 @@
 # Bias Nasdaq: BEARISH
-_Diperbarui 2027-01-01T04:18:54+07:00 · sesi Jumat 1 Jan (pra-buka)_
+_Diperbarui 2027-01-01T04:19:53+07:00 · sesi Jumat 1 Jan (pra-buka)_
 
 Peluang indeks naik **34%**, turun **66%** (skor −5,0 dari ±10, keyakinan 80%, 85% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
@@ -20,7 +20,7 @@ Peluang indeks naik **34%**, turun **66%** (skor −5,0 dari ±10, keyakinan 80%
 | Futures S&P 500 | −1,05% dari penutupan sebelumnya (7.313,75) | −2,00 | 5% | −0,50 |
 | Semikonduktor (SOX) | −1,60% dari penutupan sebelumnya (9.339,92) | −1,60 | 10% | −0,80 |
 | Yield obligasi 10 tahun | 5,200% (+14,4 bp dari sesi sebelumnya) | −2,00 | 10% | −1,00 |
-| VIX (volatilitas) | 17,54 (+4,3% dari sesi sebelumnya); VXN (Nasdaq-100) 23,44 | +0,50 | 10% | +0,25 |
+| VIX (volatilitas) | 17,59 (+4,6% dari sesi sebelumnya); VXN (Nasdaq-100) 23,46 | +0,50 | 10% | +0,25 |
 | Minyak Brent | $90,16 (+3,60% dari sesi sebelumnya) | −1,50 | 5% | −0,38 |
 | Indeks dolar | +0,46% dari penutupan sebelumnya (107,49) | +1,15 | 5% | +0,29 |
 | Tren Nasdaq 5 sesi | −2,14% dalam 5 sesi; 11,6% di bawah puncak 52 minggu | −1,93 | 5% | −0,48 |
@@ -28,7 +28,7 @@ Peluang indeks naik **34%**, turun **66%** (skor −5,0 dari ±10, keyakinan 80%
 ## Level hari ini
 Pivot 24.494; resistensi 24.704 / 24.915; support 24.283 / 24.072.
 Perkiraan pembukaan dari futures: 24.214 (−1,14%).
-Rentang wajar 1σ (VXN): 24.132 sampai 24.855.
+Rentang wajar 1σ (VXN): 24.131 sampai 24.855.
 
 ## Berita paling berdampak
 - **−3,0** Oil prices surged amid reports that Trump is considering new strikes on Iran (Українські Національні Новини (УНН)). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
@@ -38,11 +38,11 @@ Rentang wajar 1σ (VXN): 24.132 sampai 24.855.
 - **−1,7** Trump imposes 15% tariff on refined copper, starting Jan. 1 (CBC). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,5** Stocks Slump on Soaring Crude Prices and Bond Yields (Nasdaq). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,5** Trump says he won’t sign chip export control bill but will let it become law (KVNU News Talk). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
-- **−1,5** Fed signals more rate hikes into 2027 — here's why (Investor Junkie). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−1,3** China Set to Start With Measured Retaliation Over US Chip Curbs (Bloomberg). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,3** 10-year Treasury yield jumps above 5.1% as oil rallies on Iran report (CNBC). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
 - **−1,3** Long-Term Treasury Yields Spike, 20-Year Treasury Yield to 5.62%, 10-Year to 5.21%. Makes for a Peculiar Setup for 2027 (Wolf Street). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
 - **−1,2** China's response to export controls is a 'wild card,' but AI demand is unchanged: Ives (SMH) (Seeking Alpha). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
+- **−1,2** U.S. tariff uncertainty looms over Canadian auto, steel sectors (Yahoo News Canada). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 
 ## Kalender risiko
 - 2027-01-27: Laporan laba Microsoft (MSFT) (tinggi)
