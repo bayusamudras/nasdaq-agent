@@ -1,18 +1,18 @@
 # Bias Nasdaq: BEARISH
-_Diperbarui 2026-12-31T12:34:23+07:00 · sesi Kamis 31 Des (pra-buka)_
+_Diperbarui 2026-12-31T12:35:23+07:00 · sesi Kamis 31 Des (pra-buka)_
 
 Peluang indeks naik **34%**, turun **66%** (skor −5,0 dari ±10, keyakinan 80%, 86% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 **Catatan:** Asset manager menambah net long dua minggu berturut-turut: uang besar sedang akumulasi.
 
 ## Alasan utama
-- **Berita berbobot** (−1,91): Skor rata-rata −1,52 dari 55 kejadian bernilai; 19% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Berita berbobot** (−1,88): Skor rata-rata −1,50 dari 57 kejadian bernilai; 18% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
 - **Semikonduktor (SOX)** (−0,74): −1,49% dari penutupan sebelumnya (9.491,35). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −1,52 dari 55 kejadian bernilai; 19% bobot bullish | −1,27 | 30% | −1,91 |
+| Berita berbobot | skor rata-rata −1,50 dari 57 kejadian bernilai; 18% bobot bullish | −1,25 | 30% | −1,88 |
 | Futures Nasdaq-100 | −0,02% dari penutupan sebelumnya (27.813,50) | −0,04 | 20% | −0,04 |
 | Futures S&P 500 | −0,19% dari penutupan sebelumnya (7.377,50) | −0,47 | 5% | −0,12 |
 | Semikonduktor (SOX) | −1,49% dari penutupan sebelumnya (9.491,35) | −1,49 | 10% | −0,74 |
@@ -32,6 +32,7 @@ Rentang wajar 1σ (VXN): 24.371 sampai 25.089.
 - **−1,7** Copper Jumps as Trump Sets a 15% Tariff on Refined Metal From January 1 (Startup Fortune). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,6** Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern (Reuters). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−1,5** US markets today: Nvidia, Apple to Meta - How Magnificent Seven stocks reacted to Wall Street's latest sell-off? (Livemint). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
+- **−1,4** U.S. Semiconductor Export Controls Become Law in New Year... "China Expected to Retaliate in Stages" (아시아경제). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,4** Trump's new AI chip bill draws China's anger — Why is Beijing weighing rare earth export curbs: What we know (Livemint). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,4** CRWV Stock Heads For December Win — CoreWeave Credit Spread Sinks Into Year-End After $7.3B Liquidity Push (TradingView). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,3** U.S. semiconductor export controls loom, sending Nvidia and Micron shares lower (재경일보). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
@@ -39,7 +40,6 @@ Rentang wajar 1σ (VXN): 24.371 sampai 25.089.
 - **−1,3** China-US trade truce extended, Beijing repeats warnings on chip curbs (AFP.com). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,2** Trump imposes 15% tariff on refined copper imports from 2027, plans 30% duty next year (Firstpost). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,1** EXCLUSIVE: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, person says (Reuters). Peretasan besar mengguncang kepercayaan pada aset digital dan menurunkan selera risiko, terutama di kripto dan saham terkait. Dampak ke Nasdaq biasanya terbatas kecuali menyangkut perusahaan besar.
-- **−1,1** Copper jumps 16% after US imposes tariffs (Howl.Link). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 
 ## Kalender risiko
 - 2027-01-27: Laporan laba Microsoft (MSFT) (tinggi)
