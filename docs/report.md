@@ -1,19 +1,19 @@
 # Bias Nasdaq: BEARISH
-_Diperbarui 2026-12-31T11:13:39+07:00 · sesi Kamis 31 Des (pra-buka)_
+_Diperbarui 2026-12-31T11:14:39+07:00 · sesi Kamis 31 Des (pra-buka)_
 
 Peluang indeks naik **34%**, turun **66%** (skor −5,0 dari ±10, keyakinan 77%, 65% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 **Catatan:** Asset manager menambah net long dua minggu berturut-turut: uang besar sedang akumulasi.
 
 ## Alasan utama
-- **Berita berbobot** (−1,84): Skor rata-rata −1,47 dari 58 kejadian bernilai; 19% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Berita berbobot** (−1,83): Skor rata-rata −1,46 dari 57 kejadian bernilai; 20% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
 - **Semikonduktor (SOX)** (−0,74): −1,49% dari penutupan sebelumnya (9.491,35). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
 - **Futures Nasdaq-100** (+0,32): +0,16% dari penutupan sebelumnya (27.863,50). Futures di atas penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih tinggi.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −1,47 dari 58 kejadian bernilai; 19% bobot bullish | −1,23 | 30% | −1,84 |
+| Berita berbobot | skor rata-rata −1,46 dari 57 kejadian bernilai; 20% bobot bullish | −1,22 | 30% | −1,83 |
 | Futures Nasdaq-100 | +0,16% dari penutupan sebelumnya (27.863,50) | +0,32 | 20% | +0,32 |
 | Futures S&P 500 | −0,03% dari penutupan sebelumnya (7.389,50) | −0,07 | 5% | −0,02 |
 | Semikonduktor (SOX) | −1,49% dari penutupan sebelumnya (9.491,35) | −1,49 | 10% | −0,74 |
