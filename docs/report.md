@@ -1,19 +1,19 @@
 # Bias Nasdaq: BEARISH
-_Diperbarui 2026-12-31T14:48:31+07:00 · sesi Kamis 31 Des (pra-buka)_
+_Diperbarui 2026-12-31T14:49:31+07:00 · sesi Kamis 31 Des (pra-buka)_
 
 Peluang indeks naik **34%**, turun **66%** (skor −5,0 dari ±10, keyakinan 80%, 85% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 **Catatan:** Asset manager menambah net long dua minggu berturut-turut: uang besar sedang akumulasi.
 
 ## Alasan utama
-- **Berita berbobot** (−2,35): Skor rata-rata −1,88 dari 57 kejadian bernilai; 8% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Berita berbobot** (−2,33): Skor rata-rata −1,86 dari 55 kejadian bernilai; 9% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
 - **Semikonduktor (SOX)** (−0,74): −1,49% dari penutupan sebelumnya (9.491,35). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
 - **Futures Nasdaq-100** (−0,70): −0,35% dari penutupan sebelumnya (27.721,00). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −1,88 dari 57 kejadian bernilai; 8% bobot bullish | −1,57 | 30% | −2,35 |
+| Berita berbobot | skor rata-rata −1,86 dari 55 kejadian bernilai; 9% bobot bullish | −1,55 | 30% | −2,33 |
 | Futures Nasdaq-100 | −0,35% dari penutupan sebelumnya (27.721,00) | −0,70 | 20% | −0,70 |
 | Futures S&P 500 | −0,38% dari penutupan sebelumnya (7.363,25) | −0,95 | 5% | −0,24 |
 | Semikonduktor (SOX) | −1,49% dari penutupan sebelumnya (9.491,35) | −1,49 | 10% | −0,74 |
@@ -32,7 +32,6 @@ Rentang wajar 1σ (VXN): 24.371 sampai 25.089.
 - **−3,3** Oil Rises Over 4% As Reports Of Possible US Strikes On Iran Heighten Supply Fears (Forbes Middle East). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
 - **−1,7** 'All false profits. Market play' - RPG Enterprises Chairman Harsh Goenka tweets on Cupid's stock crash (CNBC TV18). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,7** Beijing Signals Measured First Move as U.S. Chip Curbs Take Effect (Thailand Business News). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
-- **−1,7** Congress Passes AI Chip Export Controls Bill, Sending It to Trump (immigration-analytics.com). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,6** Copper Jumps as Trump Sets a 15% Tariff on Refined Metal From January 1 (Startup Fortune). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,6** TDK Corporation: The AI Winner That's Burning Cash (OTCMKTS:TTDKY) (Seeking Alpha). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
 - **−1,6** China Set to Start With Measured Retaliation Over US Chip Curbs (Bloomberg.com). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
@@ -41,6 +40,7 @@ Rentang wajar 1σ (VXN): 24.371 sampai 25.089.
 - **−1,3** Oil prices surge over 4% as Iran reports 7 tanker fires, Trump reportedly weighs fresh strikes (Anadolu Ajansı). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
 - **−1,2** Trump Imposes 15% Tariff On Refined Copper Imports, Announces 30% Rate For 2028 (Arise News). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,2** Copper Surges on Trump’s Tariffs, but Can Demand Restart the Long-Term Uptrend in 2027? (Action Forex). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
+- **−1,2** U.S. Semiconductor Export Controls Become Law in New Year... "China Expected to Retaliate in Stages" (아시아경제). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 
 ## Kalender risiko
 - 2027-01-27: Laporan laba Microsoft (MSFT) (tinggi)
