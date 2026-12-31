@@ -1,12 +1,12 @@
 # Bias Nasdaq: BEARISH
-_Diperbarui 2027-01-01T04:05:54+07:00 · sesi Jumat 1 Jan (pra-buka)_
+_Diperbarui 2027-01-01T04:06:53+07:00 · sesi Jumat 1 Jan (pra-buka)_
 
 Peluang indeks naik **34%**, turun **66%** (skor −5,0 dari ±10, keyakinan 80%, 95% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 **Catatan:** Asset manager menambah net long dua minggu berturut-turut: uang besar sedang akumulasi.
 
 ## Alasan utama
-- **Berita berbobot** (−2,67): Skor rata-rata −2,13 dari 51 kejadian bernilai; 3% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Berita berbobot** (−2,52): Skor rata-rata −2,02 dari 54 kejadian bernilai; 6% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
 - **Futures Nasdaq-100** (−2,00): −1,32% dari penutupan sebelumnya (27.451,75). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
 - **Yield obligasi 10 tahun** (−1,00): 5,200% (+14,4 bp dari sesi sebelumnya). Yield naik atau berada di level tinggi, sehingga nilai kini laba teknologi tertekan.
 - **Semikonduktor (SOX)** (−0,80): −1,60% dari penutupan sebelumnya (9.339,92). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
@@ -15,12 +15,12 @@ Peluang indeks naik **34%**, turun **66%** (skor −5,0 dari ±10, keyakinan 80%
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −2,13 dari 51 kejadian bernilai; 3% bobot bullish | −1,78 | 30% | −2,67 |
+| Berita berbobot | skor rata-rata −2,02 dari 54 kejadian bernilai; 6% bobot bullish | −1,68 | 30% | −2,52 |
 | Futures Nasdaq-100 | −1,32% dari penutupan sebelumnya (27.451,75) | −2,00 | 20% | −2,00 |
 | Futures S&P 500 | −1,13% dari penutupan sebelumnya (7.308,25) | −2,00 | 5% | −0,50 |
 | Semikonduktor (SOX) | −1,60% dari penutupan sebelumnya (9.339,92) | −1,60 | 10% | −0,80 |
 | Yield obligasi 10 tahun | 5,200% (+14,4 bp dari sesi sebelumnya) | −2,00 | 10% | −1,00 |
-| VIX (volatilitas) | 18,05 (+7,3% dari sesi sebelumnya); VXN (Nasdaq-100) 23,78 | −0,50 | 10% | −0,25 |
+| VIX (volatilitas) | 18,04 (+7,2% dari sesi sebelumnya); VXN (Nasdaq-100) 23,78 | −0,50 | 10% | −0,25 |
 | Minyak Brent | $90,16 (+3,60% dari sesi sebelumnya) | −1,50 | 5% | −0,38 |
 | Indeks dolar | +0,45% dari penutupan sebelumnya (107,48) | +1,12 | 5% | +0,28 |
 | Tren Nasdaq 5 sesi | −2,14% dalam 5 sesi; 11,6% di bawah puncak 52 minggu | −1,93 | 5% | −0,48 |
@@ -34,7 +34,7 @@ Rentang wajar 1σ (VXN): 24.126 sampai 24.860.
 - **−3,1** Equities stumble towards their weakest year since 2022 as AI worries, rate hikes weigh (Yahoo Finance). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−3,1** Oil prices surged amid reports that Trump is considering new strikes on Iran (Українські Національні Новини (УНН)). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
 - **−2,6** Oil price jumps after Trump said to be weighing up fresh strikes on Iran (The Guardian). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
-- **−1,8** The Fund Liquidated Following Concerns Over Aggressive Data Center Capex Accounting Microsoft Corporation (MSFT) (Yahoo Finance). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
+- **−1,7** The Fund Liquidated Following Concerns Over Aggressive Data Center Capex Accounting Microsoft Corporation (MSFT) (Yahoo Finance). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
 - **−1,7** Trump imposes 15% tariff on refined copper, starting Jan. 1 (CBC). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,5** Stocks Slump on Soaring Crude Prices and Bond Yields (Nasdaq). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,5** Trump says he won’t sign chip export control bill but will let it become law (KVNU News Talk). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
