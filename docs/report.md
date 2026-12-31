@@ -1,29 +1,29 @@
 # Bias Nasdaq: BEARISH
-_Diperbarui 2027-01-01T03:18:26+07:00 · sesi Kamis 31 Des (berjalan)_
+_Diperbarui 2027-01-01T03:19:26+07:00 · sesi Kamis 31 Des (berjalan)_
 
 Peluang indeks naik **34%**, turun **66%** (skor −5,0 dari ±10, keyakinan 80%, 95% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 **Catatan:** Asset manager menambah net long dua minggu berturut-turut: uang besar sedang akumulasi.
 
 ## Alasan utama
-- **Berita berbobot** (−2,60): Skor rata-rata −2,07 dari 49 kejadian bernilai; 4% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Berita berbobot** (−2,60): Skor rata-rata −2,07 dari 50 kejadian bernilai; 4% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
 - **Futures Nasdaq-100** (−2,00): −1,32% dari penutupan sebelumnya (27.451,75). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
 - **Yield obligasi 10 tahun** (−1,00): 5,200% (+14,4 bp dari sesi sebelumnya). Yield naik atau berada di level tinggi, sehingga nilai kini laba teknologi tertekan.
-- **Semikonduktor (SOX)** (−0,76): −1,52% dari penutupan sebelumnya (9.347,21). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
+- **Semikonduktor (SOX)** (−0,79): −1,58% dari penutupan sebelumnya (9.341,31). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
 - **Futures S&P 500** (−0,50): −1,13% dari penutupan sebelumnya (7.308,25). S&P 500 ikut melemah, jadi tekanan meluas melampaui teknologi.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −2,07 dari 49 kejadian bernilai; 4% bobot bullish | −1,73 | 30% | −2,60 |
+| Berita berbobot | skor rata-rata −2,07 dari 50 kejadian bernilai; 4% bobot bullish | −1,73 | 30% | −2,60 |
 | Futures Nasdaq-100 | −1,32% dari penutupan sebelumnya (27.451,75) | −2,00 | 20% | −2,00 |
 | Futures S&P 500 | −1,13% dari penutupan sebelumnya (7.308,25) | −2,00 | 5% | −0,50 |
-| Semikonduktor (SOX) | −1,52% dari penutupan sebelumnya (9.347,21) | −1,52 | 10% | −0,76 |
+| Semikonduktor (SOX) | −1,58% dari penutupan sebelumnya (9.341,31) | −1,58 | 10% | −0,79 |
 | Yield obligasi 10 tahun | 5,200% (+14,4 bp dari sesi sebelumnya) | −2,00 | 10% | −1,00 |
-| VIX (volatilitas) | 18,13 (+7,8% dari sesi sebelumnya); VXN (Nasdaq-100) 23,87 | −0,50 | 10% | −0,25 |
+| VIX (volatilitas) | 18,17 (+8,0% dari sesi sebelumnya); VXN (Nasdaq-100) 23,89 | −0,50 | 10% | −0,25 |
 | Minyak Brent | $90,16 (+3,60% dari sesi sebelumnya) | −1,50 | 5% | −0,38 |
 | Indeks dolar | +0,44% dari penutupan sebelumnya (107,47) | +1,10 | 5% | +0,28 |
-| Tren Nasdaq 5 sesi | −2,13% dalam 5 sesi; 11,6% di bawah puncak 52 minggu | −1,92 | 5% | −0,48 |
+| Tren Nasdaq 5 sesi | −2,18% dalam 5 sesi; 11,7% di bawah puncak 52 minggu | −1,95 | 5% | −0,49 |
 
 ## Level hari ini
 Pivot 24.765; resistensi 24.964 / 25.199; support 24.531 / 24.331.
@@ -41,7 +41,7 @@ Rentang wajar 1σ (VXN): 24.358 sampai 25.102.
 - **−1,6** Fed signals more rate hikes into 2027 — here's why (Investor Junkie). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−1,4** China Set to Start With Measured Retaliation Over US Chip Curbs (Bloomberg). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,4** 10-year Treasury yield jumps above 5.1% as oil rallies on Iran report (CNBC). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
-- **−1,4** China's response to export controls is a 'wild card,' but AI demand is unchanged: Ives (SMH) (Seeking Alpha). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
+- **−1,3** China's response to export controls is a 'wild card,' but AI demand is unchanged: Ives (SMH) (Seeking Alpha). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,3** U.S. tariff uncertainty looms over Canadian auto, steel sectors (Yahoo News Canada). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 
 ## Kalender risiko
