@@ -1,7 +1,9 @@
-# Bias Nasdaq: BEARISH TIPIS
-_Diperbarui 2026-12-31T20:01:32+07:00 · sesi Kamis 31 Des (pra-buka)_
+# Bias Nasdaq: BEARISH
+_Diperbarui 2026-12-31T20:02:32+07:00 · sesi Kamis 31 Des (pra-buka)_
 
-Peluang indeks naik **39%**, turun **61%** (skor −3,8 dari ±10, keyakinan 80%, 89% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+Peluang indeks naik **34%**, turun **66%** (skor −5,0 dari ±10, keyakinan 80%, 89% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
+
+**Catatan:** Asset manager menambah net long dua minggu berturut-turut: uang besar sedang akumulasi.
 
 ## Alasan utama
 - **Berita berbobot** (−2,66): Skor rata-rata −2,13 dari 59 kejadian bernilai; 5% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
@@ -35,10 +37,10 @@ Rentang wajar 1σ (VXN): 24.371 sampai 25.089.
 - **−1,9** Oil Prices Jump as Trump Weighs Renewed Strikes on Iran: 16 outlets compared (NewsCord). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
 - **−1,9** Copper surges on Trump’s tariffs, Oil prices rise by >2% amid US/Iran concerns (FXStreet). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,8** Copper Jumps After U.S. Imposes New Tariff (WSJ). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
+- **−1,6** Fed Signals More Rate Hikes in 2027, Teeing Up Fresh Clashes With Trump (Realtor.com). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−1,5** $80.00; WTI Oil rallies on higher geopolitical risks, escalating Hormuz incidents (FXStreet). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
 - **−1,5** Aditya Halwasiya's individual stake in Cupid now worth less than ₹10,000 crore after stock crash (CNBC TV18). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,3** If we get a stock market crash in January, I’m buying this brilliant FTSE 100 stock (Yahoo Finance UK). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
-- **−1,3** From trade tensions to trade war: How the Canada-U.S. relationship blew up in 2026 (Castanet). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 
 ## Kalender risiko
 - 2027-01-27: Laporan laba Microsoft (MSFT) (tinggi)
