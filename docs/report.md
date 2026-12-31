@@ -1,5 +1,5 @@
 # Bias Nasdaq: BEARISH
-_Diperbarui 2027-01-01T04:24:53+07:00 · sesi Jumat 1 Jan (pra-buka)_
+_Diperbarui 2027-01-01T04:25:53+07:00 · sesi Jumat 1 Jan (pra-buka)_
 
 Peluang indeks naik **34%**, turun **66%** (skor −5,0 dari ±10, keyakinan 80%, 85% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
@@ -20,9 +20,9 @@ Peluang indeks naik **34%**, turun **66%** (skor −5,0 dari ±10, keyakinan 80%
 | Futures S&P 500 | −1,05% dari penutupan sebelumnya (7.313,75) | −2,00 | 5% | −0,50 |
 | Semikonduktor (SOX) | −1,60% dari penutupan sebelumnya (9.339,92) | −1,60 | 10% | −0,80 |
 | Yield obligasi 10 tahun | 5,200% (+14,4 bp dari sesi sebelumnya) | −2,00 | 10% | −1,00 |
-| VIX (volatilitas) | 17,66 (+5,0% dari sesi sebelumnya); VXN (Nasdaq-100) 23,51 | +0,50 | 10% | +0,25 |
+| VIX (volatilitas) | 17,66 (+5,0% dari sesi sebelumnya); VXN (Nasdaq-100) 23,52 | +0,50 | 10% | +0,25 |
 | Minyak Brent | $90,16 (+3,60% dari sesi sebelumnya) | −1,50 | 5% | −0,38 |
-| Indeks dolar | +0,45% dari penutupan sebelumnya (107,49) | +1,12 | 5% | +0,28 |
+| Indeks dolar | +0,44% dari penutupan sebelumnya (107,48) | +1,10 | 5% | +0,28 |
 | Tren Nasdaq 5 sesi | −2,14% dalam 5 sesi; 11,6% di bawah puncak 52 minggu | −1,93 | 5% | −0,48 |
 
 ## Level hari ini
@@ -41,7 +41,7 @@ Rentang wajar 1σ (VXN): 24.130 sampai 24.856.
 - **−1,5** Fed signals more rate hikes into 2027 — here's why (Investor Junkie). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−1,3** China Set to Start With Measured Retaliation Over US Chip Curbs (Bloomberg). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,3** 10-year Treasury yield jumps above 5.1% as oil rallies on Iran report (CNBC). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
-- **−1,3** Long-Term Treasury Yields Spike, 20-Year Treasury Yield to 5.62%, 10-Year to 5.21%. Makes for a Peculiar Setup for 2027 (Wolf Street). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
+- **−1,2** Long-Term Treasury Yields Spike, 20-Year Treasury Yield to 5.62%, 10-Year to 5.21%. Makes for a Peculiar Setup for 2027 (Wolf Street). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
 - **−1,2** China's response to export controls is a 'wild card,' but AI demand is unchanged: Ives (SMH) (Seeking Alpha). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 
 ## Kalender risiko
