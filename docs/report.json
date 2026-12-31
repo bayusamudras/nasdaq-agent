@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated_at": "2027-01-01T05:53:51+07:00",
+ "generated_at": "2027-01-01T05:54:51+07:00",
  "session": {
   "date": "2027-01-01",
   "phase": "pra-buka",
@@ -44,7 +44,7 @@
   ],
   "calibrated": false,
   "avg_score": -2.107,
-  "total": -53.34,
+  "total": -53.28,
   "scored_items": 53
  },
  "factors": [
@@ -255,8 +255,8 @@
  "entry_warnings": {
   "status": "kritis",
   "label": "Kondisi tidak ideal untuk entry sekarang",
-  "n_kritis": 2,
-  "n_waspada": 10,
+  "n_kritis": 1,
+  "n_waspada": 11,
   "n_next": 0,
   "items": [
    {
@@ -266,14 +266,6 @@
     "title": "Tren institusi mingguan (COT) aktif",
     "text": "Asset manager menambah net long dua minggu berturut-turut: uang besar sedang akumulasi.",
     "action": "Skor sudah dipangkas otomatis. Tunggu konfirmasi sebelum entry searah bias awal."
-   },
-   {
-    "when": "now",
-    "sev": "kritis",
-    "cat": "Berita besar",
-    "title": "China Sets Framework for Retaliation Against Financial Sanctions",
-    "text": "Eskalasi militer membuat investor menghindari risiko dan memicu lonjakan harga minyak karena risiko pasokan. Condong: Nasdaq (NQ) SHORT, Minyak LONG, Emas LONG.",
-    "action": "Condong sisi itu hanya sebagai peringatan risiko. Tunggu konfirmasi harga dan hindari entry berlawanan arah dengan ukuran besar."
    },
    {
     "when": "now",
@@ -343,6 +335,14 @@
     "when": "now",
     "sev": "waspada",
     "cat": "Berita besar",
+    "title": "China Sets Framework for Retaliation Against Financial Sanctions",
+    "text": "Eskalasi militer membuat investor menghindari risiko dan memicu lonjakan harga minyak karena risiko pasokan. Condong: Nasdaq (NQ) SHORT, Minyak LONG, Emas LONG.",
+    "action": "Perhatikan reaksi harga sebelum entry; berita awal sering diikuti pembalikan."
+   },
+   {
+    "when": "now",
+    "sev": "waspada",
+    "cat": "Berita besar",
     "title": "Trump says he won’t sign chip export control bill but will let it become law",
     "text": "Tarif dan pembatasan menekan rantai pasok dan laba perusahaan semikonduktor, bobot terbesar di Nasdaq. Condong: Nasdaq (NQ) SHORT.",
     "action": "Perhatikan reaksi harga sebelum entry; berita awal sering diikuti pembalikan."
@@ -383,33 +383,6 @@
   "note": "Daftar periksa risiko otomatis, bukan saran beli atau jual."
  },
  "headline_alerts": [
-  {
-   "id": "war",
-   "sev": "kritis",
-   "cat": "Perang atau eskalasi",
-   "title": "China Sets Framework for Retaliation Against Financial Sanctions",
-   "source": "Yahoo! Finance Canada",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQczhyR0treEwwdkNsVkF5eDQzRDNtY2pEa2VTcXZLNUJfSEhwSHcwaUxWWGxfMENHeXZ3OExPaUdSTEhQQkV5clV5RkhNMHFjZDNqNzlvdHN1RWxFb1ZhS3k1UTFtbFBLWUtzZVc1TWNIenVHS05YUFJzemxZc0RGZUFEZUJiMFRiWkduUExwOUctaTQ?oc=5",
-   "age_h": 1.6,
-   "sources": 3,
-   "why": "Eskalasi militer membuat investor menghindari risiko dan memicu lonjakan harga minyak karena risiko pasokan.",
-   "calls": [
-    {
-     "asset": "Nasdaq (NQ)",
-     "side": "SHORT"
-    },
-    {
-     "asset": "Minyak",
-     "side": "LONG"
-    },
-    {
-     "asset": "Emas",
-     "side": "LONG"
-    }
-   ],
-   "confirm": "NQ −1,25% (sudah bereaksi searah) · Brent +3,71% (sudah bereaksi searah)",
-   "action": "Condong sisi itu hanya sebagai peringatan risiko. Tunggu konfirmasi harga dan hindari entry berlawanan arah dengan ukuran besar."
-  },
   {
    "id": "megacap",
    "sev": "waspada",
@@ -469,6 +442,33 @@
     }
    ],
    "confirm": "NQ −1,25% (sudah bereaksi searah)",
+   "action": "Perhatikan reaksi harga sebelum entry; berita awal sering diikuti pembalikan."
+  },
+  {
+   "id": "war",
+   "sev": "waspada",
+   "cat": "Perang atau eskalasi",
+   "title": "China Sets Framework for Retaliation Against Financial Sanctions",
+   "source": "Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQczhyR0treEwwdkNsVkF5eDQzRDNtY2pEa2VTcXZLNUJfSEhwSHcwaUxWWGxfMENHeXZ3OExPaUdSTEhQQkV5clV5RkhNMHFjZDNqNzlvdHN1RWxFb1ZhS3k1UTFtbFBLWUtzZVc1TWNIenVHS05YUFJzemxZc0RGZUFEZUJiMFRiWkduUExwOUctaTQ?oc=5",
+   "age_h": 1.6,
+   "sources": 2,
+   "why": "Eskalasi militer membuat investor menghindari risiko dan memicu lonjakan harga minyak karena risiko pasokan.",
+   "calls": [
+    {
+     "asset": "Nasdaq (NQ)",
+     "side": "SHORT"
+    },
+    {
+     "asset": "Minyak",
+     "side": "LONG"
+    },
+    {
+     "asset": "Emas",
+     "side": "LONG"
+    }
+   ],
+   "confirm": "NQ −1,25% (sudah bereaksi searah) · Brent +3,71% (sudah bereaksi searah)",
    "action": "Perhatikan reaksi harga sebelum entry; berita awal sering diikuti pembalikan."
   },
   {
@@ -599,7 +599,7 @@
     "title": "Fed Minutes Trip Up Nvidia as AI Buildout's Financing Tab Comes Due",
     "source": "BigGo Finance",
     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB3ejlRVEU2c2VBdWQ0amZjZU45SHRrMDBqcjloX1RaSFl1NFplSXprbFBNeGxXeWRpbExIQW8wVmFMQmMtRzU5anNVQms2UjJFVXN1aEtQWDlLRXd2RjlYbHVwVzFQXy16dDFjTkJNd2xYZGRfelE?oc=5",
-    "age_h": 4.6,
+    "age_h": 4.7,
     "tone": 0,
     "label": "Netral",
     "weight": 0.47,
@@ -643,7 +643,7 @@
     "title": "Fed minutes show nearly all officials expect more US rate rises",
     "source": "DNE Africa",
     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBGWDY1c3JzSFN6Ry1WbWtCWXo5Vms5TVc0QXg0NW9rb2FWTWgydlZJSHg0dEw0UzJYb09LR2tNVlROYmtKMnVJTXJXcDY5LWliSnhPb3l0MTRIMVZISFJmNlpBVEpLVC1sbHZaWg?oc=5",
-    "age_h": 13.7,
+    "age_h": 13.8,
     "tone": 0,
     "label": "Netral",
     "weight": 0.25,
@@ -918,7 +918,7 @@
   "call_wall_nq": 26745.0,
   "put_wall_nq": 27574.0,
   "gamma_flip_nq": 27159.0,
-  "net_gex_musd": -3214.6,
+  "net_gex_musd": -3214.7,
   "regime": "gamma negatif (memperbesar gerak)",
   "top": [
    {
@@ -1160,121 +1160,121 @@
    "sent": true
   }
  ],
- "fetched_at": "2027-01-01T05:53:51+07:00",
+ "fetched_at": "2027-01-01T05:54:51+07:00",
  "feeds": {
   "nasdaq": {
    "ok": true,
-   "at": "2027-01-01T05:53:52+07:00",
+   "at": "2027-01-01T05:54:52+07:00",
    "err": null
   },
   "nq_fut": {
    "ok": true,
-   "at": "2027-01-01T05:53:53+07:00",
+   "at": "2027-01-01T05:54:52+07:00",
    "err": null
   },
   "es_fut": {
    "ok": true,
-   "at": "2027-01-01T05:53:53+07:00",
+   "at": "2027-01-01T05:54:52+07:00",
    "err": null
   },
   "sox": {
    "ok": true,
-   "at": "2027-01-01T05:53:53+07:00",
+   "at": "2027-01-01T05:54:53+07:00",
    "err": null
   },
   "vix": {
    "ok": true,
-   "at": "2027-01-01T05:53:53+07:00",
+   "at": "2027-01-01T05:54:53+07:00",
    "err": null
   },
   "vxn": {
    "ok": true,
-   "at": "2027-01-01T05:53:53+07:00",
+   "at": "2027-01-01T05:54:53+07:00",
    "err": null
   },
   "yield10": {
    "ok": true,
-   "at": "2027-01-01T05:53:53+07:00",
+   "at": "2027-01-01T05:54:53+07:00",
    "err": null
   },
   "brent": {
    "ok": true,
-   "at": "2027-01-01T05:53:53+07:00",
+   "at": "2027-01-01T05:54:53+07:00",
    "err": null
   },
   "dxy": {
    "ok": true,
-   "at": "2027-01-01T05:53:53+07:00",
+   "at": "2027-01-01T05:54:53+07:00",
    "err": null
   },
   "nvda": {
    "ok": true,
-   "at": "2027-01-01T05:53:53+07:00",
+   "at": "2027-01-01T05:54:53+07:00",
    "err": null
   },
   "irx": {
    "ok": true,
-   "at": "2027-01-01T05:53:54+07:00",
+   "at": "2027-01-01T05:54:53+07:00",
    "err": null
   },
   "fvx": {
    "ok": true,
-   "at": "2027-01-01T05:53:54+07:00",
+   "at": "2027-01-01T05:54:53+07:00",
    "err": null
   },
   "vix3m": {
    "ok": true,
-   "at": "2027-01-01T05:53:54+07:00",
+   "at": "2027-01-01T05:54:54+07:00",
    "err": null
   },
   "vix9d": {
    "ok": true,
-   "at": "2027-01-01T05:53:54+07:00",
+   "at": "2027-01-01T05:54:54+07:00",
    "err": null
   },
   "skew": {
    "ok": true,
-   "at": "2027-01-01T05:53:54+07:00",
+   "at": "2027-01-01T05:54:54+07:00",
    "err": null
   },
   "qqqe": {
    "ok": true,
-   "at": "2027-01-01T05:53:54+07:00",
+   "at": "2027-01-01T05:54:54+07:00",
    "err": null
   },
   "soxx": {
    "ok": true,
-   "at": "2027-01-01T05:53:54+07:00",
+   "at": "2027-01-01T05:54:54+07:00",
    "err": null
   },
   "qqq_y": {
    "ok": true,
-   "at": "2027-01-01T05:53:54+07:00",
+   "at": "2027-01-01T05:54:54+07:00",
    "err": null
   },
   "nq_hourly": {
    "ok": true,
-   "at": "2027-01-01T05:53:54+07:00",
+   "at": "2027-01-01T05:54:54+07:00",
    "err": null
   },
   "alpaca": {
    "ok": true,
-   "at": "2027-01-01T05:53:55+07:00",
+   "at": "2027-01-01T05:54:55+07:00",
    "err": null
   },
   "fred": {
    "ok": true,
-   "at": "2027-01-01T05:53:57+07:00",
+   "at": "2027-01-01T05:54:57+07:00",
    "err": null
   },
   "mag7_earnings": {
    "ok": true,
-   "at": "2027-01-01T05:53:58+07:00",
+   "at": "2027-01-01T05:54:57+07:00",
    "err": null
   },
   "options": {
    "ok": true,
-   "at": "2027-01-01T05:53:59+07:00",
+   "at": "2027-01-01T05:54:58+07:00",
    "err": null
   }
  },
@@ -1326,7 +1326,7 @@
   "news_moves": [
    {
     "title": "Trump plans higher auto tariffs on Canada, escalating trade war",
-    "pts": -6.5,
+    "pts": -6.4,
     "direction": "bearish",
     "horizon": "Hari ini sampai beberapa pekan"
    },
@@ -1893,7 +1893,7 @@
      "brier_naive": 0.2494
     }
    ],
-   "updated_at": "2027-01-01T05:53+07:00"
+   "updated_at": "2027-01-01T05:54+07:00"
   }
  },
  "market": {
@@ -2284,7 +2284,7 @@
    "published": "2026-12-31T22:32+00:00",
    "age_h": 0.4,
    "score": -4.0,
-   "weighted": -3.32,
+   "weighted": -3.31,
    "direction": "bearish",
    "strength": "kuat",
    "theme": "Sentimen pasar",
@@ -2334,7 +2334,7 @@
    "published": "2026-12-31T19:47+00:00",
    "age_h": 3.1,
    "score": -4.0,
-   "weighted": -2.73,
+   "weighted": -2.72,
    "direction": "bearish",
    "strength": "kuat",
    "theme": "Energi dan geopolitik",
@@ -2435,7 +2435,7 @@
    "published": "2026-12-31T21:46+00:00",
    "age_h": 1.1,
    "score": -2.0,
-   "weighted": -2.41,
+   "weighted": -2.4,
    "direction": "bearish",
    "strength": "sedang",
    "theme": "Sentimen pasar",
@@ -2479,7 +2479,7 @@
    "published": "2026-12-31T19:20+00:00",
    "age_h": 3.6,
    "score": -3.0,
-   "weighted": -2.35,
+   "weighted": -2.34,
    "direction": "bearish",
    "strength": "kuat",
    "theme": "Fed dan yield",
@@ -2565,7 +2565,7 @@
    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNc2lXTVhQd0dHT1Nhdm82eldfZGY3WnplbDJGNjVoRWZ4ZG5sUVctU0xIWVlmd1lhakNON3BiNnpHYUc3VElVTGVkdDdKcFU0R3hHazF2ZV8xWUZVanRpZ19UbGNoYlRRSXByTFFpRGJkRzlMbEJOQ0lxVWlIdHIzQ2tsbi1DSWlCYjd6dGtIS2RjWkJEd2k1ZzgxM3k2blNHUDZtVDN0X2x0M1VycUhrU2dmTFR2NjV4R21rckxoc19SclNYMnVBN2Vsdnpjdw?oc=5",
    "source": "WRAL",
    "published": "2026-12-31T19:57+00:00",
-   "age_h": 2.9,
+   "age_h": 3.0,
    "score": -4.0,
    "weighted": -2.12,
    "direction": "bearish",
@@ -2615,7 +2615,7 @@
    "published": "2026-12-31T22:22+00:00",
    "age_h": 0.5,
    "score": -2.0,
-   "weighted": -1.89,
+   "weighted": -1.88,
    "direction": "bearish",
    "strength": "sedang",
    "theme": "Sentimen pasar",
@@ -2699,7 +2699,7 @@
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYUhfdHIxYlRCRXZudk9PaVNsYmhpWDI1ZUVWNVhsempzV1M1TkJQYlNfalVnbWR4dVYyWE9IbXZPTm9TcFJFdzlLaEtkNFA4XzZrb0RmcE1fZGZzNEl0eHJuQ09SZFdXV2RkR2lPRG0wVnQ2QVp3c1pSRHRPZ2tNYkt2UHpJb1Nz?oc=5",
    "source": "Nasdaq",
    "published": "2026-12-31T17:45+00:00",
-   "age_h": 5.1,
+   "age_h": 5.2,
    "score": -2.6,
    "weighted": -1.36,
    "direction": "bearish",
@@ -2984,7 +2984,7 @@
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE13S21aQjdUSnRfQm9pVlBicER6QVBJX0N0TEJhZll5aERlMS04ZkdVUmJ2NzlBM0w2eHZhaVp1YVo3cVdCc3ZRSThTLUU0MVdXNkVxRVVfbWxmT2hUbzJqc2tHWWZjMnNFYVZDbW530gFzQVVfeXFMT3Jhd0Z0UElWM2pPTFo0OUwzQlZBaVpCZzBfOHA4bDZrQnlOQ3lSaWhsazZCT1dBMGNvOWtHczdKRENKUDM3eWw3dzZPV2lBenllcnY5ekRiTjF2UFNuVzVDSzlGbFZRekhheUdMSjFoZ1FKTQ?oc=5",
    "source": "CNBC",
    "published": "2026-12-31T08:51+00:00",
-   "age_h": 14.0,
+   "age_h": 14.1,
    "score": -3.0,
    "weighted": -1.13,
    "direction": "bearish",
@@ -3118,7 +3118,7 @@
    "published": "2026-12-31T20:25+00:00",
    "age_h": 2.5,
    "score": -2.0,
-   "weighted": -1.1,
+   "weighted": -1.09,
    "direction": "bearish",
    "strength": "sedang",
    "theme": "Fed dan yield",
@@ -3156,7 +3156,7 @@
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZlJFdU5vblluMElxdnlOLWF0Z2U1bURHZktGREU1cWRiZk5pbzBTT25fTDJtNTd1MGVFamU1dVFqQ3RDemxJUUVDaGlDSU8yenRmNnFnRGxtOHBIN295OEtPQy02aVZBSkEza2k0X3JIM0dmcVVkVnlQMkZCenZkZGRpanRGMkYzdEl5WXozWUU5bmV0dG9KUElVZ3V0WEJrQWJ3?oc=5",
    "source": "CEO Economy",
    "published": "2026-12-31T15:57+00:00",
-   "age_h": 6.9,
+   "age_h": 7.0,
    "score": -2.0,
    "weighted": -1.04,
    "direction": "bearish",
@@ -3886,7 +3886,7 @@
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNFZCRWpEd0JtMHNGNGhxOUhEMXFQZ2hiTWpfYTJCUUdrV1B4X0FaU2hEZ0JRODNnbmhwTnVRcURkZm9vRThfUGs2SXZsMEZVT05KQ0RXbnZFVHNHVlNrWks4ZzlKa1RkbzdDV1Itc0Vmb0plZGJTN25lMHZZZjhKd2tpUGo2R2Z4aVlGRGNSbnFWZk5pcTdkd1JDSnhpZXQzZktTWEhyeVZBRGhyOVh4aGt2TWVJTHRvREVMbHdUdw?oc=5",
    "source": "Nasdaq",
    "published": "2026-12-31T22:03+00:00",
-   "age_h": 0.8,
+   "age_h": 0.9,
    "score": 1.0,
    "weighted": 0.61,
    "direction": "bullish",
