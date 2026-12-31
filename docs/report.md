@@ -1,19 +1,19 @@
 # Bias Nasdaq: BEARISH
-_Diperbarui 2026-12-31T14:06:06+07:00 · sesi Kamis 31 Des (pra-buka)_
+_Diperbarui 2026-12-31T14:07:06+07:00 · sesi Kamis 31 Des (pra-buka)_
 
 Peluang indeks naik **34%**, turun **66%** (skor −5,0 dari ±10, keyakinan 80%, 89% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 **Catatan:** Asset manager menambah net long dua minggu berturut-turut: uang besar sedang akumulasi.
 
 ## Alasan utama
-- **Berita berbobot** (−2,08): Skor rata-rata −1,66 dari 50 kejadian bernilai; 15% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Berita berbobot** (−2,08): Skor rata-rata −1,67 dari 51 kejadian bernilai; 15% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
 - **Semikonduktor (SOX)** (−0,74): −1,49% dari penutupan sebelumnya (9.491,35). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
 - **Futures Nasdaq-100** (−0,36): −0,18% dari penutupan sebelumnya (27.770,50). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −1,66 dari 50 kejadian bernilai; 15% bobot bullish | −1,39 | 30% | −2,08 |
+| Berita berbobot | skor rata-rata −1,67 dari 51 kejadian bernilai; 15% bobot bullish | −1,39 | 30% | −2,08 |
 | Futures Nasdaq-100 | −0,18% dari penutupan sebelumnya (27.770,50) | −0,36 | 20% | −0,36 |
 | Futures S&P 500 | −0,23% dari penutupan sebelumnya (7.374,75) | −0,57 | 5% | −0,14 |
 | Semikonduktor (SOX) | −1,49% dari penutupan sebelumnya (9.491,35) | −1,49 | 10% | −0,74 |
@@ -36,20 +36,13 @@ Rentang wajar 1σ (VXN): 24.371 sampai 25.089.
 - **−1,4** US markets today: Nvidia, Apple to Meta - How Magnificent Seven stocks reacted to Wall Street's latest sell-off? (Livemint). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,3** Copper Surges on Trump’s Tariffs, but Can Demand Restart the Long-Term Uptrend in 2027? (Action Forex). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,3** Trump's new AI chip bill draws China's anger — Why is Beijing weighing rare earth export curbs: What we know (Livemint). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
-- **−1,3** CRWV Stock Heads For December Win — CoreWeave Credit Spread Sinks Into Year-End After $7.3B Liquidity Push (TradingView). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
+- **−1,2** CRWV Stock Heads For December Win — CoreWeave Credit Spread Sinks Into Year-End After $7.3B Liquidity Push (TradingView). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,2** Asian markets trade mixed on final day of 2026 as China PMI stabilizes; Trump sets 15% copper tariff (TradingView). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,2** Cupid shares hit 20% lower circuit for second day, multibagger stock plunges 38% in just two sessions (Moneycontrol.com). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,2** Trump’s Tariffs Keep Changing Their Reason. Europe Finally Has a Reply. (Modern Diplomacy). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,2** 'All false profits. Market play' - RPG Enterprises Chairman Harsh Goenka tweets on Cupid's stock crash (TradingView). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 
 ## Kalender risiko
-- 2027-01-27: Laporan laba Microsoft (MSFT) (tinggi)
-- 2027-01-27: Laporan laba Meta (META) (tinggi)
-- 2027-01-27: Laporan laba Tesla (TSLA) (tinggi)
-- 2027-01-28: Laporan laba Apple (AAPL) (tinggi)
-- 2027-02-03: Laporan laba Alphabet (GOOGL) (tinggi)
-- 2027-02-04: Laporan laba Amazon (AMZN) (tinggi)
-- 2027-02-24: Laporan laba Nvidia (NVDA) (tinggi)
 
 ## Rekam jejak
 23 benar dari 36 prediksi terevaluasi.
