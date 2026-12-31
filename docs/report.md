@@ -1,18 +1,18 @@
 # Bias Nasdaq: BEARISH
-_Diperbarui 2026-12-31T13:01:33+07:00 · sesi Kamis 31 Des (pra-buka)_
+_Diperbarui 2026-12-31T13:02:33+07:00 · sesi Kamis 31 Des (pra-buka)_
 
 Peluang indeks naik **34%**, turun **66%** (skor −5,0 dari ±10, keyakinan 80%, 86% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 **Catatan:** Asset manager menambah net long dua minggu berturut-turut: uang besar sedang akumulasi.
 
 ## Alasan utama
-- **Berita berbobot** (−1,97): Skor rata-rata −1,58 dari 49 kejadian bernilai; 18% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Berita berbobot** (−2,00): Skor rata-rata −1,59 dari 54 kejadian bernilai; 17% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
 - **Semikonduktor (SOX)** (−0,74): −1,49% dari penutupan sebelumnya (9.491,35). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −1,58 dari 49 kejadian bernilai; 18% bobot bullish | −1,31 | 30% | −1,97 |
+| Berita berbobot | skor rata-rata −1,59 dari 54 kejadian bernilai; 17% bobot bullish | −1,33 | 30% | −2,00 |
 | Futures Nasdaq-100 | −0,02% dari penutupan sebelumnya (27.813,50) | −0,04 | 20% | −0,04 |
 | Futures S&P 500 | −0,19% dari penutupan sebelumnya (7.377,50) | −0,47 | 5% | −0,12 |
 | Semikonduktor (SOX) | −1,49% dari penutupan sebelumnya (9.491,35) | −1,49 | 10% | −0,74 |
@@ -37,7 +37,7 @@ Rentang wajar 1σ (VXN): 24.371 sampai 25.089.
 - **−1,4** CRWV Stock Heads For December Win — CoreWeave Credit Spread Sinks Into Year-End After $7.3B Liquidity Push (TradingView). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,3** Trump’s Tariffs Keep Changing Their Reason. Europe Finally Has a Reply. (Modern Diplomacy). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,3** 'All false profits. Market play' - RPG Enterprises Chairman Harsh Goenka tweets on Cupid's stock crash (TradingView). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
-- **−1,3** U.S. semiconductor export controls loom, sending Nvidia and Micron shares lower (재경일보). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
+- **−1,2** U.S. semiconductor export controls loom, sending Nvidia and Micron shares lower (재경일보). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,2** Fed officials backed more aggressive rate hikes in 2027 after inflation fight ‘stalled’ (MarketWatch). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−1,2** China-US trade truce extended, Beijing repeats warnings on chip curbs (AFP.com). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 
