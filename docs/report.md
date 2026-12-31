@@ -1,26 +1,26 @@
 # Bias Nasdaq: BEARISH
-_Diperbarui 2026-12-31T17:48:04+07:00 · sesi Kamis 31 Des (pra-buka)_
+_Diperbarui 2026-12-31T17:49:04+07:00 · sesi Kamis 31 Des (pra-buka)_
 
 Peluang indeks naik **34%**, turun **66%** (skor −5,0 dari ±10, keyakinan 80%, 89% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 **Catatan:** Asset manager menambah net long dua minggu berturut-turut: uang besar sedang akumulasi.
 
 ## Alasan utama
-- **Berita berbobot** (−2,67): Skor rata-rata −2,14 dari 60 kejadian bernilai; 6% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Berita berbobot** (−2,50): Skor rata-rata −2,00 dari 62 kejadian bernilai; 10% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
 - **Semikonduktor (SOX)** (−0,74): −1,49% dari penutupan sebelumnya (9.491,35). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
 - **Futures Nasdaq-100** (−0,56): −0,28% dari penutupan sebelumnya (27.741,00). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −2,14 dari 60 kejadian bernilai; 6% bobot bullish | −1,78 | 30% | −2,67 |
+| Berita berbobot | skor rata-rata −2,00 dari 62 kejadian bernilai; 10% bobot bullish | −1,67 | 30% | −2,50 |
 | Futures Nasdaq-100 | −0,28% dari penutupan sebelumnya (27.741,00) | −0,56 | 20% | −0,56 |
 | Futures S&P 500 | −0,33% dari penutupan sebelumnya (7.367,25) | −0,82 | 5% | −0,20 |
 | Semikonduktor (SOX) | −1,49% dari penutupan sebelumnya (9.491,35) | −1,49 | 10% | −0,74 |
 | Yield obligasi 10 tahun | 5,056% (−0,8 bp dari sesi sebelumnya) | −0,30 | 10% | −0,15 |
 | VIX (volatilitas) | 17,67 (+5,0% dari sesi sebelumnya); VXN (Nasdaq-100) 23,05 | +0,50 | 10% | +0,25 |
 | Minyak Brent | $88,90 (+2,15% dari sesi sebelumnya) | −1,07 | 5% | −0,27 |
-| Indeks dolar | −0,02% dari penutupan sebelumnya (106,98) | −0,05 | 5% | −0,01 |
+| Indeks dolar | −0,02% dari penutupan sebelumnya (106,97) | −0,05 | 5% | −0,01 |
 | Tren Nasdaq 5 sesi | −0,07% dalam 5 sesi; 10,8% di bawah puncak 52 minggu | −0,55 | 5% | −0,14 |
 
 ## Level hari ini
@@ -36,11 +36,11 @@ Rentang wajar 1σ (VXN): 24.371 sampai 25.089.
 - **−2,2** Copper surges on Trump’s tariffs, Oil prices rise by >2% amid US/Iran concerns (FXStreet). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−2,0** Copper miners rise as Trump announces tariffs on refined copper imports (Reuters). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,8** Fed Signals More Rate Hikes in 2027, Teeing Up Fresh Clashes With Trump (Realtor.com). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
-- **−1,6** If we get a stock market crash in January, I’m buying this brilliant FTSE 100 stock (Yahoo Finance UK). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
-- **−1,4** 'All false profits. Market play' - RPG Enterprises Chairman Harsh Goenka tweets on Cupid's stock crash (CNBC TV18). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
+- **−1,8** Aditya Halwasiya's individual stake in Cupid now worth less than ₹10,000 crore after stock crash (CNBC TV18). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
+- **−1,5** If we get a stock market crash in January, I’m buying this brilliant FTSE 100 stock (Yahoo Finance UK). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
+- **−1,5** Stock Market in 2026: Crashes, IPOs and Shockers (The Economic Times). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,4** Beijing Signals Measured First Move as U.S. Chip Curbs Take Effect (Thailand Business News). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,4** Congress Passes AI Chip Export Controls Bill, Sending It to Trump (immigration-analytics.com). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
-- **−1,3** TDK Corporation: The AI Winner That's Burning Cash (OTCMKTS:TTDKY) (Seeking Alpha). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
 
 ## Kalender risiko
 - 2027-01-27: Laporan laba Microsoft (MSFT) (tinggi)
