@@ -1,5 +1,5 @@
 # Bias Nasdaq: BEARISH
-_Diperbarui 2027-01-01T03:57:40+07:00 · sesi Kamis 31 Des (berjalan)_
+_Diperbarui 2027-01-01T03:58:40+07:00 · sesi Kamis 31 Des (berjalan)_
 
 Peluang indeks naik **34%**, turun **66%** (skor −5,0 dari ±10, keyakinan 80%, 85% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
@@ -9,7 +9,7 @@ Peluang indeks naik **34%**, turun **66%** (skor −5,0 dari ±10, keyakinan 80%
 - **Berita berbobot** (−2,49): Skor rata-rata −1,99 dari 53 kejadian bernilai; 6% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
 - **Futures Nasdaq-100** (−2,00): −1,32% dari penutupan sebelumnya (27.451,75). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
 - **Yield obligasi 10 tahun** (−1,00): 5,200% (+14,4 bp dari sesi sebelumnya). Yield naik atau berada di level tinggi, sehingga nilai kini laba teknologi tertekan.
-- **Semikonduktor (SOX)** (−0,76): −1,51% dari penutupan sebelumnya (9.348,22). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
+- **Semikonduktor (SOX)** (−0,81): −1,61% dari penutupan sebelumnya (9.338,61). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
 - **Futures S&P 500** (−0,50): −1,13% dari penutupan sebelumnya (7.308,25). S&P 500 ikut melemah, jadi tekanan meluas melampaui teknologi.
 
 ## Papan faktor
@@ -18,12 +18,12 @@ Peluang indeks naik **34%**, turun **66%** (skor −5,0 dari ±10, keyakinan 80%
 | Berita berbobot | skor rata-rata −1,99 dari 53 kejadian bernilai; 6% bobot bullish | −1,66 | 30% | −2,49 |
 | Futures Nasdaq-100 | −1,32% dari penutupan sebelumnya (27.451,75) | −2,00 | 20% | −2,00 |
 | Futures S&P 500 | −1,13% dari penutupan sebelumnya (7.308,25) | −2,00 | 5% | −0,50 |
-| Semikonduktor (SOX) | −1,51% dari penutupan sebelumnya (9.348,22) | −1,51 | 10% | −0,76 |
+| Semikonduktor (SOX) | −1,61% dari penutupan sebelumnya (9.338,61) | −1,61 | 10% | −0,81 |
 | Yield obligasi 10 tahun | 5,200% (+14,4 bp dari sesi sebelumnya) | −2,00 | 10% | −1,00 |
-| VIX (volatilitas) | 17,91 (+6,5% dari sesi sebelumnya); VXN (Nasdaq-100) 23,77 | +0,50 | 10% | +0,25 |
+| VIX (volatilitas) | 17,90 (+6,4% dari sesi sebelumnya); VXN (Nasdaq-100) 23,77 | +0,50 | 10% | +0,25 |
 | Minyak Brent | $90,16 (+3,60% dari sesi sebelumnya) | −1,50 | 5% | −0,38 |
-| Indeks dolar | +0,43% dari penutupan sebelumnya (107,46) | +1,07 | 5% | +0,27 |
-| Tren Nasdaq 5 sesi | −2,16% dalam 5 sesi; 11,7% di bawah puncak 52 minggu | −1,94 | 5% | −0,48 |
+| Indeks dolar | +0,43% dari penutupan sebelumnya (107,47) | +1,07 | 5% | +0,27 |
+| Tren Nasdaq 5 sesi | −2,14% dalam 5 sesi; 11,6% di bawah puncak 52 minggu | −1,93 | 5% | −0,48 |
 
 ## Level hari ini
 Pivot 24.765; resistensi 24.964 / 25.199; support 24.531 / 24.331.
@@ -31,7 +31,7 @@ Perkiraan pembukaan dari futures: 24.403 (−1,32%).
 Rentang wajar 1σ (VXN): 24.360 sampai 25.100.
 
 ## Berita paling berdampak
-- **−3,2** Equities stumble towards their weakest year since 2022 as AI worries, rate hikes weigh (Yahoo Finance). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
+- **−3,1** Equities stumble towards their weakest year since 2022 as AI worries, rate hikes weigh (Yahoo Finance). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−3,1** Oil prices surged amid reports that Trump is considering new strikes on Iran (Українські Національні Новини (УНН)). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
 - **−2,7** Traders expect three Fed rate hikes by June as inflation risks rise (Reuters). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−2,6** Oil price jumps after Trump said to be weighing up fresh strikes on Iran (The Guardian). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
