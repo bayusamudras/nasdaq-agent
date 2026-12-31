@@ -1,29 +1,29 @@
 # Bias Nasdaq: BEARISH
-_Diperbarui 2027-01-01T03:30:26+07:00 · sesi Kamis 31 Des (berjalan)_
+_Diperbarui 2027-01-01T03:31:26+07:00 · sesi Kamis 31 Des (berjalan)_
 
 Peluang indeks naik **34%**, turun **66%** (skor −5,0 dari ±10, keyakinan 80%, 95% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 **Catatan:** Asset manager menambah net long dua minggu berturut-turut: uang besar sedang akumulasi.
 
 ## Alasan utama
-- **Berita berbobot** (−2,64): Skor rata-rata −2,11 dari 48 kejadian bernilai; 4% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Berita berbobot** (−2,67): Skor rata-rata −2,13 dari 48 kejadian bernilai; 4% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
 - **Futures Nasdaq-100** (−2,00): −1,32% dari penutupan sebelumnya (27.451,75). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
 - **Yield obligasi 10 tahun** (−1,00): 5,200% (+14,4 bp dari sesi sebelumnya). Yield naik atau berada di level tinggi, sehingga nilai kini laba teknologi tertekan.
-- **Semikonduktor (SOX)** (−0,83): −1,66% dari penutupan sebelumnya (9.334,06). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
+- **Semikonduktor (SOX)** (−0,82): −1,64% dari penutupan sebelumnya (9.335,77). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
 - **Futures S&P 500** (−0,50): −1,13% dari penutupan sebelumnya (7.308,25). S&P 500 ikut melemah, jadi tekanan meluas melampaui teknologi.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −2,11 dari 48 kejadian bernilai; 4% bobot bullish | −1,76 | 30% | −2,64 |
+| Berita berbobot | skor rata-rata −2,13 dari 48 kejadian bernilai; 4% bobot bullish | −1,78 | 30% | −2,67 |
 | Futures Nasdaq-100 | −1,32% dari penutupan sebelumnya (27.451,75) | −2,00 | 20% | −2,00 |
 | Futures S&P 500 | −1,13% dari penutupan sebelumnya (7.308,25) | −2,00 | 5% | −0,50 |
-| Semikonduktor (SOX) | −1,66% dari penutupan sebelumnya (9.334,06) | −1,66 | 10% | −0,83 |
+| Semikonduktor (SOX) | −1,64% dari penutupan sebelumnya (9.335,77) | −1,64 | 10% | −0,82 |
 | Yield obligasi 10 tahun | 5,200% (+14,4 bp dari sesi sebelumnya) | −2,00 | 10% | −1,00 |
-| VIX (volatilitas) | 18,08 (+7,5% dari sesi sebelumnya); VXN (Nasdaq-100) 23,68 | −0,50 | 10% | −0,25 |
+| VIX (volatilitas) | 18,04 (+7,2% dari sesi sebelumnya); VXN (Nasdaq-100) 23,67 | −0,50 | 10% | −0,25 |
 | Minyak Brent | $90,16 (+3,60% dari sesi sebelumnya) | −1,50 | 5% | −0,38 |
 | Indeks dolar | +0,44% dari penutupan sebelumnya (107,47) | +1,10 | 5% | +0,28 |
-| Tren Nasdaq 5 sesi | −2,21% dalam 5 sesi; 11,7% di bawah puncak 52 minggu | −1,97 | 5% | −0,49 |
+| Tren Nasdaq 5 sesi | −2,18% dalam 5 sesi; 11,7% di bawah puncak 52 minggu | −1,95 | 5% | −0,49 |
 
 ## Level hari ini
 Pivot 24.765; resistensi 24.964 / 25.199; support 24.531 / 24.331.
@@ -31,9 +31,9 @@ Perkiraan pembukaan dari futures: 24.403 (−1,32%).
 Rentang wajar 1σ (VXN): 24.361 sampai 25.099.
 
 ## Berita paling berdampak
-- **−3,3** Equities stumble towards their weakest year since 2022 as AI worries, rate hikes weigh (Yahoo Finance). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
+- **−3,2** Equities stumble towards their weakest year since 2022 as AI worries, rate hikes weigh (Yahoo Finance). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
+- **−3,2** Oil prices surged amid reports that Trump is considering new strikes on Iran (Українські Національні Новини (УНН)). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
 - **−2,7** Oil price jumps after Trump said to be weighing up fresh strikes on Iran (The Guardian). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
-- **−2,4** Trump reportedly considering major strikes on Iran as oil prices rise more than 5% (Nacionale). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
 - **−1,8** The Fund Liquidated Following Concerns Over Aggressive Data Center Capex Accounting Microsoft Corporation (MSFT) (Yahoo Finance). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
 - **−1,8** Trump imposes 15% tariff on refined copper, starting Jan. 1 (CBC). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,7** Traders expect three Fed rate hikes by June as inflation risks rise (The Lufkin Daily News). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
