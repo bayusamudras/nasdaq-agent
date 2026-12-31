@@ -1,25 +1,25 @@
 # Bias Nasdaq: BEARISH
-_Diperbarui 2026-12-31T11:25:39+07:00 · sesi Kamis 31 Des (pra-buka)_
+_Diperbarui 2026-12-31T11:26:39+07:00 · sesi Kamis 31 Des (pra-buka)_
 
 Peluang indeks naik **34%**, turun **66%** (skor −5,0 dari ±10, keyakinan 80%, 86% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 **Catatan:** Asset manager menambah net long dua minggu berturut-turut: uang besar sedang akumulasi.
 
 ## Alasan utama
-- **Berita berbobot** (−1,81): Skor rata-rata −1,45 dari 56 kejadian bernilai; 20% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Berita berbobot** (−1,83): Skor rata-rata −1,47 dari 57 kejadian bernilai; 20% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
 - **Semikonduktor (SOX)** (−0,74): −1,49% dari penutupan sebelumnya (9.491,35). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −1,45 dari 56 kejadian bernilai; 20% bobot bullish | −1,21 | 30% | −1,81 |
+| Berita berbobot | skor rata-rata −1,47 dari 57 kejadian bernilai; 20% bobot bullish | −1,22 | 30% | −1,83 |
 | Futures Nasdaq-100 | +0,03% dari penutupan sebelumnya (27.827,25) | +0,06 | 20% | +0,06 |
 | Futures S&P 500 | −0,16% dari penutupan sebelumnya (7.380,00) | −0,40 | 5% | −0,10 |
 | Semikonduktor (SOX) | −1,49% dari penutupan sebelumnya (9.491,35) | −1,49 | 10% | −0,74 |
 | Yield obligasi 10 tahun | 5,056% (−0,8 bp dari sesi sebelumnya) | −0,30 | 10% | −0,15 |
 | VIX (volatilitas) | 16,82 (+8,2% dari sesi sebelumnya); VXN (Nasdaq-100) 23,05 | +0,50 | 10% | +0,25 |
 | Minyak Brent | $87,32 (+0,33% dari sesi sebelumnya) | −0,17 | 5% | −0,04 |
-| Indeks dolar | 0,00% dari penutupan sebelumnya (107,00) | 0,00 | 5% | 0,00 |
+| Indeks dolar | +0,01% dari penutupan sebelumnya (107,01) | +0,02 | 5% | +0,01 |
 | Tren Nasdaq 5 sesi | −0,07% dalam 5 sesi; 10,8% di bawah puncak 52 minggu | −0,55 | 5% | −0,14 |
 
 ## Level hari ini
