@@ -1,37 +1,38 @@
 # Bias Nasdaq: BEARISH
-_Diperbarui 2027-01-01T01:31:42+07:00 · sesi Kamis 31 Des (berjalan)_
+_Diperbarui 2027-01-01T01:32:42+07:00 · sesi Kamis 31 Des (berjalan)_
 
 Peluang indeks naik **34%**, turun **66%** (skor −5,0 dari ±10, keyakinan 80%, 95% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 **Catatan:** Asset manager menambah net long dua minggu berturut-turut: uang besar sedang akumulasi.
 
 ## Alasan utama
-- **Berita berbobot** (−2,75): Skor rata-rata −2,20 dari 48 kejadian bernilai; 1% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Berita berbobot** (−2,79): Skor rata-rata −2,24 dari 52 kejadian bernilai; 1% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
 - **Futures Nasdaq-100** (−2,00): −1,76% dari penutupan sebelumnya (27.329,75). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
-- **Semikonduktor (SOX)** (−1,00): −2,02% dari penutupan sebelumnya (9.299,97). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
-- **Yield obligasi 10 tahun** (−1,00): 5,202% (+14,6 bp dari sesi sebelumnya). Yield naik atau berada di level tinggi, sehingga nilai kini laba teknologi tertekan.
+- **Yield obligasi 10 tahun** (−1,00): 5,200% (+14,4 bp dari sesi sebelumnya). Yield naik atau berada di level tinggi, sehingga nilai kini laba teknologi tertekan.
+- **Semikonduktor (SOX)** (−0,98): −1,96% dari penutupan sebelumnya (9.305,07). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
 - **Futures S&P 500** (−0,50): −1,44% dari penutupan sebelumnya (7.285,00). S&P 500 ikut melemah, jadi tekanan meluas melampaui teknologi.
 
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −2,20 dari 48 kejadian bernilai; 1% bobot bullish | −1,83 | 30% | −2,75 |
+| Berita berbobot | skor rata-rata −2,24 dari 52 kejadian bernilai; 1% bobot bullish | −1,86 | 30% | −2,79 |
 | Futures Nasdaq-100 | −1,76% dari penutupan sebelumnya (27.329,75) | −2,00 | 20% | −2,00 |
 | Futures S&P 500 | −1,44% dari penutupan sebelumnya (7.285,00) | −2,00 | 5% | −0,50 |
-| Semikonduktor (SOX) | −2,02% dari penutupan sebelumnya (9.299,97) | −2,00 | 10% | −1,00 |
-| Yield obligasi 10 tahun | 5,202% (+14,6 bp dari sesi sebelumnya) | −2,00 | 10% | −1,00 |
-| VIX (volatilitas) | 19,27 (+14,6% dari sesi sebelumnya); VXN (Nasdaq-100) 24,93 | −1,00 | 10% | −0,50 |
+| Semikonduktor (SOX) | −1,96% dari penutupan sebelumnya (9.305,07) | −1,96 | 10% | −0,98 |
+| Yield obligasi 10 tahun | 5,200% (+14,4 bp dari sesi sebelumnya) | −2,00 | 10% | −1,00 |
+| VIX (volatilitas) | 19,24 (+14,4% dari sesi sebelumnya); VXN (Nasdaq-100) 24,91 | −1,00 | 10% | −0,50 |
 | Minyak Brent | $89,49 (+2,83% dari sesi sebelumnya) | −1,42 | 5% | −0,35 |
 | Indeks dolar | +0,40% dari penutupan sebelumnya (107,43) | +1,00 | 5% | +0,25 |
-| Tren Nasdaq 5 sesi | −2,66% dalam 5 sesi; 12,1% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
+| Tren Nasdaq 5 sesi | −2,61% dalam 5 sesi; 12,1% di bawah puncak 52 minggu | −2,00 | 5% | −0,50 |
 
 ## Level hari ini
 Pivot 24.765; resistensi 24.964 / 25.199; support 24.531 / 24.331.
 Perkiraan pembukaan dari futures: 24.295 (−1,76%).
-Rentang wajar 1σ (VXN): 24.341 sampai 25.118.
+Rentang wajar 1σ (VXN): 24.342 sampai 25.118.
 
 ## Berita paling berdampak
-- **−2,4** Trump reportedly considering major strikes on Iran as oil prices rise more than 5% (Nacionale). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
+- **−3,1** Oil price jumps after Trump said to be weighing up fresh strikes on Iran (The Guardian). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
+- **−2,8** Trump reportedly considering major strikes on Iran as oil prices rise more than 5% (Nacionale). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
 - **−2,1** The Fund Liquidated Following Concerns Over Aggressive Data Center Capex Accounting Microsoft Corporation (MSFT) (Yahoo Finance). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
 - **−2,1** Markets dip, oil prices soar and Treasury yields rise to close out a turbulent 2026 (Idaho State Journal). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
 - **−1,8** Stocks Slump on Soaring Crude Prices and Bond Yields (Nasdaq). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
@@ -42,7 +43,6 @@ Rentang wajar 1σ (VXN): 24.341 sampai 25.118.
 - **−1,5** 10-year Treasury yield jumps above 5.1% as oil rallies on Iran report (CNBC). Yield obligasi yang tinggi membuat obligasi bersaing dengan saham dan menurunkan nilai kini laba teknologi. Di sekitar 5% tekanan pada valuasi tinggi meningkat.
 - **−1,5** U.S. tariff uncertainty looms over Canadian auto, steel sectors (Yahoo News Canada). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,5** China's chipmakers remain reliant on foreign equipment as US export curbs loom: report (Seeking Alpha). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
-- **−1,3** Copper surges on Trump’s tariffs, Oil prices rise by >2% amid US/Iran concerns (FXStreet). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 
 ## Kalender risiko
 - 2027-01-27: Laporan laba Microsoft (MSFT) (tinggi)
