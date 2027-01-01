@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated_at": "2027-01-01T14:07:01+07:00",
+ "generated_at": "2027-01-01T14:08:01+07:00",
  "session": {
   "date": "2027-01-01",
   "phase": "pra-buka",
@@ -22,7 +22,7 @@
   "breaker": {
    "active": false
   },
-  "base_score": -6.76,
+  "base_score": -6.84,
   "fed_overlay": -5.0,
   "pre_gate_score": -10,
   "gates": [
@@ -43,22 +43,22 @@
    }
   ],
   "calibrated": false,
-  "avg_score": -1.697,
-  "total": -38.08,
-  "scored_items": 57
+  "avg_score": -1.756,
+  "total": -38.77,
+  "scored_items": 56
  },
  "factors": [
   {
    "key": "news",
    "name": "Berita berbobot",
    "weight": 30,
-   "signal": -1.41,
-   "detail": "skor rata-rata −1,70 dari 57 kejadian bernilai; 12% bobot bullish",
+   "signal": -1.46,
+   "detail": "skor rata-rata −1,76 dari 56 kejadian bernilai; 12% bobot bullish",
    "what": "Skor rata-rata berita yang sudah digabung per kejadian, dibobot kredibilitas sumber dan kesegaran. Menangkap katalis yang belum tercermin penuh di harga.",
    "why_bear": "Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.",
    "why_bull": "Arus berita lebih banyak membawa dampak positif ke valuasi dan laba.",
    "note": null,
-   "contribution": -2.11
+   "contribution": -2.19
   },
   {
    "key": "nq_fut",
@@ -161,8 +161,8 @@
   {
    "dir": "bearish",
    "title": "Berita berbobot",
-   "text": "Skor rata-rata −1,70 dari 57 kejadian bernilai; 12% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.",
-   "contribution": -2.11
+   "text": "Skor rata-rata −1,76 dari 56 kejadian bernilai; 12% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.",
+   "contribution": -2.19
   },
   {
    "dir": "bearish",
@@ -256,7 +256,7 @@
   "status": "kritis",
   "label": "Kondisi tidak ideal untuk entry sekarang",
   "n_kritis": 1,
-  "n_waspada": 6,
+  "n_waspada": 7,
   "n_next": 0,
   "items": [
    {
@@ -303,8 +303,16 @@
     "when": "now",
     "sev": "waspada",
     "cat": "Berita besar",
-    "title": "Magnificent Seven End 2026 Roughly Flat: Apple Surges 24%, Nvidia Plunges 28%",
+    "title": "Dan Niles Names AAPL, GOOGL, AMZN and META as His Top Stock Picks for 2027 — But Warns of a Rocky Q1",
     "text": "Mega-cap menyumbang bagian besar bobot Nasdaq, sehingga kejutan negatifnya menyeret indeks. Condong: Nasdaq (NQ) SHORT.",
+    "action": "Perhatikan reaksi harga sebelum entry; berita awal sering diikuti pembalikan."
+   },
+   {
+    "when": "now",
+    "sev": "waspada",
+    "cat": "Berita besar",
+    "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+    "text": "Tarif dan pembatasan menekan rantai pasok dan laba perusahaan semikonduktor, bobot terbesar di Nasdaq. Condong: Nasdaq (NQ) SHORT.",
     "action": "Perhatikan reaksi harga sebelum entry; berita awal sering diikuti pembalikan."
    },
    {
@@ -363,12 +371,31 @@
    "id": "megacap",
    "sev": "waspada",
    "cat": "Kejutan perusahaan besar",
-   "title": "Magnificent Seven End 2026 Roughly Flat: Apple Surges 24%, Nvidia Plunges 28%",
-   "source": "BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE81MFZxUHJDMG1XaXlrNnJEZnVycjlUUWFyc2ZHV0FXNjhabUtveUJWQmg4T0pPQWlYOTNwM09lMTNDMEVKbkhTSEJaOXhabHU0dzlwNzlSR3NZMHA5dkRySmM2UTBTWUxKYkxUMHpUcTBGaEd4QVE?oc=5",
-   "age_h": 6.0,
-   "sources": 3,
+   "title": "Dan Niles Names AAPL, GOOGL, AMZN and META as His Top Stock Picks for 2027 — But Warns of a Rocky Q1",
+   "source": "Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVEZSMnh6bTVZNzd5VVd5TjVXWWl6d21ocHpvUEhqbE13bzlUUTVpSTJ1bVFJUE1nQXR0TjB5NGZDUHlUSkp6ZmoxTGdUSm9RZDJKMEZyUzA1aWc3LTd3SHlyNEtZMG81bER3cmotLXI2c2hyWHAwTTZoaUg0WFd4UFFKTlNoaWJuN2pXZzV3RFpPVU5MSHBjamNSeGN2NmxycG0zVmN2TXVJRHJ3?oc=5",
+   "age_h": 0.2,
+   "sources": 4,
    "why": "Mega-cap menyumbang bagian besar bobot Nasdaq, sehingga kejutan negatifnya menyeret indeks.",
+   "calls": [
+    {
+     "asset": "Nasdaq (NQ)",
+     "side": "SHORT"
+    }
+   ],
+   "confirm": "NQ −1,25% (sudah bereaksi searah)",
+   "action": "Perhatikan reaksi harga sebelum entry; berita awal sering diikuti pembalikan."
+  },
+  {
+   "id": "tariff",
+   "sev": "waspada",
+   "cat": "Tarif atau pembatasan ekspor chip",
+   "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+   "source": "BBC",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1RmtzX1h2TnA3QTVSYkpBZDVHTk9wS0F0OHhBYWUtZ0k1Q3BfbGZ6STY4RHlyVXM5T051UEduZlVINDJBNHYxNTZhMG1BWENDWGpmbGZRVXpZNUU?oc=5",
+   "age_h": 3.0,
+   "sources": 2,
+   "why": "Tarif dan pembatasan menekan rantai pasok dan laba perusahaan semikonduktor, bobot terbesar di Nasdaq.",
    "calls": [
     {
      "asset": "Nasdaq (NQ)",
@@ -514,7 +541,7 @@
     "title": "Hassett: Trump Backs Warsh to Lead Fed, US Economy Could Sustain Near-3% Growth in 2027",
     "source": "BigGo Finance",
     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1PT3kwNFc0aWJMZTNIdlRKSnQtNXBvY0xtMGdjeVAwUkUtN2F1UzhXRVp6VWhKRVY3elJ6Rmp0VFd0Q3JQLTZTRWJMZnlwYmdRZEk5ZUV6b0RWQlh2dVFhX1cyakNPQ19mTVZUSTR2Rl9YT0RLV1E?oc=5",
-    "age_h": 7.0,
+    "age_h": 7.1,
     "tone": 0,
     "label": "Netral",
     "weight": 0.4,
@@ -528,7 +555,7 @@
     "age_h": 16.3,
     "tone": 0,
     "label": "Netral",
-    "weight": 0.28,
+    "weight": 0.27,
     "scored": false,
     "sources_count": 1
    },
@@ -833,7 +860,7 @@
   "call_wall_nq": 27781.0,
   "put_wall_nq": 27367.0,
   "gamma_flip_nq": null,
-  "net_gex_musd": -392.8,
+  "net_gex_musd": -392.9,
   "regime": "gamma negatif (memperbesar gerak)",
   "top": [
    {
@@ -844,7 +871,7 @@
    {
     "strike": 660.0,
     "nq": 27367.0,
-    "gex_musd": -160.0
+    "gex_musd": -160.1
    },
    {
     "strike": 662.0,
@@ -1075,121 +1102,121 @@
    "sent": true
   }
  ],
- "fetched_at": "2027-01-01T14:07:01+07:00",
+ "fetched_at": "2027-01-01T14:08:01+07:00",
  "feeds": {
   "nasdaq": {
    "ok": true,
-   "at": "2027-01-01T14:07:03+07:00",
+   "at": "2027-01-01T14:08:06+07:00",
    "err": null
   },
   "nq_fut": {
    "ok": true,
-   "at": "2027-01-01T14:07:03+07:00",
+   "at": "2027-01-01T14:08:06+07:00",
    "err": null
   },
   "es_fut": {
    "ok": true,
-   "at": "2027-01-01T14:07:04+07:00",
+   "at": "2027-01-01T14:08:07+07:00",
    "err": null
   },
   "sox": {
    "ok": true,
-   "at": "2027-01-01T14:07:04+07:00",
+   "at": "2027-01-01T14:08:07+07:00",
    "err": null
   },
   "vix": {
    "ok": true,
-   "at": "2027-01-01T14:07:04+07:00",
+   "at": "2027-01-01T14:08:07+07:00",
    "err": null
   },
   "vxn": {
    "ok": true,
-   "at": "2027-01-01T14:07:04+07:00",
+   "at": "2027-01-01T14:08:07+07:00",
    "err": null
   },
   "yield10": {
    "ok": true,
-   "at": "2027-01-01T14:07:04+07:00",
+   "at": "2027-01-01T14:08:07+07:00",
    "err": null
   },
   "brent": {
    "ok": true,
-   "at": "2027-01-01T14:07:04+07:00",
+   "at": "2027-01-01T14:08:07+07:00",
    "err": null
   },
   "dxy": {
    "ok": true,
-   "at": "2027-01-01T14:07:04+07:00",
+   "at": "2027-01-01T14:08:07+07:00",
    "err": null
   },
   "nvda": {
    "ok": true,
-   "at": "2027-01-01T14:07:05+07:00",
+   "at": "2027-01-01T14:08:07+07:00",
    "err": null
   },
   "irx": {
    "ok": true,
-   "at": "2027-01-01T14:07:05+07:00",
+   "at": "2027-01-01T14:08:08+07:00",
    "err": null
   },
   "fvx": {
    "ok": true,
-   "at": "2027-01-01T14:07:05+07:00",
+   "at": "2027-01-01T14:08:08+07:00",
    "err": null
   },
   "vix3m": {
    "ok": true,
-   "at": "2027-01-01T14:07:05+07:00",
+   "at": "2027-01-01T14:08:08+07:00",
    "err": null
   },
   "vix9d": {
    "ok": true,
-   "at": "2027-01-01T14:07:05+07:00",
+   "at": "2027-01-01T14:08:08+07:00",
    "err": null
   },
   "skew": {
    "ok": true,
-   "at": "2027-01-01T14:07:05+07:00",
+   "at": "2027-01-01T14:08:08+07:00",
    "err": null
   },
   "qqqe": {
    "ok": true,
-   "at": "2027-01-01T14:07:05+07:00",
+   "at": "2027-01-01T14:08:08+07:00",
    "err": null
   },
   "soxx": {
    "ok": true,
-   "at": "2027-01-01T14:07:05+07:00",
+   "at": "2027-01-01T14:08:08+07:00",
    "err": null
   },
   "qqq_y": {
    "ok": true,
-   "at": "2027-01-01T14:07:06+07:00",
+   "at": "2027-01-01T14:08:09+07:00",
    "err": null
   },
   "nq_hourly": {
    "ok": true,
-   "at": "2027-01-01T14:07:06+07:00",
+   "at": "2027-01-01T14:08:09+07:00",
    "err": null
   },
   "alpaca": {
    "ok": true,
-   "at": "2027-01-01T14:07:06+07:00",
+   "at": "2027-01-01T14:08:09+07:00",
    "err": null
   },
   "fred": {
    "ok": true,
-   "at": "2027-01-01T14:07:09+07:00",
+   "at": "2027-01-01T14:08:12+07:00",
    "err": null
   },
   "mag7_earnings": {
    "ok": true,
-   "at": "2027-01-01T14:07:10+07:00",
+   "at": "2027-01-01T14:08:13+07:00",
    "err": null
   },
   "options": {
    "ok": true,
-   "at": "2027-01-01T14:07:11+07:00",
+   "at": "2027-01-01T14:08:14+07:00",
    "err": null
   }
  },
@@ -1216,7 +1243,7 @@
   "ref_name": "NQ=F (MNQH2027)",
   "sigma_pct": 1.49,
   "p_up": 0.345,
-  "news_pts": -69.1,
+  "news_pts": -71.7,
   "total_pts": -163.7,
   "horizons": [
    {
@@ -1240,14 +1267,8 @@
   ],
   "news_moves": [
    {
-    "title": "Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War",
-    "pts": -5.3,
-    "direction": "bearish",
-    "horizon": "Hari ini sampai beberapa pekan"
-   },
-   {
     "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-    "pts": -5.1,
+    "pts": -7.8,
     "direction": "bearish",
     "horizon": "Hari ini sampai beberapa pekan"
    },
@@ -1274,6 +1295,12 @@
     "pts": 3.7,
     "direction": "bullish",
     "horizon": "Hari reaksi dan beberapa hari"
+   },
+   {
+    "title": "10 AI Stocks to Watch in 2027 as Nvidia Stumbles: Broadcom, Micron, Palantir and Big Tech Face a Big Test",
+    "pts": -3.4,
+    "direction": "bearish",
+    "horizon": "1 sampai 3 hari"
    }
   ],
   "note": "Heuristik: skor +10 setara geseran sekitar 0,8 sigma harian (sigma dari VXN). Rentang = 1 sigma. Dampak berita per item adalah porsi kasar dari sumbangan faktor berita, bukan harga yang dijamin."
@@ -1808,7 +1835,7 @@
      "brier_naive": 0.2494
     }
    ],
-   "updated_at": "2027-01-01T14:07+07:00"
+   "updated_at": "2027-01-01T14:08+07:00"
   }
  },
  "market": {
@@ -2186,72 +2213,28 @@
   }
  },
  "news_stats": {
-  "avg": -1.697,
-  "n_scored": 57,
+  "avg": -1.756,
+  "n_scored": 56,
   "n_total": 177,
-  "bull_share": 0.124
+  "bull_share": 0.117
  },
  "items": [
-  {
-   "title": "Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSE9PblRORUlhd2IwREMwTE9pWDRyTjNHdVdKbUJQOXN1Yl8taGEwcDRGZXZhU2tvaVMyVmxBcDRrVkk1TkNHLUx4aXFnM2N3N1FjZzVVcFo1YTBCbG9BcmhYbU1ERnpSMkVDTmV4d2VYSXBYeml4MFBtZlhYcWFhU2FR?oc=5",
-   "source": "The New York Times",
-   "published": "2027-01-01T02:39+00:00",
-   "age_h": 4.5,
-   "score": -2.0,
-   "weighted": -2.13,
-   "direction": "bearish",
-   "strength": "sedang",
-   "theme": "Sentimen pasar",
-   "fed_speak": false,
-   "sources_count": 4,
-   "sources": [
-    "HuffPost",
-    "The Guardian",
-    "The New York Times",
-    "WGME"
-   ],
-   "labels": [
-    "Risiko regulasi atau tarif"
-   ],
-   "impacts": [
-    {
-     "label": "Risiko regulasi atau tarif",
-     "direction": "bearish",
-     "why": "Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok."
-    }
-   ],
-   "who": [
-    "NVDA",
-    "AMD",
-    "AVGO",
-    "TSM",
-    "AAPL"
-   ],
-   "horizon": "Hari ini sampai beberapa pekan",
-   "small": false,
-   "small_note": null,
-   "why": "Risiko regulasi atau tarif",
-   "tags": [
-    "Risiko regulasi atau tarif"
-   ],
-   "theme_v1": null
-  },
   {
    "title": "Trump raises US auto tariffs on Canada in trade war escalation",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1RmtzX1h2TnA3QTVSYkpBZDVHTk9wS0F0OHhBYWUtZ0k1Q3BfbGZ6STY4RHlyVXM5T051UEduZlVINDJBNHYxNTZhMG1BWENDWGpmbGZRVXpZNUU?oc=5",
    "source": "BBC",
-   "published": "2026-12-31T23:49+00:00",
-   "age_h": 7.3,
+   "published": "2027-01-01T04:10+00:00",
+   "age_h": 3.0,
    "score": -4.0,
-   "weighted": -2.05,
+   "weighted": -3.18,
    "direction": "bearish",
    "strength": "kuat",
    "theme": "Sentimen pasar",
    "fed_speak": false,
-   "sources_count": 1,
+   "sources_count": 2,
    "sources": [
-    "BBC"
+    "BBC",
+    "The Guardian"
    ],
    "labels": [
     "Risiko regulasi atau tarif",
@@ -2278,8 +2261,8 @@
     "QQQ"
    ],
    "horizon": "Hari ini sampai beberapa pekan",
-   "small": true,
-   "small_note": "Hanya satu sumber non-utama yang memuat pola berdampak kuat ini. Bisa jadi sinyal dini, tetapi belum terkonfirmasi, jadi bobotnya diturunkan.",
+   "small": false,
+   "small_note": null,
    "why": "Risiko regulasi atau tarif · Eskalasi geopolitik",
    "tags": [
     "Risiko regulasi atau tarif",
@@ -2567,6 +2550,50 @@
    "theme_v1": null
   },
   {
+   "title": "Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSE9PblRORUlhd2IwREMwTE9pWDRyTjNHdVdKbUJQOXN1Yl8taGEwcDRGZXZhU2tvaVMyVmxBcDRrVkk1TkNHLUx4aXFnM2N3N1FjZzVVcFo1YTBCbG9BcmhYbU1ERnpSMkVDTmV4d2VYSXBYeml4MFBtZlhYcWFhU2FR?oc=5",
+   "source": "The New York Times",
+   "published": "2026-12-31T21:46+00:00",
+   "age_h": 9.4,
+   "score": -2.0,
+   "weighted": -1.36,
+   "direction": "bearish",
+   "strength": "sedang",
+   "theme": "Sentimen pasar",
+   "fed_speak": false,
+   "sources_count": 3,
+   "sources": [
+    "HuffPost",
+    "The New York Times",
+    "WGME"
+   ],
+   "labels": [
+    "Risiko regulasi atau tarif"
+   ],
+   "impacts": [
+    {
+     "label": "Risiko regulasi atau tarif",
+     "direction": "bearish",
+     "why": "Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok."
+    }
+   ],
+   "who": [
+    "NVDA",
+    "AMD",
+    "AVGO",
+    "TSM",
+    "AAPL"
+   ],
+   "horizon": "Hari ini sampai beberapa pekan",
+   "small": false,
+   "small_note": null,
+   "why": "Risiko regulasi atau tarif",
+   "tags": [
+    "Risiko regulasi atau tarif"
+   ],
+   "theme_v1": null
+  },
+  {
    "title": "Traders expect three Fed rate hikes by June as inflation risks rise",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTFRvOTJDZmJIemJfN0M3OHNkaWNsZmExUklvWUxuRGN2RmNnNmpTVzVjQUVORE54UnNkN0tsZHRoejhkYjdGWnJjT2ZvRFlJZDJ3Z1Y1S1lNS3F1OElTX3Qzc0pmcmttMmF5NHhkand4MHFlR1UxOWwwcXdtbzRqV0ljMVctYlRES2Q2ZEttMnVpdmVWTXBqd2JwalFtN2RuY1JnbXd4cUhZWGpYVFE?oc=5",
    "source": "Reuters",
@@ -2701,7 +2728,7 @@
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE81MFZxUHJDMG1XaXlrNnJEZnVycjlUUWFyc2ZHV0FXNjhabUtveUJWQmg4T0pPQWlYOTNwM09lMTNDMEVKbkhTSEJaOXhabHU0dzlwNzlSR3NZMHA5dkRySmM2UTBTWUxKYkxUMHpUcTBGaEd4QVE?oc=5",
    "source": "BigGo Finance",
    "published": "2027-01-01T01:05+00:00",
-   "age_h": 6.0,
+   "age_h": 6.1,
    "score": -2.8,
    "weighted": -1.2,
    "direction": "bearish",
@@ -2827,7 +2854,7 @@
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNblpSWVZndXQ5cmNnN1o3bTBmdFk0UFE4NFdyUDVTU25Wa285eDdWRS1XQ3BxRVRvTVFqalEzRHVQS0JWWUdXMk1nOWZ3RHdCaWdPNmdJR3BRSlgwWGxMSmFQb0UzLXA1d0ZGUEoyVU83VUpXUktMU1IyMk9BMW52eU1aTTI4aGdFMU9mNU1aMUhiWGlWLUZMSXpMbVrSAaIBQVVfeXFMTkdLU3lENFZlNGlrUDBYVFhCbThQTVdVa3VlaW9aY2FIMVR3eTh2ZXdWZ0ZVQzVsXzlEcW9BTXp5dmk5R0N2Zlp2OUp3NGRrNmhNbU5NTkVYd25QRWhMNVNtcTFSNWpESmZ0Wm5oQzVNVDkzRnJkQ1VWN1dWSjRGVjl3TDZIN1NvSC1DZEhFa0tsTFFwODhma2trd2NTUnQ4REdn?oc=5",
    "source": "ABC News - Breaking News, Latest News and Videos",
    "published": "2027-01-01T01:34+00:00",
-   "age_h": 5.5,
+   "age_h": 5.6,
    "score": -2.0,
    "weighted": -1.16,
    "direction": "bearish",
@@ -2871,7 +2898,7 @@
    "published": "2026-12-31T23:55+00:00",
    "age_h": 7.2,
    "score": 2.6,
-   "weighted": 1.03,
+   "weighted": 1.02,
    "direction": "bullish",
    "strength": "sedang",
    "theme": "Earnings Big Tech",
@@ -2985,7 +3012,7 @@
    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOeDktUTBqbnpXZDdaekQ5cHBhanVUUmtoOFdlTERHelhzaTBvS3J6Q0hydWl3ckZhQWpGbEdTc3loZ3ZNS1prVndEUWhXLTJSSXFXcnVDdDhKb1NfS3JBOVpwWHJwb3kwTmRqLVNPSUhGTmRhbkJLMEw5Uk1xREVLZW5WR1FHZUcwV2d1cGRzajdtVG1Hek9Cc2ZQRGJHMmMzSnpoNk5oVk1kMVN5MXhmQVZZSUdxd3hicXFoenNIQzd2U09TY0ZJdDFNMTEyMXRuX3N6NQ?oc=5",
    "source": "Wolf Street",
    "published": "2027-01-01T01:40+00:00",
-   "age_h": 5.4,
+   "age_h": 5.5,
    "score": -2.0,
    "weighted": -0.89,
    "direction": "bearish",
@@ -3148,7 +3175,7 @@
    "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPaTBOUTRJcjh1VzRNcnZUaWY5d0tUUHZBTmJiUHZkeldaeHNpLTRZSFhjS1NzelNQc1AzU3hKNWw4bEVnTkIzVVZudmN4Z2MycEZqUDF5b1JGeklCRGV2eVpGNlc3RW1Kck1aYUstYVYxWF9Mbk44VDNkWlRDMHpCdDd1M21HVnZTWW5sSC0zN3paNlJYbWlUeG9YNFpCcWxTbkdLbkx2Y2p6dVFqUXFUbVRLZHhRUmFacW45Mm9ueEtoVmNCaTdUNTROSlhJZS11WEltN1h4RFE2NkZjd242bW5SYTZveHFONFBLU2lZdw?oc=5",
    "source": "TradingView",
    "published": "2026-12-31T23:58+00:00",
-   "age_h": 7.1,
+   "age_h": 7.2,
    "score": -2.0,
    "weighted": -0.79,
    "direction": "bearish",
@@ -3228,7 +3255,7 @@
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYW5zR0xvVWY0N1ItV1F6bVViVks4ZzJaY28tbmdtWkxXWmxOdnBteC1kOVd2Uk9DUUhNZmhweUxYSjNnRks5SWg3b0MwemxtTHJ6UzNtdkRVOWJxUHloV0hxS1R2amlZYnQzTW1lbHd1T3ZpdW85dVpWM29wVDA3alhicE1pQnBibFpPU3NkdUU4RDJFc0pBakVrb2E1Zw?oc=5",
    "source": "KVNU News Talk",
    "published": "2026-12-31T18:41+00:00",
-   "age_h": 12.4,
+   "age_h": 12.5,
    "score": -2.8,
    "weighted": -0.77,
    "direction": "bearish",
@@ -3890,7 +3917,7 @@
  ],
  "news_feed": [
   {
-   "title": "Dan Niles Top Stock Picks for 2027: AAPL, GOOGL, AMZN, META - Apple (NASDAQ:AAPL)",
+   "title": "Dan Niles Names AAPL, GOOGL, AMZN and META as His Top Stock Picks for 2027 — But Warns of a Rocky Q1",
    "source": "Benzinga",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVEZSMnh6bTVZNzd5VVd5TjVXWWl6d21ocHpvUEhqbE13bzlUUTVpSTJ1bVFJUE1nQXR0TjB5NGZDUHlUSkp6ZmoxTGdUSm9RZDJKMEZyUzA1aWc3LTd3SHlyNEtZMG81bER3cmotLXI2c2hyWHAwTTZoaUg0WFd4UFFKTlNoaWJuN2pXZzV3RFpPVU5MSHBjamNSeGN2NmxycG0zVmN2TXVJRHJ3?oc=5",
    "published": "2027-01-01T06:57+00:00",
@@ -4070,6 +4097,22 @@
    "fed": false
   },
   {
+   "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+   "source": "BBC",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1RmtzX1h2TnA3QTVSYkpBZDVHTk9wS0F0OHhBYWUtZ0k1Q3BfbGZ6STY4RHlyVXM5T051UEduZlVINDJBNHYxNTZhMG1BWENDWGpmbGZRVXpZNUU?oc=5",
+   "published": "2027-01-01T04:10+00:00",
+   "score": -4.0,
+   "direction": "bearish",
+   "sources": [
+    "BBC",
+    "The Guardian"
+   ],
+   "theme": "Sentimen pasar",
+   "label": "Risiko regulasi atau tarif",
+   "why": "Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.",
+   "fed": false
+  },
+  {
    "title": "Gold News: Gold Rally Defies Stronger Dollar as 10-Year Yield Tops 5.2%",
    "source": "FXEmpire",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQWdYdUdpeVJDNWowWDZSeHBLLTFyRVhSN2x5N2dPZGtUbmJscldzcExqT3J1Q1dMaGxPdDIxdFRHb25zS2FLYll3M3ZoWlBVSXRrZ1dhLWEyWWZFZG0wcVJ6Y2RvZWdkSG9wYXdMeWgxUlc3RDdkY3hOcVlLWWt3QVFvbnMxU0VldmdHZFhpelg4WF9mMlB4U0VLdkNiZU53dml3YmZOVEJlb3Y5clRNSDlPMUd3eHp1LUh5OQ?oc=5",
@@ -4160,24 +4203,6 @@
    "fed": false
   },
   {
-   "title": "Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War",
-   "source": "The New York Times",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSE9PblRORUlhd2IwREMwTE9pWDRyTjNHdVdKbUJQOXN1Yl8taGEwcDRGZXZhU2tvaVMyVmxBcDRrVkk1TkNHLUx4aXFnM2N3N1FjZzVVcFo1YTBCbG9BcmhYbU1ERnpSMkVDTmV4d2VYSXBYeml4MFBtZlhYcWFhU2FR?oc=5",
-   "published": "2027-01-01T02:49+00:00",
-   "score": -2.0,
-   "direction": "bearish",
-   "sources": [
-    "HuffPost",
-    "The Guardian",
-    "The New York Times",
-    "WGME"
-   ],
-   "theme": "Sentimen pasar",
-   "label": "Risiko regulasi atau tarif",
-   "why": "Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.",
-   "fed": false
-  },
-  {
    "title": "US says tariffs on Canadian vehicles and auto parts to rise to 35%",
    "source": "Yahoo Finance UK",
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWUNpVXpJZ2loR0lhWGx5SGptLUlYUEdqZk1WRHViSHNpVDhleXZ2VXpYbk5qOHVYZ2tGN0JuMFBPTnFDRFFuTXRGLVgxVjBSdUo4X3VZb2VYOUhBTTZVa1JHT1VMc2dCYkdlMy1sbUpqbWtGN3FCMkRBb0hvNWRBM29OQVlTck9ZZWc?oc=5",
@@ -4186,6 +4211,23 @@
    "direction": "bearish",
    "sources": [
     "Yahoo Finance UK"
+   ],
+   "theme": "Sentimen pasar",
+   "label": "Risiko regulasi atau tarif",
+   "why": "Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.",
+   "fed": false
+  },
+  {
+   "title": "Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War",
+   "source": "The New York Times",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSE9PblRORUlhd2IwREMwTE9pWDRyTjNHdVdKbUJQOXN1Yl8taGEwcDRGZXZhU2tvaVMyVmxBcDRrVkk1TkNHLUx4aXFnM2N3N1FjZzVVcFo1YTBCbG9BcmhYbU1ERnpSMkVDTmV4d2VYSXBYeml4MFBtZlhYcWFhU2FR?oc=5",
+   "published": "2027-01-01T02:39+00:00",
+   "score": -2.0,
+   "direction": "bearish",
+   "sources": [
+    "HuffPost",
+    "The New York Times",
+    "WGME"
    ],
    "theme": "Sentimen pasar",
    "label": "Risiko regulasi atau tarif",
@@ -4220,6 +4262,21 @@
    "theme": "Sentimen pasar",
    "label": "Aksi jual besar",
    "why": "Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.",
+   "fed": false
+  },
+  {
+   "title": "Should You Sell the Semiconductor ETF After One of Its Worst Quarters Ever?",
+   "source": "The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOSUlSUzY1bzhfSHRxMkhhNDVaSlVBbE55NnNLak5zcTUwZkp6Rk5mNE5qeUk0SW9DNzE0QTRiTUtLTTRtcWFCeHZ2OFQtclhfYzBDWkRUdnduZnBqelY1T0dEZVZXQURVTlBYZWpkdTVrR25wbmtJSEpMMG52RHhnbEVua3dheEFrLXM2NDZaSDVvOTBGa181YVdOS0FLUjNtVDlzTG9nUVdOQVZUYzNDUWVvQk95SEFNLWk1UkY2UFhhYUFpVEd4enJmbXVLanVQbzZPMDJMbmVYc2ZSNENBeG42aFpoR3Y1SnB2akpzTEY?oc=5",
+   "published": "2027-01-01T02:26+00:00",
+   "score": 0.0,
+   "direction": "netral",
+   "sources": [
+    "The Globe and Mail"
+   ],
+   "theme": "Semikonduktor",
+   "label": null,
+   "why": null,
    "fed": false
   },
   {
@@ -4358,6 +4415,21 @@
    "fed": false
   },
   {
+   "title": "Elon Musk Names 2 Anthropic Favorites Ahead Of Its IPO — Flags A Risk To 10-GW Opportunity For SpaceX",
+   "source": "Stocktwits",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQNUY5SmJ6amtUTUI4c3FmVWNRMkxxMHIyYWFyb0JWNEhXbFdIaXlEbEtjYi1ycWFyUUYxSm5VdDB1OFNwanFpOGI5TDY0Zl9TeFJ0UWdneEdxb3VGN2xzaHpRaUdqVkFROEg2QzhDZXZMN0ozTEdITFJGNTBuNXNqZTQwRkE0OWg0YzlUejJ5WTJFTlMzUUwtbzdscW1GQUtDYnJVUnZrNDRhY3NaeTZHS1Z4a1lrVXdaSFVGVW9sOExtLUU4clpGR1RJLVRxckQ0?oc=5",
+   "published": "2027-01-01T00:40+00:00",
+   "score": 0.0,
+   "direction": "netral",
+   "sources": [
+    "Stocktwits"
+   ],
+   "theme": "Sentimen pasar",
+   "label": null,
+   "why": null,
+   "fed": false
+  },
+  {
    "title": "Ron Baron Has Made $30B Betting On Elon Musk — Now He Sees ‘Hundreds Of Billions’ More Coming From His TSLA, SPCX Investments",
    "source": "Stocktwits",
    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNakRra3JQZHJEeWc4SlJGR2VZRFBNYlhMZHpYSnloYld1QnhUcHJwcUNJVk9nMXBkOXg2MHF6Ym0yYXI5N3hHZWlQU3NmN0dwajMzWTB0RlNRMDdTTEhpRWdhQzJjUDJtbUNqcHhIUGlXUXU2dTE0S1FqaGg2QVVwUFlJOTRtckR0TXBycTBWQ2tVOXdneU9xTFZmTmg2RVdZdVpzUmJKOTY0VlVqVGJCcTM4M2hNMkhXdkhxU1ItZzZBY2Z6X2NfREVocFBFTGlWbEEtZg?oc=5",
@@ -4478,21 +4550,6 @@
    "fed": false
   },
   {
-   "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-   "source": "BBC",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1RmtzX1h2TnA3QTVSYkpBZDVHTk9wS0F0OHhBYWUtZ0k1Q3BfbGZ6STY4RHlyVXM5T051UEduZlVINDJBNHYxNTZhMG1BWENDWGpmbGZRVXpZNUU?oc=5",
-   "published": "2026-12-31T23:49+00:00",
-   "score": -4.0,
-   "direction": "bearish",
-   "sources": [
-    "BBC"
-   ],
-   "theme": "Sentimen pasar",
-   "label": "Risiko regulasi atau tarif",
-   "why": "Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.",
-   "fed": false
-  },
-  {
    "title": "IREN Stock Keeps Sliding: Why Grant Cardone And Retail Traders Are Asking What’s Next",
    "source": "Stocktwits",
    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOY3VEWEtaclB3Z1c2LU5LV0NheWFCUHNzUnVFdVF4b1RGSzhWbWJrZ3gwMl94N0xMdzMwSGlNeFF6aFowaXI0X3BLcU9mZ3BxTDJ1SkRvSEJ1MWdEbEhQczF6dFRjV25fRWlVYUgtdEphNllZaXRYc2g1bVplRW9MSl9hRHJWWUlpeGxtUTE4UTBFeTZaem5iQUZ2TjVId2xyUUJ4NFhEQWdzM1QxRWZSWXpQa0M2Qnk4NFlvT1N1WnVwd243VWJtcWpZdEpxY3RNMHVTTUphQkRxaWV0d0xj?oc=5",
@@ -4568,21 +4625,6 @@
    "fed": false
   },
   {
-   "title": "Bit Digital, TeraWulf Land New ‘Buy’ Ratings As Firms Look Past Bitcoin Mining",
-   "source": "Stocktwits",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNY0tzMEFSR1ZSR1YyMDVpVVZ3RWdERjFPRUZNODNUWmJGdkxLMTBWY3owM3BIM2ZJbzJPckVHNVNmOS1VZVp1UGhrNDA4WU5qWVEyRXRXMUhKR0lJNmR4T3hNNnMxTE1JMGNwYXlzTnBPLXVHdWtuNDFuTDAzbmdPWFBBaFpmdEdIU2M3c1MwOVMwa09OSGpCMl9uSmtrMFk2Q3lqeXZYblR1ZkU0dGRBay03OWxMT0pVVXd0N3daWlRyeWJEQkY2aUhKY2UyQUdxM1RIdU90Zw?oc=5",
-   "published": "2026-12-31T23:21+00:00",
-   "score": 0.0,
-   "direction": "netral",
-   "sources": [
-    "Stocktwits"
-   ],
-   "theme": "Kripto",
-   "label": null,
-   "why": null,
-   "fed": false
-  },
-  {
    "title": "Your S&P 500 Index Fund Doesn't Own SpaceX or Anthropic. Here's My Estimate of the Cost So Far on Every $10,000.",
    "source": "Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUGhJRXJra2Q3bzJpSlRsaVFBcjRzVkM5V1RKemJSSkJmRWJGcE5wT192ampxSzZKekNIVWk3UlNnMGRTcG9FYzdfR1FVblgxTlBJSWg3OG91SEtYNkhDZ192N3NLb29ZTXNBc05XVUNkTXhMcjBRNXVmSlVHOEw1bkI0alVTMjUxblFCU2RIemtoZw?oc=5",
@@ -4621,21 +4663,6 @@
    "direction": "netral",
    "sources": [
     "Forbes"
-   ],
-   "theme": "Fed dan yield",
-   "label": null,
-   "why": null,
-   "fed": false
-  },
-  {
-   "title": "AI doubts and 5% yields drag the S&P 500 to a fourth straight monthly loss",
-   "source": "Startup Fortune",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWWtOSUY3cXY2X3VlbENCSXlZX1hUdS1adTRMUEMwTzdYWnRFcGlQWHprMmVVTUk5enFFNlh0UXl0X2s1R2h1WjdlYzNpSjZHQWZ6NFVjOGE1UndpTU94OE1KbXhhbWUwbkZLdmNxanpxWHNEQmVmd09fbGdxSmpYdW5uOTJpYVhLZDFST1p2SVV2ZGh6TXExZjlkMWZ5b2w5NHc?oc=5",
-   "published": "2026-12-31T22:37+00:00",
-   "score": 0.0,
-   "direction": "netral",
-   "sources": [
-    "Startup Fortune"
    ],
    "theme": "Fed dan yield",
    "label": null,
@@ -5168,6 +5195,21 @@
    "fed": false
   },
   {
+   "title": "Canada Weighs Options to Boost Oil Supply as Iran War Causes Market Turmoil",
+   "source": "EnergyNow.com",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcmRxakxqS1planRDUTFaY09HTEYwMUlWcmFtYXY0Y2xEbG92d0Znb2Y1U0RDZFFIYzQxVk8tbWVfZ1pZZWRyQlJ4S3VmbTlzMXJCZU53YmU3R3RZU2tLYkcxX1dVeVFoUFdVMC1wOENMV1p0eHhTalM1elR1LTVGOUl0azBXT1lJaktwbW1Wa1ZIMHRYOGliQmk3LTBYV044MnlqV1V2dTZqQQ?oc=5",
+   "published": "2026-12-31T18:38+00:00",
+   "score": 0.0,
+   "direction": "netral",
+   "sources": [
+    "EnergyNow.com"
+   ],
+   "theme": "Energi dan geopolitik",
+   "label": null,
+   "why": null,
+   "fed": false
+  },
+  {
    "title": "Arista Networks vs. ServiceNow: Which Technology Stock Is a Better Buy for 2027?",
    "source": "Nasdaq",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOb0JrZWpJcjJrVE1QTmd5NGVyQUFFdUFBajhXTzdRUXdHS2k0T1pRWm5WYVp5Nm5jLWpRS2FfZXYwSW5ONThiZ1I0dm9zbmZTS21hMlN4bFhQSWQwaktJNFFYUUhoWXN1T21JWG0tanhySzNTOUdmdW5mc2J2eE5nUzJPX1I4UjlfYWtzdEpiRXVOLU5KZklPOGMtOW5NR0VieHNiQg?oc=5",
@@ -5681,6 +5723,21 @@
    "fed": false
   },
   {
+   "title": "OPEC+ Likely to Again Raise Oil Output Targets From September, Sources Say",
+   "source": "EnergyNow.com",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRXV0WU5ETGcyalNyUlRlUGM2bUl2TkJJbGxwLWo2eWczZEs5UG5MMTRySEw2eTVtVklvSFJWUTNfb0VLemFTb3ZuVS16cExWT3VxUFB5c3M5Nk5udGZJYzB0Y254a0NtalYxakRHbXh1V0JBWkxJRFdDNVpsXzYybE02U0YzaVBiNndwd2VMbHk0WGV3WFJjMloyWFZUTElGYm50Ymh3?oc=5",
+   "published": "2026-12-31T15:13+00:00",
+   "score": 0.0,
+   "direction": "netral",
+   "sources": [
+    "EnergyNow.com"
+   ],
+   "theme": "Energi dan geopolitik",
+   "label": null,
+   "why": null,
+   "fed": false
+  },
+  {
    "title": "Anthropic stock is off to the best start of any giant US IPO since 1999",
    "source": "AOL.com",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9qSzROVlBzTWJPTXBzN1dfczF6cUYydE5oeDNBOXZFM3AwNG5PWEk5aFZwM21jRXZtRG90bWxQT0NzbFFfWmFXbkl1aHVpU3FvWTlJWTN4TTBxTEZpWnhqUjFxbnFmS0gtRFV6T1Ewc0lqclZmTUtOX0NEenp4SUU?oc=5",
@@ -5781,21 +5838,6 @@
     "24/7 Wall St."
    ],
    "theme": "Sentimen pasar",
-   "label": null,
-   "why": null,
-   "fed": false
-  },
-  {
-   "title": "PERSPECTIVE: Iran War Risks Fracturing Saudi-Russia Oil Pact: Bousso",
-   "source": "EnergyNow",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUllsLTBGcFVrOU5haVVGczRCSldJbTQ3UkRCRjBkQlNsVFEtdGFIdkE5dk1wQldUYU05ZjVLMHBCdjBEWmRYNnNhZ3ZjbC04ZElqTm83bjNBZllzTk5UWTAzNmxWVzFBR2VKTXpQYTl5Y2lIanhmNU5oM01MclFyVEdkX1U4Z0dTbFNuOU1jRDMxdkZaeXl0MUtNOWE?oc=5",
-   "published": "2026-12-31T14:26+00:00",
-   "score": 0.0,
-   "direction": "netral",
-   "sources": [
-    "EnergyNow"
-   ],
-   "theme": "Energi dan geopolitik",
    "label": null,
    "why": null,
    "fed": false
@@ -6023,21 +6065,6 @@
    "theme": "Pendanaan AI",
    "label": null,
    "why": null,
-   "fed": false
-  },
-  {
-   "title": "OPEC+ Agrees to Boost Oil Output When Strait of Hormuz Reopens",
-   "source": "EnergyNow",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNR05wUXRmTE5QLTNpWE9WWFpTZ2ZpeVRkdUtKdHVXM0Nxc0pnclVSQk9WSEdjcEVuMXBKdnZkYXY5anZIaUo0bmhYd3M5Z0pEQnp3TFJEay1YamxTNjJubTBqZHBUNlB6MkpuWDBfWVNBTm43RGRUeXFnNng5ZndJVFAxenhWS0x4RzJwTnZBY3ZULTdDbUE?oc=5",
-   "published": "2026-12-31T12:27+00:00",
-   "score": 2.0,
-   "direction": "bullish",
-   "sources": [
-    "EnergyNow"
-   ],
-   "theme": "Energi dan geopolitik",
-   "label": "Minyak turun atau de-eskalasi",
-   "why": "Minyak lebih murah dan risiko Timur Tengah yang mereda meredakan inflasi, membuka ruang bagi Fed, dan menaikkan selera risiko.",
    "fed": false
   },
   {
