@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated_at": "2027-01-01T16:21:28+07:00",
+ "generated_at": "2027-01-01T16:22:26+07:00",
  "session": {
   "date": "2027-01-01",
   "phase": "pra-buka",
@@ -23,7 +23,7 @@
    "active": false
   },
   "base_score": -6.76,
-  "fed_overlay": -4.5,
+  "fed_overlay": -4.49,
   "pre_gate_score": -10,
   "gates": [
    {
@@ -44,7 +44,7 @@
   ],
   "calibrated": false,
   "avg_score": -1.688,
-  "total": -34.46,
+  "total": -34.42,
   "scored_items": 56
  },
  "factors": [
@@ -311,6 +311,14 @@
     "when": "now",
     "sev": "waspada",
     "cat": "Berita besar",
+    "title": "Brent +3,71% dari sesi sebelumnya",
+    "text": "Gerak minyak sebesar ini biasanya dipicu berita pasokan atau geopolitik, dan menggeser ekspektasi inflasi. Condong: Minyak LONG, Nasdaq (NQ) SHORT.",
+    "action": "Cari pemicunya sebelum mengikuti arah; lonjakan satu hari bisa berbalik."
+   },
+   {
+    "when": "now",
+    "sev": "waspada",
+    "cat": "Berita besar",
     "title": "Trump Signs 35 Percent Tariff On Canadian Cars As Trade War Escalates",
     "text": "Tarif dan pembatasan menekan rantai pasok dan laba perusahaan semikonduktor, bobot terbesar di Nasdaq. Condong: Nasdaq (NQ) SHORT.",
     "action": "Perhatikan reaksi harga sebelum entry; berita awal sering diikuti pembalikan."
@@ -321,14 +329,6 @@
     "cat": "Berita besar",
     "title": "Dan Niles Names AAPL, GOOGL, AMZN and META as His Top Stock Picks for 2027 — But Warns of a Rocky Q1",
     "text": "Mega-cap menyumbang bagian besar bobot Nasdaq, sehingga kejutan negatifnya menyeret indeks. Condong: Nasdaq (NQ) SHORT.",
-    "action": "Perhatikan reaksi harga sebelum entry; berita awal sering diikuti pembalikan."
-   },
-   {
-    "when": "now",
-    "sev": "waspada",
-    "cat": "Berita besar",
-    "title": "Renewed strikes would not destroy Iran’s nuclear or missile programs, US senator says",
-    "text": "Eskalasi militer membuat investor menghindari risiko dan memicu lonjakan harga minyak karena risiko pasokan. Condong: Nasdaq (NQ) SHORT, Minyak LONG, Emas LONG.",
     "action": "Perhatikan reaksi harga sebelum entry; berita awal sering diikuti pembalikan."
    },
    {
@@ -376,13 +376,36 @@
  },
  "headline_alerts": [
   {
+   "id": "oilpx",
+   "sev": "waspada",
+   "cat": "Gerak harga minyak",
+   "title": "Brent +3,71% dari sesi sebelumnya",
+   "source": "Harga pasar",
+   "link": "",
+   "age_h": 0,
+   "sources": 0,
+   "why": "Gerak minyak sebesar ini biasanya dipicu berita pasokan atau geopolitik, dan menggeser ekspektasi inflasi.",
+   "calls": [
+    {
+     "asset": "Minyak",
+     "side": "LONG"
+    },
+    {
+     "asset": "Nasdaq (NQ)",
+     "side": "SHORT"
+    }
+   ],
+   "confirm": "Brent $90,26",
+   "action": "Cari pemicunya sebelum mengikuti arah; lonjakan satu hari bisa berbalik."
+  },
+  {
    "id": "tariff",
    "sev": "waspada",
    "cat": "Tarif atau pembatasan ekspor chip",
    "title": "Trump Signs 35 Percent Tariff On Canadian Cars As Trade War Escalates",
    "source": "Motor1.com",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBwV054WHZETjBLcFJfLW90YkotdG5WSVlpRFdRVDBoLThtejBsVUhRaGkwQ3kxUUJVaUVQVHYxc2FueTZEVHNDMnFVQkR0eGU1bkRsN2dELVhLVWJCazhLam0tMzVnLXRIY1FMOA?oc=5",
-   "age_h": 1.9,
+   "age_h": 2.0,
    "sources": 2,
    "why": "Tarif dan pembatasan menekan rantai pasok dan laba perusahaan semikonduktor, bobot terbesar di Nasdaq.",
    "calls": [
@@ -411,33 +434,6 @@
     }
    ],
    "confirm": "NQ −1,25% (sudah bereaksi searah)",
-   "action": "Perhatikan reaksi harga sebelum entry; berita awal sering diikuti pembalikan."
-  },
-  {
-   "id": "war",
-   "sev": "waspada",
-   "cat": "Perang atau eskalasi",
-   "title": "Renewed strikes would not destroy Iran’s nuclear or missile programs, US senator says",
-   "source": "Iran International",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB3NjZES2NqUkdKQXFWUU1kei1aZXA1TVZKMElwek5BMUpIZFpyaWFuczdrMlNmVkJESGFraUNVeGEtZ0tvVTl0aC1PUFZ1N09zZUE?oc=5",
-   "age_h": 9.6,
-   "sources": 2,
-   "why": "Eskalasi militer membuat investor menghindari risiko dan memicu lonjakan harga minyak karena risiko pasokan.",
-   "calls": [
-    {
-     "asset": "Nasdaq (NQ)",
-     "side": "SHORT"
-    },
-    {
-     "asset": "Minyak",
-     "side": "LONG"
-    },
-    {
-     "asset": "Emas",
-     "side": "LONG"
-    }
-   ],
-   "confirm": "NQ −1,25% (sudah bereaksi searah) · Brent +3,71% (sudah bereaksi searah)",
    "action": "Perhatikan reaksi harga sebelum entry; berita awal sering diikuti pembalikan."
   }
  ],
@@ -505,7 +501,7 @@
     "title": "Fed signals more rate hikes into 2027 — here's why",
     "source": "Investor Junkie",
     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbkg4NEh1Szh6VGJvTVU1ZlM3NHBmWmxNSjRzaHFoV1UxVlcxSHlKY21lNnlnOHFUa3JVOG5zckxoVWlsVVh0NXV4RG5RWEM1UmdmNktCaU1VclpKU0pZb1AtSVRBMk9mMnBJbEUxYUY2OXNqeHI5Y3p3U3c2RF9GRzhKdw?oc=5",
-    "age_h": 16.1,
+    "age_h": 16.2,
     "tone": -2,
     "label": "Hawkish",
     "weight": 0.21,
@@ -604,7 +600,7 @@
   "n_scored": 4,
   "avg_tone": -2.0,
   "strength": 0.9,
-  "overlay": -4.5,
+  "overlay": -4.49,
   "meter": -0.67,
   "earnings_week_halved": false
  },
@@ -868,7 +864,7 @@
   "call_wall_nq": 27781.0,
   "put_wall_nq": 27367.0,
   "gamma_flip_nq": null,
-  "net_gex_musd": -402.4,
+  "net_gex_musd": -402.5,
   "regime": "gamma negatif (memperbesar gerak)",
   "top": [
    {
@@ -1110,121 +1106,121 @@
    "sent": true
   }
  ],
- "fetched_at": "2027-01-01T16:21:28+07:00",
+ "fetched_at": "2027-01-01T16:22:26+07:00",
  "feeds": {
   "nasdaq": {
    "ok": true,
-   "at": "2027-01-01T16:21:34+07:00",
+   "at": "2027-01-01T16:22:27+07:00",
    "err": null
   },
   "nq_fut": {
    "ok": true,
-   "at": "2027-01-01T16:21:34+07:00",
+   "at": "2027-01-01T16:22:27+07:00",
    "err": null
   },
   "es_fut": {
    "ok": true,
-   "at": "2027-01-01T16:21:34+07:00",
+   "at": "2027-01-01T16:22:27+07:00",
    "err": null
   },
   "sox": {
    "ok": true,
-   "at": "2027-01-01T16:21:34+07:00",
+   "at": "2027-01-01T16:22:27+07:00",
    "err": null
   },
   "vix": {
    "ok": true,
-   "at": "2027-01-01T16:21:34+07:00",
+   "at": "2027-01-01T16:22:27+07:00",
    "err": null
   },
   "vxn": {
    "ok": true,
-   "at": "2027-01-01T16:21:34+07:00",
+   "at": "2027-01-01T16:22:27+07:00",
    "err": null
   },
   "yield10": {
    "ok": true,
-   "at": "2027-01-01T16:21:34+07:00",
+   "at": "2027-01-01T16:22:27+07:00",
    "err": null
   },
   "brent": {
    "ok": true,
-   "at": "2027-01-01T16:21:34+07:00",
+   "at": "2027-01-01T16:22:27+07:00",
    "err": null
   },
   "dxy": {
    "ok": true,
-   "at": "2027-01-01T16:21:34+07:00",
+   "at": "2027-01-01T16:22:27+07:00",
    "err": null
   },
   "nvda": {
    "ok": true,
-   "at": "2027-01-01T16:21:34+07:00",
+   "at": "2027-01-01T16:22:27+07:00",
    "err": null
   },
   "irx": {
    "ok": true,
-   "at": "2027-01-01T16:21:34+07:00",
+   "at": "2027-01-01T16:22:27+07:00",
    "err": null
   },
   "fvx": {
    "ok": true,
-   "at": "2027-01-01T16:21:34+07:00",
+   "at": "2027-01-01T16:22:27+07:00",
    "err": null
   },
   "vix3m": {
    "ok": true,
-   "at": "2027-01-01T16:21:34+07:00",
+   "at": "2027-01-01T16:22:28+07:00",
    "err": null
   },
   "vix9d": {
    "ok": true,
-   "at": "2027-01-01T16:21:34+07:00",
+   "at": "2027-01-01T16:22:28+07:00",
    "err": null
   },
   "skew": {
    "ok": true,
-   "at": "2027-01-01T16:21:34+07:00",
+   "at": "2027-01-01T16:22:28+07:00",
    "err": null
   },
   "qqqe": {
    "ok": true,
-   "at": "2027-01-01T16:21:34+07:00",
+   "at": "2027-01-01T16:22:28+07:00",
    "err": null
   },
   "soxx": {
    "ok": true,
-   "at": "2027-01-01T16:21:35+07:00",
+   "at": "2027-01-01T16:22:28+07:00",
    "err": null
   },
   "qqq_y": {
    "ok": true,
-   "at": "2027-01-01T16:21:35+07:00",
+   "at": "2027-01-01T16:22:28+07:00",
    "err": null
   },
   "nq_hourly": {
    "ok": true,
-   "at": "2027-01-01T16:21:35+07:00",
+   "at": "2027-01-01T16:22:28+07:00",
    "err": null
   },
   "alpaca": {
    "ok": true,
-   "at": "2027-01-01T16:21:35+07:00",
+   "at": "2027-01-01T16:22:28+07:00",
    "err": null
   },
   "fred": {
    "ok": true,
-   "at": "2027-01-01T16:21:37+07:00",
+   "at": "2027-01-01T16:22:31+07:00",
    "err": null
   },
   "mag7_earnings": {
    "ok": true,
-   "at": "2027-01-01T16:21:38+07:00",
+   "at": "2027-01-01T16:22:31+07:00",
    "err": null
   },
   "options": {
    "ok": true,
-   "at": "2027-01-01T16:21:38+07:00",
+   "at": "2027-01-01T16:22:32+07:00",
    "err": null
   }
  },
@@ -1843,7 +1839,7 @@
      "brier_naive": 0.2494
     }
    ],
-   "updated_at": "2027-01-01T16:21+07:00"
+   "updated_at": "2027-01-01T16:22+07:00"
   }
  },
  "market": {
@@ -2232,7 +2228,7 @@
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBwV054WHZETjBLcFJfLW90YkotdG5WSVlpRFdRVDBoLThtejBsVUhRaGkwQ3kxUUJVaUVQVHYxc2FueTZEVHNDMnFVQkR0eGU1bkRsN2dELVhLVWJCazhLam0tMzVnLXRIY1FMOA?oc=5",
    "source": "Motor1.com",
    "published": "2027-01-01T07:25+00:00",
-   "age_h": 1.9,
+   "age_h": 2.0,
    "score": -4.0,
    "weighted": -2.61,
    "direction": "bearish",
@@ -2285,7 +2281,7 @@
    "published": "2027-01-01T08:00+00:00",
    "age_h": 1.4,
    "score": -2.8,
-   "weighted": -1.66,
+   "weighted": -1.65,
    "direction": "bearish",
    "strength": "sedang",
    "theme": "Semikonduktor",
@@ -2325,7 +2321,7 @@
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQM1JQc3pBQjZ4cjVXazd4ZFJfUktsMUhyMHZDMDlwVzdBUXZjdjJpT29OQVZLTnlWZ2pKT1pDQW5UX2N2YVdjZDhqdnBpZVVNRC1HeWZEcEZjSE13U0lJSmdRUzhxRmktXy04Zmx0M3hFa2VFM19hWGhEWHQ2cTZJd2ctRkxwNjB1Y1VlQ19MZkNHRHg4Y3c?oc=5",
    "source": "The Guardian",
    "published": "2027-01-01T02:49+00:00",
-   "age_h": 6.5,
+   "age_h": 6.6,
    "score": -2.0,
    "weighted": -1.62,
    "direction": "bearish",
@@ -2372,7 +2368,7 @@
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE56WFBRR1RHMnZwX19UZERRWEVQTFVpRzB5d2tXbURucFFoNmM3UmdFR2VqVmZCTndtNHg0d1VybThxVUpCS0ZXT083YTB5R3FhU0d5djh3T1MtdDRqNmpZ?oc=5",
    "source": "Nation Thailand",
    "published": "2027-01-01T00:25+00:00",
-   "age_h": 8.9,
+   "age_h": 9.0,
    "score": -4.0,
    "weighted": -1.4,
    "direction": "bearish",
@@ -2502,7 +2498,7 @@
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMy0tOXd2T01YLWFFOGw2WDQ1REtPV0tWelgzdGZlcGRkVkFDTU9uVmZ6SVNLR0xiRVVnZUU4aUplQjlyWGY5Yy1FbHFSWl9MOTdjamhyU3pOZjhHWVhnbWhORTI4MTEzdUgzTEdILTl2SXlBb19ZNGpSM184OTVjN0M2ek9BSjJ1MEY4end2R2FLSUthQk9RQVR1RlpMRXdtdFZ6VDNNOFpXZHF6MGk2TjYxY2R1aHVBVmpaYXBWOA?oc=5",
    "source": "Nasdaq",
    "published": "2026-12-31T21:49+00:00",
-   "age_h": 11.5,
+   "age_h": 11.6,
    "score": -4.0,
    "weighted": -1.17,
    "direction": "bearish",
@@ -2556,7 +2552,7 @@
    "published": "2026-12-31T19:20+00:00",
    "age_h": 14.0,
    "score": -3.0,
-   "weighted": -1.14,
+   "weighted": -1.13,
    "direction": "bearish",
    "strength": "kuat",
    "theme": "Fed dan yield",
@@ -2644,7 +2640,7 @@
    "published": "2027-01-01T01:05+00:00",
    "age_h": 8.3,
    "score": -2.8,
-   "weighted": -1.03,
+   "weighted": -1.02,
    "direction": "bearish",
    "strength": "sedang",
    "theme": "Semikonduktor",
@@ -2760,7 +2756,7 @@
    "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNVk80QThRNE4wQjI3cGRyMlB4c2hEb2pRSlpsaFZiYUNFTmdYT0otaFFucnk0TFBQVThCbm5LdGZBaTl6aWdtS2QwY2FBTElGUUxnaGMwVENCcUtrWHVzTmpkVDhYaXZBY19ROW1KNXhvWjVKLWxYQ21SOGdaV1h0NFRuTHd3dUt0Mlo4ZG5OSGNpdkVINkIyRjh1MkppUVoxUEVHZmNFWGdsbXpDNHM5VlI3Q0c5enJKMFJJLVJzN1hubGNCUVpaUFhiMzZiUW5udWRXejM4X3NPZkJtRGNiN2ZzS1RpcXUzeUpCY1NxQkJpVy1WTlQwSU9pZ3JiMk8zeGcyNXYzZnhqa2FHNHJRNHJB0gGXAkFVX3lxTE5UZW41cnhXdjczZk1QNDhkckhPLTRSNy04Tzg1WWkwWWN4SW1mUlpwVmNtMFNQZWQ5WEZFWWV0UjlpdG85VmdVOVpNamJpTFprNWZDTTlGRVJTWjRzRmxYZzF6Tm12WUxyNi1UM2JFa2RnbEU2SFZpZmJvU2xWdkoySkR2cE1fRUUzajNUOWdvMFY3b1ZiaXE0ajE2QnJORzQwd1ZQMTRLZ0JndGlXNkFrbFFJVmtfeENEY1RSQVhYVTlTRFozVC1UdzBqQTZKaHp2WTBjeXJIVUNySDZybTdhYVNYclhIZjlTVjRlV185N21TWHEzX0tTamdVNDBsTjRKdVhneG9JWlZRMzN5V19rcVhQZmlvVQ?oc=5",
    "source": "Livemint",
    "published": "2027-01-01T04:13+00:00",
-   "age_h": 5.1,
+   "age_h": 5.2,
    "score": -2.0,
    "weighted": -0.91,
    "direction": "bearish",
@@ -2798,7 +2794,7 @@
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBMMGZZS180ZlZ6NFNFZUpMQVBkNlBmaEMtcVJpcXByT3lrVktNVlNaVDB6N2FSZXhfZDlCVl9LazJZeFFNQXRqTWVJWko5d3QyOUZNaG9FeXBzZGxUNkZNN3J4ZU5EamxwWnRCdkxTRW56c3JvWUE?oc=5",
    "source": "BigGo Finance",
    "published": "2026-12-31T23:55+00:00",
-   "age_h": 9.4,
+   "age_h": 9.5,
    "score": 2.6,
    "weighted": 0.88,
    "direction": "bullish",
@@ -2837,7 +2833,7 @@
    "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPMWJYRVRHd0RXM2txS1E2NXpqS2hOQnhKVkpzOHc3QlVZNmMzNlZKSDFUM0NVbGN0NUw1cHJNTmY0RFpQZGk4V245Y0w0b0dINjBGUWM2akZ5NWZHb1dpOFZMQ2NoT0NTYUFqN21ndGhya3JfWVNLcTBkUjZWTGppWDVVMWQ0NmJWYTRUR3RtbHhud2k2aGtEU1ZnOUhOMHFERTJFSGJidHFEQlFrYnBXRG9wb1JQREx1UVpmMWFfRjBTOXpXVkRDdXZyVmlaVnFPR1lTVmJPdjh3djNnTVZrc3hfaFowWDlyR2FBdzNSWDFVb2li0gH6AUFVX3lxTE0wbmxYeU1BZ2ljY1BsWXZzYjZ6QnhmMVBXTEQwNUVSZGtPSEJBdXZjX2t5Ql9zRkNxX0hZTjJyOElqOE9XN1daVUV3ZVlRVkYyM1lVdjR1aWpER2taMS1kZ0dGYXp0Z1ZyLUYwbnp0SVJZMWFvNXRhTFhUdnAxU0NkSzVfVEFqQXM4ZFpLMDUxdU4zb1phOUJpWEJLTWljNzZ2dWZWbFF5X2dJdnhtb01KdktseWpaLWZCalVfc1RkUkVuNHlCQjdhZ2h2ZlJpRUNLaHo2c09VUjRfUHFiaXdmRkRqWWMxOHNybm5WMExiYy1LNnBJZEdMclE?oc=5",
    "source": "The Economic Times",
    "published": "2027-01-01T03:36+00:00",
-   "age_h": 5.7,
+   "age_h": 5.8,
    "score": -2.0,
    "weighted": -0.87,
    "direction": "bearish",
@@ -2875,7 +2871,7 @@
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSmo2ZlBENk9QSjdEX2Y2aHUyRkRhcGozN3draUtoNTRKdDVxRUdnWTZIOHVxWVpwdndWRkZkdmFtZl9BT1hEVmJRN2ZYMW1ZQmRHeGRhc3ZhOXZNbEpTN1Q0M2o2NUlLVGVDN0x6VmFlSW90dGItMHZWSmhrUENvQURSMFQ0R24xYmFrWGQ5Y3FmYUtscWU0Si1oWUhqVGt4aXJj?oc=5",
    "source": "Nacionale",
    "published": "2026-12-31T17:30+00:00",
-   "age_h": 15.8,
+   "age_h": 15.9,
    "score": -4.0,
    "weighted": -0.87,
    "direction": "bearish",
@@ -3120,7 +3116,7 @@
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1BaXIyczU2ejkySzZkQ1NmSGdCcXRsZHhDZi1scWFDSERzemp6NHd5bXFqSGplTndmN3psUVN6bUZ1c2JiOVk0Nk8tVm9GUmVWYnpGeTFrY3Exb1NLcnhXeS1XSUU0WHV3N1FYekZBTmhmM20zWk93?oc=5",
    "source": "Nasdaq",
    "published": "2027-01-01T00:43+00:00",
-   "age_h": 8.6,
+   "age_h": 8.7,
    "score": -2.0,
    "weighted": -0.71,
    "direction": "bearish",
@@ -3240,7 +3236,7 @@
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB3NjZES2NqUkdKQXFWUU1kei1aZXA1TVZKMElwek5BMUpIZFpyaWFuczdrMlNmVkJESGFraUNVeGEtZ0tvVTl0aC1PUFZ1N09zZUE?oc=5",
    "source": "Iran International",
    "published": "2026-12-31T23:42+00:00",
-   "age_h": 9.6,
+   "age_h": 9.7,
    "score": -2.0,
    "weighted": -0.67,
    "direction": "bearish",
@@ -3367,7 +3363,7 @@
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbkg4NEh1Szh6VGJvTVU1ZlM3NHBmWmxNSjRzaHFoV1UxVlcxSHlKY21lNnlnOHFUa3JVOG5zckxoVWlsVVh0NXV4RG5RWEM1UmdmNktCaU1VclpKU0pZb1AtSVRBMk9mMnBJbEUxYUY2OXNqeHI5Y3p3U3c2RF9GRzhKdw?oc=5",
    "source": "Investor Junkie",
    "published": "2026-12-31T17:12+00:00",
-   "age_h": 16.1,
+   "age_h": 16.2,
    "score": -3.0,
    "weighted": -0.64,
    "direction": "bearish",
@@ -3408,7 +3404,7 @@
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQR2laTlJpb1ZWWUhJZEVYand3OVdnZkQwTWpLZDloc0E5dHE1WGJUSlFJMXNqekVabm1TZTYxTmRyTzdYMnpKSU5qUndjbkhmX1JyZlRqYzJpYktPODd3bzROc1FBY3JxbnZkT2o0dUpicGJrOUowVVlJZ1REeHAtV3VLdnFuVjZjVnJhX1RQNnU3NWNkZ2paazJSLUI0WmFoaWloYUI3ZkVablNLZEVj?oc=5",
    "source": "CME Group",
    "published": "2026-12-31T22:00+00:00",
-   "age_h": 11.3,
+   "age_h": 11.4,
    "score": -2.0,
    "weighted": -0.59,
    "direction": "bearish",
@@ -3701,7 +3697,7 @@
    "published": "2026-12-31T19:08+00:00",
    "age_h": 14.2,
    "score": -2.0,
-   "weighted": -0.49,
+   "weighted": -0.48,
    "direction": "bearish",
    "strength": "sedang",
    "theme": "Fed dan yield",
