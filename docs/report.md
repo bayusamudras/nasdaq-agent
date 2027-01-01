@@ -1,5 +1,5 @@
 # Bias Nasdaq: BEARISH
-_Diperbarui 2027-01-02T06:12:02+07:00 · sesi Senin 4 Jan (pra-buka)_
+_Diperbarui 2027-01-02T06:13:02+07:00 · sesi Senin 4 Jan (pra-buka)_
 
 Peluang indeks naik **34%**, turun **66%** (skor −5,0 dari ±10, keyakinan 80%, 85% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
@@ -31,9 +31,9 @@ Perkiraan pembukaan dari futures: 24.187 (−1,25%).
 Rentang wajar 1σ (VXN): 24.129 sampai 24.857.
 
 ## Berita paling berdampak
-- **−3,1** Carney Weighs Pushing Back, as Trump Escalates Trade War With Canada (The New York Times). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
+- **−3,0** Carney Weighs Pushing Back, as Trump Escalates Trade War With Canada (The New York Times). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−2,4** US chip curbs on China set to become law, risking renewed trade tensions (Reuters). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
-- **−2,4** Democrats to combat tariffs in Congress, but have limited sway over Trump's auto rate hikes (CBC). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
+- **−2,3** Democrats to combat tariffs in Congress, but have limited sway over Trump's auto rate hikes (CBC). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−1,6** China-US trade truce extended, Beijing repeats warnings on chip curbs (AFP.com). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,5** Escalating 'Foolish Trade War,' Trump Jacks Up Tariffs on Canadian Cars, Auto Parts to 35% (Common Dreams). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,4** Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern (Jamaica Gleaner). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
