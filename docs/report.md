@@ -1,5 +1,5 @@
 # Bias Nasdaq: BEARISH
-_Diperbarui 2027-01-02T06:30:13+07:00 · sesi Senin 4 Jan (pra-buka)_
+_Diperbarui 2027-01-02T06:31:13+07:00 · sesi Senin 4 Jan (pra-buka)_
 
 Peluang indeks naik **34%**, turun **66%** (skor −5,0 dari ±10, keyakinan 80%, 85% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
@@ -38,7 +38,7 @@ Rentang wajar 1σ (VXN): 24.129 sampai 24.857.
 - **−1,4** Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern (Jamaica Gleaner). Kenaikan suku bunga menaikkan biaya modal dan tingkat diskonto. Saham growth seperti teknologi, yang labanya jauh di masa depan, kehilangan nilai paling besar, jadi Nasdaq lebih sensitif daripada Dow.
 - **−1,4** Escalating 'Foolish Trade War,' Trump Jacks Up Tariffs on Canadian Cars, Auto Parts to 35% (Common Dreams). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,3** China's Chip Giants Are Still Overvalued After A Brutal Tech Selloff. Their Troubles Could Last Until 2029. (International Business Times). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
-- **−1,3** US launches new strikes against Iran after Trump-Eisenkot talks, escalating pressure on Tehran (Fox News). Eskalasi militer mendorong harga minyak dan memicu lari ke aset aman, sehingga saham bervaluasi tinggi tertekan.
+- **−1,2** US launches new strikes against Iran after Trump-Eisenkot talks, escalating pressure on Tehran (Fox News). Eskalasi militer mendorong harga minyak dan memicu lari ke aset aman, sehingga saham bervaluasi tinggi tertekan.
 - **−1,2** Trump launches new strikes on Iran, escalating war after 10 months of fighting (New York Post). Eskalasi militer mendorong harga minyak dan memicu lari ke aset aman, sehingga saham bervaluasi tinggi tertekan.
 - **−1,2** Why has the US raised tariffs on Canadian cars? Inside the escalating trade war (Firstpost). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,1** Why Iran Is Escalating (The Free Press). Eskalasi militer mendorong harga minyak dan memicu lari ke aset aman, sehingga saham bervaluasi tinggi tertekan.
