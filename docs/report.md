@@ -1,5 +1,5 @@
 # Bias Nasdaq: BEARISH
-_Diperbarui 2027-01-02T06:39:13+07:00 · sesi Senin 4 Jan (pra-buka)_
+_Diperbarui 2027-01-02T06:40:13+07:00 · sesi Senin 4 Jan (pra-buka)_
 
 Peluang indeks naik **34%**, turun **66%** (skor −5,0 dari ±10, keyakinan 80%, 85% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
@@ -41,7 +41,7 @@ Rentang wajar 1σ (VXN): 24.129 sampai 24.857.
 - **−1,2** US launches new strikes against Iran after Trump-Eisenkot talks, escalating pressure on Tehran (Fox News). Eskalasi militer mendorong harga minyak dan memicu lari ke aset aman, sehingga saham bervaluasi tinggi tertekan.
 - **−1,2** Trump launches new strikes on Iran, escalating war after 10 months of fighting (New York Post). Eskalasi militer mendorong harga minyak dan memicu lari ke aset aman, sehingga saham bervaluasi tinggi tertekan.
 - **−1,1** Why Iran Is Escalating (The Free Press). Eskalasi militer mendorong harga minyak dan memicu lari ke aset aman, sehingga saham bervaluasi tinggi tertekan.
-- **−1,1** Cheap Crash Insurance, Expensive Assumptions: Goldman Sachs' Credit Conundrum (The Dark Side Of The Boom). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
+- **−1,0** Cheap Crash Insurance, Expensive Assumptions: Goldman Sachs' Credit Conundrum (The Dark Side Of The Boom). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,0** Trump Warns the Chip Law Could Make a Chinese Invasion of Taiwan “Inevitable.” TSMC Holders Can’t Shrug That Off (TIKR.com). Eskalasi militer mendorong harga minyak dan memicu lari ke aset aman, sehingga saham bervaluasi tinggi tertekan.
 
 ## Kalender risiko
