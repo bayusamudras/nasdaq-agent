@@ -1,12 +1,12 @@
 # Bias Nasdaq: BEARISH
-_Diperbarui 2027-01-02T10:46:50+07:00 · sesi Senin 4 Jan (pra-buka)_
+_Diperbarui 2027-01-02T10:51:50+07:00 · sesi Senin 4 Jan (pra-buka)_
 
 Peluang indeks naik **34%**, turun **66%** (skor −5,0 dari ±10, keyakinan 80%, 85% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
 **Catatan:** Asset manager menambah net long dua minggu berturut-turut: uang besar sedang akumulasi.
 
 ## Alasan utama
-- **Berita berbobot** (−2,17): Skor rata-rata −1,74 dari 54 kejadian bernilai; 16% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
+- **Berita berbobot** (−2,19): Skor rata-rata −1,75 dari 52 kejadian bernilai; 17% bobot bullish. Arus berita lebih banyak membawa dampak negatif ke valuasi dan laba.
 - **Futures Nasdaq-100** (−2,00): −1,25% dari penutupan sebelumnya (27.471,00). Futures di bawah penutupan sebelumnya, artinya sesi AS diperkirakan dibuka lebih rendah.
 - **Yield obligasi 10 tahun** (−1,00): 5,200% (+14,4 bp dari sesi sebelumnya). Yield naik atau berada di level tinggi, sehingga nilai kini laba teknologi tertekan.
 - **Semikonduktor (SOX)** (−0,80): −1,60% dari penutupan sebelumnya (9.339,92). Indeks semikonduktor turun, dan sektor ini berbobot besar di Nasdaq.
@@ -15,7 +15,7 @@ Peluang indeks naik **34%**, turun **66%** (skor −5,0 dari ±10, keyakinan 80%
 ## Papan faktor
 | Faktor | Nilai | Sinyal | Bobot | Kontribusi |
 | --- | --- | --- | --- | --- |
-| Berita berbobot | skor rata-rata −1,74 dari 54 kejadian bernilai; 16% bobot bullish | −1,45 | 30% | −2,17 |
+| Berita berbobot | skor rata-rata −1,75 dari 52 kejadian bernilai; 17% bobot bullish | −1,46 | 30% | −2,19 |
 | Futures Nasdaq-100 | −1,25% dari penutupan sebelumnya (27.471,00) | −2,00 | 20% | −2,00 |
 | Futures S&P 500 | −1,16% dari penutupan sebelumnya (7.306,00) | −2,00 | 5% | −0,50 |
 | Semikonduktor (SOX) | −1,60% dari penutupan sebelumnya (9.339,92) | −1,60 | 10% | −0,80 |
@@ -43,8 +43,8 @@ Read more in the comments. (Facebook). Eskalasi militer mendorong harga minyak d
 - **−1,2** Meta, Amazon, Google AI Trade: $1.2T Capex Test in 2027 (shattered.io). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
 - **−1,2** China-US trade truce extended, Beijing repeats warnings on chip curbs (AFP.com). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,2** US unleashes 'mother of all bombs' on Iran as military operations escalate (Scripps News). Eskalasi militer mendorong harga minyak dan memicu lari ke aset aman, sehingga saham bervaluasi tinggi tertekan.
-- **−1,2** US and Israel launch strikes on Iran, Tehran responds with missiles (France 24). Eskalasi militer mendorong harga minyak dan memicu lari ke aset aman, sehingga saham bervaluasi tinggi tertekan.
-- **−1,1** US and Israel strike Iran, target Mojtaba Khamenei in escalation after 10 months of fighting (New York Post). Eskalasi militer mendorong harga minyak dan memicu lari ke aset aman, sehingga saham bervaluasi tinggi tertekan.
+- **−1,1** US and Israel launch strikes on Iran, Tehran responds with missiles (France 24). Eskalasi militer mendorong harga minyak dan memicu lari ke aset aman, sehingga saham bervaluasi tinggi tertekan.
+- **−1,1** The Chip Crash Spared Just 4 of 21 Stocks, Led by Broadcom and NXP (Yahoo Finance). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 
 ## Kalender risiko
 - 2027-01-27: Laporan laba Microsoft (MSFT) (tinggi)
