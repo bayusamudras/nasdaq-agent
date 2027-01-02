@@ -1,5 +1,5 @@
 # Bias Nasdaq: BEARISH
-_Diperbarui 2027-01-03T00:25:35+07:00 · sesi Senin 4 Jan (pra-buka)_
+_Diperbarui 2027-01-03T00:30:35+07:00 · sesi Senin 4 Jan (pra-buka)_
 
 Peluang indeks naik **34%**, turun **66%** (skor −5,0 dari ±10, keyakinan 80%, 85% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
@@ -34,8 +34,8 @@ Rentang wajar 1σ (VXN): 24.129 sampai 24.857.
 - **−1,8** PODCAST: British tobacco ban, Canada tariffs and AI hacking (Reuters). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,8** The top Democrat on the House Intelligence Committee raises concerns over escalation. (The New York Times). Eskalasi militer mendorong harga minyak dan memicu lari ke aset aman, sehingga saham bervaluasi tinggi tertekan.
 - **−1,6** What we know about US and Israel's latest strikes on Iran (BBC). Eskalasi militer mendorong harga minyak dan memicu lari ke aset aman, sehingga saham bervaluasi tinggi tertekan.
-- **−1,6** ETF Investors: Here Is What the AI Sell-Off Means for Your Long-Term Portfolio (Yahoo Finance). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
-- **−1,5** Oil prices soar as Iranian retaliation halts tanker traffic while U.S. military pauses guiding ships (Fortune). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
+- **−1,5** ETF Investors: Here Is What the AI Sell-Off Means for Your Long-Term Portfolio (Yahoo Finance). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
+- **−1,4** Oil prices soar as Iranian retaliation halts tanker traffic while U.S. military pauses guiding ships (Fortune). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
 - **−1,4** Trump raises U.S. tariffs on Canadian cars and auto parts to 35% (WINK News). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,3** Could the US-Iran Conflict Trigger a Deeper Bitcoin Selloff? (24/7 Wall St.). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
 - **−1,2** Donald Trump says he will not sign US export controls bill on chips that will ban China's access to US ch (The Times of India). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
