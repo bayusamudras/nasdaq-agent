@@ -1,5 +1,5 @@
 # Bias Nasdaq: BEARISH
-_Diperbarui 2027-01-02T23:05:14+07:00 · sesi Senin 4 Jan (pra-buka)_
+_Diperbarui 2027-01-02T23:10:14+07:00 · sesi Senin 4 Jan (pra-buka)_
 
 Peluang indeks naik **34%**, turun **66%** (skor −5,0 dari ±10, keyakinan 80%, 85% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
@@ -34,15 +34,15 @@ Rentang wajar 1σ (VXN): 24.129 sampai 24.857.
 - **−2,0** PODCAST: British tobacco ban, Canada tariffs and AI hacking (Reuters). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,9** The top Democrat on the House Intelligence Committee raises concerns over escalation. (The New York Times). Eskalasi militer mendorong harga minyak dan memicu lari ke aset aman, sehingga saham bervaluasi tinggi tertekan.
 - **−1,8** Every Dollar of AI Capex Brings “a Five, Six Dollar Multiply,” per Dan Ives. Nvidia Isn’t the Only Winner (TIKR.com). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
-- **−1,8** Trump raises U.S. tariffs on Canadian cars and auto parts to 35% (WINK News). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
+- **−1,7** Trump raises U.S. tariffs on Canadian cars and auto parts to 35% (WINK News). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,6** Oil prices soar as Iranian retaliation halts tanker traffic while U.S. military pauses guiding ships (Fortune). Minyak mahal memperbesar inflasi, mendorong Fed tetap ketat, dan mengurangi daya beli. Saham teknologi terkena lewat suku bunga yang lebih tinggi lebih lama.
 - **−1,5** What we know about US and Israel's latest strikes on Iran (BBC). Eskalasi militer mendorong harga minyak dan memicu lari ke aset aman, sehingga saham bervaluasi tinggi tertekan.
 - **−1,4** Donald Trump says he will not sign US export controls bill on chips that will ban China's access to US ch (The Times of India). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,1** Nvidia Down 44% From Peak? Dan Ives Calls AI Selloff a 'Growth Scare' and Sees $1.5 Trillion Capex Wave (BigGo Finance). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
 - **−1,1** US-Iran war escalation will 'complicate global situation further,' Zelensky warns (The Kyiv Independent). Eskalasi militer mendorong harga minyak dan memicu lari ke aset aman, sehingga saham bervaluasi tinggi tertekan.
 - **−1,1** What US strikes on Iran mean for your money, from energy to fuel prices (The Times). Eskalasi militer mendorong harga minyak dan memicu lari ke aset aman, sehingga saham bervaluasi tinggi tertekan.
-- **−1,1** Iran: US and Israel escalate war with major new strikes (France 24). Eskalasi militer mendorong harga minyak dan memicu lari ke aset aman, sehingga saham bervaluasi tinggi tertekan.
-- **−1,0** Nvidia stock forecast 2027: Is the 50% selloff a buying opportunity or a value trap? (www.equiti.com). Aksi jual besar memicu pengurangan leverage dan jual otomatis oleh dana sistematis, sehingga penurunan bisa berlanjut beberapa hari sampai harga cukup murah.
+- **−1,0** Iran: US and Israel escalate war with major new strikes (France 24). Eskalasi militer mendorong harga minyak dan memicu lari ke aset aman, sehingga saham bervaluasi tinggi tertekan.
+- **−1,0** US-Israel Iran Strikes Explained: Why The War Has Escalated Again (Brut). Eskalasi militer mendorong harga minyak dan memicu lari ke aset aman, sehingga saham bervaluasi tinggi tertekan.
 
 ## Kalender risiko
 - 2027-01-27: Laporan laba Microsoft (MSFT) (tinggi)
