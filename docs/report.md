@@ -1,5 +1,5 @@
 # Bias Nasdaq: BEARISH
-_Diperbarui 2027-01-02T21:24:18+07:00 · sesi Senin 4 Jan (pra-buka)_
+_Diperbarui 2027-01-02T21:29:18+07:00 · sesi Senin 4 Jan (pra-buka)_
 
 Peluang indeks naik **34%**, turun **66%** (skor −5,0 dari ±10, keyakinan 80%, 85% bobot faktor searah). Estimasi heuristik, belum dikalibrasi.
 
@@ -32,11 +32,11 @@ Rentang wajar 1σ (VXN): 24.129 sampai 24.857.
 
 ## Berita paling berdampak
 - **−2,2** PODCAST: British tobacco ban, Canada tariffs and AI hacking (Reuters). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
-- **−2,2** The top Democrat on the House Intelligence Committee raises concerns over escalation. (The New York Times). Eskalasi militer mendorong harga minyak dan memicu lari ke aset aman, sehingga saham bervaluasi tinggi tertekan.
+- **−2,1** The top Democrat on the House Intelligence Committee raises concerns over escalation. (The New York Times). Eskalasi militer mendorong harga minyak dan memicu lari ke aset aman, sehingga saham bervaluasi tinggi tertekan.
 - **−1,5** Donald Trump says he will not sign US export controls bill on chips that will ban China's access to US ch (The Times of India). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
 - **−1,5** What we know about US and Israel's latest strikes on Iran (BBC). Eskalasi militer mendorong harga minyak dan memicu lari ke aset aman, sehingga saham bervaluasi tinggi tertekan.
 - **−1,4** Trump refuses to sign chip export controls but lets them become law (Yahoo News UK). Pembatasan ekspor dan tarif memotong pasar dan margin perusahaan chip dan perangkat keras, serta menaikkan biaya rantai pasok.
-- **−1,3** Nvidia Down 44% From Peak? Dan Ives Calls AI Selloff a 'Growth Scare' and Sees $1.5 Trillion Capex Wave (BigGo Finance). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
+- **−1,2** Nvidia Down 44% From Peak? Dan Ives Calls AI Selloff a 'Growth Scare' and Sees $1.5 Trillion Capex Wave (BigGo Finance). Belanja AI yang besar dengan arus kas tipis memaksa perusahaan berutang atau menerbitkan saham. Investor mulai mempertanyakan imbal hasil investasi, sehingga seluruh rantai AI (chip, pusat data, listrik) ikut tertekan.
 - **−1,2** US-Iran war escalation will 'complicate global situation further,' Zelensky warns (The Kyiv Independent). Eskalasi militer mendorong harga minyak dan memicu lari ke aset aman, sehingga saham bervaluasi tinggi tertekan.
 - **−1,2** Iran: US and Israel escalate war with major new strikes (France 24). Eskalasi militer mendorong harga minyak dan memicu lari ke aset aman, sehingga saham bervaluasi tinggi tertekan.
 - **−1,2** Iran Has Upended How Oil Is Shipped With Attacks on Tankers (The New York Times). Eskalasi militer mendorong harga minyak dan memicu lari ke aset aman, sehingga saham bervaluasi tinggi tertekan.
